@@ -1,410 +1,119 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toán Smart - Thầy Tùng Dương | Ôn Thi Toán Lớp 9 - 12</title>
-    <meta name="description" content="Chương trình luyện thi Toán chất lượng cao ôn thi vào lớp 10, ôn thi tốt nghiệp THPT và ôn thi Đánh giá năng lực Đại học. Giảng dạy bởi Thầy Tùng Dương.">
-    <!-- FontAwesome for Icons -->
+    <title>Toán Smart - Thầy Tùng Dương | Khóa học Toán 11 &amp; 12</title>
+    <meta name="description" content="Hệ thống bài giảng, bài tập và đề luyện thi Toán 11, Toán 12. Một sản phẩm của Thầy Tùng Dương.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Custom CSS stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=2.2">
-    <style>
-        .featured-courses-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 32px;
-            max-width: 920px;
-            margin: 0 auto;
-        }
-        .simple-course-card {
-            background: #FFFFFF;
-            border: 1.5px solid #E2E8F0;
-            border-radius: 24px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-            cursor: pointer;
-            text-decoration: none;
-        }
-        .simple-course-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.22);
-            border-color: #6366F1;
-        }
-        .simple-card-header {
-            padding: 52px 24px 44px;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 220px;
-        }
-        .simple-card-badge {
-            display: inline-flex !important;
-            align-items: center !important;
-            gap: 8px !important;
-            background: rgba(255, 255, 255, 0.25) !important;
-            backdrop-filter: blur(10px) !important;
-            color: #FFFFFF !important;
-            font-size: 0.9rem !important;
-            font-weight: 700 !important;
-            padding: 6px 18px !important;
-            border-radius: 999px !important;
-            margin-bottom: 14px !important;
-            border: 1px solid rgba(255, 255, 255, 0.4) !important;
-        }
-        .simple-card-header {
-            padding: 60px 24px !important;
-            min-height: 220px !important;
-        }
-        .simple-card-big-title {
-            font-size: 5.2rem !important;
-            font-weight: 900 !important;
-            color: #FFFFFF !important;
-            -webkit-text-fill-color: #FFFFFF !important;
-            background: none !important;
-            letter-spacing: -2px !important;
-            line-height: 1 !important;
-            margin: 0 !important;
-            text-shadow: 0 4px 24px rgba(0, 0, 0, 0.4) !important;
-            user-select: none;
-        }
-        .simple-card-footer {
-            padding: 22px 24px;
-            background: #FFFFFF;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            border-top: 1px solid #F1F5F9;
-        }
-        .simple-course-btn {
-            width: 100% !important;
-            padding: 14px 28px !important;
-            font-size: 1.05rem !important;
-            font-weight: 700 !important;
-            border-radius: 14px !important;
-            display: inline-flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            gap: 10px !important;
-            color: #FFFFFF !important;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
-            transition: transform 0.2s ease, box-shadow 0.2s ease !important;
-            border: none !important;
-        }
-        .simple-course-card:hover .simple-course-btn {
-            transform: scale(1.02);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2) !important;
-        }
-        @media (max-width: 768px) {
-            .featured-courses-grid {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-            .simple-card-big-title {
-                font-size: 3.4rem !important;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css?v=3.3">
 </head>
-<body>
+<body class="home-page">
 
-    <!-- Header / Navbar -->
-    <header>
+    <header class="home-header">
         <div class="container nav-container">
-            <a href="#" class="logo">
-                <i class="fa-solid fa-calculator"></i> Toán <span>Smart</span>
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-calculator" aria-hidden="true"></i> Toán <span>Smart</span>
             </a>
-            <button class="menu-toggle" aria-label="Toggle menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="#courses" class="nav-link active">Khóa học</a></li>
-                <li><a href="course-detail.html?id=1200" class="nav-link" style="color: #4F46E5; font-weight: 700;"><i class="fa-solid fa-vault"></i> Ngân hàng câu hỏi</a></li>
-                <li><a href="import-studio.html" class="nav-link"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Import Studio</a></li>
-                <li><a href="#resources" class="nav-link">Tài liệu ôn tập</a></li>
-                <li><a href="admin.html" class="nav-link">Quản trị</a></li>
-                <li id="headerAuthContainer"><a href="login.html" class="btn btn-primary" style="padding: 8px 20px;"><i class="fa-solid fa-user-lock" style="margin-right: 6px;"></i> Đăng nhập</a></li>
-            </ul>
+
+            <nav class="home-admin-nav" id="adminNavLinks" hidden aria-label="Công cụ giáo viên">
+                <a href="course-detail.html?id=1100" class="home-admin-link">
+                    <i class="fa-solid fa-vault" aria-hidden="true"></i> NHCH 11
+                </a>
+                <a href="course-detail.html?id=1200" class="home-admin-link">
+                    <i class="fa-solid fa-vault" aria-hidden="true"></i> NHCH 12
+                </a>
+                <a href="import-studio.html" class="home-admin-link">
+                    <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> AI Import Studio
+                </a>
+                <a href="admin.html" class="home-admin-link">
+                    <i class="fa-solid fa-gauge" aria-hidden="true"></i> Quản trị
+                </a>
+            </nav>
+
+            <div class="home-header-actions">
+                <div id="headerAuthContainer">
+                    <a href="login.html" class="home-login-btn" id="headerLoginBtn">
+                        <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Đăng nhập
+                    </a>
+                </div>
+            </div>
         </div>
     </header>
 
-    <!-- Resume Learning Section (Hiển thị khi học sinh đăng nhập có tiến độ học) -->
-    <section class="resume-learning-section" id="resumeLearningSection" style="display: none;">
-        <div class="container">
-            <div class="resume-card" id="resumeCard">
-                <!-- Nội dung được nạp tự động bởi JavaScript -->
+    <main class="home-main">
+        <section class="home-resume-section" id="resumeLearningSection" style="display: none;">
+            <div class="container">
+                <div class="home-resume-card" id="resumeCard"></div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Course Catalog Section (Đặt ở ngay đầu trang) -->
-    <section class="courses courses-top-section" id="courses">
-        <div class="container">
-            <div class="featured-courses-grid">
-                <!-- Khóa 1: Toán Lớp 11 -->
-                <div class="featured-course-card simple-course-card" onclick="window.location.href='course-detail.html?id=1'">
-                    <div class="simple-card-header" style="background: linear-gradient(135deg, #3730A3 0%, #4F46E5 50%, #6366F1 100%);">
-                        <div class="simple-card-big-title">Toán 11</div>
-                    </div>
-                    <div class="simple-card-footer">
-                        <span class="btn btn-primary simple-course-btn" style="background: linear-gradient(135deg, #4338CA 0%, #4F46E5 100%); color: #FFFFFF !important;">
-                            Vào học ngay <i class="fa-solid fa-arrow-right"></i>
+        <section class="home-courses-section" id="courses" aria-labelledby="coursesHeading">
+            <div class="container">
+                <div class="home-courses-intro">
+                    <h1 id="coursesHeading">Chọn khóa học</h1>
+                    <p>Hệ thống bài giảng, bài tập và đề luyện thi Toán THPT.</p>
+                </div>
+
+                <div class="home-courses-grid">
+                    <a href="course-detail.html?id=1" class="home-course-card home-course-card--grade11">
+                        <span class="home-course-badge">Lớp 11</span>
+                        <h2 class="home-course-title">Toán 11</h2>
+                        <p class="home-course-desc">Nền tảng vững chắc và chuyên sâu Đại số – Giải tích – Hình học không gian.</p>
+                        <ul class="home-course-topics">
+                            <li class="home-course-topic">Lượng giác &amp; Dãy số</li>
+                            <li class="home-course-topic">Giới hạn &amp; Đạo hàm</li>
+                            <li class="home-course-topic">Hình không gian</li>
+                        </ul>
+                        <span class="home-course-cta">
+                            Vào học ngay <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </span>
-                    </div>
-                </div>
+                    </a>
 
-                <!-- Khóa 2: Toán Lớp 12 -->
-                <div class="featured-course-card simple-course-card" onclick="window.location.href='course-detail.html?id=2'">
-                    <div class="simple-card-header" style="background: linear-gradient(135deg, #0369A1 0%, #0284C7 50%, #38BDF8 100%);">
-                        <div class="simple-card-big-title">Toán 12</div>
-                    </div>
-                    <div class="simple-card-footer">
-                        <span class="btn btn-primary simple-course-btn" style="background: linear-gradient(135deg, #0369A1 0%, #0284C7 100%); color: #FFFFFF !important;">
-                            Vào học ngay <i class="fa-solid fa-arrow-right"></i>
+                    <a href="course-detail.html?id=2" class="home-course-card home-course-card--grade12">
+                        <span class="home-course-badge">Lớp 12</span>
+                        <h2 class="home-course-title">Toán 12</h2>
+                        <p class="home-course-desc">Hệ thống kiến thức toàn diện, luyện đề thi Tốt nghiệp THPT và ĐGNL.</p>
+                        <ul class="home-course-topics">
+                            <li class="home-course-topic">Khảo sát hàm số</li>
+                            <li class="home-course-topic">Nguyên hàm &amp; Tích phân</li>
+                            <li class="home-course-topic">Hình học Oxyz &amp; Xác suất</li>
+                        </ul>
+                        <span class="home-course-cta">
+                            Vào học ngay <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </span>
-                    </div>
-                </div>
-
-                <!-- Khóa 1200: Ngân Hàng Câu Hỏi Toán 12 -->
-                <div class="featured-course-card simple-course-card" onclick="window.location.href='course-detail.html?id=1200'" style="border: 2px solid #818CF8; box-shadow: 0 4px 14px rgba(79, 70, 229, 0.15);">
-                    <div class="simple-card-header" style="background: linear-gradient(135deg, #3730A3 0%, #4F46E5 50%, #7C3AED 100%);">
-                        <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.8px; font-weight: 800; color: #E0E7FF; margin-bottom: 4px;"><i class="fa-solid fa-vault"></i> DÀNH CHO GIÁO VIÊN</div>
-                        <div class="simple-card-big-title" style="font-size: 1.85rem;">NHCH Toán 12</div>
-                    </div>
-                    <div class="simple-card-footer" style="background: #F5F3FF;">
-                        <span class="btn simple-course-btn" style="background: linear-gradient(135deg, #6D28D9 0%, #4F46E5 100%); color: #FFFFFF !important; font-weight: 700;">
-                            Mở Ngân Hàng <i class="fa-solid fa-arrow-right"></i>
-                        </span>
-                    </div>
+                    </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Free Resources & Practice Tests Section -->
-    <section class="resources" id="resources" style="background: #FFFFFF; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <section class="home-admin-courses-section" id="adminManagedSection" hidden aria-labelledby="adminCoursesHeading">
+            <div class="container">
+                <div class="home-admin-courses-header">
+                    <div>
+                        <h2 id="adminCoursesHeading" class="home-admin-courses-title">Kho quản trị</h2>
+                        <p class="home-admin-courses-subtitle">Ngân hàng câu hỏi và khóa học nội bộ dành cho giáo viên.</p>
+                    </div>
+                    <a href="admin.html" class="home-admin-manage-link">
+                        Quản lý tất cả <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="home-courses-grid home-admin-courses-grid" id="adminCoursesGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="home-footer">
         <div class="container">
-            <div class="section-header">
-                <h2>Góc Tài Liệu Ôn Tập Miễn Phí</h2>
-                <p>Tổng hợp bộ đề thi thử, tài liệu chọn lọc và sổ tay công thức giải nhanh dành tặng học sinh.</p>
-            </div>
-            
-            <div class="resources-search">
-                <input type="text" class="search-input" placeholder="Tìm kiếm đề thi, tài liệu ôn tập...">
-                <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            </div>
-
-            <div class="resources-grid">
-                <!-- Document 1 -->
-                <div class="resource-card">
-                    <span class="resource-type"><i class="fa-regular fa-file-pdf"></i> Đề thi thử</span>
-                    <h3 class="resource-title">Bộ 50 Đề Thi Thử Toán Vào 10 Tuyển Chọn (Có Giải Chi Tiết)</h3>
-                    <p class="resource-excerpt">Tuyển chọn các dạng bài toán thực tế, đồ thị hàm số và hình học có xác suất ra đề cao nhất năm nay.</p>
-                    <div class="resource-meta">
-                        <span class="resource-date">Cập nhật: 2026</span>
-                        <a href="assets/docs/de-thi-thu-toan-vao-10.pdf" download class="resource-download-btn">Tải về PDF <i class="fa-solid fa-download"></i></a>
-                    </div>
-                </div>
-
-                <!-- Document 2 -->
-                <div class="resource-card">
-                    <span class="resource-type"><i class="fa-regular fa-file-pdf"></i> Sổ tay công thức</span>
-                    <h3 class="resource-title">Sổ Tay Công Thức Giải Nhanh Trắc Nghiệm Toán 12</h3>
-                    <p class="resource-excerpt">Tổng hợp đầy đủ công thức giải nhanh phần mũ, logarit, tích phân và hình Oxyz giúp tiết kiệm 70% thời gian.</p>
-                    <div class="resource-meta">
-                        <span class="resource-date">Cập nhật: 2026</span>
-                        <a href="assets/docs/so-tay-toan-12.pdf" download class="resource-download-btn">Tải về PDF <i class="fa-solid fa-download"></i></a>
-                    </div>
-                </div>
-
-                <!-- Document 3 -->
-                <div class="resource-card">
-                    <span class="resource-type"><i class="fa-regular fa-pen-to-square"></i> Chiến lược làm bài</span>
-                    <h3 class="resource-title">Phương Pháp Đạt Điểm Cao Tư Duy Định Lượng HSA</h3>
-                    <p class="resource-excerpt">Kỹ năng phân tích số liệu logic, mẹo loại trừ phương án nhiễu giúp tối đa hóa điểm phần Toán HSA.</p>
-                    <div class="resource-meta">
-                        <span class="resource-date">Cập nhật: 2026</span>
-                        <a href="#courses" class="resource-download-btn">Xem chi tiết <i class="fa-solid fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Compact Teacher & Philosophy Section -->
-    <section class="about" id="about" style="background: transparent; border: none; padding: 60px 0;">
-        <div class="container">
-            <div class="about-compact-card">
-                <img src="assets/images/teacher-avatar.jpg" alt="Thầy Tùng Dương" class="about-compact-avatar">
-                <div class="about-compact-content">
-                    <span class="about-tag">Người đồng hành</span>
-                    <h3>Thầy Tùng Dương</h3>
-                    <span class="about-compact-role">Thạc sĩ Toán học • ĐH Sư phạm Hà Nội</span>
-                    <p class="about-compact-desc">"Toán học không đơn thuần là những công thức khô khan, mà là nghệ thuật rèn luyện tư duy logic. Tại Toán Smart, thầy chú trọng dạy từ bản chất vấn đề, giúp các em hiểu sâu để tự tin ứng biến và bứt phá điểm số trong mọi kỳ thi."</p>
-                    <div class="about-compact-badges">
-                        <span class="about-pill"><i class="fa-solid fa-brain"></i> Tư duy bản chất</span>
-                        <span class="about-pill"><i class="fa-solid fa-bullseye"></i> Bám sát cấu trúc thi</span>
-                        <span class="about-pill"><i class="fa-solid fa-comments"></i> Đồng hành cùng học viên</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Minimalist Footer -->
-    <footer class="footer-minimal">
-        <div class="container">
-            <div class="footer-minimal-grid">
-                <div class="footer-minimal-brand">
-                    <a href="#" class="logo">
-                        <i class="fa-solid fa-calculator"></i> Toán <span>Smart</span>
-                    </a>
-                    <p>Nền tảng học Toán trực tuyến thông minh, rèn luyện tư duy logic và đồng hành cùng học sinh Việt Nam.</p>
-                </div>
-                <div class="footer-contact-chips">
-                    <a href="tel:0912345678" class="footer-chip">
-                        <i class="fa-solid fa-phone"></i> Hotline: 0912.345.678
-                    </a>
-                    <a href="mailto:lienhe@toansmart.edu.vn" class="footer-chip">
-                        <i class="fa-solid fa-envelope"></i> lienhe@toansmart.edu.vn
-                    </a>
-                    <a href="https://facebook.com" target="_blank" class="footer-chip">
-                        <i class="fa-brands fa-facebook-f"></i> Facebook
-                    </a>
-                </div>
-            </div>
-            <div class="footer-minimal-bottom">
-                <p>&copy; 2026 Toán Smart - Thầy Tùng Dương. Học Toán từ bản chất.</p>
-                <div style="display: flex; gap: 24px;">
-                    <a href="#" style="color: var(--text-secondary); text-decoration: none;">Về đầu trang</a>
-                    <a href="#courses" style="color: var(--text-secondary); text-decoration: none;">Khóa học</a>
-                    <a href="#resources" style="color: var(--text-secondary); text-decoration: none;">Tài liệu</a>
-                    <a href="#about" style="color: var(--text-secondary); text-decoration: none;">Giới thiệu</a>
-                </div>
+            <div class="home-footer-inner">
+                <img src="assets/images/teacher-avatar.jpg" alt="Thầy Tùng Dương" class="home-footer-avatar" width="36" height="36" loading="lazy">
+                <span>Một sản phẩm của <strong>Thầy Tùng Dương</strong></span>
             </div>
         </div>
     </footer>
 
-    <!-- Modals for Homepage Admin Editing -->
-    
-    <!-- 1. Edit About Modal -->
-
-    <!-- 2. Edit About Modal -->
-    <div class="modal" id="editAboutModal">
-        <div class="modal-content" style="max-width: 600px; max-height: 90vh; overflow-y: auto;">
-            <button class="modal-close" onclick="closeHomepageModal('editAboutModal')"><i class="fa-solid fa-xmark"></i></button>
-            <h3 class="modal-title">Chỉnh sửa phần giới thiệu (About)</h3>
-            <form id="editAboutForm" style="margin-top: 20px;">
-                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 16px; margin-bottom: 16px;">
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Nhãn tiêu đề phụ</label>
-                        <input type="text" class="form-control" id="editAboutTag" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Tên giáo viên (Tiêu đề chính)</label>
-                        <input type="text" class="form-control" id="editAboutTitle" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                </div>
-                <div class="form-group" style="margin-bottom: 16px;">
-                    <label class="form-label" style="font-weight: 600;">Tiểu sử / Giới thiệu chi tiết</label>
-                    <textarea class="form-control" id="editAboutIntro" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border); height: 80px; resize: vertical;"></textarea>
-                </div>
-                <div class="form-group" style="margin-bottom: 16px;">
-                    <label class="form-label" style="font-weight: 600;">Trích dẫn (Quote)</label>
-                    <textarea class="form-control" id="editAboutQuote" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border); height: 80px; resize: vertical;"></textarea>
-                </div>
-                <div class="form-group" style="margin-bottom: 16px;">
-                    <label class="form-label" style="font-weight: 600;">Đường dẫn ảnh chân dung giới thiệu (URL)</label>
-                    <input type="text" class="form-control" id="editAboutImageUrl" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                </div>
-                
-                <h4 style="margin-top: 24px; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">Đặc trưng giảng dạy</h4>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; margin-bottom: 16px;">
-                    <div>
-                        <div class="form-group" style="margin-bottom: 10px;">
-                            <label class="form-label" style="font-weight: 600;">Đặc trưng 1: Tiêu đề</label>
-                            <input type="text" class="form-control" id="editFeature1Title" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                        </div>
-                        <div class="form-group">
-                            <label class="form-label" style="font-weight: 600;">Đặc trưng 1: Mô tả</label>
-                            <input type="text" class="form-control" id="editFeature1Desc" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                        </div>
-                    </div>
-                    <div>
-                        <div class="form-group" style="margin-bottom: 10px;">
-                            <label class="form-label" style="font-weight: 600;">Đặc trưng 2: Tiêu đề</label>
-                            <input type="text" class="form-control" id="editFeature2Title" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                        </div>
-                        <div class="form-group">
-                            <label class="form-label" style="font-weight: 600;">Đặc trưng 2: Mô tả</label>
-                            <input type="text" class="form-control" id="editFeature2Desc" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                        </div>
-                    </div>
-                </div>
-                
-                <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 24px; border-top: 1px solid #f1f5f9; padding-top: 16px;">
-                    <button type="button" class="btn btn-secondary" onclick="closeHomepageModal('editAboutModal')" style="padding: 10px 20px; border-radius: 8px; border: 1px solid var(--card-border); background: #f8fafc; cursor: pointer;">Hủy bỏ</button>
-                    <button type="submit" class="btn btn-primary" style="padding: 10px 20px; border-radius: 8px; background: var(--accent-color); color: #fff; border: none; cursor: pointer; font-weight: 600;">Lưu lại</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- 3. Edit Footer Modal -->
-    <div class="modal" id="editContactModal">
-        <div class="modal-content" style="max-width: 600px; max-height: 90vh; overflow-y: auto;">
-            <button class="modal-close" onclick="closeHomepageModal('editContactModal')"><i class="fa-solid fa-xmark"></i></button>
-            <h3 class="modal-title">Chỉnh sửa thông tin chân trang (Footer)</h3>
-            <form id="editContactForm" style="margin-top: 20px;">
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Hotline tư vấn</label>
-                        <input type="text" class="form-control" id="editContactHotline" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Email liên hệ</label>
-                        <input type="email" class="form-control" id="editContactEmail" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                </div>
-                
-                <div class="form-group" style="margin-bottom: 16px;">
-                    <label class="form-label" style="font-weight: 600;">Mô tả thương hiệu chân trang</label>
-                    <textarea class="form-control" id="editFooterDesc" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border); height: 60px; resize: vertical;"></textarea>
-                </div>
-                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 16px;">
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Link Facebook</label>
-                        <input type="text" class="form-control" id="editFooterFbLink" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Link Youtube</label>
-                        <input type="text" class="form-control" id="editFooterYtLink" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label" style="font-weight: 600;">Link Tiktok</label>
-                        <input type="text" class="form-control" id="editFooterTtLink" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--card-border);">
-                    </div>
-                </div>
-                
-                <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 24px; border-top: 1px solid #f1f5f9; padding-top: 16px;">
-                    <button type="button" class="btn btn-secondary" onclick="closeHomepageModal('editContactModal')" style="padding: 10px 20px; border-radius: 8px; border: 1px solid var(--card-border); background: #f8fafc; cursor: pointer;">Hủy bỏ</button>
-                    <button type="submit" class="btn btn-primary" style="padding: 10px 20px; border-radius: 8px; background: var(--accent-color); color: #fff; border: none; cursor: pointer; font-weight: 600;">Lưu lại</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- Supabase JS Client library CDN -->
     <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
-    <!-- Configuration -->
     <script src="js/config.js"></script>
-    <script src="js/question-bank-seed.js"></script>
-    <!-- Main JavaScript File -->
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=3.2"></script>
 </body>
 </html>

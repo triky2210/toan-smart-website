@@ -17215,14 +17215,15 @@ MD.Canvas = function(){
     
     workarea.style.overflow = (w == w_orig && h == h_orig) ? "hidden" : "scroll";
   
-    var old_can_y = cnvs.height()/2;
-    var old_can_x = cnvs.width()/2;
+    var old_can_y = cnvs.height()/2 || 1;
+    var old_can_x = cnvs.width()/2 || 1;
     cnvs.width(w).height(h);
     var new_can_y = h/2;
     var new_can_x = w/2;
     var offset = svgCanvas.updateCanvas(w, h);
     
-    var ratio = new_can_x / old_can_x;
+    var ratio = (old_can_x > 0) ? (new_can_x / old_can_x) : 1;
+    if (!isFinite(ratio) || isNaN(ratio)) ratio = 1;
 
     var scroll_x = w/2 - w_orig/2;
     var scroll_y = h/2 - h_orig/2;
@@ -17236,13 +17237,13 @@ MD.Canvas = function(){
       var new_y = new_can_y + old_dist_y * ratio;
 
       new_ctr = {
-        x: new_x,
-        y: new_y
+        x: isFinite(new_x) ? new_x : w/2,
+        y: isFinite(new_y) ? new_y : h/2
       };
       
     } else {
-      new_ctr.x += offset.x,
-      new_ctr.y += offset.y;
+      new_ctr.x += (offset ? offset.x : 0);
+      new_ctr.y += (offset ? offset.y : 0);
     }
     
     if(center) {
@@ -23835,9 +23836,64 @@ document.onpaste = function(event){
 const svgCanvas = new $.SvgCanvas(document.getElementById("svgcanvas"));
 window.svgCanvas = svgCanvas;
 window.methodDraw = {
+  isReady: false,
   loadFromString: function(str) { 
     try {
-      return svgCanvas.setSvgString(str);
+      if (!str || typeof str !== 'string' || !str.trim()) return false;
+      var clean = str.trim().replace(/&nbsp;/g, ' ');
+      svgCanvas.clearSelection();
+
+      // Extract width, height and viewBox from SVG
+      var matchW = clean.match(/width=["'](\d+(?:\.\d+)?)(?:px)?["']/i);
+      var matchH = clean.match(/height=["'](\d+(?:\.\d+)?)(?:px)?["']/i);
+      var matchVB = clean.match(/viewBox=["']\s*[\d\.\-]+\s+[\d\.\-]+\s+([\d\.\-]+)\s+([\d\.\-]+)\s*["']/i);
+
+      var targetW = matchW ? parseFloat(matchW[1]) : (matchVB ? parseFloat(matchVB[1]) : 640);
+      var targetH = matchH ? parseFloat(matchH[1]) : (matchVB ? parseFloat(matchVB[2]) : 400);
+      if (isNaN(targetW) || targetW <= 0) targetW = 640;
+      if (isNaN(targetH) || targetH <= 0) targetH = 400;
+
+      // Ensure svg has width and height attributes
+      if (!matchW || !matchH) {
+        clean = clean.replace(/<svg\b([^>]*)>/i, function(m, p1) {
+          var res = m;
+          if (!matchW) res = res.replace('<svg', '<svg width="' + targetW + '"');
+          if (!matchH) res = res.replace('<svg', '<svg height="' + targetH + '"');
+          return res;
+        });
+      }
+
+      var res = svgCanvas.setSvgString(clean);
+
+      if (typeof editor !== 'undefined') {
+        try {
+          svgCanvas.setResolution(targetW, targetH);
+          $("#canvas_width").val(targetW);
+          $("#canvas_height").val(targetH);
+          if ($('#resolution_label').length) {
+            $('#resolution_label').html("<div class='pull'>" + Math.round(targetW) + "<span>×</span></br>" + Math.round(targetH) + "</div>");
+          }
+        } catch(dimErr) {
+          console.warn("Set resolution error:", dimErr);
+        }
+
+        if (editor.canvas && editor.canvas.update) {
+          editor.canvas.update(true);
+        }
+        if (editor.zoom && editor.zoom.reset) {
+          editor.zoom.reset();
+        }
+        if (editor.rulers && editor.rulers.update) {
+          editor.rulers.update();
+        }
+        if (editor.paintBox && editor.paintBox.canvas && svgCanvas.getPaint) {
+          editor.paintBox.canvas.setPaint(svgCanvas.getPaint("none", 100, "canvas"));
+        }
+        if (editor.panel && editor.panel.updateContextPanel) {
+          editor.panel.updateContextPanel();
+        }
+      }
+      return res !== false;
     } catch(e) {
       console.warn("Lỗi loadFromString:", e);
       return false;
@@ -23850,6 +23906,16 @@ window.methodDraw = {
       console.warn("Lỗi getSvgString:", e);
       return "";
     }
+  },
+  refreshCanvas: function() {
+    try {
+      if (typeof editor !== 'undefined' && editor.canvas && editor.canvas.update) {
+        editor.canvas.update(true);
+      }
+      if (typeof editor !== 'undefined' && editor.zoom && editor.zoom.reset) {
+        editor.zoom.reset();
+      }
+    } catch(e) {}
   }
 };
 window.addEventListener("message", function(event) {
@@ -23861,6 +23927,8 @@ window.addEventListener("message", function(event) {
     if (window.parent) {
       window.parent.postMessage({ action: "svgSaved", svg: svg }, "*");
     }
+  } else if (event.data.action === "refreshCanvas") {
+    window.methodDraw.refreshCanvas();
   }
 });
 
@@ -24011,3 +24079,11 @@ state.set("canvasTitle", svgCanvas.getDocumentTitle());
 
 document.body.classList.remove("loading");
 document.getElementById("svgcanvas").removeAttribute("title");
+if (window.methodDraw) {
+  window.methodDraw.isReady = true;
+}
+try {
+  if (window.parent && window.parent !== window) {
+    window.parent.postMessage({ action: "methodDrawReady" }, "*");
+  }
+} catch(e) {}

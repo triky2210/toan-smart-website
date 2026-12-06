@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
@@ -15,9 +15,11 @@
     
     <!-- KaTeX CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <!-- MathLive WYSIWYG Math Editor CDN -->
+    <script defer src="https://unpkg.com/mathlive"></script>
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2.3">
     
     <style>
         :root {
@@ -47,6 +49,33 @@
             max-width: 1440px;
             margin: 30px auto;
             padding: 0 24px;
+        }
+
+        /* Math SVG Studio Tools */
+        .math-tool-btn {
+            padding: 5px 12px;
+            border-radius: 6px;
+            background: #0F172A;
+            border: 1px solid #334155;
+            color: #F8FAFC;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.15s ease;
+            user-select: none;
+        }
+        .math-tool-btn:hover {
+            background: #334155;
+            color: #FFFFFF;
+        }
+        .math-tool-btn.active {
+            background: #2563EB;
+            border-color: #3B82F6;
+            color: #FFFFFF;
+            box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
         }
 
         /* Top Header */
@@ -444,7 +473,7 @@
                 </div>
             </div>
             <div style="display: flex; gap: 10px; align-items: center;">
-                <button type="button" class="btn btn-secondary" onclick="openGeminiKeyModal()" id="btnGeminiConfig" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px; font-weight: 600; background: #EEF2FF; border: 1.5px solid #C7D2FE; color: #4338CA; cursor: pointer;">
+                <button type="button" class="btn btn-secondary" onclick="openGeminiKeyModal()" id="btnGeminiConfig" data-gemini-key-btn style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px; font-weight: 600; background: #EEF2FF; border: 1.5px solid #C7D2FE; color: #4338CA; cursor: pointer;">
                     <i class="fa-solid fa-key"></i> <span id="geminiKeyLabel">Cài đặt Gemini AI Key</span>
                 </button>
                 <a href="material-manage.html" class="btn btn-secondary" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; background: #FFFFFF; border: 1px solid var(--border-color); color: var(--text-dark);">
@@ -490,15 +519,17 @@
                 <!-- Dropzone Area -->
                 <div class="upload-dropzone" id="universalDropzone" onclick="document.getElementById('fileUniversal').click()">
                     <i class="fa-solid fa-cloud-arrow-up upload-icon" style="color: #6366F1;"></i>
-                    <h4 style="margin: 0 0 6px 0; font-size: 1.1rem; font-weight: 700;">Kéo & Thả file Word (.docx), PDF hoặc Ảnh đề thi vào đây</h4>
-                    <p style="margin: 0 0 10px 0; font-size: 0.88rem; color: var(--text-muted);">
-                        Hệ thống tự động nhận diện định dạng file (Word, PDF, Ảnh PNG/JPG/WebP) để bóc tách câu hỏi, bảng biểu và công thức KaTeX.
+                    <h4 style="margin: 0 0 6px 0; font-size: 1.1rem; font-weight: 700;">Kéo & Thả file Word (.docx), PDF, Ảnh hoặc nhấn <kbd style="background:#E2E8F0; padding:2px 6px; border-radius:4px; font-size:0.85em;">Ctrl + V</kbd> để dán ảnh chụp màn hình</h4>
+                    <p style="margin: 0 0 12px 0; font-size: 0.88rem; color: var(--text-muted);">
+                        Hệ thống tự động nhận diện định dạng file (Word, PDF, Ảnh chụp màn hình PNG/JPG/WebP) để bóc tách câu hỏi, bảng biểu và công thức KaTeX.
                     </p>
                     <div style="font-size: 0.82rem; color: #64748B; font-weight: 600; display: flex; gap: 8px; justify-content: center; align-items: center; flex-wrap: wrap;">
                         <span style="background: #EEF2FF; color: #4338CA; padding: 4px 10px; border-radius: 6px; border: 1px solid #C7D2FE;"><i class="fa-solid fa-file-word"></i> Word (.docx)</span>
                         <span style="background: #FEE2E2; color: #DC2626; padding: 4px 10px; border-radius: 6px; border: 1px solid #FECACA;"><i class="fa-solid fa-file-pdf"></i> PDF</span>
                         <span style="background: #F3E8FF; color: #7E22CE; padding: 4px 10px; border-radius: 6px; border: 1px solid #E9D5FF;"><i class="fa-solid fa-file-image"></i> Ảnh PNG, JPG</span>
-                        <span style="color: #94A3B8; font-size: 0.78rem;">(Hỗ trợ chọn nhiều file/ảnh cùng lúc)</span>
+                        <button type="button" onclick="event.stopPropagation(); pasteImageFromClipboard();" style="background: #ECFDF5; color: #047857; padding: 5px 12px; border-radius: 8px; border: 1.5px solid #6EE7B7; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                            <i class="fa-solid fa-paste"></i> Dán ảnh chụp màn hình (Ctrl + V)
+                        </button>
                     </div>
                     <input type="file" id="fileUniversal" accept=".docx,.pdf,image/*" multiple style="display: none;" onchange="handleUniversalFileSelect(this.files)">
                 </div>
@@ -514,9 +545,15 @@
                                 Đang tải danh sách file...
                             </div>
                         </div>
-                        <div style="display: flex; gap: 8px;">
-                            <button type="button" class="btn btn-secondary" onclick="cancelUniversalFileSelect()" style="width: auto; padding: 8px 16px; font-size: 0.85rem; border-radius: 8px; cursor: pointer;">
-                                <i class="fa-solid fa-rotate-left"></i> Chọn file khác
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <button type="button" onclick="pasteImageFromClipboard()" style="padding: 8px 14px; font-size: 0.84rem; border-radius: 8px; background: #ECFDF5; color: #047857; border: 1px solid #6EE7B7; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Dán thêm ảnh từ Clipboard">
+                                <i class="fa-solid fa-paste"></i> Dán thêm ảnh (Ctrl+V)
+                            </button>
+                            <button type="button" onclick="document.getElementById('fileUniversal').click()" style="padding: 8px 14px; font-size: 0.84rem; border-radius: 8px; background: #F8FAFC; color: #334155; border: 1px solid #CBD5E1; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                                <i class="fa-solid fa-plus"></i> Thêm file
+                            </button>
+                            <button type="button" class="btn btn-secondary" onclick="cancelUniversalFileSelect()" style="width: auto; padding: 8px 14px; font-size: 0.84rem; border-radius: 8px; cursor: pointer;">
+                                <i class="fa-solid fa-rotate-left"></i> Xóa hết
                             </button>
                             <button type="button" id="btnStartProcess" class="btn btn-primary" onclick="startUniversalFileProcess()" style="width: auto; padding: 8px 22px; font-size: 0.88rem; font-weight: 700; border-radius: 8px; background: #4F46E5; color: #FFFFFF; border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
                                 <i class="fa-solid fa-bolt" id="btnStartProcessIcon"></i> <span id="btnStartProcessText">Bắt đầu phân tích bóc tách</span>
@@ -614,6 +651,13 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
                 <span class="stat-badge stat-valid" id="statValid"><i class="fa-solid fa-check"></i> Hợp lệ: 0</span>
                 <span class="stat-badge stat-warning" id="statWarning"><i class="fa-solid fa-triangle-exclamation"></i> Cảnh báo: 0</span>
                 <span class="stat-badge stat-error" id="statError" style="display: none;"><i class="fa-solid fa-xmark"></i> Lỗi: 0</span>
+                <span class="stat-badge" id="statFamilies" style="display: none; background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE;"><i class="fa-solid fa-layer-group"></i> Nhóm: 0 Master</span>
+                <button type="button" id="btnGroupSimilarStaging" onclick="toggleGroupSimilarStaging()" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 9px; border: 1.5px solid #818CF8; background: #EEF2FF; color: #4338CA; font-weight: 700; font-size: 0.82rem; cursor: pointer;">
+                    <i class="fa-solid fa-object-group"></i> Lọc & Gom Câu Trùng Dạng
+                </button>
+                <button type="button" id="btnBulkGenerateStagingHints" onclick="bulkGenerateHintsForStaging()" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 9px; border: 1.5px solid #F59E0B; background: #FFFBEB; color: #B45309; font-weight: 700; font-size: 0.82rem; cursor: pointer;" title="Dùng Gemini AI tạo tự động 1-3 nấc Phương pháp giải / Gợi ý cho các câu hỏi chưa có gợi ý">
+                    <i class="fa-solid fa-compass"></i> AI tạo gợi ý hàng loạt
+                </button>
             </div>
         </div>
 
@@ -661,223 +705,68 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
     </div>
 
     <!-- 4. MODAL CHỈNH SỬA CÂU HỎI CHUẨN GDPT 2025 (Kế thừa giao diện chuẩn từ admin.html) -->
-    <div class="admin-modal" id="editModal">
-        <div class="admin-modal-content" style="max-width: 860px; max-height: 92vh; overflow-y: auto;">
-            <!-- Header -->
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 14px; margin-bottom: 16px;">
-                <div>
-                    <h3 style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #1E293B; display: flex; align-items: center; gap: 8px;">
-                        <i class="fa-solid fa-pen-to-square" style="color: var(--primary-color);"></i> Chỉnh Sửa Câu Hỏi (Chuẩn GDPT 2025)
-                    </h3>
-                    <div style="font-size: 0.82rem; color: var(--text-muted); margin-top: 2px;">
-                        Chỉnh sửa đề bài, đáp án và hình vẽ SVG / Bảng biến thiên trực quan trước khi nạp vào ngân hàng
-                    </div>
-                </div>
-                <button type="button" onclick="closeEditModal()" style="border: none; background: none; font-size: 1.35rem; cursor: pointer; color: var(--text-muted);"><i class="fa-solid fa-xmark"></i></button>
-            </div>
+    <!-- 4 & 5. SHARED EDIT QUESTION & LIVE TIKZ STUDIO MODALS (mounted dynamically by shared modules) -->
 
-            <form id="editQuestionForm" onsubmit="event.preventDefault(); saveEditModal();">
-                <!-- Hàng 1: Loại câu hỏi & Độ khó -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; background: #F8FAFC; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border-color);">
-                    <div>
-                        <label style="display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.88rem; color: #334155;">Định dạng câu hỏi:</label>
-                        <select id="editQuestionType" class="form-control" onchange="onEditQuestionTypeChange()" style="width: 100%; padding: 8px 12px; border: 1.5px solid var(--border-color); border-radius: 8px; font-weight: 600; font-size: 0.88rem; background: #FFFFFF;">
-                            <option value="multiple_choice">Phần 1: Trắc nghiệm 4 lựa chọn (Chọn 1 đáp án)</option>
-                            <option value="true_false">Phần 2: Đúng / Sai (Gồm 4 ý a, b, c, d)</option>
-                            <option value="short_answer">Phần 3: Trả lời ngắn (Điền số / kết quả)</option>
-                        </select>
-                    </div>
-
-                    <div>
-                        <label style="display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.88rem; color: #334155;">Mức độ nhận thức:</label>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding-top: 4px;">
-                            <label class="qb-radio-label"><input type="radio" name="editDifficulty" value="NB" onchange="updateEditModalPreview()"> <span class="diff-badge diff-nb">Nhận biết</span></label>
-                            <label class="qb-radio-label"><input type="radio" name="editDifficulty" value="TH" checked onchange="updateEditModalPreview()"> <span class="diff-badge diff-th">Thông hiểu</span></label>
-                            <label class="qb-radio-label"><input type="radio" name="editDifficulty" value="VD" onchange="updateEditModalPreview()"> <span class="diff-badge diff-vd">Vận dụng</span></label>
-                            <label class="qb-radio-label"><input type="radio" name="editDifficulty" value="VDC" onchange="updateEditModalPreview()"> <span class="diff-badge diff-vdc">Vận dụng cao</span></label>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Hàng 2: Nội dung câu hỏi -->
-                <div style="margin-bottom: 14px;">
-                    <label style="display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.88rem; color: #1E293B;">
-                        Nội dung câu hỏi <span style="font-weight: 400; color: var(--text-muted);">(Hỗ trợ công thức Toán LaTeX: $...$ hoặc $$...$$)</span>:
-                    </label>
-                    <textarea id="editQuestionText" rows="3" oninput="updateEditModalPreview()" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border-color); border-radius: 10px; font-family: inherit; font-size: 0.92rem; line-height: 1.6; box-sizing: border-box; resize: vertical;" placeholder="Nhập đề bài câu hỏi..." required></textarea>
-                </div>
-
-                <!-- Hàng 3: Hình vẽ / Bảng biến thiên / Đồ thị SVG -->
-                <div style="margin-bottom: 16px; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 14px 16px; background: #FFFFFF;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
-                        <span style="font-weight: 700; font-size: 0.88rem; color: #1E293B; display: flex; align-items: center; gap: 6px;">
-                            <i class="fa-solid fa-chart-line" style="color: var(--primary-color);"></i> Hình vẽ minh họa (Bảng biến thiên / Đồ thị SVG)
-                        </span>
-
-                        <div style="display: flex; gap: 8px; align-items: center;">
-                            <button type="button" class="btn" onclick="openSvgEditor(currentEditingQuestionIndex)" style="padding: 6px 14px; border-radius: 8px; background: #EEF2FF; border: 1.5px solid #C7D2FE; color: #4338CA; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: flex; align-items: center; gap: 6px;">
-                                <i class="fa-solid fa-pen-nib"></i> Sửa trực tiếp hình vẽ SVG
-                            </button>
-                            <label class="btn" style="padding: 6px 12px; border-radius: 8px; background: #FFFFFF; border: 1px solid #CBD5E1; color: var(--text-dark); font-weight: 600; font-size: 0.82rem; cursor: pointer; display: flex; align-items: center; gap: 6px; margin-bottom: 0;">
-                                <i class="fa-solid fa-upload"></i> Đổi file SVG / Ảnh
-                                <input type="file" id="editDiagramFileInput" accept="image/*,.svg" style="display: none;" onchange="handleEditDiagramFileUpload(this)">
-                            </label>
-                            <button type="button" class="btn" onclick="removeEditDiagram()" style="padding: 6px 10px; border-radius: 8px; background: #FFF1F2; border: 1px solid #FECDD3; color: #EF4444; font-size: 0.82rem; cursor: pointer;" title="Xóa hình vẽ">
-                                <i class="fa-solid fa-trash-can"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Khung Preview hình vẽ hiện tại -->
-                    <div id="editDiagramPreviewContainer" style="text-align: center; background: #F8FAFC; border-radius: 10px; padding: 12px; min-height: 80px; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px dashed #CBD5E1;">
-                        <span style="color: #94A3B8; font-size: 0.85rem; font-style: italic;">Chưa có hình vẽ</span>
-                    </div>
-
-                    <!-- Collapsible: Xem/Sửa mã nguồn TikZ & SVG thô (dành cho chuyên gia) -->
-                    <div style="margin-top: 10px; border-top: 1px solid #F1F5F9; padding-top: 8px;">
-                        <a href="javascript:void(0)" onclick="toggleRawCodeSection(event)" style="font-size: 0.8rem; color: #64748B; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
-                            <i id="toggleRawIcon" class="fa-solid fa-chevron-right" style="font-size: 0.72rem;"></i> Xem & Sửa mã TikZ / SVG thô (Dành cho chuyên gia)
-                        </a>
-
-                        <div id="rawCodeSection" style="display: none; margin-top: 10px; padding: 10px; background: #F8FAFC; border-radius: 8px; border: 1px solid #E2E8F0;">
-                            <div style="margin-bottom: 8px;">
-                                <label style="display: block; font-weight: 600; font-size: 0.78rem; color: #475569; margin-bottom: 4px;">Mã nguồn TikZ (LaTeX):</label>
-                                <textarea id="editTikzCode" oninput="onRawTikzInput()" style="width: 100%; height: 75px; padding: 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: monospace; font-size: 0.8rem; box-sizing: border-box; background: #FFFFFF;"></textarea>
-                            </div>
-                            <div style="margin-bottom: 8px;">
-                                <label style="display: block; font-weight: 600; font-size: 0.78rem; color: #475569; margin-bottom: 4px;">Mã SVG trực tiếp:</label>
-                                <textarea id="editSvgCode" oninput="onRawSvgInput()" style="width: 100%; height: 75px; padding: 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-family: monospace; font-size: 0.8rem; box-sizing: border-box; background: #FFFFFF;"></textarea>
-                            </div>
-                            <div>
-                                <label style="display: block; font-weight: 600; font-size: 0.78rem; color: #475569; margin-bottom: 4px;">URL Ảnh dự phòng (Fallback Image):</label>
-                                <input type="text" id="editFallbackUrl" oninput="updateEditModalPreview()" style="width: 100%; padding: 6px 10px; border: 1px solid #CBD5E1; border-radius: 6px; font-size: 0.82rem; box-sizing: border-box;">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Hàng 4: Các phương án lựa chọn (A/B/C/D hoặc Đúng/Sai hoặc Trả lời ngắn) -->
-                <div id="editOptionsContainer" style="margin-bottom: 16px;">
-                    <!-- Sẽ render động theo loại câu hỏi -->
-                </div>
-
-                <!-- Hàng 5: Lời giải chi tiết -->
-                <div style="margin-bottom: 16px;">
-                    <label style="display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.88rem; color: #1E293B;">
-                        Hướng dẫn giải chi tiết (HDG) <span style="font-weight: 400; color: var(--text-muted);">(Tùy chọn, hỗ trợ LaTeX $...$)</span>:
-                    </label>
-                    <textarea id="editExplanation" rows="3" oninput="updateEditModalPreview()" style="width: 100%; padding: 10px 12px; border: 1.5px solid var(--border-color); border-radius: 10px; font-family: inherit; font-size: 0.92rem; line-height: 1.6; box-sizing: border-box; resize: vertical;" placeholder="Nhập hướng dẫn giải chi tiết..."></textarea>
-                </div>
-
-                <!-- Hàng 6: Khung Live Preview thời gian thực -->
-                <div class="qb-preview-panel">
-                    <div class="qb-preview-title">
-                        <i class="fa-solid fa-eye"></i> Xem trước hiển thị câu hỏi (Học sinh sẽ nhìn thấy)
-                    </div>
-                    <div id="editLivePreviewContent" style="background: #FFFFFF; border-radius: 10px; padding: 16px; border: 1px solid #E2E8F0;">
-                        <!-- Render KaTeX và hình vẽ ở đây -->
-                    </div>
-                </div>
-
-                <!-- Footer Modal -->
-                <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; border-top: 1px solid var(--border-color); padding-top: 16px;">
-                    <button type="button" class="btn btn-secondary" onclick="closeEditModal()" style="padding: 10px 20px; border-radius: 10px; border: 1px solid var(--border-color); background: #FFFFFF; font-weight: 600; cursor: pointer;">
-                        Hủy bỏ
-                    </button>
-                    <button type="submit" class="btn btn-primary" style="padding: 10px 26px; border-radius: 10px; background: var(--primary-color); color: #FFFFFF; border: none; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);">
-                        <i class="fa-solid fa-floppy-disk"></i> Lưu Thay Đổi
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- 5. MODAL TRÌNH VẼ VECTOR METHOD DRAW CHUYÊN NGHIỆP (TÍCH HỢP TRỰC TIẾP NỘI BỘ OFFLINE) -->
-    <div class="admin-modal" id="svgEditorModal" style="z-index: 1050; padding: 10px;">
-        <div class="admin-modal-content" style="max-width: 98vw; width: 98vw; height: 96vh; max-height: 96vh; padding: 0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);">
-            <!-- Thanh tiêu đề chuyên nghiệp -->
-            <div style="display: flex; justify-content: space-between; align-items: center; background: #0F172A; color: #FFFFFF; padding: 12px 20px; border-bottom: 1px solid #334155;">
+    <!-- 6. MODAL CROP ẢNH TRỰC TIẾP TRÊN WEB (KHÔNG DÙNG AI) -->
+    <div class="admin-modal" id="imageCropModal" style="z-index: 1060; padding: 12px;">
+        <div class="admin-modal-content" style="max-width: 96vw; width: 1120px; height: 92vh; max-height: 92vh; padding: 0; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);">
+            <!-- Thanh tiêu đề -->
+            <div style="display: flex; justify-content: space-between; align-items: center; background: #0F172A; color: #FFFFFF; padding: 12px 20px; border-bottom: 1px solid #334155; flex-wrap: wrap; gap: 10px;">
                 <div style="display: flex; align-items: center; gap: 12px;">
-                    <div style="width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg, #6366F1, #4F46E5); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);">
-                        <i class="fa-solid fa-bezier-curve"></i>
+                    <div style="width: 36px; height: 36px; border-radius: 9px; background: linear-gradient(135deg, #2563EB, #1D4ED8); display: flex; align-items: center; justify-content: center; font-size: 1.1rem;">
+                        <i class="fa-solid fa-crop-simple"></i>
                     </div>
                     <div>
-                        <div style="display: flex; align-items: center; gap: 8px;">
-                            <h3 style="margin: 0; font-size: 1.1rem; font-weight: 800; color: #F8FAFC;">Method Draw Vector Studio</h3>
-                            <span style="background: #10B981; color: #FFFFFF; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 6px;">LOCAL OFFLINE</span>
-                        </div>
-                        <div style="font-size: 0.78rem; color: #94A3B8;">Trình vẽ & chỉnh sửa vector chuyên nghiệp: bút vẽ, đường thẳng, mũi tên, text, tẩy xóa, xoay và căn chỉnh</div>
+                        <h3 style="margin: 0; font-size: 1.05rem; font-weight: 800; color: #F8FAFC;">Crop Ảnh Hình Vẽ Trực Tiếp (Không cần AI)</h3>
+                        <div style="font-size: 0.76rem; color: #94A3B8;">Kéo chuột để khoanh vùng mới, hoặc nắm 8 ô vuông trắng để nắn gọn sát mép bảng biến thiên / đồ thị</div>
                     </div>
                 </div>
 
-                <!-- Các nút hành động chính -->
-                <div style="display: flex; gap: 10px; align-items: center;">
-                    <button type="button" class="btn" onclick="exportMethodDrawSvg()" style="padding: 7px 14px; border-radius: 8px; background: #1E293B; border: 1px solid #475569; color: #F8FAFC; font-size: 0.82rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px;">
-                        <i class="fa-solid fa-download"></i> Tải file .SVG về máy
+                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+                    <button type="button" onclick="applyDirectCrop()" style="padding: 8px 16px; border-radius: 8px; background: #10B981; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);">
+                        <i class="fa-solid fa-check"></i> Lưu ảnh đã Crop
                     </button>
-                    <button type="button" class="btn btn-primary" onclick="applySvgToQuestion()" style="padding: 7px 20px; border-radius: 8px; background: #10B981; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);">
-                        <i class="fa-solid fa-floppy-disk"></i> Áp Dụng Vào Câu Hỏi
+                    <button type="button" onclick="applyDirectCropAndConvertTikz()" id="btnCropAndTikz" style="padding: 8px 16px; border-radius: 8px; background: #6366F1; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Lưu & AI ➔ TikZ (Vector)
                     </button>
-                    <button type="button" onclick="closeSvgEditorModal()" style="border: none; background: #334155; color: #E2E8F0; width: 32px; height: 32px; border-radius: 8px; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center;" title="Đóng">
+                    <button type="button" onclick="closeImageCropperModal()" style="border: none; background: #334155; color: #E2E8F0; width: 32px; height: 32px; border-radius: 8px; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center;" title="Đóng">
                         <i class="fa-solid fa-xmark"></i>
                     </button>
                 </div>
             </div>
 
-            <!-- Iframe Method Draw nhúng nội bộ -->
-            <div style="flex: 1; position: relative; background: #F1F5F9; overflow: hidden;">
-                <iframe id="methodDrawIframe" src="vendor/method-draw/index.html" style="width: 100%; height: 100%; border: none; display: block;"></iframe>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL CẤU HÌNH GOOGLE GEMINI VISION AI -->
-    <div class="admin-modal" id="geminiKeyModal">
-        <div class="admin-modal-content" style="max-width: 520px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 14px; margin-bottom: 16px;">
-                <h3 style="margin: 0; font-size: 1.15rem; font-weight: 800; color: #1E293B; display: flex; align-items: center; gap: 8px;">
-                    <i class="fa-solid fa-brain" style="color: #6366F1;"></i> Cấu hình Google Gemini Vision AI
-                </h3>
-                <button type="button" onclick="closeGeminiKeyModal()" style="border: none; background: none; font-size: 1.3rem; cursor: pointer; color: var(--text-muted);"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-
-            <div style="background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 12px; padding: 14px; margin-bottom: 16px; font-size: 0.88rem; color: #166534; line-height: 1.5;">
-                <div style="font-weight: 700; margin-bottom: 4px; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-circle-check" style="color: #16A34A;"></i> Miễn phí 100% từ Google AI Studio
+            <!-- Khu vực chính -->
+            <div style="flex: 1; display: flex; overflow: hidden; background: #1E293B;">
+                <!-- Trái: Vùng ảnh gốc để kéo khung chọn -->
+                <div id="cropperStage" style="flex: 7; height: 100%; display: flex; align-items: center; justify-content: center; padding: 14px; overflow: auto; background: #0B1120; border-right: 1px solid #334155;">
+                    <canvas id="cropperCanvas" style="border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); max-width: 100%;"></canvas>
                 </div>
-                Google cung cấp <strong>15 lượt nhận diện/phút</strong> (1.500 lượt/ngày) hoàn toàn miễn phí, không yêu cầu thẻ tín dụng. Tự động đọc chữ, công thức KaTeX và nhận diện chính xác đáp án được tô màu highlight/gạch chân từ ảnh hoặc PDF scan!
-            </div>
 
-            <div style="margin-bottom: 14px;">
-                <label style="display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.88rem; color: #334155;">
-                    Gemini API Key:
-                </label>
-                <div style="position: relative;">
-                    <input type="password" id="geminiApiKeyInput" placeholder="Dán mã API Key dạng AIzaSy... vào đây" style="width: 100%; padding: 12px 40px 12px 14px; border: 1.5px solid #CBD5E1; border-radius: 10px; font-family: monospace; font-size: 0.9rem; box-sizing: border-box;">
-                    <button type="button" onclick="toggleGeminiKeyVisibility()" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); border: none; background: none; color: #64748B; cursor: pointer;">
-                        <i class="fa-solid fa-eye" id="toggleGeminiKeyEye"></i>
-                    </button>
-                </div>
-                <div style="margin-top: 8px; font-size: 0.82rem; color: #64748B;">
-                    👉 Chưa có key? <a href="https://aistudio.google.com/app/apikey" target="_blank" style="color: #4F46E5; font-weight: 700; text-decoration: underline;">Bấm vào đây để lấy API Key miễn phí từ Google (chỉ mất 10 giây)</a>
-                </div>
-            </div>
+                <!-- Phải: Xem trước kết quả cắt & Nút nhanh -->
+                <div style="flex: 3; min-width: 260px; height: 100%; background: #1E293B; display: flex; flex-direction: column; padding: 16px; box-sizing: border-box;">
+                    <div style="font-size: 0.85rem; font-weight: 700; color: #F8FAFC; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center;">
+                        <span><i class="fa-solid fa-eye" style="color: #38BDF8;"></i> Kết quả sau khi cắt</span>
+                        <span id="cropperDimLabel" style="font-size: 0.75rem; background: #0F172A; color: #38BDF8; padding: 2px 8px; border-radius: 6px; font-family: monospace;">0 × 0 px</span>
+                    </div>
 
-            <div id="geminiKeyStatusMsg" style="margin-bottom: 14px; font-size: 0.85rem; display: none;"></div>
+                    <div style="flex: 1; background: radial-gradient(#334155 1px, transparent 1px); background-size: 16px 16px; background-color: #0F172A; border-radius: 10px; border: 1px solid #334155; display: flex; align-items: center; justify-content: center; padding: 12px; overflow: auto;">
+                        <canvas id="cropperPreviewCanvas" style="background: #FFFFFF; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.35); max-width: 100%;"></canvas>
+                    </div>
 
-            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #E2E8F0; padding-top: 14px;">
-                <button type="button" class="btn btn-secondary" onclick="removeGeminiKey()" id="btnRemoveGeminiKey" style="padding: 9px 16px; border-radius: 8px; border: 1px solid #EF4444; color: #DC2626; background: #FFFFFF; font-weight: 600; cursor: pointer; display: none;">
-                    <i class="fa-solid fa-trash-can"></i> Xóa Key
-                </button>
-                <div style="display: flex; gap: 8px; margin-left: auto;">
-                    <button type="button" class="btn btn-secondary" onclick="closeGeminiKeyModal()" style="padding: 9px 18px; border-radius: 8px; border: 1px solid #CBD5E1; background: #FFFFFF; font-weight: 600; cursor: pointer;">Đóng</button>
-                    <button type="button" class="btn btn-primary" onclick="saveAndTestGeminiKey()" id="btnSaveGeminiKey" style="padding: 9px 22px; border-radius: 8px; background: #4F46E5; color: #FFFFFF; border: none; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px;">
-                        <i class="fa-solid fa-floppy-disk"></i> Lưu & Kích hoạt
-                    </button>
+                    <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 8px;">
+                        <button type="button" onclick="window.directCropper && window.directCropper.resetSelection()" style="padding: 8px 12px; border-radius: 8px; background: #334155; color: #F8FAFC; border: none; font-size: 0.8rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                            <i class="fa-solid fa-rotate-left"></i> Đặt lại khung chọn giữa
+                        </button>
+                        <button type="button" onclick="window.directCropper && window.directCropper.selectFullImage()" style="padding: 8px 12px; border-radius: 8px; background: #0F172A; color: #CBD5E1; border: 1px solid #475569; font-size: 0.8rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                            <i class="fa-solid fa-expand"></i> Chọn toàn bộ ảnh gốc
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
+
+    <!-- Modal cấu hình Gemini AI Key được inject dùng chung bởi js/gemini-key-manager.js -->
 
     <!-- External Libs -->
     <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
@@ -888,12 +777,39 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
 
     <!-- App Configuration & Engine -->
     <script src="js/config.js"></script>
-    <script src="js/docx-math-parser.js"></script>
-    <script src="js/question-bank-seed.js"></script>
-    <script src="js/tikz-renderer.js?v=2.7"></script>
-    <script src="js/math-topics-data.js"></script>
-    <script src="js/question-family-engine.js"></script>
-    <script src="js/ai-ingestion-agent.js?v=2.7"></script>
-    <script src="js/import-studio.js?v=2.7"></script>
+    <script src="js/local-secrets.js"></script>
+    <script src="js/gemini-key-manager.js?v=1.1"></script>
+    <script src="js/image-cropper.js?v=3.6"></script>
+    <script src="js/docx-math-parser.js?v=4.2"></script>
+    <script src="js/nhch-dang-1-1-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-1-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-2-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-3-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-4-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-5-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-6-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-7-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-8-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-13-1-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-2-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-3-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-4-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-5-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-6-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-7-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-8-data.js?v=6.1"></script>
+    <script src="js/nhch11-cd15-data.js?v=1.7"></script>
+    <script src="js/nhch11-cd16-data.js?v=1.3"></script>
+    <script src="js/nhch11-cd17-data.js?v=1.2"></script>
+    <script src="js/question-bank-seed.js?v=5.5"></script>
+    <script src="js/tikz-renderer.js?v=4.18"></script>
+    <script src="js/tikz-canvas-studio.js?v=4.6"></script>
+    <script src="js/tikz-studio-modal.js?v=4.15"></script>
+    <script src="js/pedagogical-hints.js?v=1.1"></script>
+    <script src="js/question-editor-modal.js?v=4.19"></script>
+    <script src="js/math-topics-data.js?v=2.0"></script>
+    <script src="js/question-family-engine.js?v=4.9"></script>
+    <script src="js/ai-ingestion-agent.js?v=4.14"></script>
+    <script src="js/import-studio.js?v=4.12"></script>
 </body>
 </html>

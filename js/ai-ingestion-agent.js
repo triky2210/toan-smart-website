@@ -65,13 +65,54 @@
                                 qType = 'multiple_choice';
                             }
 
-                            // Trích xuất ảnh nhúng từ question_text nếu có (data:image/...)
+                            // Trích xuất ảnh nhúng từ question_text / explanation (data:image/...) và dọn sạch HTML rác (giữ nguyên dấu <, > trong công thức toán)
+                            const stripHtmlFromMath = (str) => {
+                                if (!str) return '';
+                                return String(str)
+                                    .replace(/<img[^>]*>/gi, ' ')
+                                    .replace(/<br\s*\/?>/gi, '\n')
+                                    .replace(/<\/(?:p|div|tr|li)>/gi, '\n')
+                                    .replace(/<\/(?:td|th)>/gi, '\t')
+                                    .replace(/<\/?(?:p|div|span|u|b|strong|em|i|table|thead|tbody|tr|td|th|a|ul|ol|li)\b[^>]*>/gi, '')
+                                    .replace(/[ \t]+\n/g, '\n')
+                                    .replace(/\n{3,}/g, '\n\n')
+                                    .replace(/[ \t]{2,}/g, ' ')
+                                    .trim();
+                            };
+
                             let fallbackImg = null;
-                            let cleanText = q.question_text || '';
-                            const imgMatch = cleanText.match(/<img[^>]+src=["'](data:image\/[^"']+)["'][^>]*>/i);
+                            let rawText = q.question_text || '';
+                            const imgMatch = rawText.match(/<img[^>]+src=["'](data:image\/[^"']+)["'][^>]*>/i);
                             if (imgMatch) {
                                 fallbackImg = imgMatch[1];
+                                let replacedOnce = false;
+                                rawText = rawText.replace(/<img[^>]+src=["'](data:image\/[^"']+)["'][^>]*>/gi, (m, src) => {
+                                    if (!replacedOnce && src === fallbackImg) {
+                                        replacedOnce = true;
+                                        return '\n[[HINH]]\n';
+                                    }
+                                    return ' ';
+                                });
+                            } else if (Array.isArray(q.options)) {
+                                for (const opt of q.options) {
+                                    const optStr = typeof opt === 'object' && opt !== null ? (opt.text || '') : String(opt || '');
+                                    const optImgMatch = optStr.match(/<img[^>]+src=["'](data:image\/[^"']+)["'][^>]*>/i);
+                                    if (optImgMatch) {
+                                        fallbackImg = optImgMatch[1];
+                                        break;
+                                    }
+                                }
                             }
+                            if (!fallbackImg && q.explanation) {
+                                const expImgMatch = q.explanation.match(/<img[^>]+src=["'](data:image\/[^"']+)["'][^>]*>/i);
+                                if (expImgMatch) fallbackImg = expImgMatch[1];
+                            }
+
+                            const cleanText = stripHtmlFromMath(rawText)
+                                .replace(/(?:\s*\n\s*)+\[\[\s*HINH\s*\]\]/gi, '\n[[HINH]]')
+                                .replace(/\[\[\s*HINH\s*\]\](?:\s*\n\s*)+/gi, '[[HINH]]\n')
+                                .trim();
+                            const cleanExplanation = stripHtmlFromMath(q.explanation || '');
 
                             // Chuẩn hóa Phương án & Đáp án
                             let cleanOptions = [];
@@ -81,7 +122,7 @@
                                 const letters = ['A', 'B', 'C', 'D'];
                                 cleanOptions = (q.options || []).map((opt, oIdx) => {
                                     const l = letters[oIdx] || 'A';
-                                    let s = String(opt).trim();
+                                    let s = stripHtmlFromMath(opt);
                                     if (!s.match(/^[A-D][\.\)]/i)) {
                                         s = `${l}. ${s}`;
                                     }
@@ -99,11 +140,11 @@
                                 cleanOptions = rawItems.map((item, oIdx) => {
                                     const l = subLetters[oIdx] || 'a';
                                     if (typeof item === 'object' && item !== null) {
-                                        let t = String(item.text || '').trim();
+                                        let t = stripHtmlFromMath(item.text || '');
                                         if (!t.match(/^[a-d][\.\)]/i)) t = `${l}) ${t}`;
                                         return { text: t, is_correct: !!item.is_correct };
                                     }
-                                    let t = String(item).trim();
+                                    let t = stripHtmlFromMath(item);
                                     if (!t.match(/^[a-d][\.\)]/i)) t = `${l}) ${t}`;
                                     return { text: t, is_correct: true };
                                 });
@@ -115,7 +156,7 @@
                                 correctVal = cleanOptions.map(o => o.is_correct ? 1 : 0);
                             } else if (qType === 'short_answer') {
                                 cleanOptions = [];
-                                correctVal = String(q.short_answer || q.correct_option || q.correct_answer || '').trim();
+                                correctVal = stripHtmlFromMath(q.short_answer || q.correct_option || q.correct_answer || '');
                             }
 
                             return {
@@ -125,11 +166,13 @@
                                 question_text: cleanText,
                                 options: cleanOptions,
                                 correct_option: correctVal,
-                                explanation: q.explanation || '',
+                                explanation: cleanExplanation,
+                                original_image_url: fallbackImg,
                                 fallback_image_url: fallbackImg,
+                                preferred_diagram_view: fallbackImg ? 'image' : 'tikz',
                                 tikz_code: null,
                                 source_type: 'docx',
-                                source_metadata: { fileName: file.name, fileSize: file.size, parser: 'DocxMathParser' },
+                                source_metadata: { fileName: file.name, fileSize: file.size, parser: 'DocxMathParser', sourceQuestionNumber: q.number || (idx + 1) },
                                 skill_tag: q.skill_tag || 'Toán THPT'
                             };
                         });
@@ -444,16 +487,24 @@
                     const w = img.naturalWidth || img.width;
                     const h = img.naturalHeight || img.height;
                     let coords = Array.isArray(bbox[0]) ? bbox[0] : bbox;
-                    let [ymin, xmin, ymax, xmax] = coords;
+                    let [ymin, xmin, ymax, xmax] = coords.map(Number);
+
+                    // Hỗ trợ cả hệ tọa độ chuẩn hóa 0..1 lẫn 0..1000
+                    if (Math.max(ymin, xmin, ymax, xmax) <= 1.0 && ymax > 0 && xmax > 0) {
+                        ymin *= 1000;
+                        xmin *= 1000;
+                        ymax *= 1000;
+                        xmax *= 1000;
+                    }
 
                     // Nếu tọa độ không hợp lệ, fallback về ảnh gốc
-                    if (ymax <= ymin || xmax <= xmin) {
+                    if (isNaN(ymin) || isNaN(xmin) || isNaN(ymax) || isNaN(xmax) || ymax <= ymin || xmax <= xmin) {
                         return resolve(imageSource);
                     }
 
-                    // Padding nhẹ 3% xung quanh bảng biểu để không bị cắt lẹm viền
-                    const padX = (xmax - xmin) * 0.03;
-                    const padY = (ymax - ymin) * 0.03;
+                    // Padding thật gọn (1.5% ngang, 1% dọc) để giữ đủ nét viền nhưng KHÔNG dính chữ đáp án
+                    const padX = (xmax - xmin) * 0.015;
+                    const padY = (ymax - ymin) * 0.01;
                     xmin = Math.max(0, xmin - padX);
                     xmax = Math.min(1000, xmax + padX);
                     ymin = Math.max(0, ymin - padY);
@@ -463,6 +514,10 @@
                     const cropY = Math.round(ymin * h / 1000);
                     const cropW = Math.round((xmax - xmin) * w / 1000);
                     const cropH = Math.round((ymax - ymin) * h / 1000);
+
+                    if (cropW <= 5 || cropH <= 5) {
+                        return resolve(imageSource);
+                    }
 
                     const canvas = document.createElement('canvas');
                     canvas.width = cropW;
@@ -477,31 +532,113 @@
         }
 
         /**
-         * Gọi trực tiếp Google Gemini Multimodal Vision API từ trình duyệt
+         * Chuyển DataURL / BlobURL / URL thành { base64Data, mimeType } trên nền trắng #FFFFFF để gửi Gemini Vision
+         * Tránh mất nét chữ/trục màu đen ở ảnh PNG/WebP nền trong suốt và phóng nét cho ảnh độ phân giải thấp.
          */
-        async callGeminiVision(base64Data, mimeType, apiKey) {
-            // Danh sách các model AI Vision hoạt động siêu nhanh & ổn định nhất đã được benchmark thực tế
-            const candidateModels = [
+        async imageUrlToBase64(imageUrl) {
+            if (!imageUrl) throw new Error("Không có dữ liệu ảnh hợp lệ.");
+
+            const renderWhiteBgPng = (src) => new Promise((resolve, reject) => {
+                const img = new Image();
+                if (!src.startsWith('data:') && !src.startsWith('blob:')) {
+                    img.crossOrigin = 'anonymous';
+                }
+                img.onload = () => {
+                    try {
+                        const natW = img.naturalWidth || img.width || 400;
+                        const natH = img.naturalHeight || img.height || 300;
+                        const maxSide = Math.max(natW, natH);
+                        let scale = 1;
+                        if (maxSide < 560) {
+                            scale = Math.min(2.5, 840 / Math.max(1, maxSide));
+                        } else if (maxSide > 1400) {
+                            scale = 1400 / maxSide;
+                        }
+                        const pad = 20;
+                        const drawW = Math.max(1, Math.round(natW * scale));
+                        const drawH = Math.max(1, Math.round(natH * scale));
+                        const canvas = document.createElement('canvas');
+                        canvas.width = drawW + pad * 2;
+                        canvas.height = drawH + pad * 2;
+                        const ctx = canvas.getContext('2d');
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+                        ctx.imageSmoothingEnabled = true;
+                        ctx.imageSmoothingQuality = 'high';
+                        ctx.drawImage(img, pad, pad, drawW, drawH);
+                        const dataUrl = canvas.toDataURL('image/png');
+                        const commaIdx = dataUrl.indexOf(',');
+                        resolve({
+                            mimeType: 'image/png',
+                            base64Data: dataUrl.substring(commaIdx + 1)
+                        });
+                    } catch (err) {
+                        reject(err);
+                    }
+                };
+                img.onerror = () => reject(new Error('Image canvas load error'));
+                img.src = src;
+            });
+
+            const fixMimeFromBase64 = (b64, fallbackMime) => {
+                if (b64 && b64.startsWith('iVBORw0KGgo')) return 'image/png';
+                if (b64 && b64.startsWith('/9j/')) return 'image/jpeg';
+                if (b64 && b64.startsWith('UklGR')) return 'image/webp';
+                return fallbackMime || 'image/png';
+            };
+
+            try {
+                return await renderWhiteBgPng(imageUrl);
+            } catch (_) {
+                if (imageUrl.startsWith('data:')) {
+                    const commaIdx = imageUrl.indexOf(',');
+                    const header = imageUrl.substring(0, commaIdx);
+                    const mimeMatch = header.match(/data:([^;]+)/);
+                    const b64 = imageUrl.substring(commaIdx + 1);
+                    return {
+                        mimeType: fixMimeFromBase64(b64, mimeMatch ? mimeMatch[1] : 'image/png'),
+                        base64Data: b64
+                    };
+                }
+                const res = await fetch(imageUrl);
+                const blob = await res.blob();
+                return new Promise((resolve, reject) => {
+                    const reader = new FileReader();
+                    reader.onload = async () => {
+                        const dataUrl = reader.result;
+                        try {
+                            resolve(await renderWhiteBgPng(dataUrl));
+                        } catch (_) {
+                            const commaIdx = dataUrl.indexOf(',');
+                            const b64 = dataUrl.substring(commaIdx + 1);
+                            resolve({
+                                mimeType: fixMimeFromBase64(b64, blob.type || 'image/png'),
+                                base64Data: b64
+                            });
+                        }
+                    };
+                    reader.onerror = reject;
+                    reader.readAsDataURL(blob);
+                });
+            }
+        }
+
+        /**
+         * Helper dùng chung gọi Google Gemini Vision JSON API với danh sách model dự phòng
+         */
+        async callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey, customModels = null) {
+            const defaultFallback = [
+                'gemini-3.5-flash-lite',
+                'gemini-3.1-flash-lite-preview',
                 'gemini-flash-lite-latest',
-                'gemini-3.1-flash-lite',
-                'gemini-3-flash-preview',
-                'gemini-flash-latest'
+                'gemini-3.5-flash',
+                'gemini-3-flash-preview'
             ];
-            
-            const prompt = `Trích xuất đề thi Toán THPT (GDPT 2025) từ ảnh thành mảng JSON. Công thức toán bọc trong $...$.
-Mỗi câu gồm:
-- "type": "multiple_choice" | "true_false" | "short_answer"
-- "difficulty": "NB" | "TH" | "VD" | "VDC"
-- "tag": Tên dạng toán phù hợp
-- "text": Đề bài và giả thiết (bỏ tiền tố Câu X)
-- "options":
-  + multiple_choice: mảng 4 phương án ["A. ...", "B. ...", "C. ...", "D. ..."]
-  + true_false: mảng 4 mệnh đề [{"text": "a) ...", "is_correct": true/false}, ...]
-  + short_answer: []
-- "correct": multiple_choice là số 0-3 (dựa vào dấu gạch chân/tô màu/khoanh tròn/lời giải); true_false là mảng [1,0,1,0] tương ứng 4 ý a,b,c,d; short_answer là kết quả điền số dạng chuỗi hoặc số
-- "explanation": Lời giải tóm tắt ngắn gọn các bước chính (nếu có trong ảnh)
-- "tikz": BẮT BUỘC nếu có BẢNG BIẾN THIÊN hoặc ĐỒ THỊ.
-  + Với BẢNG BIẾN THIÊN (dùng tkz-tab): Hàng \\tkzTabVar BẮT BUỘC có số lượng mốc BẰNG ĐÚNG số lượng mốc hàng x trong \\tkzTabInit. Hãy đọc kỹ và ghi đủ TẤT CẢ các đỉnh cực đại (+/...) và cực tiểu (-/...), tuyệt đối không được bỏ sót mốc cực trị nào (Ví dụ đủ 4 mốc: \\begin{tikzpicture}\\tkzTabInit{$x$/1,$y'$/1,$y$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\\tkzTabLine{, +, 0, -, 0, +, }\\tkzTabVar{-/ $-\\infty$, +/ $4$, -/ $-2$, +/ $+\\infty$}\\end{tikzpicture}). Nếu không có hình thì để null.`;
+            const candidateModels = customModels || (
+                (window.GeminiKeyManager && typeof window.GeminiKeyManager.getCandidateModels === 'function')
+                    ? window.GeminiKeyManager.getCandidateModels(defaultFallback)
+                    : defaultFallback
+            );
 
             const body = {
                 contents: [
@@ -527,7 +664,6 @@ Mỗi câu gồm:
             for (let i = 0; i < candidateModels.length; i++) {
                 const model = candidateModels[i];
                 const controller = new AbortController();
-                // Thời gian chờ 35s phù hợp với mạng tại Việt Nam và độ trễ phân tích ảnh của Google
                 const timeoutId = setTimeout(() => controller.abort(), 35000);
 
                 try {
@@ -544,8 +680,7 @@ Mỗi câu gồm:
                     if (!response.ok) {
                         const errData = await response.json().catch(() => ({}));
                         const errMsg = errData.error?.message || `HTTP ${response.status}`;
-                        
-                        // 1. Quota Exceeded (429): Nếu còn model khác trong danh sách, thử tiếp
+
                         if (response.status === 429 || errMsg.includes('RESOURCE_EXHAUSTED')) {
                             console.warn(`Model ${model} hết hạn ngạch RPM (429), đang chuyển thử model tiếp theo...`);
                             lastError = new Error("Hạn ngạch Google Gemini API tạm thời đạt giới hạn (429 - Resource Exhausted). Gói Free Tier hỗ trợ tối đa 15 lượt gọi / phút. Thầy vui lòng đợi khoảng 30 giây rồi bấm thử lại, hoặc cài đặt thêm API Key mới nhé!");
@@ -554,46 +689,35 @@ Mỗi câu gồm:
                             continue;
                         }
 
-                        // 2. Invalid Key (400 / 403): Dừng ngay lập tức
                         if (response.status === 400 || response.status === 403 || errMsg.includes('API_KEY_INVALID') || errMsg.includes('PERMISSION_DENIED')) {
                             const err = new Error("API Key không hợp lệ hoặc tài khoản Google Cloud chưa kích hoạt dịch vụ Gemini API. Thầy vui lòng kiểm tra lại API Key.");
                             err.code = 'INVALID_KEY';
                             throw err;
                         }
 
-                        // 3. Service Unavailable (503): Máy chủ Google đang tải nặng
-                        if (response.status === 503) {
-                            console.warn(`Model ${model} đang bận (503 Service Unavailable), đang chuyển thử model tiếp theo...`);
-                            await new Promise(r => setTimeout(r, 800));
+                        if (response.status === 503 || /high demand|unavailable|overloaded/i.test(errMsg)) {
+                            console.warn(`Model ${model} đang quá tải (503), đang chuyển thử model tiếp theo...`);
+                            lastError = new Error("Các model Gemini AI hiện đang quá tải tạm thời (503 High Demand). Thầy vui lòng bấm thử lại sau vài giây nhé!");
+                            await new Promise(r => setTimeout(r, 450));
+                            continue;
                         }
 
-                        // 4. Model Not Found / Deprecated (404)
                         if (response.status === 404) {
                             console.warn(`Model ${model} không hỗ trợ hoặc chưa mở (404), đang chuyển model tiếp theo...`);
                         }
 
                         lastError = new Error(errMsg);
-                        continue; // Thử model tiếp theo
+                        continue;
                     }
 
                     const data = await response.json();
                     const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
                     if (!rawText) continue;
 
-                    let cleanText = rawText.trim();
-                    if (cleanText.startsWith('```json')) {
-                        cleanText = cleanText.replace(/^```json/, '').replace(/```$/, '').trim();
-                    } else if (cleanText.startsWith('```')) {
-                        cleanText = cleanText.replace(/^```/, '').replace(/```$/, '').trim();
-                    }
-
-                    const parsed = JSON.parse(cleanText);
-                    return Array.isArray(parsed) ? parsed : [parsed];
+                    return this.safeParseGeminiJson(rawText);
                 } catch (e) {
                     clearTimeout(timeoutId);
-                    if (e.code === 'INVALID_KEY') {
-                        throw e;
-                    }
+                    if (e.code === 'INVALID_KEY') throw e;
                     if (e.name === 'AbortError') {
                         console.warn(`Model ${model} phản hồi quá thời gian chờ (Timeout 35s), đang thử model dự phòng...`);
                         lastError = new Error(`Kết nối tới Google AI model ${model} quá thời gian chờ (Timeout 35s). Thầy hãy thử bấm phân tích lại nhé.`);
@@ -607,11 +731,456 @@ Mỗi câu gồm:
         }
 
         /**
+         * Phân tích JSON an toàn từ phản hồi Gemini khi có công thức LaTeX/TikZ chứa backslash đơn (\draw, \begin, \frac, \text...)
+         */
+        safeParseGeminiJson(rawText) {
+            let clean = String(rawText || '').trim();
+            const fenced = clean.match(/```(?:json)?\s*([\s\S]*?)```/i);
+            if (fenced) {
+                clean = fenced[1].trim();
+            } else {
+                clean = clean.replace(/^```(?:json)?/i, '').replace(/```$/, '').trim();
+            }
+
+            try {
+                return JSON.parse(clean);
+            } catch (_) {}
+
+            // Tách khối JSON ngoài cùng nếu có chữ dẫn quanh
+            let candidate = clean;
+            const firstObj = clean.indexOf('{');
+            const firstArr = clean.indexOf('[');
+            if (firstObj !== -1 && (firstArr === -1 || firstObj < firstArr)) {
+                const lastObj = clean.lastIndexOf('}');
+                if (lastObj > firstObj) candidate = clean.slice(firstObj, lastObj + 1);
+            } else if (firstArr !== -1) {
+                const lastArr = clean.lastIndexOf(']');
+                if (lastArr > firstArr) candidate = clean.slice(firstArr, lastArr + 1);
+            }
+
+            try {
+                return JSON.parse(candidate);
+            } catch (_) {}
+
+            // Sửa ký tự escape không hợp lệ & xuống dòng thô trong chuỗi JSON
+            let out = '';
+            let inStr = false;
+            const latexNRe = /^n(?:ode|eq|abla|u|i|ot|ewcommand)\b/;
+            for (let i = 0; i < candidate.length; i++) {
+                const ch = candidate[i];
+                if (!inStr) {
+                    if (ch === '"') {
+                        inStr = true;
+                        out += ch;
+                    } else if (ch === ',') {
+                        let j = i + 1;
+                        while (j < candidate.length && /\s/.test(candidate[j])) j++;
+                        if (candidate[j] === '}' || candidate[j] === ']') continue;
+                        out += ch;
+                    } else {
+                        out += ch;
+                    }
+                    continue;
+                }
+
+                if (ch === '"') {
+                    inStr = false;
+                    out += ch;
+                } else if (ch === '\n') {
+                    out += '\\n';
+                } else if (ch === '\r') {
+                    out += '\\r';
+                } else if (ch === '\t') {
+                    out += '\\t';
+                } else if (ch === '\\') {
+                    const next = candidate[i + 1];
+                    if (next === undefined) continue;
+                    if (next === '"' || next === '\\' || next === '/') {
+                        out += '\\' + next;
+                        i++;
+                    } else if (next === 'u' && /^[0-9a-fA-F]{4}$/.test(candidate.slice(i + 2, i + 6))) {
+                        out += candidate.slice(i, i + 6);
+                        i += 5;
+                    } else if (next === 'b' || next === 'f' || next === 't' || next === 'r') {
+                        const after = candidate[i + 2] || '';
+                        if (/[A-Za-z]/.test(after)) {
+                            out += '\\\\' + next;
+                        } else {
+                            out += '\\' + next;
+                        }
+                        i++;
+                    } else if (next === 'n') {
+                        if (latexNRe.test(candidate.slice(i + 1))) {
+                            out += '\\\\n';
+                        } else {
+                            out += '\\n';
+                        }
+                        i++;
+                    } else {
+                        out += '\\\\' + next;
+                        i++;
+                    }
+                } else {
+                    out += ch;
+                }
+            }
+
+            return JSON.parse(out);
+        }
+
+        /**
+         * Khôi phục lệnh LaTeX bị JSON.parse chuyển thành ký tự điều khiển (\b -> \x08, \f -> \x0c, \t -> \x09, \r -> \x0d)
+         */
+        repairLatexControlChars(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/\x08([A-Za-z])/g, '\\b$1')
+                .replace(/\x0c([A-Za-z])/g, '\\f$1')
+                .replace(/\t(kz|ext|imes|an|heta|au|o\b|riangle|ikz)/gi, '\\t$1')
+                .replace(/\r(ight|ho)/gi, '\\r$1');
+        }
+
+        /**
+         * Gọi trực tiếp Google Gemini Multimodal Vision API từ trình duyệt để bóc tách đề + bbox hình vẽ
+         */
+        async callGeminiVision(base64Data, mimeType, apiKey) {
+            const prompt = `Trích xuất đề thi Toán THPT (GDPT 2025) từ ảnh thành mảng JSON. Công thức toán bọc trong $...$.
+Mỗi câu gồm:
+- "type": "multiple_choice" | "true_false" | "short_answer"
+- "difficulty": "NB" | "TH" | "VD" | "VDC"
+- "tag": Tên dạng toán phù hợp
+- "text": Đề bài và giả thiết (bỏ tiền tố Câu X, KHÔNG chèn mã TikZ/SVG vào đây). Nếu "has_diagram" là true, BẮT BUỘC đặt token [[HINH]] trên một dòng riêng ngay tại ĐÚNG vị trí xuất hiện bảng biến thiên/đồ thị/hình vẽ trong đề gốc (ví dụ: "Cho hàm số $y=f(x)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?")!
+- "options":
+  + multiple_choice: mảng 4 phương án ["A. ...", "B. ...", "C. ...", "D. ..."]
+  + true_false: mảng 4 mệnh đề [{"text": "a) ...", "is_correct": true/false}, ...]
+  + short_answer: []
+- "correct": multiple_choice là số 0-3 (dựa vào dấu gạch chân/tô màu/khoanh tròn/lời giải); true_false là mảng [1,0,1,0] tương ứng 4 ý a,b,c,d; short_answer là kết quả điền số dạng chuỗi hoặc số
+- "explanation": Lời giải tóm tắt ngắn gọn các bước chính (nếu có trong ảnh)
+- "has_diagram": true nếu trong ảnh có BẢNG BIẾN THIÊN, ĐỒ THỊ HÀM SỐ hoặc HÌNH VẼ MINH HỌA; ngược lại false.
+- "bbox": Nếu "has_diagram" là true, BẮT BUỘC trả về mảng 4 số nguyên [ymin, xmin, ymax, xmax] (thang 0-1000) khoanh vùng THẬT CHẶT CHẼ CHỈ PHẦN HÌNH VẼ (bảng biến thiên / đồ thị / hình học).
+  * QUAN TRỌNG: TUYỆT ĐỐI KHÔNG để lọt chữ đề bài phía trên và TUYỆT ĐỐI KHÔNG để lọt dòng phương án A. B. C. D. hoặc "Lời giải" ở phía dưới vào trong bbox! Cắt sát mép đường kẻ bảng hoặc sát mép đầu/chân đường cong, nhãn trục x, y. Nếu không có hình thì để null.`;
+
+            const parsed = await this.callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey);
+            return Array.isArray(parsed) ? parsed : [parsed];
+        }
+
+        /**
+         * Dùng AI chuyển đổi một bức ảnh hình vẽ ĐÃ CROP GỌN thành mã TikZ / SVG chuẩn SGK
+         * Hỗ trợ Phương án 1 (TikZRenderer nâng cấp + graph_spec) & Phương án 2 (SVG trực tiếp cho hình phức tạp)
+         * @param {string} croppedImageUrl
+         * @param {string} questionContextText
+         * @param {Object} options - { forceMode: 'auto' | 'tikz' | 'svg' }
+         */
+        async convertDiagramImageToTikz(croppedImageUrl, questionContextText = '', options = {}) {
+            const apiKey = (window.GeminiKeyManager && typeof window.GeminiKeyManager.getApiKey === 'function' ? window.GeminiKeyManager.getApiKey() : '') ||
+                           localStorage.getItem('toan_smart_gemini_api_key') ||
+                           (window.CONFIG && window.CONFIG.geminiApiKey) || '';
+            if (!apiKey || apiKey.trim().length < 15) {
+                throw new Error("Chưa cấu hình Google Gemini API Key. Thầy vui lòng bấm nút 'Cài đặt Gemini AI Key' ở góc trên trước nhé.");
+            }
+
+            const forceMode = (options && options.forceMode) ? String(options.forceMode).toLowerCase() : 'auto';
+            const modeDirective = forceMode === 'svg'
+                ? `\nCHẾ ĐỘ BẮT BUỘC: Người dùng yêu cầu xuất TRỰC TIẾP MÃ SVG ("kind": "complex_svg", "tikz": null, "graph_spec": null). Không trả về TikZ.`
+                : (forceMode === 'tikz'
+                    ? `\nCHẾ ĐỘ BẮT BUỘC: Người dùng yêu cầu xuất MÃ TIKZ / GRAPH_SPEC ("kind" chỉ được là "variation_table", "function_graph" hoặc "geometry", không trả về "complex_svg").`
+                    : '');
+
+            const { base64Data, mimeType } = await this.imageUrlToBase64(croppedImageUrl);
+            const prompt = `Bạn là chuyên gia số hóa hình vẽ Toán THPT Việt Nam (GDPT 2025).
+Ảnh đính kèm là HÌNH VẼ ĐÃ ĐƯỢC CẮT GỌN (chỉ gồm bảng biến thiên, đồ thị hàm số hoặc hình học).${questionContextText ? `\nNgữ cảnh đề bài: "${questionContextText.substring(0, 260)}"` : ''}${modeDirective}
+
+Hãy đọc thật chính xác mọi ký hiệu, con số, mốc tọa độ, cực trị, đường nét đứt, tiệm cận, phần tô màu và kích thước trong ảnh, rồi trả về đúng 1 JSON Object (không phải mảng):
+{
+  "kind": "variation_table" | "function_graph" | "geometry" | "complex_svg",
+  "tikz": "Mã LaTeX \\begin{tikzpicture}...\\end{tikzpicture} hoặc null",
+  "svg": "Mã <svg ...>...</svg> hoặc null",
+  "graph_spec": null
+}
+
+QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
+1. Nếu kind = "variation_table":
+   - Viết mã tkz-tab (\\tkzTabInit, \\tkzTabLine, \\tkzTabVar) vào trường "tikz", để "svg": null, "graph_spec": null.
+   - Đếm ĐÚNG số mốc hàng x trong \\tkzTabInit và ghi đủ bấy nhiêu mốc trong \\tkzTabVar.
+   - Nếu có điểm không xác định / tiệm cận đứng (hai gạch dọc ||), dùng chữ 'd' trong \\tkzTabLine (vd: {, +, d, +, }) và dùng -D+ / +D- trong \\tkzTabVar (vd: +D-/ $+\\infty$ / $-\\infty$).
+
+2. Nếu kind = "function_graph":
+   - MỤC TIÊU TỐI THƯỢNG: BẢO TOÀN 100% CHI TIẾT CỦA ẢNH GỐC (từng con số/ký hiệu in trên trục, từng điểm đặc biệt, đường gióng nét đứt, đường tiệm cận, tên điểm, vị trí chữ O, có hay không có chấm tròn đậm). KHÔNG ĐƯỢC tự ý bỏ bớt hay tự ý vẽ thêm chấm/số không có trong ảnh gốc!
+   - Phân loại rõ 2 trường hợp vào "graph_mode":
+     * "formula": Đồ thị hàm chuẩn giải tích (bậc 2, bậc 3, trùng phương bậc 4, phân thức 1/1 có TCĐ+TCN, phân thức 2/1 có TCĐ+TCX, hàm mũ, logarit).
+     * "spline": Đường cong minh họa không theo hàm chuẩn (ví dụ đồ thị y=f'(x) uốn qua 3-4 cực trị bất đối xứng, hoặc hàm liên tục cho trên đoạn đóng [a; b]).
+   - Điền ĐẦY ĐỦ đối tượng "graph_spec" theo mẫu (để "tikz": null, "svg": null):
+     {
+       "graph_mode": "formula | spline",
+       "curve_type": "cubic | quartic | parabola | rational_1_1 | rational_2_1 | exp | log | generic_spline",
+       "curve_label": "",
+       "origin_anchor": "below left",
+       "show_dots": false,
+       "x_range": [-2, 3],
+       "y_range": [-3, 3],
+       "x_ticks": [
+         {"value": -1, "label": "-1", "anchor": "above"},
+         {"value": 1, "label": "1", "anchor": "below"}
+       ],
+       "y_ticks": [
+         {"value": -2, "label": "-2", "anchor": "left"},
+         {"value": 2, "label": "2", "anchor": "left"}
+       ],
+       "key_points": [
+         {"x": -1, "y": -2, "role": "extrema", "dashed": true, "dashed_x": true, "dashed_y": true, "dot": false, "label": ""},
+         {"x": 1, "y": 2, "role": "extrema", "dashed": true, "dashed_x": true, "dashed_y": true, "dot": false, "label": ""}
+       ],
+       "pass_points": [{"x": 0, "y": 0, "dot": false, "label": ""}],
+       "spline_points": [
+         {"x": -1, "y": 2, "role": "extrema", "dashed": true, "dot": false, "label": "", "x_label": "", "y_label": ""},
+         {"x": 1, "y": -1, "role": "extrema", "dashed": true, "dot": false, "label": "", "x_label": "", "y_label": ""}
+       ],
+       "dashed_segments": [],
+       "extra_labels": [],
+       "left_tail": "down | up | none",
+       "right_tail": "up | down | none",
+       "asymptotes": {
+         "vertical": null,
+         "horizontal": null,
+         "oblique": null
+       },
+       "formula_expr": null
+     }
+   - QUY TẮC BẮT BUỘC ĐỂ GIỮ ĐÚNG ẢNH GỐC:
+     + ĐỌC SỐ TRÊN TRỤC TRƯỚC KHI ĐỌC TỌA ĐỘ ĐỈNH: Mọi đường gióng nét đứt từ cực trị/điểm đặc biệt nối tới con số nào trên Ox và Oy thì tọa độ (x; y) của điểm đó PHẢI BẰNG ĐÚNG hai con số ấy (VD: trục Ox in -1 và 1, trục Oy in -2 và 2 với nét đứt nối đỉnh -> cực tiểu là (-1, -2), cực đại là (1, 2); TUYỆT ĐỐI không tự ước lượng thành 1.5 hay số khác!).
+     + Với đồ thị hàm bậc 3, bậc 4 trùng phương, parabol, phân thức 1/1, phân thức 2/1 -> LUÔN dùng "graph_mode": "formula".
+     + "show_dots" & "dot": Đặt true CHỈ KHI trên ảnh gốc thực sự có chấm tròn đậm tại điểm đó; nếu đường cong trơn không vẽ chấm tròn thì BẮT BUỘC đặt false!
+     + "dashed", "dashed_x", "dashed_y": Đặt true nếu ảnh gốc có đường nét đứt gióng xuống Ox / sang Oy; đặt false nếu ảnh gốc KHÔNG có nét đứt đó.
+     + "x_ticks", "y_ticks": Liệt kê TẤT CẢ các số/ký hiệu thực sự in trên trục Ox, Oy (trừ chữ O tại gốc), ghi rõ value, label (nguyên văn như "-1", "2", "a", "-\\frac{1}{2}"), và anchor ("above" nếu số in phía trên trục Ox, "below" nếu phía dưới trục Ox; "left" nếu in bên trái trục Oy, "right" nếu bên phải trục Oy).
+     + "origin_anchor": Chọn góc đặt chữ O đúng như ảnh gốc ("above left", "below left", "above right", "below right") sao cho chữ O không đè lên nhánh đồ thị hay đường tiệm cận.
+     + "dashed_segments" & "extra_labels": Nếu ảnh có thêm đoạn nét đứt phụ (vd tiếp tuyến ngang tại y=m, đường kính, đoạn phụ) hoặc nhãn riêng (như tên điểm I, A, B, số trên nhánh) thì ghi đầy đủ vào hai mảng này.
+     + Với "formula" phân thức:
+       * Phân thức 1/1 (rational_1_1): ghi rõ asymptotes.vertical, asymptotes.horizontal, kèm ít nhất 1 điểm đi qua trong pass_points.
+       * Phân thức 2/1 có tiệm cận xiên (rational_2_1): ghi rõ asymptotes.vertical và asymptotes.oblique là {"m": 1, "n": 0}, kèm cực trị trong key_points.
+       * Nếu biết chắc công thức (kể cả mũ/logarit): điền vào "formula_expr" (vd: "-x^3 + 3*x", "2^x", "ln(x)", "(x^2+1)/x").
+     + Với "spline": Liệt kê từ trái sang phải TẤT CẢ cực trị, giao điểm đặc biệt, đầu mút vào "spline_points" và ghi đúng "left_tail", "right_tail".
+     + Nếu trên hình có in tên đồ thị như y=f'(x), (C) thì ghi vào "curve_label", không có thì để "".
+
+3. Nếu kind = "geometry" (Hình học không gian chuẩn: chóp, lăng trụ, nón, trụ, cầu; HOẶC hình học phẳng/tô màu miền cong 2D như hình chữ nhật, đường tròn, elip, cổng/bồn hoa parabol):
+   - Để "graph_spec": null, "svg": null, viết mã TikZ sạch vào trường "tikz" CHỈ DÙNG các lệnh sau (hệ tọa độ toán học Ox sang phải, Oy hướng lên, đơn vị hợp lý từ -4 đến 6):
+     + Khai báo đỉnh: \\coordinate (A) at (0,0); \\coordinate (S) at (1.5,3);
+     + Đoạn thẳng & mũi tên kích thước: \\draw (A) -- (B); \\draw[dashed] (A) -- (C); \\draw[<->, >=stealth] (1.5,0) -- (1.5,1) node[midway, right] {$20\\text{ m}$};
+     + Hình chữ nhật: \\draw[thick] (0,0) rectangle (3,4);
+     + Đường tròn / Elip / Cung tròn: \\draw (O) ellipse (2 and 0.6); \\draw[dashed] (2,0) arc (0:180:2 and 0.6);
+     + Đường cong giải tích trên hình phẳng: \\draw[thick] plot[domain=0:3, samples=100] (\\x, {-4/9*(\\x-1.5)^2+1}); (Parabol PHẢI dùng công thức bậc 2 dạng a*(\\x-h)^2+k hoặc parabola bend, KHÔNG thay thế bằng hàm sin/cos; nếu dùng lượng giác hãy ghi rõ radian dạng sin(\\x r)).
+     + Tô màu miền đa giác hoặc miền biên cong: \\fill[cyan!25] plot[domain=0:3, samples=100] (\\x, {-4/9*(\\x-1.5)^2+1}) -- (3,4) -- plot[domain=3:0, samples=100] (\\x, {4/9*(\\x-1.5)^2+3}) -- (0,0) -- cycle;
+     + Góc vuông: \\tkzMarkRightAngle(A,H,S);
+     + Nhãn điểm / kích thước: \\node[above] at (S) {$S$}; \\node[below left] at (A) {$A$};
+
+4. Nếu kind = "complex_svg" (CHỈ dùng cho hình minh họa vật thể thực tế 3D/nhiều lớp phức tạp mà TikZ khó mô tả sát như: ly/cốc nghiêng chứa nước, bồn chứa đặt nằm ngang, công trình kiến trúc/mái vòm có chiều sâu, hoa văn/họa tiết đối xứng phức tạp, vật thể tròn xoay bị vạt chéo nhiều mặt...; KHÔNG dùng cho bảng biến thiên, đồ thị Oxy hay hình chữ nhật + parabol 2D đơn giản):
+   - Để "tikz": null, "graph_spec": null, viết mã <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">...</svg> hoàn chỉnh vào trường "svg".
+   - Phong cách Toán SGK Việt Nam (gọn sạch, chuẩn vector mượt):
+     + Nền trắng sạch (<rect width="420" height="320" fill="#FFFFFF"/>).
+     + MỌI đường cong (parabol, cung elip, cung tròn) BẮT BUỘC dùng lệnh SVG Bézier mượt (Q hoặc C hoặc A trên <path>) — ví dụ parabol từ (x0,y0) đến (x1,y0) có đỉnh (xm,yv) dùng ĐÚNG 1 lệnh Q xm,(2*yv-y0) x1,y0! TUYỆT ĐỐI KHÔNG chia nhỏ đường cong thành hàng chục đoạn thẳng gấp khúc/răng cưa.
+     + MỌI vùng tô màu dùng MỘT thẻ <path d="..." fill="#38BDF8" fill-opacity="0.25" stroke="none"/> (hoặc #64748B fill-opacity="0.22") khép kín liền mạch bằng Z; TUYỆT ĐỐI KHÔNG vẽ hàng loạt đường kẻ dọc/ngang hay răng cưa để giả lập tô màu!
+     + Nét vẽ sắc nét (#0F172A, stroke-width 1.5–1.8), nét khuất dùng stroke-dasharray="5,4", giữ tổng số phần tử SVG gọn dưới 30 thẻ.
+     + Mọi chữ cái biến toán học (x, y, r, h, S, A...) dùng font-family="'KaTeX_Main', 'Times New Roman', serif" font-style="italic", còn số/đơn vị (20 m, 10 cm) để font-style="normal", cỡ chữ 14–16px, dễ đọc, có viền trắng nhẹ (paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px) nếu đè lên nét.
+     + TUYỆT ĐỐI không chứa <script>, <image>, hay thuộc tính on*.
+
+- QUAN TRỌNG VỀ ĐỊNH DẠNG JSON: Mọi dấu gạch chéo ngược "\\" bên trong chuỗi JSON (ví dụ "\\\\draw", "\\\\begin", "\\\\node", "\\\\text") phải được escape thành "\\\\" để JSON hợp lệ.`;
+
+            // Tách chiến lược model theo chế độ để cân bằng tốc độ & độ chính xác:
+            // - TikZ: ưu tiên nhóm Lite đời mới (2-7s, chính xác cao, tiết kiệm token) rồi mới fallback sang Flash
+            // - SVG trực tiếp: ưu tiên nhóm Flash suy luận chuẩn (giữ đúng tỷ lệ viewBox & đỉnh cong Q/C) rồi fallback sang Lite
+            const smartModels = forceMode === 'svg'
+                ? [
+                    'gemini-3.5-flash',
+                    'gemini-3-flash-preview',
+                    'gemini-3.5-flash-lite',
+                    'gemini-3.1-flash-lite-preview',
+                    'gemini-flash-lite-latest'
+                ]
+                : [
+                    'gemini-3.5-flash-lite',
+                    'gemini-3.1-flash-lite-preview',
+                    'gemini-3.5-flash',
+                    'gemini-3-flash-preview',
+                    'gemini-flash-lite-latest'
+                ];
+
+            const parsed = await this.callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey, smartModels);
+            const obj = Array.isArray(parsed) ? parsed[0] : parsed;
+            if (!obj) throw new Error("AI không trả về dữ liệu chuyển đổi hợp lệ.");
+
+            let tikz = this.repairLatexControlChars((obj.tikz || '').trim());
+            let svg = (obj.svg || '').trim();
+
+            if (tikz.startsWith('<svg') || tikz.includes('<svg')) {
+                if (!svg) svg = tikz;
+                tikz = '';
+            }
+
+            if (svg && typeof TikZRenderer !== 'undefined' && typeof TikZRenderer.sanitizeSvgCode === 'function') {
+                svg = TikZRenderer.sanitizeSvgCode(svg);
+            }
+
+            // Nếu người dùng ép xuất SVG trực tiếp hoặc AI phân loại là complex_svg -> ưu tiên svg_code
+            if (forceMode === 'svg' || obj.kind === 'complex_svg') {
+                if (svg) {
+                    tikz = '';
+                } else if (tikz && typeof TikZRenderer !== 'undefined' && typeof TikZRenderer.parseTikzToSvg === 'function') {
+                    svg = TikZRenderer.parseTikzToSvg(tikz);
+                    tikz = '';
+                }
+                return {
+                    kind: 'complex_svg',
+                    tikz_code: null,
+                    svg_code: svg || null,
+                    graph_spec: null
+                };
+            }
+
+            // Nếu là Bảng biến thiên dùng tkz-tab -> giữ tikz sạch, xóa svg thừa để TikZRenderer tự biên dịch động
+            if (obj.kind === 'variation_table' && tikz.includes('tkzTab')) {
+                svg = '';
+            }
+
+            // Nếu là Đồ thị hàm số và AI có trả về graph_spec -> hậu kiểm tọa độ theo mốc trục + giải hàm & sinh đồng bộ TikZ + SVG!
+            if (obj.kind === 'function_graph' && obj.graph_spec) {
+                obj.graph_spec = this.normalizeAiGraphSpec(obj.graph_spec);
+                if (typeof TikZRenderer !== 'undefined' && typeof TikZRenderer.renderGraphFromSpec === 'function') {
+                    const rendered = TikZRenderer.renderGraphFromSpec(obj.graph_spec);
+                    if (rendered && rendered.tikz_code) {
+                        tikz = rendered.tikz_code;
+                    }
+                    if (rendered && rendered.svg_code) {
+                        svg = rendered.svg_code;
+                    }
+                }
+            }
+
+            // Nếu là Hình học có mã tikz chuẩn -> để TikZRenderer.parseTikzToSvg(tikz) biên dịch động
+            if (obj.kind === 'geometry' && tikz.includes('\\begin{tikzpicture}')) {
+                svg = '';
+            }
+
+            return {
+                kind: obj.kind || 'unknown',
+                tikz_code: tikz || null,
+                svg_code: svg || null,
+                graph_spec: obj.graph_spec || null
+            };
+        }
+
+        /**
+         * Hậu kiểm thông số đồ thị AI trả về:
+         * - Ép tọa độ cực trị khớp đúng với các con số thực sự in trên trục (x_ticks / y_ticks)
+         * - Bật lại đường gióng & bảo toàn đủ số chia trục nếu bị rơi
+         */
+        normalizeAiGraphSpec(rawSpec) {
+            if (!rawSpec || typeof rawSpec !== 'object') return rawSpec;
+            const spec = JSON.parse(JSON.stringify(rawSpec));
+
+            const normTicks = (arr) => {
+                if (!Array.isArray(arr)) return [];
+                const out = [];
+                const seen = new Set();
+                arr.forEach(item => {
+                    let v = NaN, label = '', anchor = '';
+                    if (item !== null && typeof item === 'object') {
+                        v = Number(item.value ?? item.val ?? item.x ?? item.y);
+                        label = item.label !== undefined && item.label !== null ? String(item.label).trim() : '';
+                        anchor = item.anchor ? String(item.anchor).trim() : '';
+                    } else {
+                        v = Number(item);
+                    }
+                    if (!isFinite(v) || Math.abs(v) <= 1e-4) return;
+                    const rounded = Number(v.toFixed(3));
+                    const key = rounded.toFixed(2);
+                    if (seen.has(key)) return;
+                    seen.add(key);
+                    out.push({ value: rounded, label: label || String(rounded), anchor });
+                });
+                return out.sort((a, b) => a.value - b.value);
+            };
+
+            const xTicks = normTicks(spec.x_ticks);
+            const yTicks = normTicks(spec.y_ticks);
+
+            const snapCoordToTicks = (val, lbl, ticks, usedSet) => {
+                const nLbl = lbl && !isNaN(Number(lbl)) && lbl.trim() !== '' ? Number(lbl) : NaN;
+                if (isFinite(nLbl) && Math.abs(val - nLbl) <= 0.8) {
+                    return Number(nLbl.toFixed(3));
+                }
+                if (ticks.some(t => Math.abs(t.value - val) <= 0.03)) {
+                    const exact = ticks.find(t => Math.abs(t.value - val) <= 0.03);
+                    usedSet.add(exact.value.toFixed(2));
+                    return exact.value;
+                }
+                const cands = ticks.filter(t =>
+                    !usedSet.has(t.value.toFixed(2)) &&
+                    t.value * val > 0 &&
+                    Math.abs(t.value - val) <= 0.65
+                );
+                if (cands.length === 1) {
+                    usedSet.add(cands[0].value.toFixed(2));
+                    return cands[0].value;
+                }
+                return val;
+            };
+
+            const usedX = new Set();
+            const usedY = new Set();
+            const processList = (list) => {
+                if (!Array.isArray(list)) return [];
+                return list.map(pt => {
+                    if (!pt || !isFinite(Number(pt.x)) || !isFinite(Number(pt.y))) return pt;
+                    const out = { ...pt };
+                    let x = Number(pt.x);
+                    let y = Number(pt.y);
+                    const isExt = !out.role || out.role === 'extrema';
+                    if (isExt || out.x_label) {
+                        x = snapCoordToTicks(x, out.x_label, xTicks, usedX);
+                    }
+                    if (isExt || out.y_label) {
+                        y = snapCoordToTicks(y, out.y_label, yTicks, usedY);
+                    }
+                    out.x = x;
+                    out.y = y;
+
+                    const hasXTick = xTicks.some(t => Math.abs(t.value - x) <= 0.05);
+                    const hasYTick = yTicks.some(t => Math.abs(t.value - y) <= 0.05);
+                    if (typeof out.dashed !== 'boolean' && isExt && Math.abs(x) > 1e-3 && Math.abs(y) > 1e-3 && (hasXTick || hasYTick)) {
+                        out.dashed = true;
+                        if (typeof out.dashed_x !== 'boolean' && hasXTick) out.dashed_x = true;
+                        if (typeof out.dashed_y !== 'boolean' && hasYTick) out.dashed_y = true;
+                    }
+                    if (out.dashed === true && Math.abs(x) > 1e-3 && Math.abs(y) > 1e-3) {
+                        if (!xTicks.some(t => Math.abs(t.value - x) <= 0.05)) {
+                            xTicks.push({ value: Number(x.toFixed(3)), label: out.x_label || String(Number(x.toFixed(3))), anchor: y < -0.05 ? 'above' : 'below' });
+                        }
+                        if (!yTicks.some(t => Math.abs(t.value - y) <= 0.05)) {
+                            yTicks.push({ value: Number(y.toFixed(3)), label: out.y_label || String(Number(y.toFixed(3))), anchor: x < -0.05 ? 'right' : 'left' });
+                        }
+                    }
+                    return out;
+                });
+            };
+
+            if (Array.isArray(spec.key_points)) spec.key_points = processList(spec.key_points);
+            if (Array.isArray(spec.spline_points)) spec.spline_points = processList(spec.spline_points);
+            if (Array.isArray(spec.pass_points)) spec.pass_points = processList(spec.pass_points);
+            spec.x_ticks = xTicks.sort((a, b) => a.value - b.value);
+            spec.y_ticks = yTicks.sort((a, b) => a.value - b.value);
+            if (typeof spec.show_dots !== 'boolean') {
+                const anyDot = [...(spec.key_points || []), ...(spec.spline_points || []), ...(spec.pass_points || [])].some(p => p && p.dot === true);
+                spec.show_dots = anyDot;
+            }
+            return spec;
+        }
+
+        /**
          * 3. BÓC TÁCH TỪ ẢNH CHỤP ĐỀ THI (Google Gemini 1.5 Flash Multimodal Vision AI + Smart Fallback)
          */
         async parseImages(imageFiles, onProgress) {
             const results = [];
-            const apiKey = localStorage.getItem('toan_smart_gemini_api_key') || 
+            const apiKey = (window.GeminiKeyManager && typeof window.GeminiKeyManager.getApiKey === 'function' ? window.GeminiKeyManager.getApiKey() : '') ||
+                           localStorage.getItem('toan_smart_gemini_api_key') ||
                            (window.CONFIG && window.CONFIG.geminiApiKey) || '';
 
             for (let i = 0; i < imageFiles.length; i++) {
@@ -682,14 +1251,35 @@ Mỗi câu gồm:
                                     qType = 'multiple_choice';
                                 }
 
-                                // 2. Làm sạch đề bài: bỏ markdown image ![...](...), tiền tố "Câu X.", v.v.
+                                // 2. Làm sạch đề bài: bỏ markdown image ![...](...), tiền tố "Câu X.", và bóc tách mã TikZ/SVG nếu bị lọt vào text
                                 let cleanQText = (q.text || q.question_text || '')
                                     .replace(/!\[.*?\]\(.*?\)/gi, '')
                                     .replace(/\\n/g, '\n')
                                     .replace(/^\[?\s*(?:Câu|Bài|Question)\s*\d+[\.:\s\]\-]+/i, '')
                                     .trim();
 
+                                let rawTikz = (q.tikz || q.tikz_code || '').trim();
+                                let rawSvg = (q.svg || q.svg_code || '').trim();
+
+                                const tikzInText = cleanQText.match(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/i);
+                                if (tikzInText) {
+                                    if (!rawTikz) rawTikz = tikzInText[0].trim();
+                                    cleanQText = cleanQText.replace(tikzInText[0], '').trim();
+                                }
+                                const svgInText = cleanQText.match(/<svg[\s\S]*?<\/svg>/i);
+                                if (svgInText) {
+                                    if (!rawSvg) rawSvg = svgInText[0].trim();
+                                    cleanQText = cleanQText.replace(svgInText[0], '').trim();
+                                }
+
+                                // Nếu AI đặt mã <svg> vào trường tikz, chuyển sang rawSvg
+                                if (rawTikz.startsWith('<svg') || rawTikz.includes('<svg')) {
+                                    if (!rawSvg) rawSvg = rawTikz;
+                                    rawTikz = '';
+                                }
+
                                 // 3. Tự động cắt riêng Bảng biến thiên / Đồ thị nếu AI trả về bbox
+                                const textMentionsDiagram = /(bảng biến thiên|đồ thị|hình vẽ|hình bên|minh họa)/i.test(cleanQText);
                                 let croppedImgUrl = null;
                                 let bbox = q.bbox || q.diagram_bbox;
                                 if (bbox) {
@@ -701,7 +1291,9 @@ Mỗi câu gồm:
                                             console.warn("Lỗi cắt ảnh bbox:", e);
                                         }
                                     }
-                                } else if (q.has_diagram) {
+                                }
+                                // Nếu AI quên bbox nhưng đề bài có nhắc đồ thị/hình vẽ (hoặc has_diagram=true), giữ ảnh gốc làm dự phòng
+                                if (!croppedImgUrl && (q.has_diagram || (!rawTikz && !rawSvg && textMentionsDiagram))) {
                                     croppedImgUrl = previewUrl;
                                 }
 
@@ -765,10 +1357,7 @@ Mỗi câu gồm:
                                     correctVal = String(correctVal !== undefined ? correctVal : '').trim();
                                 }
 
-                                // 5. Ưu tiên TikZ code: Nếu có tikz_code (AI sinh hoặc vẽ bảng biến thiên), ẩn hoàn toàn ảnh raster
-                                const tikz = (q.tikz || q.tikz_code || '').trim();
-                                const hasTikzVector = !!tikz;
-
+                                // 5. Luôn giữ ảnh gốc (original_image_url) để tự Crop lại và mặc định hiển thị ảnh đã Crop cho mọi hình vẽ (BBT, đồ thị, hình học)
                                 results.push({
                                     id: Date.now() + i * 100 + j,
                                     question_type: qType,
@@ -777,10 +1366,13 @@ Mỗi câu gồm:
                                     options: cleanOptions,
                                     correct_option: correctVal,
                                     explanation: (q.explanation || '').replace(/\\n/g, '\n').trim(),
-                                    fallback_image_url: hasTikzVector ? null : croppedImgUrl,
-                                    tikz_code: tikz,
+                                    original_image_url: previewUrl,
+                                    fallback_image_url: croppedImgUrl,
+                                    tikz_code: rawTikz || null,
+                                    svg_code: rawSvg || null,
+                                    preferred_diagram_view: 'image',
                                     source_type: 'image_ai',
-                                    source_metadata: { fileName: file.name, fileSize: file.size, engine: 'Gemini Vision (TikZ Vector BBT)' },
+                                    source_metadata: { fileName: file.name, fileSize: file.size, engine: 'Gemini Vision (Smart BBox Crop)' },
                                     skill_tag: q.tag || q.skill_tag || 'Toán THPT 2025'
                                 });
                             }
@@ -809,7 +1401,9 @@ Mỗi câu gồm:
                             explanation: (err.code === 'QUOTA_EXCEEDED')
                                 ? `Hạn ngạch Google Gemini API tạm thời đạt giới hạn (15 lượt gọi/phút). Ảnh gốc đã được giữ nguyên để thầy cô chỉnh sửa.`
                                 : `Máy chủ Google AI phản hồi quá thời gian chờ (Timeout). Ảnh gốc đã được giữ nguyên an toàn.`,
+                            original_image_url: previewUrl,
                             fallback_image_url: previewUrl,
+                            preferred_diagram_view: 'image',
                             tikz_code: '',
                             source_type: 'image_ai_fallback',
                             source_metadata: { fileName: file.name, fileSize: file.size, error: err.message },
@@ -844,7 +1438,9 @@ Mỗi câu gồm:
                     ],
                     correct_option: 0,
                     explanation: `Hình ảnh gốc: ${file.name} (${(file.size / 1024).toFixed(1)} KB).\n(Chưa kết nối Gemini Vision AI để tự động đọc chữ và công thức KaTeX. Thầy/Cô hãy nhấn nút "Cài đặt Gemini AI Key" ở phía trên hoặc nhấn "Sửa nhanh" để cập nhật nội dung).`,
+                    original_image_url: previewUrl,
                     fallback_image_url: previewUrl,
+                    preferred_diagram_view: 'image',
                     tikz_code: '',
                     source_type: 'image',
                     source_metadata: { fileName: file.name, fileSize: file.size, requiresApiKey: !apiKey },
@@ -898,7 +1494,8 @@ Mỗi câu gồm:
                 }
 
                 // Nếu PDF dạng ảnh Scan (không có text layer)
-                const apiKey = localStorage.getItem('toan_smart_gemini_api_key') || 
+                const apiKey = (window.GeminiKeyManager && typeof window.GeminiKeyManager.getApiKey === 'function' ? window.GeminiKeyManager.getApiKey() : '') ||
+                               localStorage.getItem('toan_smart_gemini_api_key') ||
                                (window.CONFIG && window.CONFIG.geminiApiKey) || '';
 
                 if (apiKey && numPages > 0) {
@@ -1298,6 +1895,142 @@ Mỗi câu gồm:
             const intersection = new Set([...set1].filter(x => set2.has(x)));
             const union = new Set([...set1, ...set2]);
             return union.size === 0 ? 0 : intersection.size / union.size;
+        }
+
+        /**
+         * Tính chữ ký cấu trúc Dạng toán (Kiến thức + Dạng bảng TikZ / Khung đề) để gom cụm câu trùng dạng
+         */
+        computeQuestionFamilySignature(q) {
+            const topicObj = (typeof MathTopicService !== 'undefined' && typeof MathTopicService.autoDetectTopic === 'function')
+                ? MathTopicService.autoDetectTopic(q.question_text || '')
+                : null;
+            const topicKey = q.topic_code || (topicObj ? topicObj.code : (q.skill_tag || 'general'));
+
+            const tikz = (q.tikz_code || '').trim();
+            if (tikz && /\\?tkzTabInit/i.test(tikz) && typeof TikZRenderer !== 'undefined' && typeof TikZRenderer.parseVariationTableData === 'function') {
+                const parsed = TikZRenderer.parseVariationTableData(tikz);
+                const tokens = [];
+                for (let i = 0; i < parsed.numPoints - 1; i++) {
+                    const sig = String(parsed.intervalSigns[i] || '+').replace(/−/g, '-').trim();
+                    tokens.push(sig);
+                    if (i + 1 < parsed.numPoints - 1) {
+                        const mk = parsed.pointMarkers[i + 1] || '0';
+                        tokens.push(mk === '||' ? '||' : mk);
+                    }
+                }
+                const pattern = tokens.join(',');
+                const kind = parsed.isSignTableOnly ? 'BXD' : 'BBT';
+                const dispPattern = tokens.map(t => (t === '-' ? '−' : t)).join(' ');
+                const numCols = parsed.numPoints || 4;
+                let desc = `${kind === 'BXD' ? 'Bảng xét dấu 2 hàng' : 'Bảng biến thiên'} (${numCols - 1} khoảng)`;
+                if (pattern.includes('||')) {
+                    desc = `${kind === 'BXD' ? 'Bảng xét dấu' : 'BBT'} có điểm không xác định (||)`;
+                } else if (numCols === 4) {
+                    desc = `${kind === 'BXD' ? 'Bảng xét dấu' : 'BBT'} 3 khoảng`;
+                } else if (numCols === 5) {
+                    desc = `${kind === 'BXD' ? 'Bảng xét dấu' : 'BBT'} 4 khoảng`;
+                }
+                return {
+                    key: `${topicKey}|${kind}|${pattern}`,
+                    label: `Dạng ${topicKey} • ${desc} (${dispPattern})`
+                };
+            }
+
+            const cleanTxt = (q.question_text || '').trim();
+            const isBxdText = /bảng\s*xét\s*dấu/i.test(cleanTxt);
+            const isBbtText = /bảng\s*biến\s*thiên/i.test(cleanTxt);
+            const tableKind = isBxdText ? 'BXD' : (isBbtText ? 'BBT' : 'TEXT');
+            const skeleton = this.cleanForComparison(cleanTxt)
+                .replace(/\b-?\d+(?:[.,]\d+)?\b/g, '#')
+                .replace(/\b(?:cau|bai)\s*#\b/g, '')
+                .slice(0, 140);
+            return {
+                key: `${topicKey}|${tableKind}|${skeleton}`,
+                label: `Dạng ${topicKey} • ${tableKind === 'BXD' ? 'Bảng xét dấu' : (tableKind === 'BBT' ? 'Bảng biến thiên' : 'Văn bản tương đồng')}`
+            };
+        }
+
+        /**
+         * Lọc & gom các câu hỏi cùng dạng bài vào 1 nhóm, chọn câu đầu tiên làm Master
+         */
+        groupSimilarQuestions(questions) {
+            const groupsMap = new Map();
+            const groupsOrder = [];
+
+            (questions || []).forEach((q, idx) => {
+                const sig = this.computeQuestionFamilySignature(q);
+                if (!groupsMap.has(sig.key)) {
+                    groupsMap.set(sig.key, {
+                        key: sig.key,
+                        label: sig.label,
+                        items: []
+                    });
+                    groupsOrder.push(sig.key);
+                }
+                groupsMap.get(sig.key).items.push({ q, originalIndex: idx });
+            });
+
+            const groupsSummary = [];
+            const masters = groupsOrder.map((key, gIdx) => {
+                const grp = groupsMap.get(key);
+                const first = grp.items[0].q;
+                const masterId = first.id || (Date.now() + gIdx);
+
+                const autoMeta = (typeof QuestionFamilyEngine !== 'undefined' && typeof QuestionFamilyEngine.generateRuleBasedMeta === 'function')
+                    ? QuestionFamilyEngine.generateRuleBasedMeta(first)
+                    : { title: grp.label, description: 'Các câu cùng kiến thức và cấu trúc dạng bài, chỉ thay số liệu.', source: 'rule' };
+                const familyTitle = first.family_title || autoMeta.title || grp.label;
+                const familyDescription = first.family_description || autoMeta.description || '';
+
+                const variants = grp.items.slice(1).map((entry, vIdx) => ({
+                    ...entry.q,
+                    id: entry.q.id || (`var_${masterId}_${vIdx + 1}`),
+                    family_id: masterId,
+                    is_master: false,
+                    family_key: key,
+                    family_label: familyTitle,
+                    family_title: familyTitle,
+                    family_description: familyDescription
+                }));
+
+                const masterObj = {
+                    ...first,
+                    id: masterId,
+                    family_id: masterId,
+                    is_master: true,
+                    family_key: key,
+                    family_label: familyTitle,
+                    family_title: familyTitle,
+                    family_description: familyDescription,
+                    grouped_variants: variants,
+                    variant_count: variants.length,
+                    source_metadata: {
+                        ...(first.source_metadata || {}),
+                        family_title: familyTitle,
+                        family_description: familyDescription
+                    }
+                };
+
+                groupsSummary.push({
+                    key,
+                    label: familyTitle,
+                    title: familyTitle,
+                    description: familyDescription,
+                    masterId,
+                    totalCount: grp.items.length,
+                    variantCount: variants.length
+                });
+
+                return masterObj;
+            });
+
+            return {
+                masters,
+                totalOriginal: (questions || []).length,
+                totalMasters: masters.length,
+                totalVariants: Math.max(0, (questions || []).length - masters.length),
+                groupsSummary
+            };
         }
     }
 

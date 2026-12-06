@@ -7,3 +7,6 @@ tmp/
 .DS_Store
 Thumbs.db
 *.mp4
+js/local-secrets.js
+__pycache__/
+*.pyc

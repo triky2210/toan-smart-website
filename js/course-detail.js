@@ -400,6 +400,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Render thông tin tài khoản trên Header
     function initHeaderAuth() {
         const authContainer = document.getElementById('headerAuthContainer');
+        const adminNav = document.getElementById('adminNavLinks');
+        if (adminNav) {
+            adminNav.hidden = !isAdminLoggedIn;
+        }
         if (!authContainer) return;
 
         if (isUserLoggedIn && loggedInUser) {
@@ -461,7 +465,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         } else {
             // Chưa đăng nhập
             authContainer.innerHTML = `
-                <a href="login.html" class="btn btn-primary" id="headerLoginBtn" style="padding: 8px 20px;"><i class="fa-solid fa-user-lock" style="margin-right: 6px;"></i> Đăng nhập</a>
+                <a href="login.html" class="home-login-btn" id="headerLoginBtn"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Đăng nhập</a>
             `;
             
             const loginBtn = document.getElementById('headerLoginBtn');
@@ -618,13 +622,32 @@ document.addEventListener('DOMContentLoaded', async () => {
     function renderCourseIntro(course) {
         const introBox = document.getElementById('courseIntroBox');
 
+        document.body.classList.remove('course-theme--grade11', 'course-theme--grade12', 'course-theme--bank');
+        const badgeEl = document.getElementById('courseGradeBadge');
+        if (course.id === 1200 || course.id === 1100 || course.course_type === 'question_bank') {
+            document.body.classList.add('course-theme--bank');
+            if (badgeEl) badgeEl.textContent = course.id === 1100 ? 'Ngân hàng câu hỏi 11' : 'Ngân hàng câu hỏi 12';
+        } else if (course.id === 2 || course.tag === 'grade12' || course.tag === 'thpt') {
+            document.body.classList.add('course-theme--grade12');
+            if (badgeEl) badgeEl.textContent = 'Lớp 12';
+        } else {
+            document.body.classList.add('course-theme--grade11');
+            if (badgeEl) badgeEl.textContent = 'Lớp 11';
+        }
+
         const courseGearHTML = isEditModeActive
             ? `<button class="gear-btn course-gear-btn" data-course-id="${course.id}" style="display: inline-flex; margin-left: 8px;" title="Sửa thông tin khóa học"><i class="fa-solid fa-gear" style="font-size: 1.2rem;"></i></button>`
             : '';
 
         const syllabusTitleEl = document.getElementById('syllabusCourseTitle');
         if (syllabusTitleEl) {
-            syllabusTitleEl.innerHTML = `${course.title || 'Nội Dung Khóa Học'} ${courseGearHTML}`;
+            const quickSwitchHTML = (course.id === 1100 || course.id === 1200 || course.course_type === 'question_bank')
+                ? `<span style="display:inline-flex; gap:6px; margin-left:12px; vertical-align:middle;">
+                    <a href="course-detail.html?id=1100" style="font-size:0.78rem; padding:4px 10px; border-radius:999px; text-decoration:none; font-weight:700; ${course.id === 1100 ? 'background:#059669; color:#fff;' : 'background:#ECFDF5; color:#047857; border:1px solid #A7F3D0;'}">NHCH Toán 11</a>
+                    <a href="course-detail.html?id=1200" style="font-size:0.78rem; padding:4px 10px; border-radius:999px; text-decoration:none; font-weight:700; ${course.id === 1200 ? 'background:#4F46E5; color:#fff;' : 'background:#EEF2FF; color:#4338CA; border:1px solid #C7D2FE;'}">NHCH Toán 12</a>
+                   </span>`
+                : '';
+            syllabusTitleEl.innerHTML = `${course.title || 'Nội Dung Khóa Học'} ${courseGearHTML} ${quickSwitchHTML}`;
             const courseGear = syllabusTitleEl.querySelector('.course-gear-btn');
             if (courseGear) {
                 courseGear.addEventListener('click', () => {
@@ -663,6 +686,12 @@ document.addEventListener('DOMContentLoaded', async () => {
         const accordion = document.getElementById('syllabusAccordion');
         if (!accordion) return;
         accordion.innerHTML = '';
+
+        const metaEl = document.getElementById('syllabusCourseMeta');
+        if (metaEl) {
+            const totalLessons = chapters.reduce((sum, ch) => sum + (lessonsMap[ch.id] ? lessonsMap[ch.id].length : 0), 0);
+            metaEl.textContent = `${chapters.length} chương • ${totalLessons} bài học`;
+        }
 
         const syllabusAddChapterBtn = document.getElementById('syllabusAddChapterBtn');
         if (syllabusAddChapterBtn) {
@@ -727,30 +756,28 @@ document.addEventListener('DOMContentLoaded', async () => {
                     // Tạo danh sách icon học liệu nhỏ tương ứng trong bài học này
                     let materialsIconsHTML = '';
                     if (materials.length > 0) {
-                        materialsIconsHTML = `<div class="lesson-materials-icons" style="display: flex; align-items: center; gap: 10px; margin-right: 12px;">`;
+                        materialsIconsHTML = `<div class="lesson-materials-icons" style="display: flex; align-items: center; gap: 8px; margin-right: 12px;">`;
                         materials.forEach(m => {
-                            let iconClass = 'fa-solid fa-circle-play'; // video
-                            let iconColor = '#0EA5E9'; // sky blue
-                            
+                            let iconClass = 'fa-solid fa-circle-play';
+                            let mType = 'video';
+
                             if (m.type === 'pdf') {
                                 iconClass = 'fa-solid fa-file-pdf';
-                                iconColor = '#EF4444'; // red
+                                mType = 'pdf';
                             } else if (m.type === 'text') {
                                 iconClass = 'fa-solid fa-file-lines';
-                                iconColor = '#10B981'; // green
+                                mType = 'text';
                             } else if (m.type === 'quiz') {
                                 iconClass = 'fa-solid fa-square-poll-horizontal';
-                                iconColor = '#F59E0B'; // orange
+                                mType = 'quiz';
                             }
-                            
+
                             materialsIconsHTML += `
-                                <i class="${iconClass}" 
-                                   title="${m.title}" 
-                                   style="color: ${iconColor}; font-size: 1rem; cursor: pointer; transition: transform 0.2s;"
-                                   onmouseover="this.style.transform='scale(1.2)'"
-                                   onmouseout="this.style.transform='scale(1)'"
-                                   onclick="event.stopPropagation(); window.location.href='study.html?id=${currentCourseId}&lesson_id=${lesson.id}&material_id=${m.id}'">
-                                </i>
+                                <span class="lesson-material-pill lesson-material-pill--${mType}"
+                                      title="${m.title}"
+                                      onclick="event.stopPropagation(); window.location.href='study.html?id=${currentCourseId}&lesson_id=${lesson.id}&material_id=${m.id}'">
+                                    <i class="${iconClass}" aria-hidden="true"></i>
+                                </span>
                             `;
                         });
                         materialsIconsHTML += `</div>`;
@@ -771,11 +798,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                     const hasPreview = materials.some(m => m.is_preview);
                     let previewBadgeHTML = '';
                     if (hasPreview && !isEditModeActive) {
-                        previewBadgeHTML = `<span class="lesson-preview-badge" style="font-size: 0.7rem; background-color: var(--accent-color); color: white; padding: 2px 8px; border-radius: 12px; font-weight: 600;">Học thử</span>`;
+                        previewBadgeHTML = `<span class="lesson-preview-badge">Học thử</span>`;
                     }
 
                     // Tối ưu riêng cho Khóa học Ngân Hàng Câu Hỏi (course_type === 'question_bank')
-                    const isBankCourse = currentCourse && (currentCourse.course_type === 'question_bank' || currentCourse.id == 1200);
+                    const isBankCourse = currentCourse && (currentCourse.course_type === 'question_bank' || currentCourse.id == 1200 || currentCourse.id == 1100);
 
                     let bankTopicsHTML = '';
                     if (isBankCourse && materials.length > 0) {
@@ -785,22 +812,53 @@ document.addEventListener('DOMContentLoaded', async () => {
                                     <span><i class="fa-solid fa-shapes"></i> Danh sách Dạng toán (${materials.length} dạng)</span>
                                     <span style="font-size: 0.72rem; color: #64748B; font-weight: 600;">Mỗi dạng là 1 học liệu Quiz chứa câu hỏi</span>
                                 </div>
-                                ${materials.map((m, mIdx) => `
+                                ${(() => {
+                                    let allFams = [];
+                                    try { allFams = JSON.parse(localStorage.getItem('toansmart_question_families') || '[]'); } catch (e) {}
+                                    const diffStyles = {
+                                        'NB': 'background:#DCFCE7; color:#15803D; border:1px solid #BBF7D0;',
+                                        'TH': 'background:#DBEAFE; color:#1D4ED8; border:1px solid #BFDBFE;',
+                                        'VD': 'background:#FEF3C7; color:#92400E; border:1px solid #FDE68A;',
+                                        'VDC': 'background:#FEE2E2; color:#B91C1C; border:1px solid #FECACA;'
+                                    };
+                                    return materials.map((m, mIdx) => {
+                                        const present = new Set();
+                                        try {
+                                            const qs = JSON.parse(localStorage.getItem('toansmart_mq_' + m.id) || '[]');
+                                            const masterIds = new Set();
+                                            qs.forEach(q => {
+                                                if (q.difficulty) present.add(String(q.difficulty).toUpperCase());
+                                                if (q.id) masterIds.add(String(q.id));
+                                            });
+                                            allFams.forEach(v => {
+                                                if (v.masterId && masterIds.has(String(v.masterId)) && v.difficulty) {
+                                                    present.add(String(v.difficulty).toUpperCase());
+                                                }
+                                            });
+                                        } catch (e) {}
+                                        const lvlBadges = ['NB', 'TH', 'VD', 'VDC']
+                                            .filter(lv => present.has(lv))
+                                            .map(lv => `<span style="font-size:0.7rem; padding:1px 7px; border-radius:999px; font-weight:800; ${diffStyles[lv]}">${lv}</span>`)
+                                            .join('');
+                                        return `
                                     <div style="display: flex; justify-content: space-between; align-items: center; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 8px 12px; gap: 10px; flex-wrap: wrap;">
-                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
                                             <span style="font-size: 0.74rem; background: #EEF2FF; color: #4F46E5; padding: 2px 8px; border-radius: 6px; font-weight: 800;">Dạng ${mIdx + 1}</span>
+                                            ${lvlBadges}
                                             <span style="font-weight: 700; color: #1E293B; font-size: 0.88rem;">${m.title}</span>
                                         </div>
                                         <div style="display: flex; gap: 6px; align-items: center;">
-                                            <a href="material-manage.html?id=1200&lesson_id=${lesson.id}&material_id=${m.id}" class="btn" style="font-size: 0.76rem; padding: 4px 10px; background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;" title="Biên soạn & Quản lý câu hỏi">
+                                            <a href="material-manage.html?id=${currentCourse.id}&lesson_id=${lesson.id}&material_id=${m.id}" class="btn" style="font-size: 0.76rem; padding: 4px 10px; background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;" title="Biên soạn & Quản lý câu hỏi">
                                                 <i class="fa-solid fa-layer-group"></i> Quản lý câu hỏi
                                             </a>
-                                            <a href="study.html?id=1200&lesson_id=${lesson.id}&material_id=${m.id}" class="btn" style="font-size: 0.76rem; padding: 4px 10px; background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;" title="Làm bài thử dạng này">
+                                            <a href="study.html?id=${currentCourse.id}&lesson_id=${lesson.id}&material_id=${m.id}" class="btn" style="font-size: 0.76rem; padding: 4px 10px; background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;" title="Làm bài thử dạng này">
                                                 <i class="fa-solid fa-play"></i> Giải thử
                                             </a>
                                         </div>
                                     </div>
-                                `).join('')}
+                                `;
+                                    }).join('');
+                                })()}
                             </div>
                         `;
                     }
@@ -809,14 +867,14 @@ document.addEventListener('DOMContentLoaded', async () => {
                         <div class="lesson-row" style="display: flex; justify-content: space-between; align-items: center; padding: 5px 24px; cursor: pointer;" data-lesson-id="${lesson.id}">
                             <div class="lesson-left" style="display: flex; align-items: center; gap: 10px; flex-grow: 1;">
                                 ${lessonDragHTML}
-                                <i class="fa-solid ${isBankCourse ? 'fa-book-bookmark' : 'fa-folder-open'}" style="color: #6366F1; font-size: 0.95rem;"></i>
+                                <i class="fa-solid ${isBankCourse ? 'fa-book-bookmark' : 'fa-folder-open'} lesson-icon" aria-hidden="true"></i>
                                 <span class="lesson-title-text" style="font-weight: 600; color: var(--text-primary);">${lesson.title}</span>
                                 ${previewBadgeHTML}
                             </div>
                             <div class="lesson-right" style="display: flex; align-items: center; gap: 12px;">
                                 ${!isBankCourse ? materialsIconsHTML : `<span style="font-size: 0.76rem; font-weight: 700; color: #4F46E5; background: #EEF2FF; padding: 2px 10px; border-radius: 12px;">${materials.length} dạng toán</span>`}
                                 ${isEditModeActive ? `
-                                    <div class="materials-count-badge" style="font-size: 0.75rem; background: rgba(99, 102, 241, 0.06); color: var(--accent-color); padding: 2px 8px; border-radius: 12px; font-weight: 600; white-space: nowrap;">
+                                    <div class="materials-count-badge">
                                         ${materials.length} học liệu
                                     </div>
                                     ${actionsHTML}
@@ -846,7 +904,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 if (e.target.closest('.lesson-item-actions') || e.target.closest('.lesson-materials-icons') || e.target.closest('.bank-topics-list')) return;
 
                 // Nếu là Khóa Ngân Hàng Câu Hỏi, click vào bài sẽ ẩn/hiện danh sách dạng toán của bài đó
-                if (currentCourse && (currentCourse.course_type === 'question_bank' || currentCourse.id == 1200)) {
+                if (currentCourse && (currentCourse.course_type === 'question_bank' || currentCourse.id == 1200 || currentCourse.id == 1100)) {
                     const li = row.closest('.lesson-item');
                     const bList = li ? li.querySelector('.bank-topics-list') : null;
                     if (bList) {

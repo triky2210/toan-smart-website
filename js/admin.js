@@ -503,8 +503,12 @@ document.addEventListener('DOMContentLoaded', () => {
         tbody.innerHTML = bankMaterials.map((m, idx) => {
             const lesson = bankLessons.find(l => l.id == m.lesson_id);
             const chapter = lesson ? bankChapters.find(c => c.id == lesson.chapter_id) : null;
-            const chTitle = chapter ? (chapter.title.split(':')[0] || 'Chương 1') : '';
-            const lTitle = lesson ? (lesson.title.split(':')[0] || 'Bài 1') : '';
+            const courseId = chapter ? chapter.course_id : 1200;
+            const gradeTag = courseId === 1100
+                ? '<span style="background:#ECFDF5; color:#047857; border:1px solid #A7F3D0; font-size:0.7rem; font-weight:800; padding:1px 6px; border-radius:4px; margin-right:6px;">L11</span>'
+                : '<span style="background:#EEF2FF; color:#4338CA; border:1px solid #C7D2FE; font-size:0.7rem; font-weight:800; padding:1px 6px; border-radius:4px; margin-right:6px;">L12</span>';
+            const chTitle = chapter ? (chapter.title.split(':')[0] || 'Chương') : '';
+            const lTitle = lesson ? (lesson.title.split(':')[0] || 'Bài') : '';
 
             return `
                 <tr>
@@ -513,15 +517,15 @@ document.addEventListener('DOMContentLoaded', () => {
                         <i class="fa-solid fa-shapes" style="color: #6366F1; margin-right: 6px;"></i>${m.title}
                     </td>
                     <td style="font-size: 0.85rem; color: #64748B;">
-                        <strong>${chTitle}</strong> ➔ ${lTitle}
+                        ${gradeTag}<strong>${chTitle}</strong> ➔ ${lTitle}
                     </td>
                     <td style="text-align: center; font-size: 0.8rem; color: #94A3B8;">#${m.id}</td>
                     <td style="text-align: right;">
                         <div style="display: flex; gap: 6px; justify-content: flex-end;">
-                            <a href="material-manage.html?id=1200&lesson_id=${m.lesson_id}&material_id=${m.id}" class="btn" style="font-size: 0.78rem; padding: 4px 10px; background: #EEF2FF; color: #4F46E5; border: 1.5px solid #818CF8; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">
+                            <a href="material-manage.html?id=${courseId}&lesson_id=${m.lesson_id}&material_id=${m.id}" class="btn" style="font-size: 0.78rem; padding: 4px 10px; background: #EEF2FF; color: #4F46E5; border: 1.5px solid #818CF8; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">
                                 <i class="fa-solid fa-layer-group"></i> Quản lý câu hỏi
                             </a>
-                            <a href="study.html?id=1200&lesson_id=${m.lesson_id}&material_id=${m.id}" class="btn" style="font-size: 0.78rem; padding: 4px 10px; background: #ECFDF5; color: #047857; border: 1.5px solid #86EFAC; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">
+                            <a href="study.html?id=${courseId}&lesson_id=${m.lesson_id}&material_id=${m.id}" class="btn" style="font-size: 0.78rem; padding: 4px 10px; background: #ECFDF5; color: #047857; border: 1.5px solid #86EFAC; border-radius: 6px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">
                                 <i class="fa-solid fa-play"></i> Giải thử
                             </a>
                         </div>
@@ -536,7 +540,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!tbody) return;
         tbody.innerHTML = '';
 
-        const standardCourses = dbCourses.filter(c => c.course_type !== 'question_bank' && c.id !== 1200);
+        const standardCourses = dbCourses.filter(c => c.course_type !== 'question_bank' && c.id !== 1200 && c.id !== 1100);
         standardCourses.forEach(c => {
 
             const tr = document.createElement('tr');
@@ -1513,6 +1517,24 @@ async function initQuestionBank() {
 
     cachedMaterials = materialsRes.data || [];
 
+    if (typeof QuestionBankSeed !== 'undefined') {
+        const mergeById = (primary, extras) => {
+            const seen = new Set(primary.map(x => String(x.id)));
+            const out = [...primary];
+            (extras || []).forEach(x => {
+                if (x && x.id != null && !seen.has(String(x.id))) {
+                    seen.add(String(x.id));
+                    out.push(x);
+                }
+            });
+            return out;
+        };
+        if (typeof QuestionBankSeed.getBankCourses === 'function') cachedCourses = mergeById(cachedCourses, QuestionBankSeed.getBankCourses());
+        if (typeof QuestionBankSeed.getBankChapters === 'function') cachedChapters = mergeById(cachedChapters, QuestionBankSeed.getBankChapters());
+        if (typeof QuestionBankSeed.getBankLessons === 'function') cachedLessons = mergeById(cachedLessons, QuestionBankSeed.getBankLessons());
+        if (typeof QuestionBankSeed.getBankMaterials === 'function') cachedMaterials = mergeById(cachedMaterials, QuestionBankSeed.getBankMaterials());
+    }
+
 
 
     // Đảm bảo mỗi bài giảng đều có ít nhất 1 học liệu trắc nghiệm "Quiz Test" (giống như study.js)
@@ -1729,41 +1751,61 @@ async function loadQuestions() {
 
     const searchText = document.getElementById('qbSearchInput').value.trim().toLowerCase();
 
-
-
-    let query = supabaseClient.from('questions').select('*').order('id', { ascending: false });
-
-
-
-    if (courseId) query = query.eq('course_id', courseId);
-
-    if (chapterId) query = query.eq('chapter_id', chapterId);
-
-    if (lessonId) query = query.eq('lesson_id', lessonId);
-
-    if (materialId) query = query.eq('material_id', materialId);
-
-    if (difficulty) query = query.eq('difficulty', difficulty);
-
-    if (searchText) query = query.ilike('question_text', `%${searchText}%`);
-
-
-
-    const { data, error } = await query;
-
-
-
-    if (error) {
-
-        console.error('Lỗi tải câu hỏi:', error);
-
-        return;
-
+    let remoteData = [];
+    if (supabaseClient) {
+        const { data, error } = await supabaseClient.from('questions').select('*').order('id', { ascending: false });
+        if (error) {
+            console.error('Lỗi tải câu hỏi:', error);
+        } else {
+            remoteData = data || [];
+        }
     }
 
+    const seedData = (typeof QuestionBankSeed !== 'undefined' && typeof QuestionBankSeed.getBankQuestions === 'function')
+        ? (QuestionBankSeed.getBankQuestions() || [])
+        : [];
+    let localData = [];
+    try {
+        localData = JSON.parse(localStorage.getItem('db_questions') || '[]') || [];
+    } catch (e) {}
 
+    const matMap = new Map(cachedMaterials.map(m => [String(m.id), m]));
+    const lesMap = new Map(cachedLessons.map(l => [String(l.id), l]));
+    const chMap = new Map(cachedChapters.map(ch => [String(ch.id), ch]));
 
-    allQBQuestions = data || [];
+    const seenIds = new Set();
+    const merged = [];
+    [...remoteData, ...localData, ...seedData].forEach(raw => {
+        if (!raw || raw.id == null) return;
+        const key = String(raw.id);
+        if (seenIds.has(key)) return;
+        seenIds.add(key);
+
+        const q = { ...raw, question_text: raw.question_text || raw.question || '' };
+        if (!q.lesson_id && q.material_id) {
+            const m = matMap.get(String(q.material_id));
+            if (m && m.lesson_id) q.lesson_id = m.lesson_id;
+        }
+        if (!q.chapter_id && q.lesson_id) {
+            const l = lesMap.get(String(q.lesson_id));
+            if (l && l.chapter_id) q.chapter_id = l.chapter_id;
+        }
+        if (!q.course_id && q.chapter_id) {
+            const ch = chMap.get(String(q.chapter_id));
+            if (ch && ch.course_id) q.course_id = ch.course_id;
+        }
+        merged.push(q);
+    });
+
+    allQBQuestions = merged.filter(q => {
+        if (courseId && String(q.course_id || '') !== String(courseId)) return false;
+        if (chapterId && String(q.chapter_id || '') !== String(chapterId)) return false;
+        if (lessonId && String(q.lesson_id || '') !== String(lessonId)) return false;
+        if (materialId && String(q.material_id || '') !== String(materialId)) return false;
+        if (difficulty && String(q.difficulty || '') !== String(difficulty)) return false;
+        if (searchText && !String(q.question_text || '').toLowerCase().includes(searchText)) return false;
+        return true;
+    }).sort((a, b) => Number(b.id) - Number(a.id));
 
     renderQuestionsTable();
 
@@ -1827,11 +1869,13 @@ async function renderQuestionsTable() {
 
     countEl.textContent = `(${allQBQuestions.length} câu hỏi)`;
 
-
+    if (!window.selectedQBQuestionIds) window.selectedQBQuestionIds = new Set();
+    if (!window.qbQuestionsById) window.qbQuestionsById = new Map();
+    allQBQuestions.forEach(q => window.qbQuestionsById.set(String(q.id), q));
 
     if (allQBQuestions.length === 0) {
 
-        tbody.innerHTML = '<tr><td colspan="5" style="text-align: center; padding: 40px; color: var(--text-secondary);"><i class="fa-solid fa-inbox" style="font-size: 2rem; margin-bottom: 12px; display: block;"></i>Chưa có câu hỏi nào. Nhấn "Thêm câu hỏi" để bắt đầu.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 40px; color: var(--text-secondary);"><i class="fa-solid fa-inbox" style="font-size: 2rem; margin-bottom: 12px; display: block;"></i>Chưa có câu hỏi nào. Nhấn "Thêm câu hỏi" để bắt đầu.</td></tr>';
 
         return;
 
@@ -1925,6 +1969,8 @@ async function renderQuestionsTable() {
 
         return `<tr>
 
+            <td style="text-align: center;"><input type="checkbox" class="qb-row-checkbox" data-qid="${q.id}" ${window.selectedQBQuestionIds.has(String(q.id)) ? 'checked' : ''} style="cursor: pointer;"></td>
+
             <td style="font-weight: 600; color: var(--text-secondary);">#${q.id}</td>
 
             <td>
@@ -1965,6 +2011,8 @@ async function renderQuestionsTable() {
 
                 <div class="actions-cell">
 
+                    <button class="action-icon-btn" onclick="previewQBQuestion(${q.id})" title="Xem thử như học sinh"><i class="fa-solid fa-eye"></i></button>
+
                     <button class="action-icon-btn" onclick="openQuestionModal(${q.id})" title="Sửa"><i class="fa-solid fa-pen"></i></button>
 
                     <button class="action-icon-btn delete-btn" onclick="deleteQuestion(${q.id})" title="Xóa"><i class="fa-solid fa-trash"></i></button>
@@ -1977,13 +2025,143 @@ async function renderQuestionsTable() {
 
     }).join('');
 
+    syncQBExportSelectionUI();
+
 }
 
+function syncQBExportSelectionUI() {
+    const sel = window.selectedQBQuestionIds || new Set();
+    const countEl = document.getElementById('qbSelectedExportCount');
+    const btn = document.getElementById('qbExportWordBtn');
+    const allCb = document.getElementById('qbSelectAllCheckbox');
 
+    if (countEl) countEl.textContent = String(sel.size);
+    if (btn) {
+        btn.disabled = sel.size === 0;
+        btn.style.opacity = sel.size === 0 ? '0.55' : '1';
+        btn.style.cursor = sel.size === 0 ? 'not-allowed' : 'pointer';
+    }
+
+    const rowCbs = document.querySelectorAll('#questionsTableBody .qb-row-checkbox');
+    if (allCb) {
+        allCb.checked = rowCbs.length > 0 && Array.from(rowCbs).every(cb => cb.checked);
+        allCb.onchange = () => {
+            rowCbs.forEach(cb => {
+                cb.checked = allCb.checked;
+                if (allCb.checked) sel.add(String(cb.dataset.qid));
+                else sel.delete(String(cb.dataset.qid));
+            });
+            syncQBExportSelectionUI();
+        };
+    }
+    rowCbs.forEach(cb => {
+        cb.onchange = () => {
+            if (cb.checked) sel.add(String(cb.dataset.qid));
+            else sel.delete(String(cb.dataset.qid));
+            syncQBExportSelectionUI();
+        };
+    });
+}
+
+window.exportSelectedQBQuestionsToWord = function () {
+    const sel = window.selectedQBQuestionIds || new Set();
+    const map = window.qbQuestionsById || new Map();
+    const chosen = Array.from(sel).map(id => map.get(String(id))).filter(Boolean);
+    if (!chosen.length) {
+        alert('Vui lòng tick chọn ít nhất 1 câu hỏi để xuất Word!');
+        return;
+    }
+    if (typeof DocxExporter === 'undefined' || typeof DocxExporter.openExportModal !== 'function') {
+        alert('Chưa tải được module xuất Word (js/docx-exporter.js).');
+        return;
+    }
+    DocxExporter.openExportModal(chosen, { title: 'Đề ôn tập Toán' });
+};
+
+
+
+window.previewQBQuestion = function (questionId) {
+    const q = (window.qbQuestionsById && window.qbQuestionsById.get(String(questionId))) || allQBQuestions.find(item => String(item.id) === String(questionId));
+    if (!q) return;
+    if (typeof openQeStudentPreview === 'function') {
+        openQeStudentPreview(q);
+    } else {
+        alert('Chưa tải được giao diện xem thử câu hỏi.');
+    }
+};
 
 // Open modal for add/edit question
 
 async function openQuestionModal(questionId = null) {
+
+    if (typeof QuestionEditorModal !== 'undefined' && typeof QuestionEditorModal.open === 'function') {
+        const raw = questionId != null
+            ? ((window.qbQuestionsById && window.qbQuestionsById.get(String(questionId))) || allQBQuestions.find(item => String(item.id) === String(questionId)))
+            : null;
+        const qData = raw ? { ...raw, question: raw.question || raw.question_text || '' } : null;
+
+        QuestionEditorModal.open(qData, {
+            title: qData ? `Chỉnh Sửa Câu Hỏi #${qData.id}` : 'Thêm Câu Hỏi Mới (Chuẩn GDPT 2025)',
+            subtitle: 'Chỉnh sửa đề bài, hình vẽ / Bảng biến thiên (TikZ Studio), đáp án và lời giải trực quan',
+            onSave: async (updatedQ) => {
+                const targetId = qData ? qData.id : Date.now();
+                const courseId = qData?.course_id || document.getElementById('qbFilterCourse')?.value || null;
+                const chapterId = qData?.chapter_id || document.getElementById('qbFilterChapter')?.value || null;
+                const lessonId = qData?.lesson_id || document.getElementById('qbFilterLesson')?.value || null;
+                const materialId = qData?.material_id || document.getElementById('qbFilterMaterial')?.value || null;
+
+                const mergedRecord = {
+                    ...(qData || {}),
+                    ...updatedQ,
+                    id: targetId,
+                    question: updatedQ.question || '',
+                    question_text: updatedQ.question || '',
+                    course_id: courseId ? Number(courseId) : null,
+                    chapter_id: chapterId ? Number(chapterId) : null,
+                    lesson_id: lessonId ? Number(lessonId) : null,
+                    material_id: materialId ? Number(materialId) : null
+                };
+
+                try {
+                    const localList = JSON.parse(localStorage.getItem('db_questions') || '[]') || [];
+                    const idx = localList.findIndex(x => String(x.id) === String(targetId));
+                    if (idx !== -1) localList[idx] = mergedRecord;
+                    else localList.unshift(mergedRecord);
+                    localStorage.setItem('db_questions', JSON.stringify(localList));
+                } catch (e) {}
+
+                if (supabaseClient) {
+                    try {
+                        const dbPayload = {
+                            question_text: mergedRecord.question_text,
+                            question_type: mergedRecord.question_type || 'multiple_choice',
+                            difficulty: mergedRecord.difficulty || 'NB',
+                            options: mergedRecord.options,
+                            correct_option: mergedRecord.correct_option,
+                            explanation: mergedRecord.explanation || '',
+                            tikz_code: mergedRecord.tikz_code || '',
+                            svg_code: mergedRecord.svg_code || '',
+                            fallback_image_url: mergedRecord.fallback_image_url || '',
+                            course_id: mergedRecord.course_id,
+                            chapter_id: mergedRecord.chapter_id,
+                            lesson_id: mergedRecord.lesson_id,
+                            material_id: mergedRecord.material_id
+                        };
+                        if (qData) {
+                            await supabaseClient.from('questions').update(dbPayload).eq('id', qData.id);
+                        } else {
+                            await supabaseClient.from('questions').insert(dbPayload);
+                        }
+                    } catch (e) {
+                        console.warn('Lưu Supabase (không chặn lưu cục bộ):', e);
+                    }
+                }
+
+                await loadQuestions();
+            }
+        });
+        return;
+    }
 
     editingQuestionId = questionId;
 

@@ -12,11 +12,14 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     const urlParams = new URLSearchParams(window.location.search);
 
-    const courseId = parseInt(urlParams.get('id')) || 1;
+    const courseId = parseInt(urlParams.get('id') || urlParams.get('course_id') || urlParams.get('courseId')) || 1;
+    const currentCourseId = courseId;
 
     let currentLessonId = parseInt(urlParams.get('lesson_id'));
 
     let currentMaterialId = parseInt(urlParams.get('material_id'));
+
+    window.activeAssignmentId = parseInt(urlParams.get('assignment_id')) || null;
 
 
 
@@ -72,7 +75,17 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     if (backToCourseBtn) {
 
-        backToCourseBtn.href = `course-detail.html?id=${courseId}`;
+        if (window.activeAssignmentId) {
+
+            backToCourseBtn.href = 'student-classes.html';
+
+            backToCourseBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i> Về bài tập lớp học';
+
+        } else {
+
+            backToCourseBtn.href = `course-detail.html?id=${courseId}`;
+
+        }
 
     }
 
@@ -98,11 +111,17 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                     loggedInUser = {
 
+                        id: session.user.id,
+
                         name: session.user.user_metadata?.full_name || session.user.email.split('@')[0],
 
-                        email: session.user.email
+                        email: session.user.email,
+
+                        username: session.user.user_metadata?.username || session.user.email.split('@')[0]
 
                     };
+
+                    window.currentStudyUser = loggedInUser;
 
                     if (session.user.email === 'admin@toansmart.edu.vn' || session.user.email === 'trungtamtoansmart@gmail.com') {
 
@@ -482,7 +501,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     function ensureQuizMaterialsInMap() {
         // Chỉ chạy cho các khóa học thông thường nếu cần, KHÔNG can thiệp vào Khóa NHCH (1200)
-        if (currentCourseId == 1200 || (currentCourse && currentCourse.course_type === 'question_bank')) {
+        if (currentCourseId == 1200 || currentCourseId == 1100 || (currentCourse && currentCourse.course_type === 'question_bank')) {
             return;
         }
 
@@ -499,10 +518,11 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         currentCourse = dbCourses.find(c => c.id == courseId);
 
-        // Fallback sang QuestionBankSeed nếu là khóa NHCH (1200)
+        // Fallback sang QuestionBankSeed nếu là khóa NHCH (1100 hoặc 1200)
         if (!currentCourse && typeof QuestionBankSeed !== 'undefined') {
-            const bankCourse = QuestionBankSeed.getBankCourse();
-            if (bankCourse && bankCourse.id == courseId) {
+            const bankCourses = QuestionBankSeed.getBankCourses ? QuestionBankSeed.getBankCourses() : [QuestionBankSeed.getBankCourse()];
+            const bankCourse = bankCourses.find(c => c && c.id == courseId);
+            if (bankCourse) {
                 currentCourse = bankCourse;
                 chapters = QuestionBankSeed.getBankChapters().filter(ch => ch.course_id == courseId);
                 const bankLessons = QuestionBankSeed.getBankLessons();
@@ -1871,6 +1891,12 @@ let currentQuizState = {
 
 
 
+function getQuizStorageKey(materialId) {
+
+    return window.activeAssignmentId ? ('quiz_state_asgn_' + window.activeAssignmentId + '_' + materialId) : ('quiz_state_' + materialId);
+
+}
+
 // Lưu state hiện tại vào LocalStorage
 
 function saveQuizState() {
@@ -1879,11 +1905,159 @@ function saveQuizState() {
 
     try {
 
-        localStorage.setItem('quiz_state_' + currentQuizState.materialId, JSON.stringify(currentQuizState));
+        localStorage.setItem(getQuizStorageKey(currentQuizState.materialId), JSON.stringify(currentQuizState));
 
     } catch (e) {
 
         console.error("Lỗi lưu quiz_state:", e);
+
+    }
+
+}
+
+async function loadAssignmentMetaIfNeeded() {
+
+    if (!window.activeAssignmentId || typeof supabaseClient === 'undefined' || !supabaseClient) return null;
+
+    if (window.activeAssignmentMeta && window.activeAssignmentMeta.assignment?.id === window.activeAssignmentId) {
+
+        return window.activeAssignmentMeta;
+
+    }
+
+    const { data: asgn } = await supabaseClient.from('class_assignments').select('*').eq('id', window.activeAssignmentId).maybeSingle();
+
+    if (!asgn) return null;
+
+    let priorCount = 0, bestScore = null, tableMissing = false;
+
+    const uid = window.currentStudyUser?.id;
+
+    if (uid) {
+
+        const { data: subs, error } = await supabaseClient.from('assignment_submissions')
+
+            .select('id, score')
+
+            .eq('assignment_id', asgn.id)
+
+            .eq('student_id', uid);
+
+        if (error && /relation .* does not exist|schema cache/i.test(error.message)) {
+
+            tableMissing = true;
+
+        } else if (subs) {
+
+            priorCount = subs.length;
+
+            if (subs.length) bestScore = Math.max(...subs.map(s => Number(s.score) || 0));
+
+        }
+
+    }
+
+    window.activeAssignmentMeta = { assignment: asgn, priorCount, bestScore, tableMissing };
+
+    return window.activeAssignmentMeta;
+
+}
+
+async function saveAssignmentSubmissionIfNeeded(state, finalScore) {
+
+    if (!window.activeAssignmentId || state.submissionSavedToDb || typeof supabaseClient === 'undefined' || !supabaseClient) return;
+
+    const meta = await loadAssignmentMetaIfNeeded();
+
+    if (!meta || !meta.assignment) return;
+
+    const user = window.currentStudyUser || {};
+
+    const durationSeconds = state.startedAt ? Math.max(1, Math.round((Date.now() - state.startedAt) / 1000)) : 0;
+
+    const isLate = Boolean(meta.assignment.due_at && Date.now() > new Date(meta.assignment.due_at).getTime());
+
+    const compactAnswers = (state.submissionHistory || []).map(h => ({
+
+        qId: h.questionId,
+
+        isCorrect: Boolean(h.isCorrect),
+
+        choice: h.userChoice,
+
+        round: h.round || 1
+
+    }));
+
+    const payload = {
+
+        assignment_id: meta.assignment.id,
+
+        class_id: meta.assignment.class_id,
+
+        material_id: state.materialId,
+
+        student_id: user.id || null,
+
+        student_name: user.name || 'Học sinh',
+
+        username: user.username || '',
+
+        status: isLate ? 'late' : 'submitted',
+
+        score: finalScore,
+
+        correct_count: state.totalCorrectAnswers || 0,
+
+        total_questions: (state.questions || []).length,
+
+        total_attempts: state.totalAttempts || 0,
+
+        duration_seconds: durationSeconds,
+
+        attempt_number: (meta.priorCount || 0) + 1,
+
+        answers_json: compactAnswers
+
+    };
+
+    const { error } = await supabaseClient.from('assignment_submissions').insert(payload);
+
+    if (!error) {
+
+        state.submissionSavedToDb = true;
+
+        meta.priorCount = (meta.priorCount || 0) + 1;
+
+        meta.bestScore = meta.bestScore === null ? finalScore : Math.max(meta.bestScore, finalScore);
+
+        saveQuizState();
+
+        const badge = document.getElementById('asgnSaveBadge');
+
+        if (badge) {
+
+            badge.innerHTML = `<i class="fa-solid fa-circle-check"></i> Đã lưu bài nộp (${finalScore} điểm)`;
+
+            badge.style.background = '#DCFCE7';
+
+            badge.style.color = '#166534';
+
+        }
+
+    } else {
+
+        const badge = document.getElementById('asgnSaveBadge');
+
+        if (badge) {
+
+            badge.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Chưa lưu được bài nộp: ${error.message}`;
+
+            badge.style.background = '#FEE2E2';
+
+            badge.style.color = '#991B1B';
+
+        }
 
     }
 
@@ -1894,6 +2068,42 @@ function saveQuizState() {
 // Khởi tạo bộ câu hỏi trắc nghiệm
 
 async function initQuizEngine(material) {
+
+    await loadAssignmentMetaIfNeeded();
+
+    const meta = window.activeAssignmentMeta;
+
+    if (meta && meta.assignment && meta.assignment.max_attempts > 0 && meta.priorCount >= meta.assignment.max_attempts) {
+
+        const savedCheck = localStorage.getItem(getQuizStorageKey(material.id));
+
+        const parsedSaved = savedCheck ? JSON.parse(savedCheck) : null;
+
+        if (!parsedSaved || !parsedSaved.isCompleted) {
+
+            const viewer = document.getElementById('studyContentViewer') || document.getElementById('contentViewer');
+
+            if (viewer) {
+
+                viewer.innerHTML = `<div class="quiz-container quiz-summary-card" style="text-align:center;padding:36px 24px">
+
+                    <i class="fa-solid fa-lock" style="font-size:2.4rem;color:#D97706;margin-bottom:10px"></i>
+
+                    <h2 style="margin:0 0 8px">Đã hết lượt làm bài</h2>
+
+                    <p style="color:#64748B;margin:0 0 16px">Bài tập <b>${meta.assignment.title}</b> giới hạn tối đa ${meta.assignment.max_attempts} lần làm. Điểm cao nhất của bạn: <b>${meta.bestScore ?? '—'}/10</b>.</p>
+
+                    <a href="student-classes.html" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:10px;text-decoration:none"><i class="fa-solid fa-arrow-left"></i> Về bài tập lớp học</a>
+
+                </div>`;
+
+            }
+
+            return;
+
+        }
+
+    }
 
     let parsedQuestions = [];
 
@@ -1935,6 +2145,10 @@ async function initQuizEngine(material) {
 
                         explanation: mq.questions.explanation || '',
 
+                        pedagogical_hints: (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(mq.questions) : (mq.questions.pedagogical_hints || []),
+
+                        source_metadata: mq.questions.source_metadata || {},
+
                         question_type: mq.questions.question_type || 'multiple_choice',
 
                         skill_tag: mq.questions.skill_tag || '',
@@ -1963,17 +2177,19 @@ async function initQuizEngine(material) {
 
 
 
-    // 2. FALLBACK: Đọc từ LocalStorage toansmart_mq_<material_id>
-    if (!parsedQuestions || parsedQuestions.length === 0) {
-        try {
-            const localMq = JSON.parse(localStorage.getItem('toansmart_mq_' + material.id));
-            if (localMq && localMq.length > 0) {
+    // 2. FALLBACK / ENRICH: Đọc từ LocalStorage toansmart_mq_<material_id>
+    try {
+        const localMq = JSON.parse(localStorage.getItem('toansmart_mq_' + material.id));
+        if (localMq && localMq.length > 0) {
+            if (!parsedQuestions || parsedQuestions.length === 0) {
                 parsedQuestions = localMq.map(q => ({
                     id: q.id,
                     question: q.question_text || q.question,
                     options: q.options || [],
                     correct_option: q.correct_option,
                     explanation: q.explanation || '',
+                    pedagogical_hints: (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(q) : (q.pedagogical_hints || []),
+                    source_metadata: q.source_metadata || {},
                     question_type: q.question_type || 'multiple_choice',
                     skill_tag: q.skill_tag || '',
                     tikz_code: q.tikz_code || '',
@@ -1982,9 +2198,57 @@ async function initQuizEngine(material) {
                     topic_id: q.topic_id || null
                 }));
                 console.log(`✅ Đã tải ${parsedQuestions.length} câu hỏi từ LocalStorage toansmart_mq_${material.id}`);
+            } else {
+                parsedQuestions = parsedQuestions.map(pq => {
+                    const loc = localMq.find(m => m.id == pq.id);
+                    if (!loc) return pq;
+                    const locHints = (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(loc) : (loc.pedagogical_hints || []);
+                    const pqHints = (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(pq) : (pq.pedagogical_hints || []);
+                    const useLocDiagram = /^12\d{3}$/.test(String(material.id)) && !pq.tikz_code && loc.tikz_code;
+                    if (useLocDiagram) {
+                        return {
+                            ...pq,
+                            question: loc.question_text || pq.question,
+                            options: loc.options || pq.options,
+                            explanation: loc.explanation || pq.explanation,
+                            tikz_code: loc.tikz_code,
+                            pedagogical_hints: locHints.length > 0 ? locHints : pqHints,
+                            source_metadata: loc.source_metadata || pq.source_metadata || {}
+                        };
+                    }
+                    if (locHints.length > 0 && (pqHints.length === 0 || loc._localUpdatedAt)) {
+                        return {
+                            ...pq,
+                            pedagogical_hints: locHints,
+                            source_metadata: loc.source_metadata || pq.source_metadata || {}
+                        };
+                    }
+                    return pq;
+                });
+                if (/^12\d{3}$/.test(String(material.id))) {
+                    localMq.forEach(loc => {
+                        if (!parsedQuestions.some(pq => pq.id == loc.id)) {
+                            parsedQuestions.push({
+                                id: loc.id,
+                                question: loc.question_text || loc.question,
+                                options: loc.options || [],
+                                correct_option: loc.correct_option,
+                                explanation: loc.explanation || '',
+                                pedagogical_hints: (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(loc) : (loc.pedagogical_hints || []),
+                                source_metadata: loc.source_metadata || {},
+                                question_type: loc.question_type || 'multiple_choice',
+                                skill_tag: loc.skill_tag || '',
+                                tikz_code: loc.tikz_code || '',
+                                fallback_image_url: loc.fallback_image_url || '',
+                                family_id: loc.family_id || loc.id,
+                                topic_id: loc.topic_id || null
+                            });
+                        }
+                    });
+                }
             }
-        } catch (e) {}
-    }
+        }
+    } catch (e) {}
 
     // 3. FALLBACK: Đọc danh sách câu hỏi từ material.content (JSON cũ)
     if (!parsedQuestions || parsedQuestions.length === 0) {
@@ -2014,14 +2278,44 @@ async function initQuizEngine(material) {
                     options: q.options || [],
                     correct_option: q.correct_option,
                     explanation: q.explanation || '',
+                    pedagogical_hints: (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(q) : (q.pedagogical_hints || []),
+                    source_metadata: q.source_metadata || {},
                     question_type: q.question_type || 'multiple_choice',
                     skill_tag: q.skill_tag || '',
+                    tikz_code: q.tikz_code || '',
+                    fallback_image_url: q.fallback_image_url || '',
                     family_id: q.family_id || q.id,
                     topic_id: q.topic_id || null
                 }));
                 console.log(`✅ Đã nạp ${parsedQuestions.length} câu hỏi chuẩn lớp 12 từ QuestionBankSeed cho material_id=${material.id}`);
             }
         }
+    }
+
+    // 3b. ENRICH TỪ db_questions / toan_smart_custom_questions (nếu giáo viên vừa sửa gợi ý ở local)
+    if (Array.isArray(parsedQuestions) && parsedQuestions.length > 0) {
+        try {
+            const localDb = [
+                ...(JSON.parse(localStorage.getItem('db_questions') || '[]') || []),
+                ...(JSON.parse(localStorage.getItem('toan_smart_custom_questions') || '[]') || [])
+            ];
+            if (localDb.length > 0) {
+                parsedQuestions = parsedQuestions.map(pq => {
+                    const loc = localDb.find(item => item && String(item.id) === String(pq.id));
+                    if (!loc) return pq;
+                    const locHints = (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(loc) : (loc.pedagogical_hints || []);
+                    const pqHints = (typeof PedagogicalHints !== 'undefined') ? PedagogicalHints.normalizeHints(pq) : (pq.pedagogical_hints || []);
+                    if (locHints.length > 0 && (pqHints.length === 0 || loc._localUpdatedAt)) {
+                        return {
+                            ...pq,
+                            pedagogical_hints: locHints,
+                            source_metadata: loc.source_metadata || pq.source_metadata || {}
+                        };
+                    }
+                    return pq;
+                });
+            }
+        } catch (e) {}
     }
 
     // 4. NẾU HOÀN TOÀN KHÔNG CÓ CÂU HỎI: Hiển thị giao diện thông báo học liệu chưa có câu hỏi (Tuyệt đối không hiển thị câu hỏi lớp 9 lạc loài)
@@ -2106,7 +2400,20 @@ async function initQuizEngine(material) {
 
         if (!currentQuizState.submissionHistory) currentQuizState.submissionHistory = [];
 
-
+        // Đồng bộ gợi ý sư phạm mới nhất từ parsedQuestions vào cache đang làm
+        const syncFreshQuestionMeta = (arr) => {
+            if (!Array.isArray(arr)) return;
+            arr.forEach(sq => {
+                if (!sq) return;
+                const fresh = parsedQuestions.find(pq => String(pq.id) === String(sq.id));
+                if (fresh) {
+                    sq.pedagogical_hints = fresh.pedagogical_hints || [];
+                    sq.source_metadata = fresh.source_metadata || sq.source_metadata || {};
+                }
+            });
+        };
+        syncFreshQuestionMeta(currentQuizState.questions);
+        syncFreshQuestionMeta(currentQuizState.currentQueue);
 
         if (currentQuizState.isCompleted && !currentQuizState.isReviewMode && currentQuizState.viewingAttemptIndex === null) {
 
@@ -2136,6 +2443,8 @@ async function initQuizEngine(material) {
 
             isSubmitted: false,
 
+            currentHintState: null,
+
             wrongQuestions: [],
 
             round: 1,
@@ -2153,6 +2462,10 @@ async function initQuizEngine(material) {
             isReviewMode: false,
 
             reviewIndex: 0,
+
+            startedAt: Date.now(),
+
+            submissionSavedToDb: false,
 
             attemptsHistory: history
 
@@ -2206,11 +2519,15 @@ function renderCurrentQuizQuestion() {
 
     let viewingIsCorrect = false;
 
+    let activeAttemptObj = null;
+
 
 
     if (state.viewingAttemptIndex !== null && state.submissionHistory[state.viewingAttemptIndex]) {
 
         const attemptObj = state.submissionHistory[state.viewingAttemptIndex];
+
+        activeAttemptObj = attemptObj;
 
         q = attemptObj.questionObj;
 
@@ -2223,6 +2540,8 @@ function renderCurrentQuizQuestion() {
     } else if (state.isReviewMode) {
 
         const attemptObj = state.submissionHistory[state.reviewIndex || 0] || {};
+
+        activeAttemptObj = attemptObj;
 
         q = attemptObj.questionObj || state.questions[state.reviewIndex || 0];
 
@@ -2248,7 +2567,55 @@ function renderCurrentQuizQuestion() {
 
         viewingChoice = state.selectedOption;
 
-        if (q.question_type === 'true_false') {
+    function estimateOptionVisualLength(rawOpt) {
+    const raw = (typeof rawOpt === 'object' && rawOpt !== null) ? (rawOpt.text || '') : String(rawOpt || '');
+    let s = raw.replace(/^#?\s*([A-D])[\.\:\)]\s*/i, '').trim();
+    s = s.replace(/<[^>]+>/g, ' ');
+    for (let i = 0; i < 3; i++) {
+        s = s.replace(/\\d?frac\s*\{([^\{\}]*)\}\s*\{([^\{\}]*)\}/g, (_, num, den) => {
+            const len = Math.max(num.trim().length, den.trim().length) + 2;
+            return 'x'.repeat(len);
+        });
+        s = s.replace(/\\sqrt(?:\[[^\]]*\])?\s*\{([^\{\}]*)\}/g, (_, inner) => 'x'.repeat(inner.trim().length + 2));
+    }
+    s = s.replace(/\\(?:infty|leftrightarrow|Rightarrow|Leftrightarrow)/g, 'xx')
+         .replace(/\\(?:pi|pm|mp|le|leq|ge|geq|ne|neq|approx|cdot|times|div|cup|cap|in|notin|subset|to|rightarrow|alpha|beta|gamma|delta|Delta|theta|varphi|omega|lambda|mu|sigma)\b/g, 'x')
+         .replace(/\\(?:left|right|text|mathrm|textbf|mathbf|displaystyle|limits|quad|qquad|,|;|:|!)\b/g, '')
+         .replace(/\\([a-zA-Z]+)/g, '$1')
+         .replace(/[\$\{\}\\]/g, '')
+         .replace(/\s+/g, ' ')
+         .trim();
+    return s.length;
+}
+
+function getQuizOptionsLayoutClass(options) {
+    const list = Array.isArray(options) ? options : [];
+    if (list.length === 0) return 'quiz-options-grid layout-1col';
+    let hasMedia = false;
+    let hasMultiline = false;
+    let maxVisualLen = 0;
+
+    for (const opt of list) {
+        const raw = (typeof opt === 'object' && opt !== null) ? (opt.text || '') : String(opt || '');
+        if (/<(?:img|svg|figure)\b/i.test(raw)) {
+            hasMedia = true;
+        }
+        if (/<(?:table|br|p|div)\b/i.test(raw) || /\n/.test(raw) || /\$\$/.test(raw) || /\\begin\{(?:cases|array|matrix|pmatrix|bmatrix)\}/i.test(raw)) {
+            hasMultiline = true;
+        }
+        const vLen = estimateOptionVisualLength(raw);
+        if (vLen > maxVisualLen) maxVisualLen = vLen;
+    }
+
+    if (hasMedia) return 'quiz-options-grid layout-media';
+    if (hasMultiline || maxVisualLen > 44) return 'quiz-options-grid layout-1col';
+    if (maxVisualLen <= 12) return 'quiz-options-grid layout-4col';
+    return 'quiz-options-grid layout-2col';
+}
+
+    let optionsListClass = 'quiz-options-list';
+
+    if (q.question_type === 'true_false') {
 
             const items = q.options || [];
 
@@ -2336,6 +2703,54 @@ function renderCurrentQuizQuestion() {
 
     let optionsHTML = '';
 
+function estimateOptionVisualLength(rawOpt) {
+    const raw = (typeof rawOpt === 'object' && rawOpt !== null) ? (rawOpt.text || '') : String(rawOpt || '');
+    let s = raw.replace(/^#?\s*([A-D])[\.\:\)]\s*/i, '').trim();
+    s = s.replace(/<[^>]+>/g, ' ');
+    for (let i = 0; i < 3; i++) {
+        s = s.replace(/\\d?frac\s*\{([^\{\}]*)\}\s*\{([^\{\}]*)\}/g, (_, num, den) => {
+            const len = Math.max(num.trim().length, den.trim().length) + 2;
+            return 'x'.repeat(len);
+        });
+        s = s.replace(/\\sqrt(?:\[[^\]]*\])?\s*\{([^\{\}]*)\}/g, (_, inner) => 'x'.repeat(inner.trim().length + 2));
+    }
+    s = s.replace(/\\(?:infty|leftrightarrow|Rightarrow|Leftrightarrow)/g, 'xx')
+         .replace(/\\(?:pi|pm|mp|le|leq|ge|geq|ne|neq|approx|cdot|times|div|cup|cap|in|notin|subset|to|rightarrow|alpha|beta|gamma|delta|Delta|theta|varphi|omega|lambda|mu|sigma)\b/g, 'x')
+         .replace(/\\(?:left|right|text|mathrm|textbf|mathbf|displaystyle|limits|quad|qquad|,|;|:|!)\b/g, '')
+         .replace(/\\([a-zA-Z]+)/g, '$1')
+         .replace(/[\$\{\}\\]/g, '')
+         .replace(/\s+/g, ' ')
+         .trim();
+    return s.length;
+}
+
+function getQuizOptionsLayoutClass(options) {
+    const list = Array.isArray(options) ? options : [];
+    if (list.length === 0) return 'quiz-options-grid layout-1col';
+    let hasMedia = false;
+    let hasMultiline = false;
+    let maxVisualLen = 0;
+
+    for (const opt of list) {
+        const raw = (typeof opt === 'object' && opt !== null) ? (opt.text || '') : String(opt || '');
+        if (/<(?:img|svg|figure)\b/i.test(raw)) {
+            hasMedia = true;
+        }
+        if (/<(?:table|br|p|div)\b/i.test(raw) || /\n/.test(raw) || /\$\$/.test(raw) || /\\begin\{(?:cases|array|matrix|pmatrix|bmatrix)\}/i.test(raw)) {
+            hasMultiline = true;
+        }
+        const vLen = estimateOptionVisualLength(raw);
+        if (vLen > maxVisualLen) maxVisualLen = vLen;
+    }
+
+    if (hasMedia) return 'quiz-options-grid layout-media';
+    if (hasMultiline || maxVisualLen > 44) return 'quiz-options-grid layout-1col';
+    if (maxVisualLen <= 12) return 'quiz-options-grid layout-4col';
+    return 'quiz-options-grid layout-2col';
+}
+
+    let optionsListClass = 'quiz-options-list';
+
     if (q.question_type === 'true_false') {
 
         const items = q.options || [];
@@ -2378,7 +2793,7 @@ function renderCurrentQuizQuestion() {
 
                                 <strong style="color: #1E293B; margin-right: 6px;">${it.label || String.fromCharCode(97 + idx)})</strong>
 
-                                <span class="math-render">${it.text || it}</span>
+                                <span class="math-render">${String((typeof it === 'object' && it !== null ? it.text : it) || '').replace(/^#?\s*([a-d])[\)\.\:]\s*/i, '').trim()}</span>
 
                                 ${isViewingSubmittedAttempt ? `
 
@@ -2434,9 +2849,9 @@ function renderCurrentQuizQuestion() {
 
     } else if (q.question_type === 'short_answer') {
 
-        const userVal = isViewingSubmittedAttempt ? (viewingChoice || '') : (state.selectedOption || '');
+        const userVal = isViewingSubmittedAttempt ? (viewingChoice !== undefined && viewingChoice !== null ? viewingChoice : '') : (state.selectedOption !== undefined && state.selectedOption !== null ? state.selectedOption : '');
 
-        const expected = (q.options && q.options[0]) || q.correct_option || '';
+        const expected = (q.options && q.options[0] !== undefined && q.options[0] !== '') ? q.options[0] : (q.correct_option !== undefined && q.correct_option !== null ? String(q.correct_option) : '');
 
         optionsHTML = `
 
@@ -2491,10 +2906,12 @@ function renderCurrentQuizQuestion() {
     } else {
 
         const letters = ['A', 'B', 'C', 'D'];
+        optionsListClass = 'quiz-options-list ' + getQuizOptionsLayoutClass(q.options || []);
 
         (q.options || []).forEach((opt, idx) => {
 
-            const optText = (typeof opt === 'object') ? opt.text : opt;
+            const rawOptText = (typeof opt === 'object' && opt !== null) ? (opt.text || '') : (opt || '');
+            const optText = String(rawOptText).replace(/^#?\s*([A-D])[\.\:\)]\s*/i, '').trim();
 
             let cardClass = 'quiz-option-card';
 
@@ -2540,6 +2957,39 @@ function renderCurrentQuizQuestion() {
 
 
 
+    // Phương pháp giải / Gợi ý sư phạm (mở khóa từng nấc khi sai)
+    const effectiveHints = getEffectiveStudyHints(q);
+    const activeHintState = (!isViewingSubmittedAttempt) ? getCurrentHintState(q) : null;
+
+    let retryHintHTML = '';
+    if (!isViewingSubmittedAttempt && activeHintState && activeHintState.revealedCount > 0 && effectiveHints.length > 0) {
+        const revealedCount = Math.min(effectiveHints.length, activeHintState.revealedCount);
+        const stepsHtml = (typeof PedagogicalHints !== 'undefined' && typeof PedagogicalHints.renderHintsHtml === 'function')
+            ? PedagogicalHints.renderHintsHtml(effectiveHints, { revealedCount })
+            : effectiveHints.slice(0, revealedCount).map((h, i) => `<div style="background:#fff; padding:10px; border-radius:8px; margin-top:8px;"><strong>Nấc ${i + 1}: ${h.title}</strong><div>${h.content}</div></div>`).join('');
+        const hasMoreHints = revealedCount < effectiveHints.length;
+
+        retryHintHTML = `
+            <div id="studyPedagogicalHintBox" class="quiz-hint-box" style="margin-top: 16px; background: #FFFBEB; border: 1.5px solid #FCD34D; border-radius: 14px; padding: 16px 18px; box-shadow: 0 4px 14px rgba(245, 158, 11, 0.08);">
+                <div style="font-weight: 800; color: #B45309; font-size: 0.95rem; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                    <i class="fa-solid fa-compass" style="color: #D97706;"></i>
+                    <span>Chưa chính xác — hãy xem Phương pháp giải / Gợi ý bên dưới để tự kiểm tra và chọn lại đáp án!</span>
+                </div>
+                ${stepsHtml}
+                <div style="display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; align-items: center;">
+                    ${hasMoreHints ? `
+                        <button type="button" id="btnNextStudyHint" onclick="revealNextStudyHint()" style="padding: 8px 14px; border-radius: 9px; border: 1.5px solid #F59E0B; background: #FFFFFF; color: #B45309; font-weight: 700; font-size: 0.85rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                            <i class="fa-solid fa-unlock"></i> Mở gợi ý tiếp theo (${revealedCount + 1}/${effectiveHints.length})
+                        </button>
+                    ` : ''}
+                    <button type="button" id="btnGiveUpStudyQuestion" onclick="giveUpCurrentStudyQuestion()" style="padding: 8px 14px; border-radius: 9px; border: 1px solid #CBD5E1; background: #F8FAFC; color: #475569; font-weight: 700; font-size: 0.85rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                        <i class="fa-solid fa-eye"></i> Xem đáp án &amp; lời giải
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
     // Phần Hướng dẫn giải chi tiết
 
     let explanationHTML = '';
@@ -2548,11 +2998,48 @@ function renderCurrentQuizQuestion() {
 
         const boxClass = viewingIsCorrect ? 'quiz-explanation-box correct-box' : 'quiz-explanation-box wrong-box';
 
-        const titleText = viewingIsCorrect ? ' chính xác! 🎉' : 'Chưa chính xác! ❌';
+        const attemptSource = activeAttemptObj || ((state.viewingAttemptIndex === null && !state.isReviewMode && state.currentHintState && String(state.currentHintState.questionId) === String(q.id)) ? {
+            usedHints: state.currentHintState.usedHints,
+            hintsRevealed: state.currentHintState.revealedCount,
+            totalHints: effectiveHints.length,
+            gaveUp: state.currentHintState.gaveUp
+        } : {});
+
+        const usedHints = !!attemptSource.usedHints;
+        const hintsRevealed = attemptSource.hintsRevealed || 0;
+        const totalHints = attemptSource.totalHints || effectiveHints.length;
+        const gaveUp = !!attemptSource.gaveUp;
+
+        const titleText = viewingIsCorrect ? 'Chính xác! 🎉' : (gaveUp ? 'Đã xem đáp án & lời giải' : 'Chưa chính xác! ❌');
 
         const titleColor = viewingIsCorrect ? '#10B981' : '#EF4444';
 
         const icon = viewingIsCorrect ? 'fa-solid fa-circle-check' : 'fa-solid fa-circle-xmark';
+
+        const usedHintsBadgeHTML = (viewingIsCorrect && usedHints)
+            ? `<span style="background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; font-size: 0.78rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; margin-left: 6px; display: inline-flex; align-items: center; gap: 5px;"><i class="fa-solid fa-compass"></i> Có dùng gợi ý (${hintsRevealed}/${totalHints} nấc)</span>`
+            : '';
+
+        const hintsReviewDetailsHTML = effectiveHints.length > 0 ? `
+            <details style="margin-bottom: 12px; background: rgba(255, 251, 235, 0.85); border: 1px solid #FDE68A; border-radius: 10px; padding: 9px 12px;">
+                <summary style="cursor: pointer; font-weight: 700; color: #92400E; font-size: 0.86rem;">
+                    <i class="fa-solid fa-compass"></i> Xem lại Phương pháp giải / Gợi ý (${effectiveHints.length} nấc)
+                </summary>
+                <div style="margin-top: 8px;">
+                    ${(typeof PedagogicalHints !== 'undefined' && typeof PedagogicalHints.renderHintsHtml === 'function')
+                        ? PedagogicalHints.renderHintsHtml(effectiveHints, { compact: true })
+                        : effectiveHints.map((h, i) => `<div style="margin-top:6px;"><strong>Nấc ${i + 1}: ${h.title}</strong><div>${h.content}</div></div>`).join('')}
+                </div>
+            </details>
+        ` : '';
+
+        const retrySimilarBtnHTML = (!viewingIsCorrect || usedHints) ? `
+            <div style="margin-top: 14px; padding-top: 12px; border-top: 1px dashed ${viewingIsCorrect ? 'rgba(16,185,129,0.35)' : 'rgba(239,68,68,0.3)'}; text-align: center;">
+                <button type="button" class="btn btn-primary" onclick="retryWithFamilyVariant(${q.id})" style="padding: 10px 20px; font-weight: 700; border-radius: 10px; background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%); color: #FFFFFF; border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);">
+                    <i class="fa-solid fa-arrows-rotate"></i> ${viewingIsCorrect && usedHints ? 'Làm câu tương tự để tự lực 100% (Thay số)' : 'Làm câu tương tự để rèn luyện (Thay số)'}
+                </button>
+            </div>
+        ` : '';
 
 
 
@@ -2560,23 +3047,19 @@ function renderCurrentQuizQuestion() {
 
             <div class="${boxClass}">
 
-                <div class="quiz-explanation-title" style="color: ${titleColor};">
+                <div class="quiz-explanation-title" style="color: ${titleColor}; display: flex; align-items: center; flex-wrap: wrap; gap: 6px;">
 
-                    <i class="${icon}"></i> ${titleText}
+                    <span><i class="${icon}"></i> ${titleText}</span>${usedHintsBadgeHTML}
 
                 </div>
+
+                ${hintsReviewDetailsHTML}
 
                 <div style="font-weight: 700; margin-bottom: 6px; color: var(--text-primary);">Hướng dẫn giải chi tiết:</div>
 
                 <div class="quiz-explanation-body">${q.explanation || 'Không có hướng dẫn giải chi tiết cho câu hỏi này.'}</div>
 
-                ${!viewingIsCorrect ? `
-                    <div style="margin-top: 14px; padding-top: 12px; border-top: 1px dashed rgba(239,68,68,0.3); text-align: center;">
-                        <button type="button" class="btn btn-primary" onclick="retryWithFamilyVariant(${q.id})" style="padding: 10px 20px; font-weight: 700; border-radius: 10px; background: linear-gradient(135deg, #4F46E5 0%, #3730A3 100%); color: #FFFFFF; border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);">
-                            <i class="fa-solid fa-arrows-rotate"></i> Làm câu tương tự để rèn luyện (Thay số)
-                        </button>
-                    </div>
-                ` : ''}
+                ${retrySimilarBtnHTML}
 
             </div>
 
@@ -2626,7 +3109,55 @@ function renderCurrentQuizQuestion() {
 
         let isBtnDisabled = '';
 
-        if (q.question_type === 'true_false') {
+    function estimateOptionVisualLength(rawOpt) {
+    const raw = (typeof rawOpt === 'object' && rawOpt !== null) ? (rawOpt.text || '') : String(rawOpt || '');
+    let s = raw.replace(/^#?\s*([A-D])[\.\:\)]\s*/i, '').trim();
+    s = s.replace(/<[^>]+>/g, ' ');
+    for (let i = 0; i < 3; i++) {
+        s = s.replace(/\\d?frac\s*\{([^\{\}]*)\}\s*\{([^\{\}]*)\}/g, (_, num, den) => {
+            const len = Math.max(num.trim().length, den.trim().length) + 2;
+            return 'x'.repeat(len);
+        });
+        s = s.replace(/\\sqrt(?:\[[^\]]*\])?\s*\{([^\{\}]*)\}/g, (_, inner) => 'x'.repeat(inner.trim().length + 2));
+    }
+    s = s.replace(/\\(?:infty|leftrightarrow|Rightarrow|Leftrightarrow)/g, 'xx')
+         .replace(/\\(?:pi|pm|mp|le|leq|ge|geq|ne|neq|approx|cdot|times|div|cup|cap|in|notin|subset|to|rightarrow|alpha|beta|gamma|delta|Delta|theta|varphi|omega|lambda|mu|sigma)\b/g, 'x')
+         .replace(/\\(?:left|right|text|mathrm|textbf|mathbf|displaystyle|limits|quad|qquad|,|;|:|!)\b/g, '')
+         .replace(/\\([a-zA-Z]+)/g, '$1')
+         .replace(/[\$\{\}\\]/g, '')
+         .replace(/\s+/g, ' ')
+         .trim();
+    return s.length;
+}
+
+function getQuizOptionsLayoutClass(options) {
+    const list = Array.isArray(options) ? options : [];
+    if (list.length === 0) return 'quiz-options-grid layout-1col';
+    let hasMedia = false;
+    let hasMultiline = false;
+    let maxVisualLen = 0;
+
+    for (const opt of list) {
+        const raw = (typeof opt === 'object' && opt !== null) ? (opt.text || '') : String(opt || '');
+        if (/<(?:img|svg|figure)\b/i.test(raw)) {
+            hasMedia = true;
+        }
+        if (/<(?:table|br|p|div)\b/i.test(raw) || /\n/.test(raw) || /\$\$/.test(raw) || /\\begin\{(?:cases|array|matrix|pmatrix|bmatrix)\}/i.test(raw)) {
+            hasMultiline = true;
+        }
+        const vLen = estimateOptionVisualLength(raw);
+        if (vLen > maxVisualLen) maxVisualLen = vLen;
+    }
+
+    if (hasMedia) return 'quiz-options-grid layout-media';
+    if (hasMultiline || maxVisualLen > 44) return 'quiz-options-grid layout-1col';
+    if (maxVisualLen <= 12) return 'quiz-options-grid layout-4col';
+    return 'quiz-options-grid layout-2col';
+}
+
+    let optionsListClass = 'quiz-options-list';
+
+    if (q.question_type === 'true_false') {
 
             const answeredCount = Object.keys(state.selectedOption || {}).length;
 
@@ -2646,11 +3177,15 @@ function renderCurrentQuizQuestion() {
 
 
 
+        const submitLabel = (activeHintState && activeHintState.wrongCount > 0)
+            ? '<i class="fa-solid fa-rotate"></i> Kiểm tra lại'
+            : '<i class="fa-solid fa-paper-plane"></i> Nộp bài';
+
         actionBtnHTML = `
 
             <button class="btn btn-primary" id="btnSubmitQuizQuestion" onclick="submitQuizQuestion()" ${isBtnDisabled} style="padding: 12px 28px; border-radius: 10px; font-weight: 700; font-size: 0.95rem;">
 
-                <i class="fa-solid fa-paper-plane"></i> Nộp bài
+                ${submitLabel}
 
             </button>
 
@@ -2732,18 +3267,21 @@ function renderCurrentQuizQuestion() {
 
             <div class="quiz-question-box">
 
-                <div class="quiz-question-text">${q.question}</div>
+                ${(typeof TikZRenderer !== 'undefined' && typeof TikZRenderer.renderQuestionWithDiagram === 'function')
+                    ? TikZRenderer.renderQuestionWithDiagram(q.question || '', (seg) => `<div class="quiz-question-text">${seg}</div>`, { tikzCode: q.tikz_code, svgCode: q.svg_code, fallbackUrl: q.fallback_image_url, showToggle: false })
+                    : `<div class="quiz-question-text">${q.question}</div>${(typeof TikZRenderer !== 'undefined' && (q.tikz_code || q.fallback_image_url)) ? TikZRenderer.render({ tikzCode: q.tikz_code, fallbackUrl: q.fallback_image_url, showToggle: false }) : ''}`}
 
-                ${(typeof TikZRenderer !== 'undefined' && (q.tikz_code || q.fallback_image_url)) ? 
-                    TikZRenderer.render({ tikzCode: q.tikz_code, fallbackUrl: q.fallback_image_url, showToggle: false }) : ''}
-
-                <div class="quiz-options-list">
+                <div class="${optionsListClass}">
 
                     ${optionsHTML}
 
                 </div>
 
             </div>
+
+
+
+            ${retryHintHTML}
 
 
 
@@ -2883,6 +3421,76 @@ window.onShortAnswerInput = function (val) {
 
 
 
+function getEffectiveStudyHints(q) {
+    if (!q) return [];
+    const pool = (currentQuizState && Array.isArray(currentQuizState.questions)) ? currentQuizState.questions : [];
+    if (typeof PedagogicalHints !== 'undefined' && typeof PedagogicalHints.resolveEffectiveHints === 'function') {
+        const res = PedagogicalHints.resolveEffectiveHints(q, pool);
+        return (res && Array.isArray(res.hints)) ? res.hints : [];
+    }
+    return Array.isArray(q.pedagogical_hints) ? q.pedagogical_hints.slice(0, 3) : [];
+}
+
+function getCurrentHintState(q) {
+    if (!currentQuizState || !q) return { questionId: null, wrongCount: 0, revealedCount: 0, usedHints: false, gaveUp: false };
+    const qId = String(q.id);
+    if (!currentQuizState.currentHintState || String(currentQuizState.currentHintState.questionId) !== qId) {
+        currentQuizState.currentHintState = {
+            questionId: q.id,
+            wrongCount: 0,
+            revealedCount: 0,
+            usedHints: false,
+            gaveUp: false
+        };
+    }
+    return currentQuizState.currentHintState;
+}
+
+window.revealNextStudyHint = function () {
+    if (!currentQuizState || currentQuizState.isSubmitted || currentQuizState.isReviewMode || currentQuizState.viewingAttemptIndex !== null) return;
+    const q = currentQuizState.currentQueue[currentQuizState.currentIndex];
+    if (!q) return;
+    const hints = getEffectiveStudyHints(q);
+    const hState = getCurrentHintState(q);
+    if (hState.revealedCount < hints.length) {
+        hState.revealedCount++;
+        hState.usedHints = true;
+        saveQuizState();
+        renderCurrentQuizQuestion();
+    }
+};
+
+window.giveUpCurrentStudyQuestion = function () {
+    const state = currentQuizState;
+    if (!state || state.isSubmitted || state.isReviewMode || state.viewingAttemptIndex !== null) return;
+    const q = state.currentQueue[state.currentIndex];
+    if (!q) return;
+    const hints = getEffectiveStudyHints(q);
+    const hState = getCurrentHintState(q);
+    hState.gaveUp = true;
+    hState.usedHints = hState.usedHints || hState.revealedCount > 0;
+
+    state.isSubmitted = true;
+    state.totalAttempts++;
+    state.submissionHistory.push({
+        attemptNum: state.totalAttempts,
+        questionId: q.id,
+        questionObj: q,
+        userChoice: state.selectedOption,
+        isCorrect: false,
+        round: state.round,
+        usedHints: hState.usedHints,
+        hintsRevealed: hState.revealedCount,
+        totalHints: hints.length,
+        gaveUp: true
+    });
+    state.wrongQuestions.push(q);
+    state.userAnswers[q.id] = { choice: state.selectedOption, isCorrect: false, usedHints: hState.usedHints };
+
+    saveQuizState();
+    renderCurrentQuizQuestion();
+};
+
 function submitQuizQuestion() {
 
     const state = currentQuizState;
@@ -2896,6 +3504,54 @@ function submitQuizQuestion() {
     let isCorrect = false;
 
 
+
+function estimateOptionVisualLength(rawOpt) {
+    const raw = (typeof rawOpt === 'object' && rawOpt !== null) ? (rawOpt.text || '') : String(rawOpt || '');
+    let s = raw.replace(/^#?\s*([A-D])[\.\:\)]\s*/i, '').trim();
+    s = s.replace(/<[^>]+>/g, ' ');
+    for (let i = 0; i < 3; i++) {
+        s = s.replace(/\\d?frac\s*\{([^\{\}]*)\}\s*\{([^\{\}]*)\}/g, (_, num, den) => {
+            const len = Math.max(num.trim().length, den.trim().length) + 2;
+            return 'x'.repeat(len);
+        });
+        s = s.replace(/\\sqrt(?:\[[^\]]*\])?\s*\{([^\{\}]*)\}/g, (_, inner) => 'x'.repeat(inner.trim().length + 2));
+    }
+    s = s.replace(/\\(?:infty|leftrightarrow|Rightarrow|Leftrightarrow)/g, 'xx')
+         .replace(/\\(?:pi|pm|mp|le|leq|ge|geq|ne|neq|approx|cdot|times|div|cup|cap|in|notin|subset|to|rightarrow|alpha|beta|gamma|delta|Delta|theta|varphi|omega|lambda|mu|sigma)\b/g, 'x')
+         .replace(/\\(?:left|right|text|mathrm|textbf|mathbf|displaystyle|limits|quad|qquad|,|;|:|!)\b/g, '')
+         .replace(/\\([a-zA-Z]+)/g, '$1')
+         .replace(/[\$\{\}\\]/g, '')
+         .replace(/\s+/g, ' ')
+         .trim();
+    return s.length;
+}
+
+function getQuizOptionsLayoutClass(options) {
+    const list = Array.isArray(options) ? options : [];
+    if (list.length === 0) return 'quiz-options-grid layout-1col';
+    let hasMedia = false;
+    let hasMultiline = false;
+    let maxVisualLen = 0;
+
+    for (const opt of list) {
+        const raw = (typeof opt === 'object' && opt !== null) ? (opt.text || '') : String(opt || '');
+        if (/<(?:img|svg|figure)\b/i.test(raw)) {
+            hasMedia = true;
+        }
+        if (/<(?:table|br|p|div)\b/i.test(raw) || /\n/.test(raw) || /\$\$/.test(raw) || /\\begin\{(?:cases|array|matrix|pmatrix|bmatrix)\}/i.test(raw)) {
+            hasMultiline = true;
+        }
+        const vLen = estimateOptionVisualLength(raw);
+        if (vLen > maxVisualLen) maxVisualLen = vLen;
+    }
+
+    if (hasMedia) return 'quiz-options-grid layout-media';
+    if (hasMultiline || maxVisualLen > 44) return 'quiz-options-grid layout-1col';
+    if (maxVisualLen <= 12) return 'quiz-options-grid layout-4col';
+    return 'quiz-options-grid layout-2col';
+}
+
+    let optionsListClass = 'quiz-options-list';
 
     if (q.question_type === 'true_false') {
 
@@ -2915,7 +3571,7 @@ function submitQuizQuestion() {
 
     } else if (q.question_type === 'short_answer') {
 
-        if (!state.selectedOption) {
+        if (state.selectedOption === undefined || state.selectedOption === null || String(state.selectedOption).trim() === '') {
 
             alert('Vui lòng nhập câu trả lời!');
 
@@ -2923,7 +3579,7 @@ function submitQuizQuestion() {
 
         }
 
-        const expected = (q.options && q.options[0]) || q.correct_option || '';
+        const expected = (q.options && q.options[0] !== undefined && q.options[0] !== '') ? q.options[0] : (q.correct_option !== undefined && q.correct_option !== null ? String(q.correct_option) : '');
 
         isCorrect = isShortAnswerMatch(state.selectedOption, expected);
 
@@ -2934,6 +3590,19 @@ function submitQuizQuestion() {
     }
 
 
+
+    const effectiveHints = getEffectiveStudyHints(q);
+    const hState = getCurrentHintState(q);
+
+    // Nếu làm sai và câu hỏi còn nấc gợi ý chưa mở -> chưa chốt đáp án, mở thêm 1 nấc để HS tự kiểm tra & chọn lại
+    if (!isCorrect && effectiveHints.length > 0 && hState.revealedCount < effectiveHints.length) {
+        hState.wrongCount++;
+        hState.revealedCount = Math.min(effectiveHints.length, hState.revealedCount + 1);
+        hState.usedHints = true;
+        saveQuizState();
+        renderCurrentQuizQuestion();
+        return;
+    }
 
     state.isSubmitted = true;
 
@@ -2955,7 +3624,15 @@ function submitQuizQuestion() {
 
         isCorrect: isCorrect,
 
-        round: state.round
+        round: state.round,
+
+        usedHints: hState.usedHints,
+
+        hintsRevealed: hState.revealedCount,
+
+        totalHints: effectiveHints.length,
+
+        gaveUp: false
 
     });
 
@@ -2965,13 +3642,13 @@ function submitQuizQuestion() {
 
         state.totalCorrectAnswers++;
 
-        state.userAnswers[q.id] = { choice: state.selectedOption, isCorrect: true };
+        state.userAnswers[q.id] = { choice: state.selectedOption, isCorrect: true, usedHints: hState.usedHints };
 
     } else {
 
         state.wrongQuestions.push(q);
 
-        state.userAnswers[q.id] = { choice: state.selectedOption, isCorrect: false };
+        state.userAnswers[q.id] = { choice: state.selectedOption, isCorrect: false, usedHints: hState.usedHints };
 
     }
 
@@ -3014,6 +3691,8 @@ function nextQuizQuestion() {
     state.selectedOption = null;
 
     state.isSubmitted = false;
+
+    state.currentHintState = null;
 
 
 
@@ -3111,6 +3790,8 @@ function nextQuizQuestion() {
 
             saveQuizState();
 
+            saveAssignmentSubmissionIfNeeded(state, finalScore);
+
             renderQuizSummary();
 
         }
@@ -3197,23 +3878,36 @@ function renderQuizSummary() {
 
             </h2>
 
-            <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 0.95rem;">
+            <p style="color: var(--text-secondary); margin-bottom: 16px; font-size: 0.95rem;">
 
                 Bạn đã hoàn thành đúng tất cả các câu hỏi (Tổng số lượt nộp bài: <b>${state.totalAttempts}</b> lượt).
 
             </p>
 
-
+            ${window.activeAssignmentId ? `
+                <div id="asgnSaveBadge" style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;font-size:0.82rem;font-weight:700;margin-bottom:18px;background:${state.submissionSavedToDb ? '#DCFCE7' : '#EEF2FF'};color:${state.submissionSavedToDb ? '#166534' : '#4338CA'};">
+                    <i class="fa-solid ${state.submissionSavedToDb ? 'fa-circle-check' : 'fa-spinner fa-spin'}"></i>
+                    ${state.submissionSavedToDb ? `Đã lưu bài nộp (${finalScore} điểm)` : 'Đang lưu bài nộp lên hệ thống...'}
+                </div>
+            ` : ''}
 
             <!-- ĐÚNG 2 NÚT HÀNH ĐỘNG HỌC SINH -->
 
             <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px;">
 
+                ${window.activeAssignmentId ? `
+                    <a href="student-classes.html" class="btn btn-secondary" style="padding: 12px 24px; border-radius: 10px; font-weight: 700; border: 1px solid var(--card-border); text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-arrow-left"></i> Về bài tập lớp học
+                    </a>
+                ` : ''}
+
+                ${(!window.activeAssignmentId || !window.activeAssignmentMeta?.assignment?.max_attempts || (window.activeAssignmentMeta.priorCount < window.activeAssignmentMeta.assignment.max_attempts)) ? `
                 <button class="btn btn-primary" onclick="restartFullQuiz()" style="padding: 12px 28px; border-radius: 10px; font-weight: 700; border: none; background: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%);">
 
                     <i class="fa-solid fa-rotate-left"></i> Luyện tập lại
 
                 </button>
+                ` : ''}
 
                 <button class="btn btn-secondary" onclick="startQuizReviewMode()" style="padding: 12px 28px; border-radius: 10px; font-weight: 700; border: 1px solid var(--card-border);">
 
@@ -3359,6 +4053,8 @@ function restartFullQuiz() {
 
         isSubmitted: false,
 
+        currentHintState: null,
+
         wrongQuestions: [],
 
         round: 1,
@@ -3413,6 +4109,8 @@ function triggerKaTeXRender(container) {
 
                 ],
 
+                macros: { "\\lim": "\\operatorname*{lim}\\limits" },
+
                 throwOnError: false
 
             });
@@ -3457,12 +4155,18 @@ window.retryWithFamilyVariant = async function(questionId) {
         const excludedIds = currentQuizState.questions.map(q => q.id);
         const variantQuestion = await QuestionFamilyEngine.getOrGenerateVariant(qObj, excludedIds);
 
+        const variantResolved = (typeof PedagogicalHints !== 'undefined' && typeof PedagogicalHints.resolveEffectiveHints === 'function')
+            ? PedagogicalHints.resolveEffectiveHints(variantQuestion, qObj)
+            : { hints: variantQuestion.pedagogical_hints || qObj.pedagogical_hints || [] };
+
         const formattedVariant = {
             id: variantQuestion.id || ('var_' + Date.now()),
             question: variantQuestion.question_text || variantQuestion.question,
             options: variantQuestion.options || [],
             correct_option: variantQuestion.correct_option,
             explanation: variantQuestion.explanation || '',
+            pedagogical_hints: variantResolved.hints || [],
+            source_metadata: variantQuestion.source_metadata || {},
             question_type: variantQuestion.question_type || 'multiple_choice',
             skill_tag: variantQuestion.skill_tag || 'Biến thể rèn luyện',
             tikz_code: variantQuestion.tikz_code || '',
@@ -3479,6 +4183,7 @@ window.retryWithFamilyVariant = async function(questionId) {
         currentQuizState.currentIndex++;
         currentQuizState.selectedOption = (formattedVariant.question_type === 'true_false') ? {} : (formattedVariant.question_type === 'short_answer' ? '' : null);
         currentQuizState.isSubmitted = false;
+        currentQuizState.currentHintState = null;
         currentQuizState.viewingAttemptIndex = null;
         currentQuizState.isReviewMode = false;
 
@@ -3524,12 +4229,17 @@ window.startRemedialVariantQuiz = async function() {
     for (let masterQ of wrongQuestions) {
         try {
             const variant = await QuestionFamilyEngine.getOrGenerateVariant(masterQ, [masterQ.id]);
+            const remResolved = (typeof PedagogicalHints !== 'undefined' && typeof PedagogicalHints.resolveEffectiveHints === 'function')
+                ? PedagogicalHints.resolveEffectiveHints(variant, masterQ)
+                : { hints: variant.pedagogical_hints || masterQ.pedagogical_hints || [] };
             remedialQuestions.push({
                 id: variant.id || ('rem_' + Date.now()),
                 question: variant.question_text || variant.question,
                 options: variant.options || [],
                 correct_option: variant.correct_option,
                 explanation: variant.explanation || '',
+                pedagogical_hints: remResolved.hints || [],
+                source_metadata: variant.source_metadata || {},
                 question_type: variant.question_type || 'multiple_choice',
                 skill_tag: variant.skill_tag || 'Ôn luyện biến thể',
                 tikz_code: variant.tikz_code || '',
@@ -3555,6 +4265,7 @@ window.startRemedialVariantQuiz = async function() {
         currentIndex: 0,
         selectedOption: (remedialQuestions[0].question_type === 'true_false') ? {} : (remedialQuestions[0].question_type === 'short_answer' ? '' : null),
         isSubmitted: false,
+        currentHintState: null,
         wrongQuestions: [],
         round: 1,
         totalAttempts: 0,
@@ -3578,6 +4289,8 @@ window.startRemedialVariantQuiz = async function() {
 function renderEmptyQuizState(material) {
     const contentViewer = document.getElementById('studyContentViewer') || document.getElementById('contentViewer');
     if (!contentViewer) return;
+    const qp = new URLSearchParams(window.location.search);
+    const fallbackCourseId = parseInt(qp.get('id') || qp.get('course_id') || qp.get('courseId')) || (material && material.course_id) || 1200;
 
     contentViewer.innerHTML = `
         <div style="max-width: 680px; margin: 40px auto; padding: 48px 32px; background: #FFFFFF; border-radius: 20px; border: 1.5px dashed #CBD5E1; text-align: center; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
@@ -3591,10 +4304,10 @@ function renderEmptyQuizState(material) {
                 Dạng toán này hiện chưa có câu hỏi trong đề luyện tập. Thầy/Cô có thể vào trang <strong>Quản lý câu hỏi</strong> để soạn câu hỏi mới hoặc bốc câu hỏi từ Ngân hàng câu hỏi nguồn.
             </p>
             <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-                <a href="material-manage.html?id=${currentCourseId || 1200}&material_id=${material ? material.id : ''}" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 0.95rem; background: #4F46E5; color: #FFFFFF;">
+                <a href="material-manage.html?id=${fallbackCourseId}&material_id=${material ? material.id : ''}" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 0.95rem; background: #4F46E5; color: #FFFFFF;">
                     <i class="fa-solid fa-pen-to-square"></i> Quản lý câu hỏi dạng này
                 </a>
-                <a href="course-detail.html?id=${currentCourseId || 1200}" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; font-size: 0.95rem; border: 1.5px solid #CBD5E1; color: #475569; background: #FFFFFF;">
+                <a href="course-detail.html?id=${fallbackCourseId}" class="btn btn-outline" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; font-size: 0.95rem; border: 1.5px solid #CBD5E1; color: #475569; background: #FFFFFF;">
                     <i class="fa-solid fa-arrow-left"></i> Về danh sách dạng toán
                 </a>
             </div>

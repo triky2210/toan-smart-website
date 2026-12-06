@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lớp học - Toán Smart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #F8FAFC; color: #1E293B; font-family: 'Be Vietnam Pro', sans-serif; }
+        .wrap { max-width: 1200px; margin: 12px auto; padding: 0 16px; }
+        .topbar { background: #fff; border: 1px solid #E2E8F0; border-left: 4px solid #6366F1; border-radius: 12px; padding: 8px 14px; display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+        .topbar h1 { font-size: 1.02rem; margin: 0; flex: 1; font-weight: 800; }
+        .btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 8px; border: 1px solid #CBD5E1; background: #fff; color: #334155; font: 700 0.8rem 'Be Vietnam Pro', sans-serif; cursor: pointer; text-decoration: none; white-space: nowrap; }
+        .btn:hover { background: #F8FAFC; }
+        .btn.primary { background: #4F46E5; border-color: #4F46E5; color: #fff; }
+        .btn.danger { color: #DC2626; border-color: #FCA5A5; }
+        .btn.sm { padding: 3px 8px; font-size: 0.74rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+        .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; padding: 14px; }
+        .class-card h3 { margin: 0 0 4px; font-size: 1rem; }
+        .muted { color: #64748B; font-size: 0.8rem; }
+        .code { font-family: monospace; background: #EEF2FF; color: #4338CA; padding: 2px 7px; border-radius: 6px; font-weight: 700; }
+        .row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+        .tabs { display: flex; gap: 4px; border-bottom: 2px solid #E2E8F0; margin-bottom: 12px; }
+        .tab { padding: 8px 14px; border: none; background: none; font: 700 0.85rem 'Be Vietnam Pro', sans-serif; color: #64748B; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; }
+        .tab.active { color: #4F46E5; border-color: #4F46E5; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+        th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #F1F5F9; }
+        th { background: #F8FAFC; font-size: 0.76rem; color: #475569; text-transform: uppercase; }
+        .modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,.45); display: none; align-items: center; justify-content: center; z-index: 50; padding: 16px; }
+        .modal-bg.open { display: flex; }
+        .modal { background: #fff; border-radius: 14px; padding: 18px; width: 100%; max-width: 520px; max-height: 90vh; overflow-y: auto; }
+        .modal h3 { margin: 0 0 12px; }
+        label { display: block; font-size: 0.78rem; font-weight: 700; margin: 10px 0 4px; color: #475569; }
+        input, select, textarea { width: 100%; padding: 7px 9px; border: 1px solid #CBD5E1; border-radius: 8px; font: 0.85rem 'Be Vietnam Pro', sans-serif; }
+        textarea { min-height: 140px; resize: vertical; }
+        .actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+        .warn { background: #FEF3C7; border: 1px solid #FCD34D; color: #92400E; border-radius: 8px; padding: 8px 10px; font-size: 0.78rem; margin-top: 10px; }
+        .empty { text-align: center; color: #94A3B8; padding: 30px; }
+        #mStudents .modal { max-width: 740px; }
+        .pwd-modes { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 8px; }
+        .pwd-mode-opt { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; background: #F8FAFC; color: #334155; margin: 0; }
+        .pwd-mode-opt input { width: auto; margin: 0; }
+        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } }
+        .review-table input { padding: 4px 7px; font-size: 0.78rem; border-radius: 6px; }
+        .review-table input.is-invalid { border-color: #EF4444; background: #FEF2F2; }
+        .badge-ok { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.72rem; font-weight: 700; background: #DCFCE7; color: #166534; white-space: nowrap; }
+        .badge-err { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.72rem; font-weight: 700; background: #FEE2E2; color: #991B1B; white-space: nowrap; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="topbar">
+        <a class="btn" href="admin.html" title="Về trang quản trị"><i class="fa-solid fa-arrow-left"></i></a>
+        <h1><i class="fa-solid fa-chalkboard-user" style="color:#6366F1"></i> <span id="pageTitle">Lớp học của tôi</span></h1>
+        <button class="btn" id="btnBackList" style="display:none"><i class="fa-solid fa-list"></i> Danh sách lớp</button>
+        <button class="btn primary" id="btnNewClass"><i class="fa-solid fa-plus"></i> Thêm lớp học</button>
+    </div>
+
+    <div id="listView"><div class="grid" id="classGrid"></div></div>
+
+    <div id="detailView" style="display:none">
+        <div class="card" style="margin-bottom:12px">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+                <div><strong id="dName"></strong> <span class="muted" id="dMeta"></span></div>
+                <div class="muted">Mã lớp: <span class="code" id="dCode"></span></div>
+            </div>
+        </div>
+        <div class="tabs">
+            <button class="tab active" data-tab="students">Học sinh</button>
+            <button class="tab" data-tab="assignments">Bài tập đã giao</button>
+            <button class="tab" data-tab="gradebook">Bảng điểm</button>
+        </div>
+        <div class="warn" id="subDbWarn" style="display:none; margin-bottom:12px"></div>
+        <div id="tabStudents">
+            <div class="row" style="margin:0 0 10px">
+                <button class="btn primary" id="btnAddStudents"><i class="fa-solid fa-user-plus"></i> Tạo tài khoản học sinh</button>
+                <button class="btn" id="btnExportStudents"><i class="fa-solid fa-file-csv"></i> Tải danh sách (CSV)</button>
+            </div>
+            <div class="card" style="padding:0;overflow-x:auto"><table><thead><tr><th>STT</th><th>Họ tên</th><th>Tên đăng nhập</th><th>Mật khẩu ban đầu</th><th></th></tr></thead><tbody id="studentRows"></tbody></table></div>
+        </div>
+        <div id="tabAssignments" style="display:none">
+            <div class="row" style="margin:0 0 10px"><button class="btn primary" id="btnAssign"><i class="fa-solid fa-paper-plane"></i> Giao bài</button></div>
+            <div class="card" style="padding:0;overflow-x:auto"><table><thead><tr><th>Học liệu</th><th>Giao vào</th><th>Hạn nộp</th><th>Đã nộp</th><th>Điểm TB</th><th>Số lần</th><th></th></tr></thead><tbody id="assignRows"></tbody></table></div>
+        </div>
+        <div id="tabGradebook" style="display:none">
+            <div class="row" style="margin:0 0 10px">
+                <button class="btn" id="btnExportGradebook"><i class="fa-solid fa-file-csv"></i> Xuất bảng điểm (CSV)</button>
+            </div>
+            <div class="card" style="padding:0;overflow-x:auto" id="gradebookWrap"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: lớp -->
+<div class="modal-bg" id="mClass"><div class="modal">
+    <h3 id="mClassTitle">Thêm lớp học</h3>
+    <label>Tên lớp</label><input id="cName" placeholder="VD: Lớp 12A1">
+    <label>Khối</label>
+    <select id="cGrade"><option>10</option><option>11</option><option selected>12</option><option>Khác</option></select>
+    <div class="actions"><button class="btn" data-close>Hủy</button><button class="btn primary" id="btnSaveClass">Lưu</button></div>
+</div></div>
+
+<!-- Modal: học sinh (2 bước: Nhập & Duyệt -> Tạo tài khoản) -->
+<div class="modal-bg" id="mStudents"><div class="modal">
+    <h3>Tạo tài khoản học sinh</h3>
+    <div id="sStepInput">
+        <label>Tiền tố tên đăng nhập</label>
+        <input id="sPrefix" placeholder="vd: 12a1_">
+        <div class="muted" id="sPrefixHint" style="margin-top:3px">Ví dụ: 12a1_ngoquangan</div>
+
+        <label>Cách đặt mật khẩu (tối thiểu 6 ký tự)</label>
+        <div class="pwd-modes">
+            <label class="pwd-mode-opt"><input type="radio" name="sPwdMode" value="default" checked> 1 mật khẩu mặc định</label>
+            <label class="pwd-mode-opt"><input type="radio" name="sPwdMode" value="perline"> Dán mật khẩu theo từng dòng</label>
+            <label class="pwd-mode-opt"><input type="radio" name="sPwdMode" value="random"> Tự sinh ngẫu nhiên (8 ký tự)</label>
+        </div>
+        <div id="sDefaultPwdWrap">
+            <input id="sDefaultPwd" value="123456" placeholder="Nhập mật khẩu mặc định (≥ 6 ký tự)">
+        </div>
+
+        <div id="sInputsGrid">
+            <div>
+                <label>Danh sách họ tên (mỗi dòng 1 học sinh)</label>
+                <textarea id="sNames" placeholder="Ngô Quang An&#10;Trần Thị Bình"></textarea>
+            </div>
+            <div id="sLinePwdWrap" style="display:none">
+                <label>Mật khẩu từng dòng (khớp theo thứ tự)</label>
+                <textarea id="sLinePwds" placeholder="123456&#10;abcdef"></textarea>
+            </div>
+        </div>
+        <div class="actions">
+            <button class="btn" data-close>Đóng</button>
+            <button class="btn primary" id="btnPreviewStudents"><i class="fa-solid fa-list-check"></i> Duyệt tài khoản</button>
+        </div>
+    </div>
+
+    <div id="sStepReview" style="display:none">
+        <div class="muted" id="sReviewSummary" style="margin-bottom:8px;font-weight:600"></div>
+        <div style="max-height:340px;overflow-y:auto;border:1px solid #E2E8F0;border-radius:8px">
+            <table class="review-table">
+                <thead><tr><th>STT</th><th>Họ tên</th><th>Tên đăng nhập</th><th>Mật khẩu</th><th>Trạng thái</th><th></th></tr></thead>
+                <tbody id="sReviewRows"></tbody>
+            </table>
+        </div>
+        <div class="warn" id="sWarn" style="display:none"></div>
+        <div class="actions">
+            <button class="btn" id="btnBackToInput"><i class="fa-solid fa-arrow-left"></i> Quay lại</button>
+            <button class="btn" data-close>Đóng</button>
+            <button class="btn primary" id="btnCreateStudents"><i class="fa-solid fa-user-plus"></i> Tạo tài khoản</button>
+        </div>
+    </div>
+</div></div>
+
+<!-- Modal: giao bài -->
+<div class="modal-bg" id="mAssign"><div class="modal">
+    <h3>Giao bài cho lớp</h3>
+    <label>Khóa học</label><select id="aCourse"></select>
+    <label>Chương</label><select id="aChapter"></select>
+    <label>Bài học</label><select id="aLesson"></select>
+    <label>Học liệu (đề trắc nghiệm)</label><select id="aMaterial"></select>
+    <label>Hạn nộp (bỏ trống = vô thời hạn)</label><input type="datetime-local" id="aDue">
+    <label>Số lần làm tối đa (0 = không giới hạn)</label><input type="number" id="aAttempts" min="0" value="0">
+    <div class="actions"><button class="btn" data-close>Hủy</button><button class="btn primary" id="btnSaveAssign">Giao bài</button></div>
+</div></div>
+
+<!-- Modal: danh sách bài làm -->
+<div class="modal-bg" id="mSubmissions"><div class="modal" style="max-width:880px">
+    <h3 id="subModalTitle">Danh sách bài làm</h3>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+        <div class="muted" id="subStats" style="font-weight:600"></div>
+        <div style="display:flex;gap:6px;align-items:center">
+            <select id="subFilter" style="width:auto;padding:5px 8px;font-size:0.78rem">
+                <option value="all">Tất cả học sinh</option>
+                <option value="submitted">Đã nộp</option>
+                <option value="not_started">Chưa làm</option>
+            </select>
+            <button class="btn sm" id="btnExportSubs"><i class="fa-solid fa-file-csv"></i> Xuất CSV</button>
+        </div>
+    </div>
+    <div style="max-height:420px;overflow-y:auto;border:1px solid #E2E8F0;border-radius:8px">
+        <table>
+            <thead><tr><th>STT</th><th>Họ tên</th><th>Tên ĐN</th><th>Trạng thái</th><th>Điểm</th><th>Số lần</th><th>Thời gian</th><th>Nộp lúc</th><th></th></tr></thead>
+            <tbody id="subRows"></tbody>
+        </table>
+    </div>
+    <div class="actions"><button class="btn" data-close>Đóng</button></div>
+</div></div>
+
+<!-- Modal: chi tiết bài làm của 1 học sinh -->
+<div class="modal-bg" id="mSubDetail"><div class="modal" style="max-width:640px">
+    <h3 id="subDetailTitle">Chi tiết bài làm</h3>
+    <div id="subDetailBody" style="max-height:420px;overflow-y:auto"></div>
+    <div class="actions"><button class="btn" data-close>Đóng</button></div>
+</div></div>
+
+<script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/classroom.js?v=1.3"></script>
+</body>
+</html>

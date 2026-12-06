@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập lớp học - Toán Smart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #F8FAFC; color: #1E293B; font-family: 'Be Vietnam Pro', sans-serif; }
+        .wrap { max-width: 1120px; margin: 12px auto; padding: 0 16px; }
+        .topbar { background: #fff; border: 1px solid #E2E8F0; border-left: 4px solid #4F46E5; border-radius: 12px; padding: 8px 14px; display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+        .topbar h1 { font-size: 1.02rem; margin: 0; flex: 1; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+        .btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 8px; border: 1px solid #CBD5E1; background: #fff; color: #334155; font: 700 0.8rem 'Be Vietnam Pro', sans-serif; cursor: pointer; text-decoration: none; white-space: nowrap; }
+        .btn:hover { background: #F8FAFC; }
+        .btn.primary { background: #4F46E5; border-color: #4F46E5; color: #fff; }
+        .btn.primary:hover { background: #4338CA; }
+        .btn:disabled, .btn.disabled { opacity: 0.5; pointer-events: none; }
+        .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; padding: 14px; }
+        .pill { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; }
+        .pill.indigo { background: #EEF2FF; color: #4338CA; }
+        .pill.green { background: #DCFCE7; color: #166534; }
+        .pill.amber { background: #FEF3C7; color: #92400E; }
+        .pill.red { background: #FEE2E2; color: #991B1B; }
+        .pill.slate { background: #F1F5F9; color: #475569; }
+        .join-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+        .join-bar input { padding: 7px 10px; border: 1px solid #CBD5E1; border-radius: 8px; font: 700 0.84rem monospace; text-transform: uppercase; width: 150px; }
+        .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
+        @media (max-width: 720px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+        .kpi { background: #fff; border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px; }
+        .kpi-val { font-size: 1.25rem; font-weight: 800; color: #0F172A; }
+        .kpi-lbl { font-size: 0.74rem; color: #64748B; font-weight: 600; }
+        .filter-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+        .filter-pill { padding: 5px 12px; border-radius: 999px; border: 1px solid #CBD5E1; background: #fff; font: 700 0.78rem 'Be Vietnam Pro', sans-serif; color: #475569; cursor: pointer; }
+        .filter-pill.active { background: #4F46E5; border-color: #4F46E5; color: #fff; }
+        .asgn-list { display: flex; flex-direction: column; gap: 8px; }
+        .asgn-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .asgn-title { font-weight: 700; font-size: 0.94rem; color: #0F172A; margin: 3px 0; }
+        .asgn-meta { font-size: 0.78rem; color: #64748B; display: flex; gap: 12px; flex-wrap: wrap; }
+        .asgn-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .score-box { text-align: center; min-width: 64px; padding: 4px 8px; border-radius: 8px; background: #F8FAFC; border: 1px solid #E2E8F0; }
+        .score-val { font-weight: 800; font-size: 0.96rem; color: #4F46E5; }
+        .score-lbl { font-size: 0.68rem; color: #64748B; }
+        .warn { background: #FEF3C7; border: 1px solid #FCD34D; color: #92400E; border-radius: 8px; padding: 8px 12px; font-size: 0.8rem; margin-bottom: 12px; display: none; }
+        .empty { text-align: center; color: #94A3B8; padding: 36px 16px; background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="topbar">
+        <a class="btn" href="index.html" title="Về trang chủ"><i class="fa-solid fa-arrow-left"></i></a>
+        <h1><i class="fa-solid fa-book-open-reader" style="color:#4F46E5"></i> Bài tập lớp học</h1>
+        <span class="pill indigo" id="studentBadge" style="display:none"></span>
+        <button class="btn" id="btnLogout" style="display:none"><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
+    </div>
+
+    <div class="warn" id="dbNotice"></div>
+
+    <div id="loginGate" class="card" style="display:none; text-align:center; padding:36px 20px;">
+        <i class="fa-solid fa-user-graduate" style="font-size:2.4rem; color:#4F46E5; margin-bottom:10px;"></i>
+        <h2 style="margin:0 0 6px; font-size:1.15rem;">Đăng nhập để xem bài tập lớp học</h2>
+        <p style="color:#64748B; font-size:0.86rem; margin:0 0 16px;">Sử dụng tên đăng nhập và mật khẩu được giáo viên cấp.</p>
+        <a class="btn primary" id="btnGoLogin" href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Đăng nhập ngay</a>
+    </div>
+
+    <div id="mainView" style="display:none">
+        <div class="card join-bar">
+            <span style="font-weight:700; font-size:0.82rem; color:#475569;"><i class="fa-solid fa-users"></i> Lớp của tôi:</span>
+            <div id="myClassChips" style="display:flex; gap:6px; flex-wrap:wrap; flex:1;"></div>
+            <div style="display:flex; gap:6px; align-items:center;">
+                <input id="joinCodeInput" maxlength="10" placeholder="MÃ LỚP">
+                <button class="btn" id="btnJoinClass"><i class="fa-solid fa-plus"></i> Tham gia lớp</button>
+            </div>
+        </div>
+
+        <div class="kpi-grid">
+            <div class="kpi"><div class="kpi-val" id="kpiTotal">0</div><div class="kpi-lbl">Tổng bài được giao</div></div>
+            <div class="kpi"><div class="kpi-val" id="kpiTodo" style="color:#D97706">0</div><div class="kpi-lbl">Chưa làm</div></div>
+            <div class="kpi"><div class="kpi-val" id="kpiDone" style="color:#059669">0</div><div class="kpi-lbl">Đã nộp</div></div>
+            <div class="kpi"><div class="kpi-val" id="kpiAvg" style="color:#4F46E5">—</div><div class="kpi-lbl">Điểm TB</div></div>
+        </div>
+
+        <div class="filter-row">
+            <button class="filter-pill active" data-filter="all">Tất cả</button>
+            <button class="filter-pill" data-filter="todo">Chưa làm</button>
+            <button class="filter-pill" data-filter="done">Đã nộp</button>
+            <button class="filter-pill" data-filter="overdue">Quá hạn</button>
+        </div>
+
+        <div class="asgn-list" id="assignmentList"></div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/student-classes.js?v=1.0"></script>
+</body>
+</html>

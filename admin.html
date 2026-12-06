@@ -25,6 +25,7 @@
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
 
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <script defer src="https://unpkg.com/mathlive"></script>
 
     <style>
 
@@ -1586,11 +1587,15 @@
 
                 <div class="user-menu">
 
+                    <button type="button" class="btn" onclick="openGeminiKeyModal()" id="btnGeminiConfig" data-gemini-key-btn style="padding: 8px 14px; border-radius: 8px; font-weight: 600; background: #EEF2FF; color: #4338CA; border: 1.5px solid #C7D2FE; display: inline-flex; align-items: center; gap: 6px; font-size: 0.88rem; cursor: pointer;" title="Cấu hình Google Gemini AI Key dùng chung toàn hệ thống">
+                        <i class="fa-solid fa-key"></i> <span id="geminiKeyLabel">Cài đặt Gemini AI Key</span>
+                    </button>
+
                     <a href="import-studio.html" class="btn" style="padding: 8px 16px; border-radius: 8px; font-weight: 700; background: #EEF2FF; color: #4F46E5; border: 1.5px solid #6366F1; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; font-size: 0.88rem;" title="Mở Studio nạp tài liệu thông minh (Word, PDF, Ảnh, Web)">
                         <i class="fa-solid fa-wand-magic-sparkles"></i> AI Import Studio
                     </a>
 
-                    <span class="user-email" id="userEmail">admin@toansmart.edu.vn</span>
+                    <a href="classroom.html" class="logout-btn" style="text-decoration:none;margin-right:6px"><i class="fa-solid fa-chalkboard-user"></i> Lớp học</a><span class="user-email" id="userEmail">admin@toansmart.edu.vn</span>
 
                     <button class="logout-btn" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
 
@@ -1611,6 +1616,9 @@
                         <a href="import-studio.html" class="btn" style="background: #EEF2FF; color: #4F46E5; border: 1.5px solid #818CF8; font-weight: 700; border-radius: 8px; text-decoration: none; padding: 8px 16px; display: inline-flex; align-items: center; gap: 6px;">
                             <i class="fa-solid fa-wand-magic-sparkles"></i> AI Import Studio
                         </a>
+                        <a href="course-detail.html?id=1100" class="btn btn-primary" style="background: #059669; color: #FFFFFF; font-weight: 700; border-radius: 8px; text-decoration: none; padding: 8px 18px; display: inline-flex; align-items: center; gap: 6px;">
+                            <i class="fa-solid fa-folder-tree"></i> Xem Cây Thư Mục NHCH 11
+                        </a>
                         <a href="course-detail.html?id=1200" class="btn btn-primary" style="background: #4F46E5; color: #FFFFFF; font-weight: 700; border-radius: 8px; text-decoration: none; padding: 8px 18px; display: inline-flex; align-items: center; gap: 6px;">
                             <i class="fa-solid fa-folder-tree"></i> Xem Cây Thư Mục NHCH 12
                         </a>
@@ -1622,11 +1630,11 @@
                     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
                         <div>
                             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
-                                <span style="background: #4F46E5; color: #FFFFFF; font-size: 0.75rem; font-weight: 800; padding: 3px 10px; border-radius: 20px;">KHÓA #1200</span>
+                                <span style="background: #4F46E5; color: #FFFFFF; font-size: 0.75rem; font-weight: 800; padding: 3px 10px; border-radius: 20px;">KHÓA #1200 &amp; #1100</span>
                                 <span style="background: #ECFDF5; color: #065F46; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 20px; border: 1px solid #A7F3D0;"><i class="fa-solid fa-check"></i> Đang hoạt động</span>
                             </div>
-                            <h4 style="margin: 0 0 6px 0; font-size: 1.25rem; font-weight: 800; color: #1E1B4B;">NHCH Toán 12 (Chuẩn SGK KNTT & Bộ GD 2025)</h4>
-                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Bao gồm Chương 1 (Đạo hàm & Khảo sát hàm số) và Chương 6 (Xác suất có điều kiện), phân chia thành 23 dạng toán chuẩn sư phạm.</p>
+                            <h4 style="margin: 0 0 6px 0; font-size: 1.25rem; font-weight: 800; color: #1E1B4B;">NHCH Toán 11 &amp; Toán 12 (Chuẩn SGK KNTT &amp; Bộ GD 2025)</h4>
+                            <p style="margin: 0; font-size: 0.88rem; color: #475569;">Bao gồm kho Toán 11 (#1100 — Chương 5: Giới hạn &amp; Hàm số liên tục, 22 dạng) và kho Toán 12 (#1200).</p>
                         </div>
                         <div style="display: flex; gap: 16px;">
                             <div style="background: #FFFFFF; border: 1px solid #C7D2FE; border-radius: 12px; padding: 12px 18px; text-align: center;">
@@ -1896,6 +1904,12 @@
 
                     <div style="display: flex; gap: 8px;">
 
+                        <button class="btn btn-outline" id="qbExportWordBtn" onclick="exportSelectedQBQuestionsToWord()" disabled style="width: auto; border: 1.5px solid #2563EB; color: #2563EB; background: #EFF6FF; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; opacity: 0.55; cursor: not-allowed;">
+
+                            <i class="fa-solid fa-file-word" style="color: #2563EB;"></i> Xuất Word (<span id="qbSelectedExportCount">0</span>)
+
+                        </button>
+
                         <button class="btn btn-outline" id="qbImportWordBtn" style="width: auto; border: 1.5px solid #10B981; color: #059669; background: #ECFDF5; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
 
                             <i class="fa-solid fa-file-word" style="color: #10B981;"></i> Import file Word (.docx)
@@ -1917,6 +1931,8 @@
                         <thead>
 
                             <tr>
+
+                                <th style="width: 36px; text-align: center;"><input type="checkbox" id="qbSelectAllCheckbox" title="Chọn tất cả câu đang hiển thị" style="cursor: pointer;"></th>
 
                                 <th style="width: 50px;">ID</th>
 
@@ -2196,7 +2212,29 @@
     <!-- Config file -->
 
     <script src="js/config.js"></script>
-    <script src="js/question-bank-seed.js"></script>
+    <script src="js/local-secrets.js"></script>
+    <script src="js/gemini-key-manager.js?v=1.1"></script>
+    <script src="js/nhch-dang-1-1-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-1-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-2-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-3-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-4-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-5-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-6-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-7-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-8-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-13-1-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-2-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-3-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-4-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-5-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-6-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-7-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-8-data.js?v=6.1"></script>
+    <script src="js/nhch11-cd15-data.js?v=1.7"></script>
+    <script src="js/nhch11-cd16-data.js?v=1.3"></script>
+    <script src="js/nhch11-cd17-data.js?v=1.2"></script>
+    <script src="js/question-bank-seed.js?v=5.5"></script>
 
     <!-- Admin Page Dashboard Script -->
 
@@ -2314,4 +2352,21 @@
 
             </div>
 
-            <!-- Tab Content: Question Bank Courses (Ngân Hàng Câu Hỏi) -->
+        </div>
+
+    </div>
+
+    <!-- JSZip library for Word .docx unpacking -->
+    <script src="js/jszip.min.js"></script>
+    <script src="js/docx-math-parser.js?v=4.2"></script>
+    <script src="js/tikz-renderer.js?v=4.18"></script>
+    <script src="js/tikz-canvas-studio.js?v=4.6"></script>
+    <script src="js/tikz-studio-modal.js?v=4.15"></script>
+    <script src="js/ai-ingestion-agent.js?v=4.14"></script>
+    <script src="js/pedagogical-hints.js?v=1.1"></script>
+    <script src="js/question-editor-modal.js?v=4.20"></script>
+    <script src="js/docx-exporter.js?v=1.0"></script>
+    <script src="js/admin.js?v=1.3"></script>
+
+</body>
+</html>

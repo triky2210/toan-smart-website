@@ -144,14 +144,17 @@ document.addEventListener('DOMContentLoaded', () => {
             if (isOnline) {
                 try {
                     const { data, error } = await supabaseClient.auth.signInWithPassword({
-                        email: email,
+                        email: (email.indexOf('@') === -1 ? email.toLowerCase() + '@hs.toansmart.vn' : email),
                         password: password
                     });
                     
                     if (!error && data && data.user) {
+                        localStorage.removeItem('demo_admin_user');
+                        localStorage.removeItem('demo_student_user');
                         alert("Đăng nhập thành công!");
                         loginSuccess = true;
-                        handleRedirect();
+                        const isStudent = data.user.user_metadata?.role === 'student' || (data.user.email && data.user.email.endsWith('@hs.toansmart.vn'));
+                        handleRedirect(isStudent ? 'student-classes.html' : 'index.html');
                         return;
                     }
                 } catch (err) {
@@ -169,13 +172,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     localStorage.removeItem('demo_admin_user');
                     alert("Đăng nhập học viên thành công!");
                     handleRedirect();
-                } else if (password === 'admin' || password === '123456') {
-                    localStorage.setItem('demo_admin_user', JSON.stringify({ name: "Thầy Tùng Dương", email: email }));
-                    localStorage.removeItem('demo_student_user');
-                    alert("Đăng nhập thành công!");
-                    handleRedirect();
                 } else {
-                    alert("Sai email hoặc mật khẩu! (Gợi ý tài khoản: admin@toansmart.edu.vn / admin)");
+                    alert("Sai tên đăng nhập/email hoặc mật khẩu! Vui lòng kiểm tra lại.");
                 }
             }
         });
@@ -217,8 +215,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     
     // REDIRECT HANDLER
-    function handleRedirect() {
-        const redirectUrl = sessionStorage.getItem('redirectAfterLogin') || 'index.html';
+    function handleRedirect(defaultUrl = 'index.html') {
+        const redirectUrl = sessionStorage.getItem('redirectAfterLogin') || defaultUrl;
         sessionStorage.removeItem('redirectAfterLogin');
         window.location.href = redirectUrl;
     }

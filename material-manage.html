@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
@@ -20,7 +20,7 @@
     <script defer src="https://unpkg.com/mathlive"></script>
     
     <!-- Custom CSS Styles -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2.4">
     
     <style>
         body {
@@ -32,38 +32,97 @@
         }
 
         .manage-wrapper {
-            max-width: 1400px;
-            margin: 40px auto;
-            padding: 0 24px;
+            max-width: 1480px;
+            margin: 10px auto;
+            padding: 0 16px;
         }
 
-        /* Top Navigation Header */
-        .manage-header {
+        /* Unified Compact Top Bar */
+        .mm-topbar {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-left: 4px solid #6366F1;
+            border-radius: 12px;
+            padding: 7px 12px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+        }
+
+        .mm-topbar-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 24px;
-            background: #FFFFFF;
-            padding: 20px 24px;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
-            border: 1px solid #E2E8F0;
+            gap: 10px;
+            flex-wrap: nowrap;
+            min-height: 34px;
         }
 
-        .manage-header h2 {
-            margin: 0;
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: #0F172A;
+        .mm-topbar-left {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
+            min-width: 0;
+            flex: 1 1 0;
+            overflow: hidden;
+        }
+
+        .mm-topbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+            flex-wrap: nowrap;
+        }
+
+        .mm-topbar h2 {
+            margin: 0;
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: #0F172A;
+            line-height: 1.25;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            min-width: 0;
+            max-width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .mm-topbar h2 .mm-title-text {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            min-width: 0;
+        }
+
+        #currentMaterialBadge {
+            display: none !important;
         }
 
         .manage-breadcrumb {
-            font-size: 0.88rem;
+            font-size: 0.74rem;
             color: #64748B;
-            margin-top: 4px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .mm-switcher-drawer .manage-breadcrumb {
+            grid-column: 1 / -1;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+
+        @media (max-width: 1024px) {
+            .mm-topbar-row {
+                flex-wrap: wrap;
+            }
+            .mm-topbar-actions {
+                flex-wrap: wrap;
+            }
         }
 
         .manage-breadcrumb span {
@@ -71,14 +130,129 @@
             font-weight: 600;
         }
 
-        /* Config & Action Bar */
-        .config-bar {
+        .mm-btn-sm {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 9px;
+            border-radius: 8px;
+            font-size: 0.77rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            white-space: nowrap;
+            border: 1px solid #CBD5E1;
             background: #FFFFFF;
-            padding: 20px 24px;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+            color: #334155;
+            transition: all 0.15s;
+        }
+
+        .mm-btn-sm:hover {
+            background: #F8FAFC;
+            border-color: #94A3B8;
+        }
+
+        .mm-btn-sm.primary {
+            background: #4F46E5;
+            border-color: #4F46E5;
+            color: #FFFFFF;
+        }
+
+        .mm-btn-sm.primary:hover {
+            background: #4338CA;
+        }
+
+        .mm-btn-sm.ai {
+            background: #EEF2FF;
+            border-color: #C7D2FE;
+            color: #4338CA;
+        }
+
+        .mm-btn-sm.ai:hover {
+            background: #E0E7FF;
+        }
+
+        .mm-dropdown-wrap {
+            position: relative;
+            display: inline-block;
+        }
+
+        .mm-dropdown-menu {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: calc(100% + 6px);
+            min-width: 235px;
+            background: #FFFFFF;
             border: 1px solid #E2E8F0;
-            margin-bottom: 24px;
+            border-radius: 12px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+            padding: 6px;
+            z-index: 60;
+        }
+
+        .mm-dropdown-wrap.open .mm-dropdown-menu {
+            display: block;
+        }
+
+        .mm-dropdown-item {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 10px;
+            border: none;
+            background: transparent;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #1E293B;
+            cursor: pointer;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .mm-dropdown-item:hover {
+            background: #F1F5F9;
+        }
+
+        .mm-switcher-drawer {
+            display: none;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed #E2E8F0;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 8px;
+        }
+
+        .mm-switcher-drawer.open {
+            display: grid;
+        }
+
+        .mm-density-toggle {
+            display: inline-flex;
+            background: #F1F5F9;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            padding: 2px;
+            gap: 2px;
+        }
+
+        .mm-density-btn {
+            border: none;
+            background: transparent;
+            color: #64748B;
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 4px 9px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .mm-density-btn.active {
+            background: #FFFFFF;
+            color: #4F46E5;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
         }
 
         .config-filters {
@@ -166,22 +340,80 @@
         /* 2 Columns Layout */
         .columns-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 24px;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 16px;
+            align-items: start;
         }
 
         .column-card {
             background: #FFFFFF;
-            border-radius: 16px;
+            border-radius: 14px;
             border: 1px solid #E2E8F0;
-            padding: 24px;
+            padding: 10px 12px;
             box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+            min-width: 0;
+            overflow: hidden;
+        }
+
+        /* Ultra-slim 2-row source filter box */
+        .source-filter-box {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 9px;
+            padding: 6px 8px;
+            margin-bottom: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .source-filter-box .sf-row-1 {
+            display: grid;
+            grid-template-columns: minmax(110px, 0.95fr) minmax(140px, 1.45fr) auto;
+            gap: 5px;
+            align-items: center;
+        }
+
+        .source-filter-box .sf-row-2 {
+            display: grid;
+            grid-template-columns: minmax(120px, 1.3fr) auto auto auto auto;
+            gap: 5px;
+            align-items: center;
+        }
+
+        @media (max-width: 1200px) {
+            .source-filter-box .sf-row-2 {
+                grid-template-columns: 1fr auto auto;
+            }
+        }
+
+        .source-filter-box select,
+        .source-filter-box input,
+        .source-filter-box button {
+            height: 29px;
+            line-height: 1;
+            box-sizing: border-box;
+            font-size: 0.74rem;
+            border-radius: 6px;
+        }
+
+        .source-filter-box select {
+            padding: 0 22px 0 7px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            min-width: 0;
+            width: 100%;
+            border: 1px solid #CBD5E1;
+            background: #FFFFFF;
+            color: #334155;
+            font-weight: 600;
         }
 
         .column-card h3 {
             margin-top: 0;
-            margin-bottom: 20px;
-            font-size: 1.1rem;
+            margin-bottom: 0;
+            font-size: 0.98rem;
             font-weight: 700;
             display: flex;
             justify-content: space-between;
@@ -189,8 +421,8 @@
         }
 
         .column-card h3 .badge {
-            font-size: 0.78rem;
-            padding: 4px 10px;
+            font-size: 0.76rem;
+            padding: 3px 9px;
             border-radius: 20px;
             background: #EEF2FF;
             color: var(--accent-color);
@@ -198,8 +430,8 @@
         }
 
         .questions-list-container {
-            min-height: 450px;
-            max-height: 680px;
+            min-height: 420px;
+            max-height: calc(100vh - 185px);
             overflow-y: auto;
             padding-right: 4px;
         }
@@ -208,16 +440,16 @@
         .q-card {
             background: #F8FAFC;
             border: 1px solid #E2E8F0;
-            border-radius: 12px;
-            padding: 18px;
-            margin-bottom: 12px;
-            transition: all 0.2s;
+            border-radius: 10px;
+            padding: 11px 13px;
+            margin-bottom: 9px;
+            transition: all 0.18s;
             position: relative;
         }
 
         .q-card:hover {
             border-color: #CBD5E1;
-            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.02);
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
         }
 
         .q-card.selected-item {
@@ -228,9 +460,9 @@
         .q-header {
             display: flex;
             justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 8px;
-            font-size: 0.82rem;
+            align-items: center;
+            margin-bottom: 5px;
+            font-size: 0.78rem;
             color: #64748B;
         }
 
@@ -239,11 +471,12 @@
         }
 
         .q-text {
-            font-size: 0.92rem;
-            line-height: 1.6;
+            font-size: 0.87rem;
+            line-height: 1.5;
             color: #1E293B;
-            margin-bottom: 12px;
+            margin-bottom: 8px;
             word-break: break-word;
+            overflow-wrap: anywhere;
         }
 
         .q-footer {
@@ -251,8 +484,129 @@
             justify-content: space-between;
             align-items: center;
             border-top: 1px dashed #E2E8F0;
-            padding-top: 12px;
-            margin-top: 12px;
+            padding-top: 8px;
+            margin-top: 8px;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        /* Compact Card Density & Pills */
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text {
+            position: relative;
+            max-height: 148px;
+            overflow: hidden;
+        }
+
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 18px;
+            background: linear-gradient(to bottom, rgba(248, 250, 252, 0), rgba(248, 250, 252, 0.92));
+            pointer-events: none;
+        }
+
+        #quizManagerSection.mm-density-compact .q-card.selected-item:not(.is-expanded) .q-text::after {
+            background: linear-gradient(to bottom, rgba(240, 253, 250, 0), rgba(240, 253, 250, 0.92));
+        }
+
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text .q-text-seg {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text svg,
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text img,
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text figure.ts-media {
+            max-height: 96px !important;
+            width: auto !important;
+            max-width: 100% !important;
+            margin: 4px auto !important;
+        }
+
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text .math-diagram-container {
+            margin: 4px 0 !important;
+        }
+
+        #quizManagerSection.mm-density-compact .q-card:not(.is-expanded) .q-text .diagram-toolbar {
+            display: none !important;
+        }
+
+        .q-card.is-expanded .q-text svg,
+        .q-card.is-expanded .q-text img {
+            max-height: 260px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .mm-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 6px;
+            white-space: nowrap;
+            line-height: 1.3;
+        }
+
+        .mm-icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            padding: 4px 8px;
+            border-radius: 7px;
+            border: 1px solid #CBD5E1;
+            background: #FFFFFF;
+            color: #334155;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s;
+        }
+
+        .mm-icon-btn:hover {
+            background: #F1F5F9;
+            border-color: #94A3B8;
+        }
+
+        .mm-icon-btn.primary {
+            background: #EEF2FF;
+            border-color: #C7D2FE;
+            color: #4338CA;
+        }
+
+        .mm-icon-btn.primary:hover {
+            background: #E0E7FF;
+        }
+
+        .mm-icon-btn.danger {
+            background: #FFF1F2;
+            border-color: #FECDD3;
+            color: #E11D48;
+        }
+
+        .mm-icon-btn.danger:hover {
+            background: #FFE4E6;
+        }
+
+        .mm-icon-btn.family-has {
+            background: #ECFDF5;
+            border-color: #6EE7B7;
+            color: #047857;
+        }
+
+        .mm-icon-btn.family-empty {
+            background: #EEF2FF;
+            border-color: #A5B4FC;
+            color: #4F46E5;
         }
 
         .q-badges {
@@ -1052,12 +1406,14 @@
             align-items: center;
             justify-content: center;
             opacity: 0;
+            visibility: hidden;
             pointer-events: none;
             transition: all 0.25s;
         }
 
         .math-insert-modal.active {
             opacity: 1;
+            visibility: visible;
             pointer-events: all;
         }
 
@@ -1174,76 +1530,82 @@
 
     <div class="manage-wrapper">
         
-        <!-- Top Nav Header -->
-        <div class="manage-header">
-            <div>
-                <h2 id="manageTitle"><i class="fa-solid fa-layer-group" style="color: var(--accent-color);"></i> Quản Lý Nội Dung Học Liệu</h2>
+        <!-- Unified Compact Top Bar -->
+        <div class="mm-topbar">
+            <div class="mm-topbar-row">
+                <div class="mm-topbar-left">
+                    <a href="javascript:void(0)" id="manageBackBtn" class="mm-btn-sm" title="Quay lại" style="padding: 5px 9px; flex-shrink: 0;">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                    <div style="display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1;">
+                        <h2 id="manageTitle" style="flex: 0 1 auto; min-width: 0;"><i class="fa-solid fa-layer-group" style="color: var(--accent-color); flex-shrink: 0;"></i> <span class="mm-title-text">Quản Lý Học Liệu</span></h2>
+                        <span id="currentMaterialBadge" class="mm-pill" style="background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; font-size: 0.76rem; padding: 3px 9px;"></span>
+                        <button type="button" id="btnToggleMaterialSwitcher" class="mm-btn-sm" onclick="toggleMaterialSwitcherDrawer()" style="padding: 4px 9px; font-size: 0.74rem; flex-shrink: 0;" title="Chuyển nhanh sang khóa học / chương / bài / dạng toán khác">
+                            <i class="fa-solid fa-repeat"></i> Đổi học liệu <i class="fa-solid fa-caret-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mm-topbar-actions">
+                    <div class="mm-density-toggle" title="Chuyển chế độ hiển thị thẻ câu hỏi">
+                        <button type="button" id="btnDensityCompact" class="mm-density-btn active" onclick="setCardDensityMode(true)">Gọn</button>
+                        <button type="button" id="btnDensityFull" class="mm-density-btn" onclick="setCardDensityMode(false)">Đầy đủ</button>
+                    </div>
+                    <button type="button" class="mm-btn-sm primary" id="addQuestionBtn" onclick="openQuestionModal()">
+                        <i class="fa-solid fa-plus"></i> Soạn mới
+                    </button>
+                    <a href="import-studio.html" class="mm-btn-sm ai" id="openImportStudioBtn" title="Mở Studio nạp tài liệu đa nguồn (PDF, Word, Ảnh, Web)">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> AI Import
+                    </a>
+                    <button type="button" class="mm-btn-sm" id="previewFullQuizBtn" onclick="openFullQuizModal()" title="Xem nhanh toàn bộ đề thi kèm đáp án đúng và hướng dẫn giải">
+                        <i class="fa-solid fa-eye"></i> Xem thử
+                    </button>
+
+                    <div class="mm-dropdown-wrap" id="mmToolsDropdown">
+                        <button type="button" class="mm-btn-sm" onclick="toggleMmDropdown('mmToolsDropdown', event)">
+                            <i class="fa-solid fa-ellipsis-vertical"></i> Công cụ <i class="fa-solid fa-caret-down"></i>
+                        </button>
+                        <div class="mm-dropdown-menu">
+                            <button type="button" class="mm-dropdown-item" id="exportWordMenuBtn" onclick="exportSelectedQuestionsToWord(); toggleMmDropdown('mmToolsDropdown');">
+                                <i class="fa-solid fa-file-word" style="color: #2563EB; width: 16px;"></i> Xuất Word (.docx)
+                            </button>
+                            <button type="button" class="mm-dropdown-item" id="importWordBtn">
+                                <i class="fa-solid fa-file-word" style="color: #10B981; width: 16px;"></i> Import file Word (.docx)
+                            </button>
+                            <input type="file" id="wordFileInput" accept=".docx" style="display: none;">
+                            <button type="button" class="mm-dropdown-item" id="borrowFromBankBtn" onclick="openBorrowFromBankModal(); toggleMmDropdown('mmToolsDropdown');">
+                                <i class="fa-solid fa-boxes-packing" style="color: #8B5CF6; width: 16px;"></i> Bốc câu hỏi từ NHCH
+                            </button>
+                            <button type="button" class="mm-dropdown-item" id="btnBulkGenerateHints" onclick="bulkGenerateHintsForMaterial(); toggleMmDropdown('mmToolsDropdown');">
+                                <i class="fa-solid fa-compass" style="color: #D97706; width: 16px;"></i> AI tạo gợi ý hàng loạt
+                            </button>
+                            <button type="button" class="mm-dropdown-item" id="viewStudentModeBtn" onclick="openStudentStudyTab(); toggleMmDropdown('mmToolsDropdown');">
+                                <i class="fa-solid fa-arrow-up-right-from-square" style="color: #0284C7; width: 16px;"></i> Giao diện học sinh
+                            </button>
+                            <button type="button" class="mm-dropdown-item" id="btnGeminiConfig" data-gemini-key-btn onclick="openGeminiKeyModal(); toggleMmDropdown('mmToolsDropdown');">
+                                <i class="fa-solid fa-key" style="color: #4338CA; width: 16px;"></i> <span id="geminiKeyLabel">Cài đặt Gemini AI Key</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mm-switcher-drawer" id="mmMaterialSwitcherDrawer">
                 <div class="manage-breadcrumb" id="manageBreadcrumb">
                     Đang tải thông tin học liệu...
                 </div>
-            </div>
-            <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
-                <button type="button" class="btn" id="previewFullQuizBtn" onclick="openFullQuizModal()" style="width: auto; padding: 10px 18px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; background: #EEF2FF; color: var(--accent-color); border: 1.5px solid var(--accent-color); border-radius: 10px; cursor: pointer; transition: all 0.2s;" title="Xem nhanh toàn bộ đề thi kèm đáp án đúng và hướng dẫn giải">
-                    <i class="fa-solid fa-eye"></i> Xem thử
-                </button>
-                <button type="button" class="btn btn-primary" id="viewStudentModeBtn" onclick="openStudentStudyTab()" style="width: auto; padding: 10px 18px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; cursor: pointer;" title="Mở trang giao diện học sinh của học liệu này trong tab mới">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Xem nội dung
-                </button>
-                <a href="javascript:void(0)" id="manageBackBtn" class="btn btn-secondary" style="width: auto; padding: 10px 20px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
-                    <i class="fa-solid fa-arrow-left"></i> Quay lại
-                </a>
-            </div>
-        </div>
-
-        <!-- SECTION 1: Định vị & Đổi nhanh Học liệu đang soạn -->
-        <div class="config-bar" style="background: #FFFFFF; border-left: 4px solid #6366F1;">
-            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px;">
-                <div class="filter-section-label material-nav" style="margin-bottom: 0; padding-bottom: 0; border-bottom: none;">
-                    <i class="fa-solid fa-folder-tree" style="color: #6366F1;"></i> 
-                    <span>Học liệu đang biên soạn:</span>
-                    <span id="currentMaterialBadge" class="badge" style="background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; font-size: 0.85rem; padding: 4px 12px; border-radius: 8px; margin-left: 6px; font-weight: 700;">
-                        <!-- Đang tải... -->
-                    </span>
-                </div>
-                
-                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-                    <span style="font-size: 0.8rem; color: #64748B; font-weight: 600;"><i class="fa-solid fa-repeat"></i> Chuyển nhanh:</span>
-                    <select class="config-select" id="qbFilterCourse" style="min-width: 150px; padding: 6px 10px; font-size: 0.82rem;">
-                        <option value="">Khóa học</option>
-                    </select>
-                    <select class="config-select" id="qbFilterChapter" style="min-width: 150px; padding: 6px 10px; font-size: 0.82rem;">
-                        <option value="">Chương học</option>
-                    </select>
-                    <select class="config-select" id="qbFilterLesson" style="min-width: 150px; padding: 6px 10px; font-size: 0.82rem;">
-                        <option value="">Bài học</option>
-                    </select>
-                    <select class="config-select" id="qbFilterMaterial" style="min-width: 220px; padding: 6px 10px; font-size: 0.82rem; border-color: #6366F1; font-weight: 600; color: #4338CA;">
-                        <option value="">Dạng toán / Học liệu</option>
-                    </select>
-                </div>
-            </div>
-
-            <!-- Hàng nút công cụ tạo & nạp câu hỏi -->
-            <div class="action-buttons" style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding-top: 12px; border-top: 1px solid #F1F5F9;">
-                <a href="import-studio.html" class="btn" id="openImportStudioBtn" style="border: 1.5px solid #6366F1; color: #4F46E5; background: #EEF2FF; font-weight: 700; width: auto; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; padding: 8px 16px; border-radius: 8px; font-size: 0.85rem;" title="Mở Studio nạp tài liệu đa nguồn (PDF, Word, Ảnh, Web)">
-                    <i class="fa-solid fa-wand-magic-sparkles" style="color: #6366F1;"></i> AI Import Studio
-                </a>
-                <button class="btn btn-outline" id="importWordBtn" style="border: 1.5px solid #10B981; color: #059669; background: #ECFDF5; font-weight: 600; width: auto; display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: 0.85rem;">
-                    <i class="fa-solid fa-file-word" style="font-size: 1rem; color: #10B981;"></i> Import file Word (.docx)
-                </button>
-                <input type="file" id="wordFileInput" accept=".docx" style="display: none;">
-                <button class="btn btn-primary" id="addQuestionBtn" onclick="openQuestionModal()" style="width: auto; padding: 8px 16px; border-radius: 8px; font-size: 0.85rem;">
-                    <i class="fa-solid fa-plus"></i> Soạn câu hỏi mới
-                </button>
-                <button type="button" class="btn" id="borrowFromBankBtn" onclick="openBorrowFromBankModal()" style="border: 1.5px solid #8B5CF6; color: #6D28D9; background: #F5F3FF; font-weight: 700; width: auto; display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; padding: 8px 16px; font-size: 0.85rem;" title="Mở cây Ngân hàng câu hỏi Toán 12 để bốc câu hỏi vào đề này">
-                    <i class="fa-solid fa-boxes-packing" style="color: #8B5CF6;"></i> Bốc câu hỏi từ NHCH
-                </button>
-                <button type="button" class="btn btn-outline" id="actionPreviewFullQuizBtn" onclick="openFullQuizModal()" style="border: 1.5px solid var(--accent-color); color: var(--accent-color); background: #EEF2FF; font-weight: 600; width: auto; display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: 0.85rem;">
-                    <i class="fa-solid fa-eye"></i> Xem thử đề
-                </button>
-                <button type="button" class="btn" id="actionViewStudentModeBtn" onclick="openStudentStudyTab()" style="background: #0284C7; color: #FFFFFF; border: 1.5px solid #0284C7; font-weight: 600; width: auto; display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: 0.85rem;">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Giao diện học sinh
-                </button>
+                <select class="config-select" id="qbFilterCourse" style="min-width: 140px; padding: 6px 9px; font-size: 0.8rem;">
+                    <option value="">Khóa học</option>
+                </select>
+                <select class="config-select" id="qbFilterChapter" style="min-width: 140px; padding: 6px 9px; font-size: 0.8rem;">
+                    <option value="">Chương học</option>
+                </select>
+                <select class="config-select" id="qbFilterLesson" style="min-width: 140px; padding: 6px 9px; font-size: 0.8rem;">
+                    <option value="">Bài học</option>
+                </select>
+                <select class="config-select" id="qbFilterMaterial" style="min-width: 180px; padding: 6px 9px; font-size: 0.8rem; border-color: #6366F1; font-weight: 600; color: #4338CA;">
+                    <option value="">Dạng toán / Học liệu</option>
+                </select>
             </div>
         </div>
 
@@ -1334,62 +1696,68 @@
         </div>
 
         <!-- 3. QUIZ MANAGER SECTION (Dành cho type = 'quiz' / 'exercise') -->
-        <div id="quizManagerSection" style="display: none;">
+        <div id="quizManagerSection" class="mm-density-compact" style="display: none;">
             <!-- 2 Columns Source Bank (Left) / Selected Quiz Questions (Right) -->
             <div class="columns-grid">
                 <!-- Left Column: Source Bank with integrated filter -->
                 <div class="column-card" style="border-top: 4px solid var(--accent-color);">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #E2E8F0;">
-                        <div>
-                            <h3 style="margin: 0; font-size: 1.05rem; color: #1E293B;">
-                                <i class="fa-solid fa-database" style="color: var(--accent-color);"></i> Ngân Hàng Câu Hỏi Nguồn
-                            </h3>
-                            <div style="font-size: 0.78rem; color: #64748B; margin-top: 2px;">Bốc câu hỏi từ kho nguồn vào đề thi dạng toán này</div>
-                        </div>
-                        <span class="badge" id="sourceCount" style="font-size: 0.82rem; padding: 4px 10px; background: #EEF2FF; color: var(--accent-color); font-weight: 700;">0 câu hỏi</span>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid #E2E8F0;">
+                        <h3><i class="fa-solid fa-database" style="color: var(--accent-color);"></i> Ngân Hàng Câu Hỏi Nguồn</h3>
+                        <span class="badge" id="sourceCount" style="font-size: 0.76rem; padding: 3px 9px; background: #EEF2FF; color: var(--accent-color); font-weight: 700;">0 câu hỏi</span>
                     </div>
 
-                    <!-- BỘ LỌC CÂU HỎI NGUỒN CHUYÊN BIỆT CHO CỘT TRÁI -->
-                    <div class="source-filter-box" style="background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 12px; padding: 12px; margin-bottom: 16px;">
-                        <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 8px; margin-bottom: 8px;">
-                            <div>
-                                <label style="display: block; font-size: 0.73rem; font-weight: 700; color: #475569; margin-bottom: 3px;">
-                                    <i class="fa-solid fa-book-bookmark" style="color: #6366F1;"></i> Chuyên đề:
-                                </label>
-                                <select class="config-select" id="qbFilterChuyenDe" style="width: 100%; padding: 6px 8px; font-size: 0.8rem; border-color: #CBD5E1; border-radius: 8px; background: #FFFFFF;">
-                                    <option value="">Tất cả chuyên đề (1-19)</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label style="display: block; font-size: 0.73rem; font-weight: 700; color: #475569; margin-bottom: 3px;">
-                                    <i class="fa-solid fa-shapes" style="color: #10B981;"></i> Dạng bài toán:
-                                </label>
-                                <select class="config-select" id="qbFilterTopic" style="width: 100%; padding: 6px 8px; font-size: 0.8rem; border-color: #CBD5E1; border-radius: 8px; background: #FFFFFF;">
-                                    <option value="">Tất cả dạng bài toán</option>
-                                </select>
-                            </div>
+                    <!-- BỘ LỌC CÂU HỎI NGUỒN CHUYÊN BIỆT CHO CỘT TRÁI (2 HÀNG SIÊU MẢNH) -->
+                    <div class="source-filter-box">
+                        <div class="sf-row-1">
+                            <select class="config-select" id="qbFilterChuyenDe" title="Chuyên đề">
+                                <option value="">Tất cả chuyên đề (1-19)</option>
+                            </select>
+                            <select class="config-select" id="qbFilterTopic" title="Dạng bài toán">
+                                <option value="">Tất cả dạng bài toán</option>
+                            </select>
+                            <button type="button" id="btnSyncCurrentTopic" class="btn" style="width: auto; padding: 0 8px; font-weight: 700; background: #EEF2FF; color: #4F46E5; border: 1px solid #C7D2FE; cursor: pointer; white-space: nowrap;" title="Đặt lại bộ lọc về đúng Dạng toán của học liệu đang soạn">
+                                <i class="fa-solid fa-bullseye"></i> Dạng này
+                            </button>
                         </div>
 
-                        <!-- Hàng bộ lọc phụ: Độ khó + Dạng thức + Nút đồng bộ -->
-                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; padding-top: 8px; border-top: 1px dashed #E2E8F0;">
-                            <button type="button" id="btnSyncCurrentTopic" class="btn" style="width: auto; padding: 4px 10px; font-size: 0.73rem; font-weight: 700; background: #EEF2FF; color: #4F46E5; border: 1px solid #C7D2FE; border-radius: 6px; cursor: pointer;" title="Đặt lại bộ lọc về đúng Dạng toán của học liệu đang soạn">
-                                <i class="fa-solid fa-bullseye"></i> Dạng học liệu này
-                            </button>
-                            <div style="display: flex; gap: 6px; align-items: center;">
-                                <select id="qbFilterDifficulty" style="padding: 4px 6px; font-size: 0.75rem; border-radius: 6px; border: 1px solid #CBD5E1; background: #FFFFFF; font-weight: 600; color: #475569;">
-                                    <option value="">Mọi độ khó</option>
-                                    <option value="NB">NB (Nhận biết)</option>
-                                    <option value="TH">TH (Thông hiểu)</option>
-                                    <option value="VD">VD (Vận dụng)</option>
-                                    <option value="VDC">VDC (Vận dụng cao)</option>
-                                </select>
-                                <select id="qbFilterType" style="padding: 4px 6px; font-size: 0.75rem; border-radius: 6px; border: 1px solid #CBD5E1; background: #FFFFFF; font-weight: 600; color: #475569;">
-                                    <option value="">Mọi dạng thức</option>
-                                    <option value="multiple_choice">Trắc nghiệm 4PA</option>
-                                    <option value="true_false">Đúng / Sai</option>
-                                    <option value="short_answer">Trả lời ngắn</option>
-                                </select>
+                        <div class="sf-row-2">
+                            <div style="position: relative; min-width: 0;">
+                                <i class="fa-solid fa-magnifying-glass" style="position: absolute; left: 8px; top: 50%; transform: translateY(-50%); color: #94A3B8; font-size: 0.7rem;"></i>
+                                <input type="text" id="qbFilterFamilySearch" placeholder="Tìm Family / từ khóa..." style="width: 100%; padding: 0 7px 0 24px; border: 1px solid #CBD5E1; background: #FFFFFF;">
                             </div>
+                            <select id="qbFilterDifficulty" title="Độ khó" style="width: auto; max-width: 94px;">
+                                <option value="">Mọi độ khó</option>
+                                <option value="NB">NB</option>
+                                <option value="TH">TH</option>
+                                <option value="VD">VD</option>
+                                <option value="VDC">VDC</option>
+                            </select>
+                            <select id="qbFilterType" title="Dạng thức" style="width: auto; max-width: 100px;">
+                                <option value="">Mọi dạng</option>
+                                <option value="multiple_choice">TN 4PA</option>
+                                <option value="true_false">Đúng / Sai</option>
+                                <option value="short_answer">TL ngắn</option>
+                            </select>
+                            <select id="qbFilterVariantStatus" title="Trạng thái Family" style="width: auto; max-width: 112px;">
+                                <option value="">Mọi Family</option>
+                                <option value="missing">Thiếu biến thể (0)</option>
+                                <option value="has_variants">Có biến thể (≥1)</option>
+                            </select>
+                            <button type="button" id="btnToggleMergeFamilyMode" onclick="toggleMergeFamilyMode()" class="btn" style="width: auto; padding: 0 8px; font-weight: 700; background: #FFFFFF; color: #4F46E5; border: 1px solid #C7D2FE; cursor: pointer; white-space: nowrap;" title="Chọn nhiều câu Master để gộp thành 1 Question Family">
+                                <i class="fa-solid fa-object-group"></i> Gộp
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Thanh thống kê độ phủ Family & Thanh hành động Gộp nhóm -->
+                    <div id="familyCoverageBar" style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 7px; padding: 4px 9px; margin-bottom: 7px; font-size: 0.73rem; color: #475569;">
+                        <span><i class="fa-solid fa-layer-group" style="color: #4F46E5;"></i> Đang tải thống kê Family...</span>
+                    </div>
+                    <div id="mergeFamilyActionBar" style="display: none; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #EEF2FF; border: 1.5px solid #818CF8; border-radius: 10px; padding: 9px 12px; margin-bottom: 12px;">
+                        <span id="mergeFamilyCountText" style="font-size: 0.8rem; font-weight: 700; color: #3730A3;">Chọn từ 2 nhóm Master trở lên để gộp vào nhóm đầu tiên</span>
+                        <div style="display: flex; gap: 6px; align-items: center;">
+                            <button type="button" id="btnExecuteMergeFamilies" onclick="executeMergeSelectedFamilies()" disabled style="padding: 5px 12px; font-size: 0.76rem; font-weight: 700; border-radius: 7px; border: none; background: #4F46E5; color: #FFFFFF; cursor: pointer; opacity: 0.5;">Gộp nhóm đã chọn</button>
+                            <button type="button" onclick="toggleMergeFamilyMode()" style="padding: 5px 10px; font-size: 0.76rem; font-weight: 600; border-radius: 7px; border: 1px solid #CBD5E1; background: #FFFFFF; color: #475569; cursor: pointer;">Hủy</button>
                         </div>
                     </div>
 
@@ -1400,26 +1768,21 @@
 
                 <!-- Right Column: Selected list for current Quiz -->
                 <div class="column-card" style="border-top: 4px solid #10B981; border-color: #A7F3D0;">
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #E2E8F0;">
-                        <div>
-                            <h3 style="margin: 0; font-size: 1.05rem; color: #065F46;">
-                                <i class="fa-solid fa-square-check"></i> Đề Thi Dạng Toán Này
-                            </h3>
-                            <div style="font-size: 0.78rem; color: #047857; margin-top: 2px;">Các câu hỏi trong đề luyện tập của dạng toán này</div>
-                        </div>
-                        <span class="badge" style="background: #D1FAE5; color: #047857; font-size: 0.82rem; padding: 4px 10px; font-weight: 700;" id="selectedCount">0 câu hỏi</span>
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid #E2E8F0;">
+                        <h3 style="color: #065F46;"><i class="fa-solid fa-square-check"></i> Đề Thi Dạng Toán Này</h3>
+                        <span class="badge" style="background: #D1FAE5; color: #047857; font-size: 0.76rem; padding: 3px 9px; font-weight: 700;" id="selectedCount">0 câu hỏi</span>
                     </div>
 
                     <!-- Thanh thống kê & Hành động đề thi -->
-                    <div style="display: flex; justify-content: space-between; align-items: center; background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 10px; padding: 8px 12px; margin-bottom: 16px;">
-                        <div id="selectedStats" style="font-size: 0.78rem; font-weight: 600; color: #065F46;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 9px; padding: 6px 10px; margin-bottom: 10px;">
+                        <div id="selectedStats" style="font-size: 0.76rem; font-weight: 600; color: #065F46;">
                             Đang tải câu hỏi trong đề...
                         </div>
-                        <div style="display: flex; gap: 6px;">
-                            <button type="button" class="btn btn-outline" onclick="openFullQuizModal()" style="width: auto; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; border-color: #10B981; color: #059669; background: #FFFFFF;" title="Xem trước toàn bộ đề thi">
-                                <i class="fa-solid fa-eye"></i> Xem đề
+                        <div style="display: flex; gap: 6px; align-items: center;">
+                            <button type="button" class="btn btn-secondary" id="exportWordQuickBtn" onclick="exportSelectedQuestionsToWord()" style="width: auto; padding: 3px 9px; font-size: 0.74rem; font-weight: 700; color: #2563EB; border-color: #93C5FD; background: #EFF6FF;" title="Xuất danh sách câu hỏi đã chọn ra file Word (.docx)">
+                                <i class="fa-solid fa-file-word"></i> Xuất Word
                             </button>
-                            <button type="button" class="btn btn-secondary" id="clearAllBtn" style="width: auto; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; color: #EF4444; border-color: #FCA5A5; background: #FFF5F5;" title="Xóa tất cả câu hỏi đã chọn trong học liệu này">
+                            <button type="button" class="btn btn-secondary" id="clearAllBtn" style="width: auto; padding: 3px 9px; font-size: 0.74rem; font-weight: 700; color: #EF4444; border-color: #FCA5A5; background: #FFF5F5;" title="Xóa tất cả câu hỏi đã chọn trong học liệu này">
                                 <i class="fa-solid fa-trash-can"></i> Xóa hết
                             </button>
                         </div>
@@ -1492,116 +1855,7 @@
         </div>
     </div>
 
-    <!-- Visual Question CRUD Modal -->
-    <div class="admin-modal" id="questionModal">
-        <div class="admin-modal-content fixed-layout" style="max-width: 920px;">
-            <div class="modal-fixed-header">
-                <h3 class="admin-modal-title" id="questionModalTitle" style="margin: 0;"><i class="fa-solid fa-pen-to-square" style="color:var(--accent-color);"></i> Chỉnh sửa câu hỏi</h3>
-                <button type="button" class="admin-modal-close" onclick="closeQuestionModal()" style="position: static; font-size: 1.2rem; cursor: pointer; color: #64748B; background: none; border: none;"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            
-            <form id="questionForm" style="display: flex; flex-direction: column; flex: 1; overflow: hidden; margin: 0;">
-                <div class="modal-fixed-body">
-                    <input type="hidden" id="qId">
-                    <div class="modal-form-grid" style="margin-bottom: 12px;">
-                        <div class="form-group">
-                            <label class="form-label" style="font-weight: 600;">Dạng Câu Hỏi</label>
-                            <select class="config-select" id="qType" style="width: 100%; font-weight: 700; color: var(--accent-color);" onchange="switchQuestionTypeForm(this.value)">
-                                <option value="multiple_choice">📝 Trắc nghiệm 4 lựa chọn (A, B, C, D)</option>
-                                <option value="true_false">☑️ Câu hỏi Đúng / Sai (4 ý a, b, c, d)</option>
-                                <option value="short_answer">✍️ Câu hỏi Trả lời ngắn (Điền đáp số)</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label class="form-label" style="font-weight: 600;">Mức Độ Khó</label>
-                            <select class="config-select" id="qDifficulty" style="width: 100%;" required>
-                                <option value="NB">Nhận biết (NB)</option>
-                                <option value="TH">Thông hiểu (TH)</option>
-                                <option value="VD">Vận dụng (VD)</option>
-                                <option value="VDC">Vận dụng cao (VDC)</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="form-group" style="margin-bottom: 16px;">
-                        <label class="form-label" style="font-weight: 600;">Nội dung câu hỏi & Lựa chọn / Phát biểu</label>
-                        <div class="rte-wrapper">
-                            <div class="rte-toolbar">
-                                <button type="button" class="rte-btn" title="In đậm" onclick="document.execCommand('bold', false, null)"><i class="fa-solid fa-bold"></i></button>
-                                <button type="button" class="rte-btn" title="In nghiêng" onclick="document.execCommand('italic', false, null)"><i class="fa-solid fa-italic"></i></button>
-                                <button type="button" class="rte-btn" title="Gạch chân" onclick="document.execCommand('underline', false, null)"><i class="fa-solid fa-underline"></i></button>
-                                <button type="button" class="rte-btn" title="Gạch ngang" onclick="document.execCommand('strikethrough', false, null)"><i class="fa-solid fa-strikethrough"></i></button>
-                                <div class="separator"></div>
-                                <select class="rte-heading-select" onchange="document.execCommand('formatBlock', false, this.value); this.selectedIndex=0;">
-                                    <option value="" hidden>Heading</option>
-                                    <option value="H1">Heading 1</option>
-                                    <option value="H2">Heading 2</option>
-                                    <option value="H3">Heading 3</option>
-                                    <option value="P">Paragraph</option>
-                                </select>
-                                <input type="color" class="rte-color-input" title="Màu chữ" onchange="document.execCommand('foreColor', false, this.value)">
-                                <input type="color" class="rte-color-input" title="Màu nền" onchange="document.execCommand('hiliteColor', false, this.value)" value="#ffffff">
-                                <div class="separator"></div>
-                                <button type="button" class="rte-btn formula-btn" title="Chèn công thức" onclick="openMathInsertModal('qTextEditor')"><i class="fa-solid fa-square-root-variable"></i></button>
-                                <button type="button" class="rte-btn image-btn" title="Chèn hình ảnh" onclick="openImageInsertModal('qTextEditor')"><i class="fa-solid fa-image"></i></button>
-                                <div class="separator"></div>
-                                <!-- Smart Tools -->
-                                <button type="button" class="rte-btn-action" title="Tạo 4 phương án trắc nghiệm A, B, C, D" onclick="convertSelectionToMcOptions()"><i class="fa-solid fa-list-check" style="color:#0EA5E9;"></i> Trắc nghiệm</button>
-                                <button type="button" class="rte-btn-action" title="Tạo 4 phát biểu Đúng / Sai 1, 2, 3, 4" onclick="convertSelectionToTfOptions()"><i class="fa-solid fa-square-check" style="color:#7E22CE;"></i> Đúng / Sai</button>
-                                <button type="button" class="rte-btn-action" title="Tạo đáp số trả lời ngắn" onclick="convertSelectionToSaOption()"><i class="fa-solid fa-pen-to-square" style="color:#B45309;"></i> Trả lời ngắn</button>
-                                <div class="separator"></div>
-                                <button type="button" class="rte-btn-action" title="Đánh dấu phương án / phát biểu đang chọn làm ĐÚNG" onclick="markSelectedAsCorrect()"><i class="fa-solid fa-check" style="color:#10B981; font-weight:900;"></i> Chọn đáp án đúng</button>
-                                <button type="button" class="rte-btn-action" title="Hủy bỏ đánh dấu đáp án đúng" onclick="unmarkSelectedAsCorrect()"><i class="fa-solid fa-xmark" style="color:#EF4444; font-weight:900;"></i> Bỏ chọn đáp án</button>
-                            </div>
-                            <div contenteditable="true" id="qTextEditor" class="rte-content" style="min-height: 220px;" data-placeholder="Soạn nội dung đề bài và các dòng lựa chọn ở đây..."></div>
-                        </div>
-                    </div>
-
-                    <!-- LỜI GIẢI CHI TIẾT (ALWAYS VISIBLE FOR ALL QUESTION TYPES) -->
-                    <div class="form-group" style="margin-bottom: 0;">
-                        <label class="form-label" style="font-weight: 600;">Lời giải chi tiết</label>
-                        <div class="rte-wrapper">
-                            <div class="rte-toolbar">
-                                <button type="button" class="rte-btn" title="In đậm" onclick="document.execCommand('bold', false, null)"><i class="fa-solid fa-bold"></i></button>
-                                <button type="button" class="rte-btn" title="In nghiêng" onclick="document.execCommand('italic', false, null)"><i class="fa-solid fa-italic"></i></button>
-                                <button type="button" class="rte-btn" title="Gạch chân" onclick="document.execCommand('underline', false, null)"><i class="fa-solid fa-underline"></i></button>
-                                <button type="button" class="rte-btn" title="Gạch ngang" onclick="document.execCommand('strikethrough', false, null)"><i class="fa-solid fa-strikethrough"></i></button>
-                                <div class="separator"></div>
-                                <select class="rte-heading-select" onchange="document.execCommand('formatBlock', false, this.value); this.selectedIndex=0;">
-                                    <option value="" hidden>Heading</option>
-                                    <option value="H1">Heading 1</option>
-                                    <option value="H2">Heading 2</option>
-                                    <option value="H3">Heading 3</option>
-                                    <option value="P">Paragraph</option>
-                                </select>
-                                <input type="color" class="rte-color-input" title="Màu chữ" onchange="document.execCommand('foreColor', false, this.value)">
-                                <input type="color" class="rte-color-input" title="Màu nền" onchange="document.execCommand('hiliteColor', false, this.value)" value="#ffffff">
-                                <div class="separator"></div>
-                                <button type="button" class="rte-btn" title="Danh sách số" onclick="document.execCommand('insertOrderedList', false, null)"><i class="fa-solid fa-list-ol"></i></button>
-                                <button type="button" class="rte-btn" title="Danh sách chấm" onclick="document.execCommand('insertUnorderedList', false, null)"><i class="fa-solid fa-list-ul"></i></button>
-                                <div class="separator"></div>
-                                <button type="button" class="rte-btn" title="Chỉ số dưới" onclick="document.execCommand('subscript', false, null)"><i class="fa-solid fa-subscript"></i></button>
-                                <button type="button" class="rte-btn" title="Chỉ số trên" onclick="document.execCommand('superscript', false, null)"><i class="fa-solid fa-superscript"></i></button>
-                                <div class="separator"></div>
-                                <button type="button" class="rte-btn formula-btn" title="Chèn công thức" onclick="openMathInsertModal('qExplanationEditor')"><i class="fa-solid fa-square-root-variable"></i></button>
-                                <button type="button" class="rte-btn image-btn" title="Chèn hình ảnh" onclick="openImageInsertModal('qExplanationEditor')"><i class="fa-solid fa-image"></i></button>
-                                <div class="separator"></div>
-                                <button type="button" class="rte-btn" title="Hoàn tác" onclick="document.execCommand('undo', false, null)"><i class="fa-solid fa-rotate-left"></i></button>
-                                <button type="button" class="rte-btn" title="Làm lại" onclick="document.execCommand('redo', false, null)"><i class="fa-solid fa-rotate-right"></i></button>
-                            </div>
-                            <div contenteditable="true" id="qExplanationEditor" class="rte-content" data-placeholder="Nhập lời giải chi tiết..."></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="modal-fixed-footer">
-                    <button type="button" class="btn btn-secondary" onclick="closeQuestionModal()" style="width: auto; padding: 10px 20px;">Hủy</button>
-                    <button type="button" class="btn-preview-q" onclick="previewCurrentDraftQuestion(event)" style="padding: 10px 20px; font-size: 0.9rem;"><i class="fa-solid fa-eye"></i> Xem trước</button>
-                    <button type="submit" class="btn btn-primary" style="width: auto; padding: 10px 20px;"><i class="fa-solid fa-check"></i> Lưu câu hỏi</button>
-                </div>
-            </form>
-        </div>
-    </div>
+    <!-- Shared QuestionEditorModal & TikZStudioModal are mounted dynamically by js/question-editor-modal.js & js/tikz-studio-modal.js -->
 
     <!-- Independent Math Live Mini Modal -->
     <div class="math-insert-modal" id="mathInsertModal">
@@ -1911,6 +2165,36 @@
 
             <!-- Body -->
             <div style="padding: 24px; overflow-y: auto; flex: 1; background: #F8FAFC;" id="qfModalBody">
+                <!-- Thẻ Tên & Mô tả ngắn 2 tầng của Family -->
+                <div id="qfFamilyDescBox" style="background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 12px; padding: 12px 16px; margin-bottom: 16px;">
+                    <div id="qfFamilyDescView" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;">
+                        <div style="flex: 1; min-width: 0;">
+                            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                                <span id="qfFamilyTitleDisplay" style="font-weight: 800; font-size: 0.96rem; color: #1E293B;"></span>
+                                <span id="qfFamilyMetaSourceBadge" style="font-size: 0.7rem; padding: 2px 7px; border-radius: 5px; font-weight: 700;"></span>
+                            </div>
+                            <div id="qfFamilyDescDisplay" style="font-size: 0.84rem; color: #475569; margin-top: 4px; line-height: 1.45;"></div>
+                        </div>
+                        <button type="button" onclick="toggleFamilyMetaEditor(true)" style="padding: 5px 11px; font-size: 0.78rem; font-weight: 700; border-radius: 7px; border: 1px solid #CBD5E1; background: #F8FAFC; color: #334155; cursor: pointer; white-space: nowrap;">
+                            <i class="fa-solid fa-pen"></i> Sửa mô tả
+                        </button>
+                    </div>
+                    <div id="qfFamilyDescEditor" style="display: none;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                            <span style="font-size: 0.8rem; font-weight: 800; color: #4338CA;"><i class="fa-solid fa-tag"></i> Chỉnh sửa Tên đặc trưng & Mô tả ngắn Family</span>
+                            <button type="button" id="btnAiSuggestFamilyDesc" onclick="aiSuggestFamilyMetaInModal()" style="padding: 4px 10px; font-size: 0.76rem; font-weight: 700; border-radius: 6px; border: 1px solid #C4B5FD; background: #F5F3FF; color: #6D28D9; cursor: pointer;">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> AI gợi ý
+                            </button>
+                        </div>
+                        <input type="text" id="qfEditFamilyTitle" placeholder="Tên đặc trưng ngắn (VD: BBT bậc 3 nhánh lên (+ 0 − 0 +))" style="width: 100%; padding: 7px 10px; font-size: 0.86rem; font-weight: 700; border: 1.5px solid #CBD5E1; border-radius: 8px; margin-bottom: 8px; box-sizing: border-box;">
+                        <input type="text" id="qfEditFamilyDesc" placeholder="Mô tả 1 dòng: trọng tâm kiến thức, biến thể hay gặp & bẫy cần tránh..." style="width: 100%; padding: 7px 10px; font-size: 0.84rem; border: 1.5px solid #CBD5E1; border-radius: 8px; margin-bottom: 8px; box-sizing: border-box;">
+                        <div style="display: flex; justify-content: flex-end; gap: 8px;">
+                            <button type="button" onclick="toggleFamilyMetaEditor(false)" style="padding: 5px 12px; font-size: 0.78rem; font-weight: 600; border-radius: 7px; border: 1px solid #CBD5E1; background: #FFFFFF; color: #475569; cursor: pointer;">Hủy</button>
+                            <button type="button" onclick="saveFamilyMetaFromModal()" style="padding: 5px 14px; font-size: 0.78rem; font-weight: 700; border-radius: 7px; border: none; background: #4F46E5; color: #FFFFFF; cursor: pointer;"><i class="fa-solid fa-check"></i> Lưu mô tả</button>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Câu gốc Master Card -->
                 <div style="background: #EEF2FF; border: 1.5px solid #C7D2FE; border-radius: 14px; padding: 18px 20px; margin-bottom: 22px;">
                     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
@@ -2011,14 +2295,42 @@
     <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
     <script src="js/jszip.min.js"></script>
-    <script src="js/docx-math-parser.js"></script>
+    <script src="js/docx-math-parser.js?v=4.2"></script>
 
     <!-- Configuration & Application Logic -->
     <script src="js/config.js"></script>
-    <script src="js/question-bank-seed.js"></script>
-    <script src="js/tikz-renderer.js"></script>
-    <script src="js/math-topics-data.js"></script>
-    <script src="js/question-family-engine.js"></script>
-    <script src="js/material-manage.js?v=toansmart-v1.3.1"></script>
+    <script src="js/local-secrets.js"></script>
+    <script src="js/gemini-key-manager.js?v=1.1"></script>
+    <script src="js/nhch-dang-1-1-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-1-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-2-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-3-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-4-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-5-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-6-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-7-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-2-8-data.js?v=6.0"></script>
+    <script src="js/nhch-dang-13-1-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-2-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-3-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-4-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-5-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-6-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-7-data.js?v=6.1"></script>
+    <script src="js/nhch-dang-13-8-data.js?v=6.1"></script>
+    <script src="js/nhch11-cd15-data.js?v=1.7"></script>
+    <script src="js/nhch11-cd16-data.js?v=1.3"></script>
+    <script src="js/nhch11-cd17-data.js?v=1.2"></script>
+    <script src="js/question-bank-seed.js?v=5.5"></script>
+    <script src="js/tikz-renderer.js?v=4.18"></script>
+    <script src="js/tikz-canvas-studio.js?v=4.6"></script>
+    <script src="js/tikz-studio-modal.js?v=4.15"></script>
+    <script src="js/math-topics-data.js?v=2.0"></script>
+    <script src="js/question-family-engine.js?v=4.9"></script>
+    <script src="js/ai-ingestion-agent.js?v=4.14"></script>
+    <script src="js/pedagogical-hints.js?v=1.1"></script>
+    <script src="js/question-editor-modal.js?v=4.20"></script>
+    <script src="js/docx-exporter.js?v=1.0"></script>
+    <script src="js/material-manage.js?v=4.17"></script>
 </body>
 </html>

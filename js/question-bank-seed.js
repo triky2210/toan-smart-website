@@ -29,6 +29,12 @@
             order_index: 1
         },
         {
+            id: 1205,
+            course_id: 1200,
+            title: "Chương 5: Phương pháp tọa độ trong không gian",
+            order_index: 5
+        },
+        {
             id: 1206,
             course_id: 1200,
             title: "Chương 6: Xác suất có điều kiện",
@@ -45,9 +51,12 @@
         { id: 1214, chapter_id: 1201, title: "Bài 4: Khảo sát sự biến thiên và vẽ đồ thị của hàm số", order_index: 4 },
         { id: 1215, chapter_id: 1201, title: "Bài 5: Ứng dụng đạo hàm để giải quyết một số vấn đề thực tiễn", order_index: 5 },
 
+        // Chương 5 (Phương pháp tọa độ trong không gian)
+        { id: 1251, chapter_id: 1205, title: "Bài 14: Phương trình mặt phẳng", order_index: 1 },
+
         // Chương 6 (2 bài)
-        { id: 1261, chapter_id: 1206, title: "Bài 16: Xác suất có điều kiện và quy tắc nhân xác suất", order_index: 1 },
-        { id: 1262, chapter_id: 1206, title: "Bài 17: Công thức xác suất toàn phần và công thức Bayes", order_index: 2 }
+        { id: 1261, chapter_id: 1206, title: "Bài 18: Xác suất có điều kiện và quy tắc nhân xác suất", order_index: 1 },
+        { id: 1262, chapter_id: 1206, title: "Bài 19: Công thức xác suất toàn phần và công thức Bayes", order_index: 2 }
     ];
 
     // 4. Các Dạng toán chuẩn sư phạm (Mỗi dạng toán là 1 Học liệu Quiz)
@@ -59,11 +68,15 @@
         { id: 12114, lesson_id: 1211, title: "Dạng 1.4: Tìm cực trị khi biết công thức hàm số", type: "quiz", topic_code: "1.6", topic_id: 106, order_index: 4 },
         { id: 12115, lesson_id: 1211, title: "Dạng 1.5: Tham số m liên quan đến đơn điệu và cực trị", type: "quiz", topic_code: "1.8", topic_id: 108, order_index: 5 },
 
-        // Bài 2: GTLN & GTNN
-        { id: 12121, lesson_id: 1212, title: "Dạng 2.1: Đọc GTLN, GTNN từ BBT hoặc đồ thị", type: "quiz", topic_code: "2.1", topic_id: 201, order_index: 1 },
-        { id: 12122, lesson_id: 1212, title: "Dạng 2.2: Tìm GTLN, GTNN trên đoạn [a; b]", type: "quiz", topic_code: "2.2", topic_id: 202, order_index: 2 },
-        { id: 12123, lesson_id: 1212, title: "Dạng 2.3: Tìm GTLN, GTNN trên khoảng và bài toán thực tế", type: "quiz", topic_code: "2.3", topic_id: 203, order_index: 3 },
-        { id: 12124, lesson_id: 1212, title: "Dạng 2.4: Tham số m liên quan đến min, max", type: "quiz", topic_code: "2.5", topic_id: 205, order_index: 4 },
+        // Bài 2: GTLN & GTNN (8 Dạng: tách riêng 2.1 BBT và 2.2 Đồ thị)
+        { id: 12121, lesson_id: 1212, title: "Dạng 2.1: Đọc GTLN, GTNN từ bảng biến thiên hoặc bảng xét dấu", type: "quiz", topic_code: "2.1", topic_id: 201, order_index: 1 },
+        { id: 12122, lesson_id: 1212, title: "Dạng 2.2: Đọc GTLN, GTNN từ hình vẽ đồ thị", type: "quiz", topic_code: "2.2", topic_id: 202, order_index: 2 },
+        { id: 12123, lesson_id: 1212, title: "Dạng 2.3: Tìm GTLN, GTNN của hàm đa thức, phân thức trên đoạn [a; b]", type: "quiz", topic_code: "2.3", topic_id: 203, order_index: 3 },
+        { id: 12124, lesson_id: 1212, title: "Dạng 2.4: Tìm GTLN, GTNN trên khoảng và nửa khoảng", type: "quiz", topic_code: "2.4", topic_id: 204, order_index: 4 },
+        { id: 12125, lesson_id: 1212, title: "Dạng 2.5: Tìm GTLN, GTNN của hàm chứa căn, lượng giác, mũ, logarit", type: "quiz", topic_code: "2.5", topic_id: 205, order_index: 5 },
+        { id: 12126, lesson_id: 1212, title: "Dạng 2.6: Giải bài toán thực tiễn tối ưu quy về GTLN, GTNN", type: "quiz", topic_code: "2.6", topic_id: 206, order_index: 6 },
+        { id: 12127, lesson_id: 1212, title: "Dạng 2.7: Kiểm tra nhiều tính chất GTLN, GTNN (Đúng/Sai tổng hợp)", type: "quiz", topic_code: "2.7", topic_id: 207, order_index: 7 },
+        { id: 12128, lesson_id: 1212, title: "Dạng 2.8: Bài toán chứa tham số m liên quan đến GTLN, GTNN (Ôn thi ĐGNL)", type: "quiz", topic_code: "2.8", topic_id: 208, order_index: 8 },
 
         // Bài 3: Tiệm cận
         { id: 12131, lesson_id: 1213, title: "Dạng 3.1: Đọc tiệm cận từ BBT và đồ thị", type: "quiz", topic_code: "3.1", topic_id: 301, order_index: 1 },
@@ -81,6 +94,16 @@
         { id: 12152, lesson_id: 1215, title: "Dạng 5.2: Bài toán tối ưu hình học (thể tích, diện tích)", type: "quiz", topic_code: "5.2", topic_id: 502, order_index: 2 },
         { id: 12153, lesson_id: 1215, title: "Dạng 5.3: Bài toán chuyển động và tốc độ biến thiên", type: "quiz", topic_code: "5.3", topic_id: 503, order_index: 3 },
 
+        // Bài 14: Phương trình mặt phẳng (8 Dạng)
+        { id: 12511, lesson_id: 1251, title: "Dạng 14.1: Xác định VTPT, cặp VTCP, điểm thuộc mặt phẳng và mặt phẳng tọa độ", type: "quiz", topic_code: "14.1", topic_id: 1401, order_index: 1 },
+        { id: 12512, lesson_id: 1251, title: "Dạng 14.2: Viết phương trình mặt phẳng qua 1 điểm biết VTPT hoặc cặp VTCP", type: "quiz", topic_code: "14.2", topic_id: 1402, order_index: 2 },
+        { id: 12513, lesson_id: 1251, title: "Dạng 14.3: Viết phương trình mặt phẳng qua 3 điểm, đoạn chắn hoặc mặt phẳng trung trực", type: "quiz", topic_code: "14.3", topic_id: 1403, order_index: 3 },
+        { id: 12514, lesson_id: 1251, title: "Dạng 14.4: Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước", type: "quiz", topic_code: "14.4", topic_id: 1404, order_index: 4 },
+        { id: 12515, lesson_id: 1251, title: "Dạng 14.5: Xét vị trí tương đối giữa hai mặt phẳng và điều kiện song song, vuông góc, trùng nhau", type: "quiz", topic_code: "14.5", topic_id: 1405, order_index: 5 },
+        { id: 12516, lesson_id: 1251, title: "Dạng 14.6: Tính khoảng cách từ điểm đến mặt phẳng và giữa hai mặt phẳng song song", type: "quiz", topic_code: "14.6", topic_id: 1406, order_index: 6 },
+        { id: 12517, lesson_id: 1251, title: "Dạng 14.7: Góc giữa hai mặt phẳng và bài toán ứng dụng thực tế về phương trình mặt phẳng", type: "quiz", topic_code: "14.7", topic_id: 1407, order_index: 7 },
+        { id: 12518, lesson_id: 1251, title: "Dạng 14.8: Các bài toán nâng cao, cực trị và tham số m về phương trình mặt phẳng (Ôn thi ĐGNL)", type: "quiz", topic_code: "14.8", topic_id: 1408, order_index: 8 },
+
         // Bài 16: Xác suất có điều kiện & Quy tắc nhân
         { id: 12611, lesson_id: 1261, title: "Dạng 18.1: Định nghĩa và tính xác suất có điều kiện P(A|B)", type: "quiz", topic_code: "18.1", topic_id: 1801, order_index: 1 },
         { id: 12612, lesson_id: 1261, title: "Dạng 18.2: Quy tắc nhân xác suất P(AB) = P(A)*P(B|A)", type: "quiz", topic_code: "18.2", topic_id: 1802, order_index: 2 },
@@ -92,48 +115,119 @@
         { id: 12624, lesson_id: 1262, title: "Dạng 19.4: Bài toán chuyển bóng/vật thể giữa 2 hộp rồi lấy ngẫu nhiên", type: "quiz", topic_code: "19.4", topic_id: 1904, order_index: 4 }
     ];
 
+    // =========================================================================
+    // NGÂN HÀNG CÂU HỎI TOÁN 11 (KHÓA #1100 - CHUẨN SGK KNTT)
+    // =========================================================================
+    const NHCH_COURSE_11 = {
+        id: 1100,
+        title: "NHCH Toán 11 (Chuẩn SGK KNTT)",
+        tag: "nhch11",
+        tag_label: "Ngân Hàng Câu Hỏi 11",
+        course_type: "question_bank",
+        price: 0,
+        duration: "Kho câu hỏi & Dạng bài Lớp 11",
+        image_url: "assets/images/course-10.png",
+        description: "Hệ thống Ngân hàng câu hỏi Toán 11 theo khung chuẩn SGK Kết nối tri thức. Phân loại theo Chương -> Bài -> Dạng toán (tách riêng VD/VDC) -> Chùm câu hỏi -> Question Family."
+    };
+
+    const NHCH_CHAPTERS_11 = [
+        {
+            id: 1105,
+            course_id: 1100,
+            title: "Chương 5: Giới hạn. Hàm số liên tục",
+            order_index: 5
+        }
+    ];
+
+    const NHCH_LESSONS_11 = [
+        { id: 1151, chapter_id: 1105, title: "Bài 15: Giới hạn của dãy số", order_index: 1 },
+        { id: 1152, chapter_id: 1105, title: "Bài 16: Giới hạn của hàm số", order_index: 2 },
+        { id: 1153, chapter_id: 1105, title: "Bài 17: Hàm số liên tục", order_index: 3 }
+    ];
+
+    const NHCH_MATERIALS_11 = [
+        // Bài 15: Giới hạn của dãy số (7 Dạng)
+        { id: 11511, lesson_id: 1151, title: "Dạng 15.1: Định nghĩa, giới hạn đặc biệt và quy tắc tính giới hạn dãy số", type: "quiz", topic_code: "15.1", topic_id: 111501, grade: 11, level: "NB", order_index: 1 },
+        { id: 11512, lesson_id: 1151, title: "Dạng 15.2: Giới hạn dãy số dạng phân thức hữu tỉ và lũy thừa", type: "quiz", topic_code: "15.2", topic_id: 111502, grade: 11, level: "TH", order_index: 2 },
+        { id: 11513, lesson_id: 1151, title: "Dạng 15.3: Giới hạn dãy số dạng căn thức và giới hạn vô cực", type: "quiz", topic_code: "15.3", topic_id: 111503, grade: 11, level: "TH", order_index: 3 },
+        { id: 11514, lesson_id: 1151, title: "Dạng 15.4: Tổng cấp số nhân lùi vô hạn cơ bản", type: "quiz", topic_code: "15.4", topic_id: 111504, grade: 11, level: "TH", order_index: 4 },
+        { id: 11515, lesson_id: 1151, title: "Dạng 15.5: Bài toán hình học vô hạn quy về cấp số nhân lùi vô hạn", type: "quiz", topic_code: "15.5", topic_id: 111505, grade: 11, level: "VD", order_index: 5 },
+        { id: 11516, lesson_id: 1151, title: "Dạng 15.6: Bài toán thực tiễn về giới hạn dãy số và trạng thái bão hòa", type: "quiz", topic_code: "15.6", topic_id: 111506, grade: 11, level: "VD", order_index: 6 },
+        { id: 11517, lesson_id: 1151, title: "Dạng 15.7: Giới hạn dãy số nâng cao (tham số, liên hợp bậc 3, tổng sai phân & Đúng/Sai bẫy)", type: "quiz", topic_code: "15.7", topic_id: 111507, grade: 11, level: "VDC", order_index: 7 },
+
+        // Bài 16: Giới hạn của hàm số (9 Dạng)
+        { id: 11521, lesson_id: 1152, title: "Dạng 16.1: Giới hạn hữu hạn tại một điểm: thay trực tiếp và khử 0/0 đa thức", type: "quiz", topic_code: "16.1", topic_id: 111601, grade: 11, level: "NB", order_index: 1 },
+        { id: 11522, lesson_id: 1152, title: "Dạng 16.2: Giới hạn khử dạng vô định 0/0 chứa một căn thức (bậc 2 hoặc bậc 3)", type: "quiz", topic_code: "16.2", topic_id: 111602, grade: 11, level: "TH", order_index: 2 },
+        { id: 11523, lesson_id: 1152, title: "Dạng 16.3: Giới hạn hữu hạn và vô cực của hàm số tại vô cực (x -> +-oo)", type: "quiz", topic_code: "16.3", topic_id: 111603, grade: 11, level: "TH", order_index: 3 },
+        { id: 11524, lesson_id: 1152, title: "Dạng 16.4: Giới hạn một bên, giới hạn vô cực tại một điểm và đọc giới hạn từ đồ thị", type: "quiz", topic_code: "16.4", topic_id: 111604, grade: 11, level: "TH", order_index: 4 },
+        { id: 11525, lesson_id: 1152, title: "Dạng 16.5: Khử vô định 0/0 và oo-oo ghép nhiều căn khác bậc (thêm bớt hằng số / hạng tử)", type: "quiz", topic_code: "16.5", topic_id: 111605, grade: 11, level: "VD", order_index: 5 },
+        { id: 11526, lesson_id: 1152, title: "Dạng 16.6: Giới hạn hàm số dạng 0/0 chứa tham số", type: "quiz", topic_code: "16.6", topic_id: 111606, grade: 11, level: "VD", order_index: 6 },
+        { id: 11527, lesson_id: 1152, title: "Dạng 16.7: Giới hạn hàm số tại vô cực (oo/oo, oo-oo) chứa tham số", type: "quiz", topic_code: "16.7", topic_id: 111607, grade: 11, level: "VDC", order_index: 7 },
+        { id: 11528, lesson_id: 1152, title: "Dạng 16.8: Giới hạn hàm ẩn", type: "quiz", topic_code: "16.8", topic_id: 111608, grade: 11, level: "VDC", order_index: 8 },
+        { id: 11529, lesson_id: 1152, title: "Dạng 16.9: Bài toán thực tiễn về giới hạn hàm số", type: "quiz", topic_code: "16.9", topic_id: 111609, grade: 11, level: "VD", order_index: 9 },
+
+        // Bài 17: Hàm số liên tục (6 Dạng)
+        { id: 11531, lesson_id: 1153, title: "Dạng 17.1: Nhận diện tính liên tục, gián đoạn của hàm sơ cấp và xét liên tục tại điểm, trên khoảng", type: "quiz", topic_code: "17.1", topic_id: 111701, grade: 11, level: "NB", order_index: 1 },
+        { id: 11532, lesson_id: 1153, title: "Dạng 17.2: Tìm 1 tham số để hàm số liên tục (hoặc gián đoạn) tại một điểm / trên R", type: "quiz", topic_code: "17.2", topic_id: 111702, grade: 11, level: "TH", order_index: 2 },
+        { id: 11533, lesson_id: 1153, title: "Dạng 17.3: Tìm nhiều tham số để hàm số liên tục tại một điểm, nhiều điểm hoặc trên R", type: "quiz", topic_code: "17.3", topic_id: 111703, grade: 11, level: "VD", order_index: 3 },
+        { id: 11534, lesson_id: 1153, title: "Dạng 17.4: Hàm số liên tục kết hợp điều kiện giới hạn tại vô cực (+-oo)", type: "quiz", topic_code: "17.4", topic_id: 111704, grade: 11, level: "VDC", order_index: 4 },
+        { id: 11535, lesson_id: 1153, title: "Dạng 17.5: Chứng minh phương trình có nghiệm và đếm số nghiệm / giao điểm", type: "quiz", topic_code: "17.5", topic_id: 111705, grade: 11, level: "VD", order_index: 5 },
+        { id: 11536, lesson_id: 1153, title: "Dạng 17.6: Bài toán thực tiễn về hàm số phân nhánh liên tục", type: "quiz", topic_code: "17.6", topic_id: 111706, grade: 11, level: "VD", order_index: 6 }
+    ];
+
+    const ALL_NHCH_COURSES = [NHCH_COURSE_12, NHCH_COURSE_11];
+    const ALL_NHCH_CHAPTERS = [...NHCH_CHAPTERS_12, ...NHCH_CHAPTERS_11];
+    const ALL_NHCH_LESSONS = [...NHCH_LESSONS_12, ...NHCH_LESSONS_11];
+    const ALL_NHCH_MATERIALS = [...NHCH_MATERIALS_12, ...NHCH_MATERIALS_11];
+
 
     // 5. CÂU HỎI MẪU CHUẨN SƯ PHẠM LỚP 12 CHO CÁC DẠNG TOÁN
+    const SEEDED_MODULES = [
+        { materialId: 12111, masters: global.NHCH_DANG_1_1_MASTERS, variants: global.NHCH_DANG_1_1_VARIANTS },
+        { materialId: 12121, masters: global.NHCH_DANG_2_1_MASTERS, variants: global.NHCH_DANG_2_1_VARIANTS },
+        { materialId: 12122, masters: global.NHCH_DANG_2_2_MASTERS, variants: global.NHCH_DANG_2_2_VARIANTS },
+        { materialId: 12123, masters: global.NHCH_DANG_2_3_MASTERS, variants: global.NHCH_DANG_2_3_VARIANTS },
+        { materialId: 12124, masters: global.NHCH_DANG_2_4_MASTERS, variants: global.NHCH_DANG_2_4_VARIANTS },
+        { materialId: 12125, masters: global.NHCH_DANG_2_5_MASTERS, variants: global.NHCH_DANG_2_5_VARIANTS },
+        { materialId: 12126, masters: global.NHCH_DANG_2_6_MASTERS, variants: global.NHCH_DANG_2_6_VARIANTS },
+        { materialId: 12127, masters: global.NHCH_DANG_2_7_MASTERS, variants: global.NHCH_DANG_2_7_VARIANTS },
+        { materialId: 12128, masters: global.NHCH_DANG_2_8_MASTERS, variants: global.NHCH_DANG_2_8_VARIANTS },
+        { materialId: 12511, masters: global.NHCH_DANG_13_1_MASTERS, variants: global.NHCH_DANG_13_1_VARIANTS },
+        { materialId: 12512, masters: global.NHCH_DANG_13_2_MASTERS, variants: global.NHCH_DANG_13_2_VARIANTS },
+        { materialId: 12513, masters: global.NHCH_DANG_13_3_MASTERS, variants: global.NHCH_DANG_13_3_VARIANTS },
+        { materialId: 12514, masters: global.NHCH_DANG_13_4_MASTERS, variants: global.NHCH_DANG_13_4_VARIANTS },
+        { materialId: 12515, masters: global.NHCH_DANG_13_5_MASTERS, variants: global.NHCH_DANG_13_5_VARIANTS },
+        { materialId: 12516, masters: global.NHCH_DANG_13_6_MASTERS, variants: global.NHCH_DANG_13_6_VARIANTS },
+        { materialId: 12517, masters: global.NHCH_DANG_13_7_MASTERS, variants: global.NHCH_DANG_13_7_VARIANTS },
+        { materialId: 12518, masters: global.NHCH_DANG_13_8_MASTERS, variants: global.NHCH_DANG_13_8_VARIANTS },
+        ...(global.NHCH11_CD15_MODULES
+            ? Object.keys(global.NHCH11_CD15_MODULES).map(k => ({
+                materialId: Number(k),
+                masters: global.NHCH11_CD15_MODULES[k].masters,
+                variants: global.NHCH11_CD15_MODULES[k].variants
+            }))
+            : []),
+        ...(global.NHCH11_CD16_MODULES
+            ? Object.keys(global.NHCH11_CD16_MODULES).map(k => ({
+                materialId: Number(k),
+                masters: global.NHCH11_CD16_MODULES[k].masters,
+                variants: global.NHCH11_CD16_MODULES[k].variants
+            }))
+            : []),
+        ...(global.NHCH11_CD17_MODULES
+            ? Object.keys(global.NHCH11_CD17_MODULES).map(k => ({
+                materialId: Number(k),
+                masters: global.NHCH11_CD17_MODULES[k].masters,
+                variants: global.NHCH11_CD17_MODULES[k].variants
+            }))
+            : [])
+    ];
+
+    const SEEDED_MASTERS_LIST = SEEDED_MODULES.flatMap(m => Array.isArray(m.masters) ? m.masters : []);
+
     const NHCH_QUESTIONS_12 = [
-        // --- Dạng 1.1: Đọc khoảng đơn điệu từ BBT hoặc đồ thị (Học liệu 12111) ---
-        {
-            id: 1211101,
-            material_id: 12111,
-            lesson_id: 1211,
-            topic_id: 101,
-            topic_code: "1.1",
-            chuyen_de_id: 1,
-            question_type: "multiple_choice",
-            difficulty: "NB",
-            question_text: "Cho hàm số $y = f(x)$ xác định và liên tục trên $\\mathbb{R}$, có bảng biến thiên như sau:\n\n<div style=\"overflow-x:auto; margin: 12px 0;\">\n<table style=\"border-collapse: collapse; text-align: center; margin: auto; font-size: 0.95rem; border: 1px solid #CBD5E1;\">\n  <tr style=\"background: #F8FAFC; border-bottom: 1px solid #CBD5E1;\">\n    <td style=\"padding: 8px 16px; font-weight: bold; border-right: 1px solid #CBD5E1;\">$x$</td>\n    <td style=\"padding: 8px 16px;\">$-\\infty$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px;\">$-1$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px;\">$2$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px;\">$+\\infty$</td>\n  </tr>\n  <tr style=\"border-bottom: 1px solid #CBD5E1;\">\n    <td style=\"padding: 8px 16px; font-weight: bold; border-right: 1px solid #CBD5E1;\">$f'(x)$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px; color: #16A34A; font-weight: bold;\">+</td>\n    <td style=\"padding: 8px 16px;\">0</td>\n    <td style=\"padding: 8px 16px; color: #DC2626; font-weight: bold;\">-</td>\n    <td style=\"padding: 8px 16px;\">0</td>\n    <td style=\"padding: 8px 16px; color: #16A34A; font-weight: bold;\">+</td>\n    <td style=\"padding: 8px 16px;\"></td>\n  </tr>\n</table>\n</div>\n\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            options: [
-                "A. $(-1; 2)$",
-                "B. $(-\infty; -1)$",
-                "C. $(-1; +\infty)$",
-                "D. $(0; 2)$"
-            ],
-            correct_option: 1,
-            explanation: "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'(x) > 0$ trên các khoảng $(-\infty; -1)$ và $(2; +\infty)$.</p><p>Do đó hàm số $y = f(x)$ đồng biến trên khoảng $(-\infty; -1)$ và khoảng $(2; +\infty)$.</p><p>Đối chiếu các phương án, chọn <strong>B</strong>.</p>"
-        },
-        {
-            id: 1211102,
-            material_id: 12111,
-            lesson_id: 1211,
-            topic_id: 101,
-            topic_code: "1.1",
-            chuyen_de_id: 1,
-            question_type: "multiple_choice",
-            difficulty: "TH",
-            question_text: "Cho hàm số $y = f(x)$ xác định và liên tục trên $\\mathbb{R}$, có bảng xét dấu của đạo hàm $f'(x)$ như sau:\n\n<div style=\"overflow-x:auto; margin: 12px 0;\">\n<table style=\"border-collapse: collapse; text-align: center; margin: auto; font-size: 0.95rem; border: 1px solid #CBD5E1;\">\n  <tr style=\"background: #F8FAFC; border-bottom: 1px solid #CBD5E1;\">\n    <td style=\"padding: 8px 16px; font-weight: bold; border-right: 1px solid #CBD5E1;\">$x$</td>\n    <td style=\"padding: 8px 16px;\">$-\\infty$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px;\">$0$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px;\">$1$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px;\">$+\\infty$</td>\n  </tr>\n  <tr style=\"border-bottom: 1px solid #CBD5E1;\">\n    <td style=\"padding: 8px 16px; font-weight: bold; border-right: 1px solid #CBD5E1;\">$f'(x)$</td>\n    <td style=\"padding: 8px 16px;\"></td>\n    <td style=\"padding: 8px 16px; color: #DC2626; font-weight: bold;\">-</td>\n    <td style=\"padding: 8px 16px;\">0</td>\n    <td style=\"padding: 8px 16px; color: #16A34A; font-weight: bold;\">+</td>\n    <td style=\"padding: 8px 16px;\">0</td>\n    <td style=\"padding: 8px 16px; color: #DC2626; font-weight: bold;\">-</td>\n    <td style=\"padding: 8px 16px;\"></td>\n  </tr>\n</table>\n</div>\n\nHàm số nghịch biến trên khoảng nào dưới đây?",
-            options: [
-                "A. $(0; 1)$",
-                "B. $(-\infty; 1)$",
-                "C. $(1; +\infty)$",
-                "D. $(0; +\infty)$"
-            ],
-            correct_option: 2,
-            explanation: "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'(x) < 0$ trên các khoảng $(-\infty; 0)$ và $(1; +\infty)$.</p><p>Do đó hàm số nghịch biến trên các khoảng $(-\infty; 0)$ và $(1; +\infty)$. Chọn đáp án <strong>C</strong>.</p>"
-        },
+        // --- Các Dạng toán đã chuẩn hóa từ các file js/nhch-dang-*-data.js ---
+        ...SEEDED_MASTERS_LIST,
 
         // --- Dạng 1.2: Đọc điểm cực trị, giá trị cực trị từ BBT hoặc đồ thị (Học liệu 12112) ---
         {
@@ -183,20 +277,22 @@
             // Đảm bảo các khóa cũ có course_type = 'standard'
             courses = courses.map(c => ({
                 ...c,
-                course_type: c.course_type || (c.id === 1200 ? 'question_bank' : 'standard')
+                course_type: c.course_type || ((c.id === 1200 || c.id === 1100) ? 'question_bank' : 'standard')
             }));
 
-            const existingNhchIdx = courses.findIndex(c => c.id === 1200);
-            if (existingNhchIdx !== -1) {
-                courses[existingNhchIdx] = { ...courses[existingNhchIdx], ...NHCH_COURSE_12 };
-            } else {
-                courses.push(NHCH_COURSE_12);
-            }
+            ALL_NHCH_COURSES.forEach(bankCourse => {
+                const existingNhchIdx = courses.findIndex(c => c.id === bankCourse.id);
+                if (existingNhchIdx !== -1) {
+                    courses[existingNhchIdx] = { ...courses[existingNhchIdx], ...bankCourse };
+                } else {
+                    courses.push(bankCourse);
+                }
+            });
             localStorage.setItem('db_courses', JSON.stringify(courses));
 
             // 2. Đồng bộ Chương (db_chapters)
             let chapters = JSON.parse(localStorage.getItem('db_chapters')) || [];
-            NHCH_CHAPTERS_12.forEach(newCh => {
+            ALL_NHCH_CHAPTERS.forEach(newCh => {
                 const idx = chapters.findIndex(c => c.id === newCh.id);
                 if (idx !== -1) {
                     chapters[idx] = { ...chapters[idx], ...newCh };
@@ -208,7 +304,7 @@
 
             // 3. Đồng bộ Bài học (db_lessons)
             let lessons = JSON.parse(localStorage.getItem('db_lessons')) || [];
-            NHCH_LESSONS_12.forEach(newL => {
+            ALL_NHCH_LESSONS.forEach(newL => {
                 const idx = lessons.findIndex(l => l.id === newL.id);
                 if (idx !== -1) {
                     lessons[idx] = { ...lessons[idx], ...newL };
@@ -220,7 +316,7 @@
 
             // 4. Đồng bộ Học liệu Dạng toán (db_materials)
             let materials = JSON.parse(localStorage.getItem('db_materials')) || [];
-            NHCH_MATERIALS_12.forEach(newM => {
+            ALL_NHCH_MATERIALS.forEach(newM => {
                 const idx = materials.findIndex(m => m.id === newM.id);
                 if (idx !== -1) {
                     materials[idx] = { ...materials[idx], ...newM };
@@ -229,6 +325,39 @@
                 }
             });
             localStorage.setItem('db_materials', JSON.stringify(materials));
+
+            // 4B. Di trú sạch dữ liệu Bài 2 khi tách Dạng 2.1 -> 2.1 (BBT) + 2.2 (Đồ thị) và dời 2.3..2.8
+            const BAI2_SCHEMA_VERSION = '2.18_nhch12_polish_std_v1';
+            if (localStorage.getItem('toansmart_bai2_schema_v') !== BAI2_SCHEMA_VERSION) {
+                const isOldBai2SeedId = (id) => /^(?:12111|1212[1-8]|1251[1-8]|1151[1-7]|1152[1-9]|1153[1-6])\d{2}(?:\d{2})?$/.test(String(id || ''));
+                try {
+                    const prevDbQ = JSON.parse(localStorage.getItem('db_questions') || '[]');
+                    if (Array.isArray(prevDbQ)) {
+                        localStorage.setItem('db_questions', JSON.stringify(prevDbQ.filter(q => q && !isOldBai2SeedId(q.id))));
+                    }
+                } catch (e) {}
+                for (const mId of [12111,12121,12122,12123,12124,12125,12126,12127,12128,12511,12512,12513,12514,12515,12516,12517,12518,11511,11512,11513,11514,11515,11516,11517,11521,11522,11523,11524,11525,11526,11527,11528,11529,11531,11532,11533,11534,11535,11536]) {
+                    try {
+                        const prevMq = JSON.parse(localStorage.getItem('toansmart_mq_' + mId) || '[]');
+                        if (Array.isArray(prevMq)) {
+                            const kept = prevMq.filter(q => q && !isOldBai2SeedId(q.id));
+                            if (kept.length > 0) localStorage.setItem('toansmart_mq_' + mId, JSON.stringify(kept));
+                            else localStorage.removeItem('toansmart_mq_' + mId);
+                        }
+                    } catch (e) {}
+                    localStorage.removeItem('quiz_state_' + mId);
+                }
+                try {
+                    const prevFam = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}');
+                    if (prevFam && typeof prevFam === 'object') {
+                        Object.keys(prevFam).forEach(k => {
+                            if (/^(?:12111|1212[1-8]|1251[1-8]|1151[1-7]|1152[1-9]|1153[1-6])\d{2}$/.test(String(k))) delete prevFam[k];
+                        });
+                        localStorage.setItem('toansmart_question_families', JSON.stringify(prevFam));
+                    }
+                } catch (e) {}
+                localStorage.setItem('toansmart_bai2_schema_v', BAI2_SCHEMA_VERSION);
+            }
 
             // 5. Đảm bảo quyền Admin luôn sẵn sàng trên localhost
             if (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
@@ -254,10 +383,41 @@
             });
             localStorage.setItem('db_questions', JSON.stringify(questions));
 
-            // 6. Gán sẵn câu hỏi vào các học liệu Quiz tương ứng
-            // Dạng 1.1: Material 12111
-            const q12111 = NHCH_QUESTIONS_12.filter(q => q.material_id === 12111);
-            localStorage.setItem('toansmart_mq_12111', JSON.stringify(q12111));
+            // 6. Gán sẵn câu hỏi vào các học liệu Quiz tương ứng (Merge thông minh để không mất câu hỏi giáo viên tự nạp)
+            SEEDED_MODULES.forEach(mod => {
+                if (!Array.isArray(mod.masters) || mod.masters.length === 0) return;
+                const mqKey = 'toansmart_mq_' + mod.materialId;
+                const seededForMat = NHCH_QUESTIONS_12.filter(q => q.material_id === mod.materialId);
+                let existingMq = [];
+                try { existingMq = JSON.parse(localStorage.getItem(mqKey) || '[]'); } catch (e) {}
+                const seedIds = new Set(seededForMat.map(q => String(q.id)));
+                const customMq = Array.isArray(existingMq)
+                    ? existingMq.filter(item => item && !seedIds.has(String(item.id)))
+                    : [];
+                localStorage.setItem(mqKey, JSON.stringify([...seededForMat, ...customMq]));
+            });
+
+            // 6B. Đồng bộ các nhóm Biến thể (Question Family) vào localStorage
+            let familiesMap = {};
+            try { familiesMap = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}'); } catch (e) {}
+            let hasSeededVariants = false;
+            SEEDED_MODULES.forEach(mod => {
+                if (!mod.variants || typeof mod.variants !== 'object') return;
+                hasSeededVariants = true;
+                Object.keys(mod.variants).forEach(masterId => {
+                    const seededVars = mod.variants[masterId] || [];
+                    const prevList = Array.isArray(familiesMap[masterId]) ? familiesMap[masterId] : [];
+                    const seededVarIds = new Set(seededVars.map(v => String(v.id)));
+                    const extraUserVars = prevList.filter(v => v && !seededVarIds.has(String(v.id)));
+                    familiesMap[masterId] = [...seededVars, ...extraUserVars];
+                });
+            });
+            if (hasSeededVariants) {
+                localStorage.setItem('toansmart_question_families', JSON.stringify(familiesMap));
+                if (global.QuestionFamilyEngine && typeof global.QuestionFamilyEngine.loadLocalCache === 'function') {
+                    global.QuestionFamilyEngine.loadLocalCache();
+                }
+            }
 
             // Dạng 1.2: Material 12112
             const q12112 = NHCH_QUESTIONS_12.filter(q => q.material_id === 12112);
@@ -287,7 +447,7 @@
                 }
             }
 
-            console.log("✅ [QuestionBankSeed] Đã đồng bộ thành công NHCH Toán 12 (Chương 1 & Chương 6) và câu hỏi chuẩn vào LocalStorage!");
+            console.log("✅ [QuestionBankSeed] Đã đồng bộ thành công NHCH Toán 12 (Chương 1, Chương 5 & Chương 6) và câu hỏi chuẩn vào LocalStorage!");
         } catch (e) {
             console.warn("Lỗi khi seed dữ liệu NHCH vào LocalStorage:", e);
         }
@@ -301,12 +461,27 @@
     global.NHCH_CHAPTERS_12 = NHCH_CHAPTERS_12;
     global.NHCH_LESSONS_12 = NHCH_LESSONS_12;
     global.NHCH_MATERIALS_12 = NHCH_MATERIALS_12;
+    global.NHCH_COURSE_11 = NHCH_COURSE_11;
+    global.NHCH_CHAPTERS_11 = NHCH_CHAPTERS_11;
+    global.NHCH_LESSONS_11 = NHCH_LESSONS_11;
+    global.NHCH_MATERIALS_11 = NHCH_MATERIALS_11;
     global.QuestionBankSeed = {
         seed: seedQuestionBankData,
-        getBankCourse: () => NHCH_COURSE_12,
-        getBankChapters: () => NHCH_CHAPTERS_12,
-        getBankLessons: () => NHCH_LESSONS_12,
-        getBankMaterials: () => NHCH_MATERIALS_12,
+        getBankCourse: (courseId = 1200) => ALL_NHCH_COURSES.find(c => c.id == courseId) || NHCH_COURSE_12,
+        getBankCourses: () => ALL_NHCH_COURSES,
+        getQuestionBankCourse: (courseId = 1200) => {
+            const c = ALL_NHCH_COURSES.find(item => item.id == courseId) || NHCH_COURSE_12;
+            return {
+                ...c,
+                chapters: ALL_NHCH_CHAPTERS.filter(ch => ch.course_id == c.id).map(ch => ({
+                    ...ch,
+                    lessons: ALL_NHCH_LESSONS.filter(l => l.chapter_id === ch.id)
+                }))
+            };
+        },
+        getBankChapters: (courseId) => courseId ? ALL_NHCH_CHAPTERS.filter(ch => ch.course_id == courseId) : ALL_NHCH_CHAPTERS,
+        getBankLessons: () => ALL_NHCH_LESSONS,
+        getBankMaterials: () => ALL_NHCH_MATERIALS,
         getBankQuestions: () => NHCH_QUESTIONS_12,
         getQuestionsByMaterial: (mId) => NHCH_QUESTIONS_12.filter(q => q.material_id === mId)
     };
