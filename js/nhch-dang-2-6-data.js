@@ -2,6 +2,63 @@
 (function(global) {
     global.NHCH_DANG_2_6_MASTERS = [
     {
+        "id": 1212605,
+        "family_id": 1212605,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12126,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 206,
+        "topic_code": "2.6",
+        "chuyen_de_id": 2,
+        "question_type": "multiple_choice",
+        "difficulty": "VD",
+        "question_text": "Một phần lát cắt của dãy núi có độ cao tính bằng mét được mô tả bởi hàm số:\n$$y = h\\left(x\\right) = -\\dfrac{1}{1320000}x^3 + \\dfrac{9}{3520}x^2 - \\dfrac{81}{44}x + 840 \\quad \\left(0 \\le x \\le 2000\\right)$$[[HINH]]\nTrên đoạn$\\left[0; 2000\\right]$ của lát cắt dãy núi, nơi thấp nhất có tọa độ là",
+        "options": [
+            "A. $\\left(360; \\dfrac{26031}{55}\\right)$.",
+            "B. $\\left(440; \\dfrac{6907}{15}\\right)$.",
+            "C. $\\left(480; \\dfrac{25392}{55}\\right)$.",
+            "D. $\\left(450; \\dfrac{7365}{16}\\right)$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $h\\left(x\\right) = -\\dfrac{1}{1320000}x^3 + \\dfrac{9}{3520}x^2 - \\dfrac{81}{44}x + 840$ trên đoạn $\\left[0; 2000\\right]$.</p><p>Đạo hàm $h'\\left(x\\right) = -\\dfrac{3}{1320000}x^2 + \\dfrac{18}{3520}x - \\dfrac{81}{44} = -\\dfrac{1}{440000}x^2 + \\dfrac{9}{1760}x - \\dfrac{81}{44}$.</p><p>Cho $h'\\left(x\\right) = 0 \\Leftrightarrow -x^2 + 2250x - 810000 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 450\\\\x = 1800\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Ta tính các giá trị:</p><p>$h\\left(0\\right) = 840$.</p><p>$h\\left(450\\right) = \\dfrac{7365}{16} = 460{,}3125$.</p><p>$h\\left(1800\\right) = \\dfrac{15315}{11} \\approx 1392{,}27$.</p><p>$h\\left(2000\\right) = \\dfrac{43720}{33} \\approx 1324{,}85$.</p><p>So sánh các giá trị, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0; 2000\\right]$ là $h\\left(450\\right) = \\dfrac{7365}{16}$.</p><p>Vậy nơi thấp nhất có tọa độ là $\\left( 450; \\dfrac{7365}{16} \\right)$.</p>",
+        "skill_tag": "Dạng 2.6",
+        "family_key": "2.6|TT|lat_cat_dia_hinh_bac3__q01",
+        "family_title": "Bài toán thực tiễn tìm tọa độ điểm thấp/cao nhất (có...",
+        "family_description": "Tìm tọa độ (x; h(x)) cực tiểu trên đoạn [0; 2000] với hệ số phân số lớn.",
+        "family_label": "Bài toán thực tiễn tìm tọa độ điểm thấp/cao nhất (có...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "5. Giải bài toán thực tiễn quy về giá trị lớn nhất, nhỏ nhất (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "Bài toán thực tiễn tìm tọa độ điểm thấp/cao nhất (có...",
+            "family_description": "Tìm tọa độ (x; h(x)) cực tiểu trên đoạn [0; 2000] với hệ số phân số lớn.",
+            "cluster_title": "Bài toán thực tiễn mô hình hàm bậc ba"
+        },
+        "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-0.3,0) -- (4.5,0) node[below]{$x$};\n\\draw[->] (0,-0.3) -- (0,4.5) node[above right]{$y$};\n\\draw[line width=0.8pt] (-0.08,1) -- (0.08,1) node[left]{$500$};\n\\draw[line width=0.8pt] (-0.08,2) -- (0.08,2) node[left]{$1000$};\n\\draw[line width=0.8pt] (-0.08,3) -- (0.08,3) node[left]{$1500$};\n\\draw[line width=0.8pt] (-0.08,4) -- (0.08,4) node[left]{$2000$};\n\\draw[line width=0.8pt] (4,-0.08) -- (4,0.08) node[below]{$2000$};\n\\node[below left] at (0,0) {$O$};\n\\draw[blue, line width=1.6pt] plot[smooth] coordinates {(0,1.68) (0.5,1.06) (0.9,0.92) (1.5,1.16) (2.2,1.80) (3.0,2.55) (3.6,2.78) (4.0,2.65)};\n\\draw[dashed] (4,2.65) -- (4,0);\n\\node[above] at (2.0,3.0) {$y = h(x)$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Nơi thấp nhất trên đoạn $\\left[0; 2000\\right]$ tương ứng với điểm đạt GTNN của hàm số $h\\left(x\\right)$ trên đoạn đó."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính đạo hàm $h'\\left(x\\right)$ rồi quy đồng mẫu chung để đưa $h'\\left(x\\right)=0$ về phương trình bậc hai hệ số nguyên gọn đẹp."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Sau khi tìm được hoành độ $x_0$ có giá trị $h\\left(x_0\\right)$ nhỏ nhất, đối chiếu cẩn thận cả hai tọa độ $\\left(x_0; h\\left(x_0\\right)\\right)$ dưới dạng phân số tối giản."
+            }
+        ],
+        "fallback_image_url": "assets/images/nhch/bai-2/ref-2-5-1212502.webp",
+        "cluster_key": "2.6|CL|thuc_tien_bac3",
+        "cluster_title": "Bài toán thực tiễn mô hình hàm bậc ba",
+        "cluster_description": "Thiết lập hàm bậc ba theo biến thực tế, tìm GTLN/GTNN trên đoạn ràng buộc."
+    },
+    {
         "id": 1212601,
         "family_id": 1212601,
         "is_master": true,
@@ -67,7 +124,7 @@
         "question_text": "Hiệu quả nhiên liệu $E$, tính bằng số kilômét đi được trên mỗi lít xăng ( $\\text{km/l}$ ), của một mẫu xe ô tô được mô hình hóa theo tốc độ $v$ ( $\\text{km/h}$ ) bằng công thức sau: $E\\left(v\\right) = -0{,}000025v^3 + 0{,}003v^2 + 13{,}5$. Mô hình này được áp dụng cho các tốc độ $v$ từ $20\\ \\text{km/h}$ đến $120\\ \\text{km/h}$ ( $20 \\le v \\le 120$ ). Tìm giá trị nhiên liệu hiệu quả nhất (tức là đi được nhiều km nhất trên mỗi lít xăng, làm tròn kết quả đến hàng phần mười)?",
         "options": [],
         "correct_option": "19,9",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Bài toán yêu cầu tìm giá trị lớn nhất của hàm số $E\\left(v\\right) = -0{,}000025v^3 + 0{,}003v^2 + 13{,}5$ trên đoạn $\\left[20; 120\\right]$.</p><p>Ta có đạo hàm $E'\\left(v\\right) = -0{,}000075v^2 + 0{,}006v$.</p><p>Cho $E'\\left(v\\right) = 0 \\Leftrightarrow -0{,}000075v^2 + 0{,}006v = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}v = 0 \\ \\left(\\text{loai}\\right)\\\\v = 80 \\ \\left(\\text{nhan}\\right)\\end{array} \\end{aligned}\\right.$.</p><p>Ta tính các giá trị của hàm số tại các điểm đầu mút và điểm cực trị trên đoạn $\\left[20; 120\\right]$:</p><p>$E\\left(20\\right) = -0{,}000025 \\cdot 20^3 + 0{,}003 \\cdot 20^2 + 13{,}5 = 14{,}5$.</p><p>$E\\left(80\\right) = -0{,}000025 \\cdot 80^3 + 0{,}003 \\cdot 80^2 + 13{,}5 = 19{,}9$.</p><p>$E\\left(120\\right) = -0{,}000025 \\cdot 120^3 + 0{,}003 \\cdot 120^2 + 13{,}5 = 13{,}5$.</p><p>So sánh các giá trị trên, ta thấy $\\max\\limits_{v \\in \\left[20; 120\\right]} E\\left(v\\right) = 19{,}9$ đạt được tại $v = 80$.</p><p>Vậy giá trị nhiên liệu hiệu quả nhất là $19{,}9\\ \\left(\\text{km/l}\\right)$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Bài toán yêu cầu tìm giá trị lớn nhất của hàm số $E\\left(v\\right) = -0{,}000025v^3 + 0{,}003v^2 + 13{,}5$ trên đoạn $\\left[20; 120\\right]$.</p><p>Ta có đạo hàm $E'\\left(v\\right) = -0{,}000075v^2 + 0{,}006v$.</p><p>Cho $E'\\left(v\\right) = 0 \\Leftrightarrow -0{,}000075v^2 + 0{,}006v = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}v = 0 \\ \\left(\\text{loai}\\right)\\\\v = 80 \\ \\left(\\text{nhan}\\right)\\end{array} \\end{aligned}\\right.$.</p><p>Ta tính các giá trị của hàm số tại các điểm đầu mút và điểm cực trị trên đoạn $\\left[20; 120\\right]$:</p><p>$E\\left(20\\right) = -0{,}000025 \\cdot 20^3 + 0{,}003 \\cdot 20^2 + 13{,}5 = 14{,}5$.</p><p>$E\\left(80\\right) = -0{,}000025 \\cdot 80^3 + 0{,}003 \\cdot 80^2 + 13{,}5 = 19{,}9$.</p><p>$E\\left(120\\right) = -0{,}000025 \\cdot 120^3 + 0{,}003 \\cdot 120^2 + 13{,}5 = 13{,}5$.</p><p>So sánh các giá trị trên, ta thấy $\\max\\limits_{v \\in \\left[20; 120\\right]} E\\left(v\\right) = 19{,}9$ đạt được tại $v = 80$.</p><p>Vậy giá trị nhiên liệu hiệu quả nhất là $19{,}9\\ \\left(\\text{km/l}\\right)$.</p>",
         "skill_tag": "Dạng 2.6",
         "family_key": "2.6|TT|mo_hinh_bac3__q02",
         "family_title": "Hiệu quả nhiên liệu $E$, tính bằng số kilômét đi...",
@@ -198,63 +255,6 @@
         ]
     },
     {
-        "id": 1212605,
-        "family_id": 1212605,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12126,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 206,
-        "topic_code": "2.6",
-        "chuyen_de_id": 2,
-        "question_type": "multiple_choice",
-        "difficulty": "VD",
-        "question_text": "Một phần lát cắt của dãy núi có độ cao tính bằng mét được mô tả bởi hàm số:\n$$y = h\\left(x\\right) = -\\dfrac{1}{1320000}x^3 + \\dfrac{9}{3520}x^2 - \\dfrac{81}{44}x + 840 \\quad \\left(0 \\le x \\le 2000\\right)$$[[HINH]]\nTrên đoạn$\\left[0; 2000\\right]$ của lát cắt dãy núi, nơi thấp nhất có tọa độ là",
-        "options": [
-            "A. $\\left(360; \\dfrac{26031}{55}\\right)$.",
-            "B. $\\left(440; \\dfrac{6907}{15}\\right)$.",
-            "C. $\\left(480; \\dfrac{25392}{55}\\right)$.",
-            "D. $\\left(450; \\dfrac{7365}{16}\\right)$."
-        ],
-        "correct_option": 3,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $h\\left(x\\right) = -\\dfrac{1}{1320000}x^3 + \\dfrac{9}{3520}x^2 - \\dfrac{81}{44}x + 840$ trên đoạn $\\left[0; 2000\\right]$.</p><p>Đạo hàm $h'\\left(x\\right) = -\\dfrac{3}{1320000}x^2 + \\dfrac{18}{3520}x - \\dfrac{81}{44} = -\\dfrac{1}{440000}x^2 + \\dfrac{9}{1760}x - \\dfrac{81}{44}$.</p><p>Cho $h'\\left(x\\right) = 0 \\Leftrightarrow -x^2 + 2250x - 810000 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 450\\\\x = 1800\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Ta tính các giá trị:</p><p>$h\\left(0\\right) = 840$.</p><p>$h\\left(450\\right) = \\dfrac{7365}{16} = 460{,}3125$.</p><p>$h\\left(1800\\right) = \\dfrac{15315}{11} \\approx 1392{,}27$.</p><p>$h\\left(2000\\right) = \\dfrac{43720}{33} \\approx 1324{,}85$.</p><p>So sánh các giá trị, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0; 2000\\right]$ là $h\\left(450\\right) = \\dfrac{7365}{16}$.</p><p>Vậy nơi thấp nhất có tọa độ là $\\left( 450; \\dfrac{7365}{16} \\right)$.</p>",
-        "skill_tag": "Dạng 2.6",
-        "family_key": "2.6|TT|lat_cat_dia_hinh_bac3__q01",
-        "family_title": "Bài toán thực tiễn tìm tọa độ điểm thấp/cao nhất (có...",
-        "family_description": "Tìm tọa độ (x; h(x)) cực tiểu trên đoạn [0; 2000] với hệ số phân số lớn.",
-        "family_label": "Bài toán thực tiễn tìm tọa độ điểm thấp/cao nhất (có...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "5. Giải bài toán thực tiễn quy về giá trị lớn nhất, nhỏ nhất (Giải).docx",
-            "sourceQuestionNumber": 1,
-            "family_title": "Bài toán thực tiễn tìm tọa độ điểm thấp/cao nhất (có...",
-            "family_description": "Tìm tọa độ (x; h(x)) cực tiểu trên đoạn [0; 2000] với hệ số phân số lớn.",
-            "cluster_title": "Bài toán thực tiễn mô hình hàm bậc ba"
-        },
-        "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-0.3,0) -- (4.5,0) node[below]{$x$};\n\\draw[->] (0,-0.3) -- (0,4.5) node[above right]{$y$};\n\\draw[line width=0.8pt] (-0.08,1) -- (0.08,1) node[left]{$500$};\n\\draw[line width=0.8pt] (-0.08,2) -- (0.08,2) node[left]{$1000$};\n\\draw[line width=0.8pt] (-0.08,3) -- (0.08,3) node[left]{$1500$};\n\\draw[line width=0.8pt] (-0.08,4) -- (0.08,4) node[left]{$2000$};\n\\draw[line width=0.8pt] (4,-0.08) -- (4,0.08) node[below]{$2000$};\n\\node[below left] at (0,0) {$O$};\n\\draw[blue, line width=1.6pt] plot[smooth] coordinates {(0,1.68) (0.5,1.06) (0.9,0.92) (1.5,1.16) (2.2,1.80) (3.0,2.55) (3.6,2.78) (4.0,2.65)};\n\\draw[dashed] (4,2.65) -- (4,0);\n\\node[above] at (2.0,3.0) {$y = h(x)$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Nơi thấp nhất trên đoạn $\\left[0; 2000\\right]$ tương ứng với điểm đạt GTNN của hàm số $h\\left(x\\right)$ trên đoạn đó."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Tính đạo hàm $h'\\left(x\\right)$ rồi quy đồng mẫu chung để đưa $h'\\left(x\\right)=0$ về phương trình bậc hai hệ số nguyên gọn đẹp."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Sau khi tìm được hoành độ $x_0$ có giá trị $h\\left(x_0\\right)$ nhỏ nhất, đối chiếu cẩn thận cả hai tọa độ $\\left(x_0; h\\left(x_0\\right)\\right)$ dưới dạng phân số tối giản."
-            }
-        ],
-        "fallback_image_url": "assets/images/nhch/bai-2/ref-2-5-1212502.webp",
-        "cluster_key": "2.6|CL|thuc_tien_bac3",
-        "cluster_title": "Bài toán thực tiễn mô hình hàm bậc ba",
-        "cluster_description": "Thiết lập hàm bậc ba theo biến thực tế, tìm GTLN/GTNN trên đoạn ràng buộc."
-    },
-    {
         "id": 1212606,
         "family_id": 1212606,
         "is_master": true,
@@ -358,12 +358,12 @@
 ];
 
     global.NHCH_DANG_2_6_VARIANTS = {
-    "1212601": [],
-    "1212602": [],
-    "1212603": [],
-    "1212604": [],
-    "1212605": [],
-    "1212606": [],
-    "1212607": []
+  "1212601": [],
+  "1212602": [],
+  "1212603": [],
+  "1212604": [],
+  "1212605": [],
+  "1212606": [],
+  "1212607": []
 };
 })(typeof window !== 'undefined' ? window : this);

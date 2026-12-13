@@ -470,55 +470,69 @@
 ];
 
     global.NHCH_DANG_2_5_VARIANTS = {
-    "1212501": [
+  "1212501": [
+    {
+      "id": 121250101,
+      "family_id": 1212501,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12125,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 205,
+      "topic_code": "2.5",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $y = \\left(x - 3\\right)^2 \\mathrm{e}^x$ trên đoạn $\\left[0;2\\right]$ bằng",
+      "options": [
+        "A. $9$.",
+        "B. $\\mathrm{e}^2$.",
+        "C. $0$.",
+        "D. $4\\mathrm{e}$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = \\left(x - 3\\right)^2 \\mathrm{e}^x$ trên đoạn $\\left[0;2\\right]$.</p><p>Ta có $y' = 2\\left(x - 3\\right)\\mathrm{e}^x + \\left(x - 3\\right)^2 \\mathrm{e}^x = \\left(x - 3\\right)\\left(x - 1\\right)\\mathrm{e}^x$.</p><p>Cho $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;2\\right]\\\\x = 3 \\notin \\left[0;2\\right].\\end{array}\\right$.</p><p>Ta có $y\\left(0\\right) = 9$; $y\\left(1\\right) = 4\\mathrm{e}$; $y\\left(2\\right) = \\mathrm{e}^2$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0;2\\right]$ bằng $\\mathrm{e}^2$.</p>",
+      "skill_tag": "Dạng 2.5",
+      "family_key": "2.5|CT|ham_mu_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm số mũ trên đoạn [a; b]",
+      "family_description": "Dùng quy tắc đạo hàm tích/hợp với e^u, giải f'(x)=0 (vì e^u > 0) và so sánh giá trị.",
+      "family_label": "GTLN/GTNN hàm số mũ trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "4. Tìm giá trị lớn nhất, nhỏ nhất của hàm lượng giác, mũ, logarit, căn thức (Giải).docx",
+        "sourceQuestionNumber": 2,
+        "family_title": "GTLN/GTNN hàm số mũ trên đoạn [a; b]",
+        "family_description": "Dùng quy tắc đạo hàm tích/hợp với e^u, giải f'(x)=0 (vì e^u > 0) và so sánh giá trị.",
+        "cluster_title": "GTLN/GTNN hàm số mũ trên đoạn"
+      },
+      "cluster_key": "2.5|CL|ham_mu",
+      "cluster_title": "GTLN/GTNN hàm số mũ trên đoạn",
+      "cluster_description": "Tính đạo hàm hàm mũ và so sánh giá trị tại các điểm tới hạn và đầu mút.",
+      "pedagogical_hints": [
         {
-            "id": 121250101,
-            "family_id": 1212501,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12125,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 205,
-            "topic_code": "2.5",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $y = \\left(x - 3\\right)^2 \\mathrm{e}^x$ trên đoạn $\\left[0;2\\right]$ bằng",
-            "options": [
-                "A. $9$.",
-                "B. $\\mathrm{e}^2$.",
-                "C. $0$.",
-                "D. $4\\mathrm{e}$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = \\left(x - 3\\right)^2 \\mathrm{e}^x$ trên đoạn $\\left[0;2\\right]$.</p><p>Ta có $y' = 2\\left(x - 3\\right)\\mathrm{e}^x + \\left(x - 3\\right)^2 \\mathrm{e}^x = \\left(x - 3\\right)\\left(x - 1\\right)\\mathrm{e}^x$.</p><p>Cho $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;2\\right]\\\\x = 3 \\notin \\left[0;2\\right].\\end{array}\\right$.</p><p>Ta có $y\\left(0\\right) = 9$; $y\\left(1\\right) = 4\\mathrm{e}$; $y\\left(2\\right) = \\mathrm{e}^2$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0;2\\right]$ bằng $\\mathrm{e}^2$.</p>",
-            "skill_tag": "Dạng 2.5",
-            "family_key": "2.5|CT|ham_mu_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm số mũ trên đoạn [a; b]",
-            "family_description": "Dùng quy tắc đạo hàm tích/hợp với e^u, giải f'(x)=0 (vì e^u > 0) và so sánh giá trị.",
-            "family_label": "GTLN/GTNN hàm số mũ trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "4. Tìm giá trị lớn nhất, nhỏ nhất của hàm lượng giác, mũ, logarit, căn thức (Giải).docx",
-                "sourceQuestionNumber": 2,
-                "family_title": "GTLN/GTNN hàm số mũ trên đoạn [a; b]",
-                "family_description": "Dùng quy tắc đạo hàm tích/hợp với e^u, giải f'(x)=0 (vì e^u > 0) và so sánh giá trị.",
-                "cluster_title": "GTLN/GTNN hàm số mũ trên đoạn"
-            },
-            "cluster_key": "2.5|CL|ham_mu",
-            "cluster_title": "GTLN/GTNN hàm số mũ trên đoạn",
-            "cluster_description": "Tính đạo hàm hàm mũ và so sánh giá trị tại các điểm tới hạn và đầu mút."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm chứa $\\mathrm{e}^x$ hoặc $\\mathrm{e}^{-x}$ xác định và liên tục trên toàn $\\mathbb{R}$, áp dụng quy trình tìm GTLN/GTNN trên đoạn như bình thường."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y'$ bằng công thức đạo hàm tích $\\left(u\\cdot\\mathrm{e}^{kx}\\right)' = \\left(u' + k u\\right)\\mathrm{e}^{kx}$, đặt nhân tử $\\mathrm{e}^{kx} > 0$ để giải $y'=0$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi so sánh các kết quả chứa $\\mathrm{e}$, dùng giá trị gần đúng $\\mathrm{e} \\approx 2{,}718$ và chú ý yêu cầu làm tròn của đề bài."
         }
-    ],
-    "1212502": [],
-    "1212503": [],
-    "1212504": [],
-    "1212505": [],
-    "1212506": [],
-    "1212507": [],
-    "1212508": [],
-    "1212509": []
+      ]
+    }
+  ],
+  "1212502": [],
+  "1212503": [],
+  "1212504": [],
+  "1212505": [],
+  "1212506": [],
+  "1212507": [],
+  "1212508": [],
+  "1212509": []
 };
 })(typeof window !== 'undefined' ? window : this);

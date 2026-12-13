@@ -1910,6 +1910,12 @@
 
                         </button>
 
+                        <button class="btn btn-outline" id="qbAssignClassBtn" onclick="assignSelectedQBQuestionsToClass()" disabled style="width: auto; border: 1.5px solid #4F46E5; color: #4F46E5; background: #EEF2FF; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; opacity: 0.55; cursor: not-allowed;">
+
+                            <i class="fa-solid fa-paper-plane" style="color: #4F46E5;"></i> Giao cho lớp (<span id="qbSelectedAssignCount">0</span>)
+
+                        </button>
+
                         <button class="btn btn-outline" id="qbImportWordBtn" style="width: auto; border: 1.5px solid #10B981; color: #059669; background: #ECFDF5; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
 
                             <i class="fa-solid fa-file-word" style="color: #10B981;"></i> Import file Word (.docx)
@@ -2213,7 +2219,7 @@
 
     <script src="js/config.js"></script>
     <script src="js/local-secrets.js"></script>
-    <script src="js/gemini-key-manager.js?v=1.1"></script>
+    <script src="js/gemini-key-manager.js?v=1.3"></script>
     <script src="js/nhch-dang-1-1-data.js?v=6.0"></script>
     <script src="js/nhch-dang-2-1-data.js?v=6.0"></script>
     <script src="js/nhch-dang-2-2-data.js?v=6.0"></script>
@@ -2231,6 +2237,7 @@
     <script src="js/nhch-dang-13-6-data.js?v=6.1"></script>
     <script src="js/nhch-dang-13-7-data.js?v=6.1"></script>
     <script src="js/nhch-dang-13-8-data.js?v=6.1"></script>
+    <script src="js/nhch12-cd15-data.js?v=1.0"></script>
     <script src="js/nhch11-cd15-data.js?v=1.7"></script>
     <script src="js/nhch11-cd16-data.js?v=1.3"></script>
     <script src="js/nhch11-cd17-data.js?v=1.2"></script>
@@ -2366,7 +2373,8 @@
     <script src="js/pedagogical-hints.js?v=1.1"></script>
     <script src="js/question-editor-modal.js?v=4.20"></script>
     <script src="js/docx-exporter.js?v=1.0"></script>
-    <script src="js/admin.js?v=1.3"></script>
+    <script src="js/classroom-assign-modal.js?v=1.3"></script>
+    <script src="js/admin.js?v=1.4"></script>
 
 </body>
 </html>

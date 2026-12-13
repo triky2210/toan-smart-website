@@ -6,6 +6,7 @@
     <title>Bài tập lớp học - Toán Smart</title>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
     <style>
         * { box-sizing: border-box; }
         body { margin: 0; background: #F8FAFC; color: #1E293B; font-family: 'Be Vietnam Pro', sans-serif; }
@@ -44,6 +45,10 @@
         .score-lbl { font-size: 0.68rem; color: #64748B; }
         .warn { background: #FEF3C7; border: 1px solid #FCD34D; color: #92400E; border-radius: 8px; padding: 8px 12px; font-size: 0.8rem; margin-bottom: 12px; display: none; }
         .empty { text-align: center; color: #94A3B8; padding: 36px 16px; background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; }
+        .modal-bg { position: fixed; inset: 0; background: rgba(15,23,42,.45); display: none; align-items: center; justify-content: center; z-index: 60; padding: 14px; }
+        .modal-bg.open { display: flex; }
+        .modal { background: #fff; border-radius: 14px; padding: 18px; width: 100%; max-width: 860px; max-height: 90vh; display: flex; flex-direction: column; overflow: hidden; }
+        .modal h3 { margin: 0 0 10px; font-size: 1.04rem; }
     </style>
 </head>
 <body>
@@ -92,8 +97,22 @@
     </div>
 </div>
 
+<div class="modal-bg" id="mStudentHistory">
+    <div class="modal">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <h3 id="shModalTitle" style="margin:0;">Lịch sử bài đã nộp</h3>
+            <button type="button" class="btn" id="shBtnClose"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div id="shModalBody" style="overflow-y:auto;flex:1;"></div>
+    </div>
+</div>
+
 <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
 <script src="js/config.js"></script>
-<script src="js/student-classes.js?v=1.0"></script>
+<script src="js/tikz-renderer.js?v=4.20"></script>
+<script src="js/submission-review.js?v=1.1"></script>
+<script src="js/student-classes.js?v=1.2"></script>
 </body>
 </html>

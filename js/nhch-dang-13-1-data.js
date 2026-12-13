@@ -2,118 +2,10 @@
 (function(global) {
     global.NHCH_DANG_13_1_MASTERS = [
     {
-        "id": 1251101,
-        "family_id": 1251101,
-        "is_master": true,
-        "variant_count": 5,
-        "material_id": 12511,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1401,
-        "topic_code": "14.1",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right): 2x-3y+z-5=0 $. Vectơ nào sau đây là vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$?",
-        "options": [
-            "A. $\\overrightarrow{n}=\\left(2;3;1\\right)$.",
-            "B. $\\overrightarrow{n}=\\left(2;-3;-5\\right)$.",
-            "C. $\\overrightarrow{n}=\\left(-2;-3;-1\\right)$.",
-            "D. $\\overrightarrow{n}=\\left(-2;3;-1\\right)$."
-        ],
-        "correct_option": 3,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x-3y+z-5=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}_1 = \\left(2;-3;1\\right)$.</p><p>Ta thấy vectơ $\\overrightarrow{n} = \\left(-2;3;-1\\right) = -1 \\cdot \\left(2;-3;1\\right) = -\\overrightarrow{n}_1 $ cũng là một vectơ pháp tuyến của $\\left(P\\right)$.</p><p>Vậy $\\overrightarrow{n} = \\left(-2;3;-1\\right)$ là vectơ cần tìm.</p>",
-        "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|VTPT|cung_phuong__multiple_choice_NB",
-        "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-        "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-        "family_label": "Nhận diện VTPT cùng phương với (A; B; C)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 1,
-            "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\frac{x_1}{x_2} = \\frac{y_1}{y_2} = \\frac{z_1}{z_2}$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
-            }
-        ],
-        "cluster_key": "14.1|VTPT|cung_phuong",
-        "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-        "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng."
-    },
-    {
-        "id": 1251102,
-        "family_id": 1251102,
-        "is_master": true,
-        "variant_count": 15,
-        "material_id": 12511,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1401,
-        "topic_code": "14.1",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): 2x+3y-z+1=0 $. Điểm nào dưới đây <strong>không</strong> thuộc mặt phẳng $\\left(P\\right)$?",
-        "options": [
-            "A. $M\\left(1; 2; -8\\right)$.",
-            "B. $N\\left(-1; -2; -7\\right)$.",
-            "C. $P\\left(0; 0; 1\\right)$.",
-            "D. $Q\\left(1; 5; 18\\right)$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $M\\left(1; 2; -8\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$ ta được: $ 2 \\cdot 1 + 3 \\cdot 2 - \\left(-8\\right) + 1 = 17 \\neq 0$.</p><p>Vậy điểm $M\\left(1; 2; -8\\right)$ không thuộc mặt phẳng $\\left(P\\right)$.</p>",
-        "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-        "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-        "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-        "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 3,
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
-            }
-        ],
-        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-        "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-    },
-    {
         "id": 1251103,
         "family_id": 1251103,
         "is_master": true,
-        "variant_count": 41,
+        "variant_count": 40,
         "material_id": 12511,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -135,14 +27,14 @@
         "skill_tag": "Dạng 14.1",
         "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
         "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-        "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+        "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
         "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
             "sourceQuestionNumber": 4,
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
         },
         "pedagogical_hints": [
@@ -161,13 +53,1527 @@
         ],
         "cluster_key": "14.1|VTPT|doc_truc_tiep",
         "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-        "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+        "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+        "cluster_order": 1,
+        "family_order": 1
+    },
+    {
+        "id": 125110336,
+        "family_id": 125110336,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng nào dưới đây nhận $\\overrightarrow{n}=\\left(3;1;-7\\right)$ là một vectơ pháp tuyến?",
+        "options": [
+            "A. $3x+y-7=0$.",
+            "B. $3x+y-7z-3=0$.",
+            "C. $3x+z+7=0$.",
+            "D. $3x-y-7z+1=0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $3x+y-7z-3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(3;1;-7\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|cho_vtpt_tim_mp__multiple_choice_NB",
+        "family_title": "Cho VTPT n, tìm mặt phẳng nhận n làm VTPT",
+        "family_description": "Đối chiếu bộ hệ số (A; B; C) của mặt phẳng với vectơ đã cho",
+        "family_label": "Cho VTPT n, tìm mặt phẳng nhận n làm VTPT",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 44,
+            "family_title": "Cho VTPT n, tìm mặt phẳng nhận n làm VTPT",
+            "family_description": "Đối chiếu bộ hệ số (A; B; C) của mặt phẳng với vectơ đã cho",
+            "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
+        },
+        "cluster_key": "14.1|VTPT|doc_truc_tiep",
+        "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
+        "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đối chiếu bộ hệ số $(A; B; C)$ của $x, y, z$ trong từng phương trình với vectơ $\\overrightarrow{n}$ đã cho."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng $Ax+By+Cz+D=0$ nhận $\\overrightarrow{n}=(A;B;C)$ (hoặc vectơ cùng phương $k\\overrightarrow{n}$) làm VTPT."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý nếu khuyết ẩn nào thì hệ số tương ứng bằng $0$, không lấy nhầm hằng số tự do $D$."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 2
+    },
+    {
+        "id": 1251101,
+        "family_id": 1251101,
+        "is_master": true,
+        "variant_count": 3,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right): 2x-3y+z-5=0 $. Vectơ nào sau đây là vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$?",
+        "options": [
+            "A. $\\overrightarrow{n}=\\left(2;3;1\\right)$.",
+            "B. $\\overrightarrow{n}=\\left(2;-3;-5\\right)$.",
+            "C. $\\overrightarrow{n}=\\left(-2;-3;-1\\right)$.",
+            "D. $\\overrightarrow{n}=\\left(-2;3;-1\\right)$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x-3y+z-5=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}_1 = \\left(2;-3;1\\right)$.</p><p>Ta thấy vectơ $\\overrightarrow{n} = \\left(-2;3;-1\\right) = -1 \\cdot \\left(2;-3;1\\right) = -\\overrightarrow{n}_1 $ cũng là một vectơ pháp tuyến của $\\left(P\\right)$.</p><p>Vậy $\\overrightarrow{n} = \\left(-2;3;-1\\right)$ là vectơ cần tìm.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|cung_phuong_khang_dinh__multiple_choice_NB",
+        "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
+        "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+        "family_label": "Nhận diện vectơ KHÔNG phải VTPT",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+            "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2} = \\dfrac{z_1}{z_2}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
+            }
+        ],
+        "cluster_key": "14.1|VTPT|cung_phuong",
+        "cluster_title": "Nhận diện VTPT cùng phương & phủ định",
+        "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+        "cluster_order": 2,
+        "family_order": 1
+    },
+    {
+        "id": 125110102,
+        "family_id": 125110102,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $ cho mặt phẳng $\\left(P\\right): 3x-y+2z-1=0 $. Vectơ nào dưới đây <strong>không</strong> phải là $ 1 $ vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$?",
+        "options": [
+            "A. $\\overrightarrow{n}=\\left(-3;1;-2\\right)$.",
+            "B. $\\overrightarrow{n}=\\left(3;-1;2\\right)$.",
+            "C. $\\overrightarrow{n}=\\left(3;1;2\\right)$.",
+            "D. $\\overrightarrow{n}=\\left(6;-2;4\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 3x-y+2z-1=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left(3;-1;2\\right)$.</p><p>Ta thấy $\\overrightarrow{n} = \\left(3;1;2\\right)$ không cùng phương với $\\overrightarrow{n}_P $ nên không phải là vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|phu_dinh_khong_la_vtpt__multiple_choice_NB",
+        "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+        "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+        "family_label": "Nhận diện vectơ KHÔNG phải VTPT",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 10,
+            "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+            "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
+        },
+        "cluster_key": "14.1|VTPT|cung_phuong",
+        "cluster_title": "Nhận diện VTPT cùng phương & phủ định",
+        "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+        "cluster_order": 2,
+        "family_order": 2,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2} = \\dfrac{z_1}{z_2}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
+            }
+        ],
+        "variant_count": 1
+    },
+    {
+        "id": 125110603,
+        "family_id": 125110603,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): y+2z-1=0$ có một vectơ pháp tuyến là",
+        "options": [
+            "A. $\\overrightarrow{n}=\\left(0;1;2\\right)$.",
+            "B. $\\overrightarrow{n}=\\left(1;0;2\\right)$.",
+            "C. $\\overrightarrow{n}=\\left(1;2;-1\\right)$.",
+            "D. $\\overrightarrow{n}=\\left(2;1;-1\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): y+2z-1=0 $ có phương trình dạng $ Ax+By+Cz+D=0 $ với $ A=0 $, $ B=1 $, $ C=2$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n}=\\left(0;1;2\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|khuyet_x__multiple_choice_NB",
+        "family_title": "VTPT của mặt phẳng khuyết ẩn x",
+        "family_description": "Phương trình khuyết x nên hoành độ VTPT bằng 0: n = (0; B; C)",
+        "family_label": "VTPT của mặt phẳng khuyết ẩn x",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 30,
+            "family_title": "VTPT của mặt phẳng khuyết ẩn x",
+            "family_description": "Phương trình khuyết x nên hoành độ VTPT bằng 0: n = (0; B; C)",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+        },
+        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Viết lại phương trình về dạng đầy đủ $0\\cdot x + By + Cz + D = 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Vì phương trình khuyết ẩn $x$ nên hoành độ của VTPT bằng $0$: $\\overrightarrow{n}=(0; B; C)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tránh nhầm hằng số tự do $D$ vào vị trí hoành độ hoặc cao độ."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 1
+    },
+    {
+        "id": 125110618,
+        "family_id": 125110618,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(R\\right)$ có phương trình $-8y+3z+7=0 $. Mặt phẳng $\\left(R\\right)$ nhận vectơ nào trong các vectơ sau làm vectơ pháp tuyến?",
+        "options": [
+            "A. $\\overrightarrow{n}_1=\\left(-8;3;7\\right)$.",
+            "B. $\\overrightarrow{n}_1=\\left(0;24;-9\\right)$.",
+            "C. $\\overrightarrow{n}_1=\\left(-8;0;7\\right)$.",
+            "D. $\\overrightarrow{n}_1=\\left(0;8;3\\right)$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(R\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(0;-8;3\\right)$.</p><p>Ta thấy vectơ $\\overrightarrow{n}_1=\\left(0;24;-9\\right) = -3\\left(0;-8;3\\right) = -3\\overrightarrow{n}$, nên $\\overrightarrow{n}_1 $ cùng phương với $\\overrightarrow{n}$ và cũng là một vectơ pháp tuyến của mặt phẳng $\\left(R\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|khuyet_x_cung_phuong__multiple_choice_NB",
+        "family_title": "VTPT cùng phương khi phương trình khuyết x",
+        "family_description": "Khuyết x nên A = 0, sau đó nhân hệ số k để chọn VTPT cùng phương",
+        "family_label": "VTPT cùng phương khi phương trình khuyết x",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "VTPT cùng phương khi phương trình khuyết x",
+            "family_description": "Khuyết x nên A = 0, sau đó nhân hệ số k để chọn VTPT cùng phương",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+        },
+        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = (0; B; C)$ do phương trình khuyết ẩn $x$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mọi vectơ $\\overrightarrow{n} = k\\overrightarrow{n}_0$ ($k \\neq 0$) đều là VTPT của mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra tỉ lệ cả 3 thành phần (đặc biệt dấu âm/dương khi nhân $k < 0$)."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 2
+    },
+    {
+        "id": 125110601,
+        "family_id": 125110601,
+        "is_master": true,
+        "variant_count": 4,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): 2x - z + 1 = 0 $. Tọa độ một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
+        "options": [
+            "A. $\\overrightarrow{n} = \\left(2; 0; 1\\right)$.",
+            "B. $\\overrightarrow{n} = \\left(2; -1; 0\\right)$.",
+            "C. $\\overrightarrow{n} = \\left(2; 0; -1\\right)$.",
+            "D. $\\overrightarrow{n} = \\left(2; -1; 1\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x - z + 1 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2; 0; -1\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|khuyet_y__multiple_choice_NB",
+        "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+        "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
+        "family_label": "VTPT của mặt phẳng khuyết ẩn y",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 17,
+            "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+            "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+        },
+        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Viết lại phương trình về dạng đầy đủ $Ax + 0\\cdot y + Cz + D = 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Vì phương trình khuyết ẩn $y$ nên tung độ của VTPT bằng $0$: $\\overrightarrow{n}=(A; 0; C)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Không lấy nhầm hệ số của $z$ hoặc hằng số $D$ đặt vào vị trí tung độ."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 3
+    },
+    {
+        "id": 125110604,
+        "family_id": 125110604,
+        "is_master": true,
+        "variant_count": 8,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ x-3y+5=0 $. Xác định vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.",
+        "options": [
+            "A. $\\overrightarrow{n}=\\left(1;-3;0\\right)$.",
+            "B. $\\overrightarrow{n}=\\left(1;0;-3\\right)$.",
+            "C. $\\overrightarrow{n}=\\left(1;-3;5\\right)$.",
+            "D. $\\overrightarrow{n}=\\left(1;0;5\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x - 3y + 5 = 0 $ có thể viết lại dưới dạng $ 1 \\cdot x - 3 \\cdot y + 0 \\cdot z + 5 = 0$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; -3; 0\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+        "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+        "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+        "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 33,
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+        },
+        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Viết lại phương trình về dạng đầy đủ $Ax + By + 0\\cdot z + D = 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Vì phương trình khuyết ẩn $z$ nên cao độ của VTPT bằng $0$: $\\overrightarrow{n}=(A; B; 0)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Cẩn thận không lấy hằng số tự do $D$ làm cao độ của VTPT."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 4
+    },
+    {
+        "id": 125110607,
+        "family_id": 125110607,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right): \\dfrac{x}{-2} + \\dfrac{y}{-1} + \\dfrac{z}{3} = 1$?",
+        "options": [
+            "A. $\\overrightarrow{n}_4 = \\left(3;6;-2\\right)$.",
+            "B. $\\overrightarrow{n}_2 = \\left(-3;-6;-2\\right)$.",
+            "C. $\\overrightarrow{n}_1 = \\left(2;-1;3\\right)$.",
+            "D. $\\overrightarrow{n}_3 = \\left(-2;-1;3\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có phương trình đoạn chắn nên nhận vectơ $\\overrightarrow{n} = \\left(-\\dfrac{1}{2}; -1; \\dfrac{1}{3}\\right)$ làm một vectơ pháp tuyến.</p><p>Chọn vectơ pháp tuyến $\\overrightarrow{n}_4 = -6\\overrightarrow{n} = \\left(3; 6; -2\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|doan_chan_chuan__multiple_choice_NB",
+        "family_title": "VTPT từ phương trình đoạn chắn chuẩn",
+        "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+        "family_label": "VTPT từ phương trình mặt phẳng chứa phân số",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 47,
+            "family_title": "VTPT từ phương trình mặt phẳng chứa phân số",
+            "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+        },
+        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+        "cluster_order": 3,
+        "family_order": 5,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+            }
+        ],
+        "variant_count": 2
+    },
+    {
+        "id": 1251106,
+        "family_id": 1251106,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ x+y-\\dfrac{z}{2}=1$. Một vectơ pháp tuyến của mặt phẳng là",
+        "options": [
+            "A. $\\overrightarrow{n}_3=\\left(1;1;2\\right)$.",
+            "B. $\\overrightarrow{n}_4=\\left(2;2;1\\right)$.",
+            "C. $\\overrightarrow{n}_1=\\left(2;2;-1\\right)$.",
+            "D. $\\overrightarrow{n}_2=\\left(1;1;-2\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có phương trình $ x+y-\\dfrac{1}{2}z-1=0$.</p><p>Suy ra $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(1; 1; -\\dfrac{1}{2}\\right)$.</p><p>Chọn một vectơ pháp tuyến khác cùng phương với $\\overrightarrow{n}$ là $\\overrightarrow{n}_1 = 2\\overrightarrow{n} = \\left(2;2;-1\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTPT|pttq_he_so_phan_so__multiple_choice_NB",
+        "family_title": "VTPT từ phương trình có hệ số phân số",
+        "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+        "family_label": "VTPT từ phương trình mặt phẳng chứa phân số",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 15,
+            "family_title": "VTPT từ phương trình mặt phẳng chứa phân số",
+            "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+            }
+        ],
+        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+        "cluster_order": 3,
+        "family_order": 6
+    },
+    {
+        "id": 1251108,
+        "family_id": 1251108,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, phương trình nào sau đây là phương trình tổng quát của một mặt phẳng?",
+        "options": [
+            "A. $\\dfrac{x-2}{2} = \\dfrac{y-1}{2} = \\dfrac{z}{1}$.",
+            "B. $x-1=0$.",
+            "C. $x^2+y^2+z^2-4=0$.",
+            "D. $\\dfrac{2}{x} + \\dfrac{1}{y} - \\dfrac{3}{z} = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình tổng quát của mặt phẳng có dạng $Ax + By + Cz + D = 0 $ với $ A^2 + B^2 + C^2 > 0$.</p><p>Trong các phương án, chỉ có phương trình $x - 1 = 0 $ là phương trình tổng quát của một mặt phẳng (với $ A=1, B=0, C=0, D=-1$).</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|nhan_dien_pttq__multiple_choice_NB",
+        "family_title": "Nhận diện phương trình tổng quát mặt phẳng",
+        "family_description": "Phân biệt Ax+By+Cz+D=0 với phương trình đường thẳng, mặt cầu",
+        "family_label": "Nhận diện phương trình tổng quát mặt phẳng",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 35,
+            "family_title": "Nhận diện phương trình tổng quát mặt phẳng",
+            "family_description": "Phân biệt Ax+By+Cz+D=0 với phương trình đường thẳng, mặt cầu",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Nhớ phương trình đặc trưng của ba mặt phẳng tọa độ và điều kiện $A^2 + B^2 + C^2 > 0$ của phương trình tổng quát bậc nhất."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng $\\left(Oxy\\right)$: $ z = 0 $ (VTPT $\\overrightarrow{k}=\\left(0;0;1\\right)$ ); $\\left(Oxz\\right)$: $ y = 0 $ (VTPT $\\overrightarrow{j}=\\left(0;1;0\\right)$ ); $\\left(Oyz\\right)$: $ x = 0 $ (VTPT $\\overrightarrow{i}=\\left(1;0;0\\right)$ )."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Mặt phẳng tọa độ có phương trình chỉ gồm biến còn thiếu trong tên mặt phẳng, còn tập hợp điểm $M\\left(x; y; z\\right)$ thỏa mãn hệ thức bậc nhất giữa $ x, y, z$ là một mặt phẳng."
+            }
+        ],
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "cluster_order": 4,
+        "family_order": 1
+    },
+    {
+        "id": 125110803,
+        "family_id": 125110803,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng $\\left(Oxy\\right)$ có phương trình là",
+        "options": [
+            "A. $x = 0$.",
+            "B. $y = 0$.",
+            "C. $z = 0$.",
+            "D. $x+y+z=0$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxy\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ và nhận vectơ $\\overrightarrow{k}\\left(0;0;1\\right)$ làm vectơ pháp tuyến.</p><p>Do đó, mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ z = 0$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|pt_oxy__multiple_choice_NB",
+        "family_title": "Phương trình mặt phẳng tọa độ (Oxy)",
+        "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oxy)",
+        "family_label": "Phương trình mặt phẳng tọa độ (Oxy)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 15,
+            "family_title": "Phương trình mặt phẳng tọa độ (Oxy)",
+            "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oxy)",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "variant_count": 0,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định đặc trưng tọa độ của mọi điểm nằm trên mặt phẳng tọa độ $(Oxy)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mọi điểm thuộc $(Oxy)$ đều có cao độ $z = 0$, nên phương trình là $z = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nhớ quy tắc nhanh: tên mặt phẳng thiếu chữ cái nào thì phương trình chính là chữ cái đó bằng $0$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 2
+    },
+    {
+        "id": 125110801,
+        "family_id": 125110801,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oxz\\right)$ có phương trình là",
+        "options": [
+            "A. $y=0$.",
+            "B. $z=0$.",
+            "C. $x=0$.",
+            "D. $x+y+z=0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxz\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ và nhận vectơ đơn vị $\\overrightarrow{j} = \\left(0;1;0\\right)$ của trục $ Oy$ làm vectơ pháp tuyến.</p><p>Do đó mặt phẳng $\\left(Oxz\\right)$ có phương trình là $ y=0$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|pt_oxz__multiple_choice_NB",
+        "family_title": "Phương trình mặt phẳng tọa độ (Oxz)",
+        "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oxy)",
+        "family_label": "Phương trình mặt phẳng tọa độ (Oxz)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 36,
+            "family_title": "Phương trình mặt phẳng tọa độ (Oxy)",
+            "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oxy)",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định đặc trưng tọa độ của mọi điểm nằm trên mặt phẳng tọa độ $(Oxz)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mọi điểm thuộc $(Oxz)$ đều có tung độ $y = 0$, nên phương trình là $y = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tên mặt phẳng $(Oxz)$ thiếu $y$ nên phương trình là $y = 0$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 3
+    },
+    {
+        "id": 125110802,
+        "family_id": 125110802,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Phương trình nào sau đây là phương trình mặt phẳng $\\left(Oyz\\right)$?",
+        "options": [
+            "A. $x = 0$.",
+            "B. $z = 0$.",
+            "C. $y = 0$.",
+            "D. $x + y = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trong không gian $Oxyz $, phương trình của mặt phẳng tọa độ $\\left(Oyz\\right)$ thiếu biến $ x $, do đó phương trình của nó là $ x = 0$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|pt_oyz__multiple_choice_NB",
+        "family_title": "Phương trình mặt phẳng tọa độ (Oyz)",
+        "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oyz)",
+        "family_label": "Phương trình mặt phẳng tọa độ (Oyz)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 14,
+            "family_title": "Phương trình mặt phẳng tọa độ (Oyz)",
+            "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oyz)",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định đặc trưng tọa độ của mọi điểm nằm trên mặt phẳng tọa độ $(Oyz)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mọi điểm thuộc $(Oyz)$ đều có hoành độ $x = 0$, nên phương trình là $x = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tên mặt phẳng $(Oyz)$ thiếu $x$ nên phương trình là $x = 0$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 4
+    },
+    {
+        "id": 125110804,
+        "family_id": 125110804,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oxz\\right)$ có một vectơ pháp tuyến là",
+        "options": [
+            "A. $\\overrightarrow{n}_4 = \\left(0; 0; 1\\right)$.",
+            "B. $\\overrightarrow{n}_2 = \\left(1; 0; 1\\right)$.",
+            "C. $\\overrightarrow{n}_3 = \\left(1; 0; 0\\right)$.",
+            "D. $\\overrightarrow{n}_1 = \\left(0; 1; 0\\right)$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxz\\right)$ có phương trình là $ y = 0$.</p><p>Do đó, mặt phẳng $\\left(Oxz\\right)$ nhận vectơ đơn vị trên trục $ Oy $ là $\\overrightarrow{j} = \\left(0; 1; 0\\right)$ làm một vectơ pháp tuyến.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|vtpt_oxz__multiple_choice_NB",
+        "family_title": "VTPT của mặt phẳng tọa độ (Oxz)",
+        "family_description": "Xác định vectơ đơn vị vuông góc với (Oxy)",
+        "family_label": "VTPT của mặt phẳng tọa độ (Oxz)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 34,
+            "family_title": "VTPT của mặt phẳng tọa độ (Oxy)",
+            "family_description": "Xác định vectơ đơn vị vuông góc với (Oxy)",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định trục tọa độ vuông góc với mặt phẳng $(Oxz)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Trục $Oy \\perp (Oxz)$ nên vectơ đơn vị $\\overrightarrow{j}=(0;1;0)$ là một VTPT của $(Oxz)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Từ phương trình $y=0$, đọc hệ số trước $(x; y; z)$ là $(0; 1; 0)$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 5
+    },
+    {
+        "id": 125110805,
+        "family_id": 125110805,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oyz\\right)$ có một vectơ pháp tuyến là",
+        "options": [
+            "A. $\\overrightarrow{n}_3\\left(1;1;1\\right)$.",
+            "B. $\\overrightarrow{n}_2\\left(0;0;0\\right)$.",
+            "C. $\\overrightarrow{n}_1\\left(0;1;1\\right)$.",
+            "D. $\\overrightarrow{n}_4\\left(1;0;0\\right)$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(Oyz\\right)$ là $ x = 0$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng này có tọa độ là $\\left(1;0;0\\right)$.</p><p>Vậy chọn vectơ $\\overrightarrow{n}_4\\left(1;0;0\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|vtpt_oyz__multiple_choice_NB",
+        "family_title": "VTPT của mặt phẳng tọa độ (Oyz)",
+        "family_description": "Xác định vectơ đơn vị vuông góc với (Oxy)",
+        "family_label": "VTPT của mặt phẳng tọa độ (Oyz)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 43,
+            "family_title": "VTPT của mặt phẳng tọa độ (Oxy)",
+            "family_description": "Xác định vectơ đơn vị vuông góc với (Oxy)",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "variant_count": 0,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định trục tọa độ vuông góc với mặt phẳng $(Oyz)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Trục $Ox \\perp (Oyz)$ nên vectơ đơn vị $\\overrightarrow{i}=(1;0;0)$ là một VTPT của $(Oyz)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Từ phương trình $x=0$, đọc hệ số trước $(x; y; z)$ là $(1; 0; 0)$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 6
+    },
+    {
+        "id": 125110806,
+        "family_id": 125110806,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oxy\\right)$ đi qua điểm nào sau đây?",
+        "options": [
+            "A. $M\\left(1; 2; 0\\right)$.",
+            "B. $N\\left(3; 2; -1\\right)$.",
+            "C. $P\\left(1; 0; -3\\right)$.",
+            "D. $Q\\left(0; 2; -5\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxy\\right)$ có phương trình $ z = 0$.</p><p>Trong các điểm đã cho, chỉ có điểm $M\\left(1; 2; 0\\right)$ có cao độ $ z = 0 $ nên thuộc mặt phẳng $\\left(Oxy\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|diem_thuoc_oxy__multiple_choice_NB",
+        "family_title": "Điểm thuộc mặt phẳng tọa độ (Oxy)",
+        "family_description": "Mọi điểm thuộc (Oxy) đều có cao độ z = 0",
+        "family_label": "Điểm thuộc mặt phẳng tọa độ (Oxy)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 11,
+            "family_title": "Điểm thuộc mặt phẳng tọa độ (Oxy)",
+            "family_description": "Mọi điểm thuộc (Oxy) đều có cao độ z = 0",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Viết phương trình mặt phẳng tọa độ $(Oxy)$: $z = 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tọa độ các điểm đã cho, điểm thuộc $(Oxy)$ phải có cao độ $z = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tránh nhầm sang điều kiện $x=0$ hay $y=0$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 7
+    },
+    {
+        "id": 125150104,
+        "family_id": 125150104,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz$, mặt phẳng $(P): x+2y-z-2=0$ cắt trục hoành tại điểm có tọa độ là",
+        "options": [
+            "A. $\\left(1;2;-1\\right)$.",
+            "B. $\\left(0;0;2\\right)$.",
+            "C. $\\left(2;0;0\\right)$.",
+            "D. $\\left(0;2;0\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục hoành có phương trình là $\\left\\{\\begin{array}{l}y=0\\\\z=0\\end{array}\\right.$.</p><p>Tọa độ giao điểm của mặt phẳng $\\left(P\\right)$ và trục hoành là nghiệm của hệ phương trình.</p><p>$\\left\\{\\begin{array}{l}x+2y-z-2=0\\\\y=0\\\\z=0\\end{array}\\right$.</p><p>$\\Leftrightarrow \\left\\{\\begin{array}{l}x=2\\\\y=0\\\\z=0\\cdot \\end{array}\\right$.</p><p>Vậy mặt phẳng $\\left(P\\right)$ cắt trục hoành tại điểm có tọa độ $\\left(2;0;0\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|MPTD|giao_truc_ox__multiple_choice_NB",
+        "family_title": "Giao điểm của mặt phẳng với trục Ox",
+        "family_description": "Cho y = 0, z = 0 giải x để tìm tọa độ giao điểm trên Ox",
+        "family_label": "Giao điểm của mặt phẳng với trục Ox",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 11,
+            "family_title": "Giao điểm của mặt phẳng với trục Ox",
+            "family_description": "Cho y = 0, z = 0 giải x để tìm tọa độ giao điểm trên Ox",
+            "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
+        },
+        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
+        "cluster_title": "Phương trình & VTPT các mặt phẳng tọa độ",
+        "cluster_description": "Nhận diện mặt phẳng tọa độ, giao điểm trục tọa độ và tập hợp điểm",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mọi điểm nằm trên trục hoành $Ox$ đều có tung độ và cao độ bằng $0$: $M(x; 0; 0)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thay $y = 0, z = 0$ vào phương trình mặt phẳng $(P)$ để giải tìm hoành độ $x$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra lại tọa độ giao điểm phải có dạng $(x; 0; 0)$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 8
+    },
+    {
+        "id": 125110203,
+        "family_id": 125110203,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): x+y+z-3=0$ đi qua điểm nào dưới đây?",
+        "options": [
+            "A. $M\\left(-1;-1;-1\\right)$.",
+            "B. $N\\left(1;1;1\\right)$.",
+            "C. $P\\left(-3;0;0\\right)$.",
+            "D. $Q\\left(0;0;-3\\right)$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $N\\left(1;1;1\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$, ta được: $ 1+1+1-3 = 0$ (thỏa mãn).</p><p>Vậy mặt phẳng $\\left(P\\right)$ đi qua điểm $ N\\left(1;1;1\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+        "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+        "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+        "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 20,
+            "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+        },
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+        "cluster_order": 5,
+        "family_order": 1,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+            }
+        ],
+        "variant_count": 7
+    },
+    {
+        "id": 125110201,
+        "family_id": 125110201,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ 3\\left(x-2\\right)+2\\left(y-2\\right)-4\\left(z+3\\right)=0 $. Điểm nào sau đây thuộc mặt phẳng $\\left(P\\right)$?",
+        "options": [
+            "A. $Q\\left(-2;-3;4\\right)$.",
+            "B. $N\\left(-2;-2;3\\right)$.",
+            "C. $M\\left(2;2;-3\\right)$.",
+            "D. $P\\left(3;2;-4\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay toạ độ điểm $M\\left(2;2;-3\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$ ta được:</p><p>$3\\left(2-2\\right)+2\\left(2-2\\right)-4\\left(-3+3\\right) = 0 \\Leftrightarrow 0 = 0$ (luôn đúng).</p><p>Vậy điểm $M\\left(2;2;-3\\right)$ thuộc mặt phẳng $\\left(P\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|thuoc_chua_khai_trien__multiple_choice_NB",
+        "family_title": "Tìm điểm thuộc mặt phẳng (dạng chưa khai triển)",
+        "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+        "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 13,
+            "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+        },
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+        "cluster_order": 5,
+        "family_order": 2,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+            }
+        ],
+        "variant_count": 0
+    },
+    {
+        "id": 1251102,
+        "family_id": 1251102,
+        "is_master": true,
+        "variant_count": 3,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): 2x+3y-z+1=0 $. Điểm nào dưới đây <strong>không</strong> thuộc mặt phẳng $\\left(P\\right)$?",
+        "options": [
+            "A. $M\\left(1; 2; -8\\right)$.",
+            "B. $N\\left(-1; -2; -7\\right)$.",
+            "C. $P\\left(0; 0; 1\\right)$.",
+            "D. $Q\\left(1; 5; 18\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $M\\left(1; 2; -8\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$ ta được: $ 2 \\cdot 1 + 3 \\cdot 2 - \\left(-8\\right) + 1 = 17 \\neq 0$.</p><p>Vậy điểm $M\\left(1; 2; -8\\right)$ không thuộc mặt phẳng $\\left(P\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|khong_thuoc_pttq__multiple_choice_NB",
+        "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+        "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+        "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 3,
+            "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+            }
+        ],
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+        "cluster_order": 5,
+        "family_order": 3
+    },
+    {
+        "id": 125110212,
+        "family_id": 125110212,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): \\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$ không đi qua điểm nào dưới đây?",
+        "options": [
+            "A. $P\\left(0; 2; 0\\right)$.",
+            "B. $Q\\left(0; 0; 3\\right)$.",
+            "C. $M\\left(1; 2; 3\\right)$.",
+            "D. $N\\left(1; 0; 0\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ các điểm vào phương trình mặt phẳng $\\left(P\\right): \\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$:</p><p>- Với $P\\left(0; 2; 0\\right)$: $\\dfrac{0}{1} + \\dfrac{2}{2} + \\dfrac{0}{3} = 1 $ (thuộc $\\left(P\\right)$ ).</p><p>- Với $Q\\left(0; 0; 3\\right)$: $\\dfrac{0}{1} + \\dfrac{0}{2} + \\dfrac{3}{3} = 1 $ (thuộc $\\left(P\\right)$ ).</p><p>- Với $M\\left(1; 2; 3\\right)$: $\\dfrac{1}{1} + \\dfrac{2}{2} + \\dfrac{3}{3} = 3 \\neq 1 $ (không thuộc $\\left(P\\right)$ ).</p><p>- Với $N\\left(1; 0; 0\\right)$: $\\dfrac{1}{1} + \\dfrac{0}{2} + \\dfrac{0}{3} = 1 $ (thuộc $\\left(P\\right)$ ).</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|khong_thuoc_doan_chan__multiple_choice_NB",
+        "family_title": "Điểm KHÔNG thuộc mặt phẳng đoạn chắn",
+        "family_description": "Thay tọa độ vào phương trình đoạn chắn x/a + y/b + z/c = 1",
+        "family_label": "Điểm KHÔNG thuộc mặt phẳng đoạn chắn",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 9,
+            "family_title": "Điểm KHÔNG thuộc mặt phẳng đoạn chắn",
+            "family_description": "Thay tọa độ vào phương trình đoạn chắn x/a + y/b + z/c = 1",
+            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+        },
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thay tọa độ từng điểm vào vế trái phương trình đoạn chắn $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm KHÔNG thuộc mặt phẳng là điểm làm giá trị vế trái khác $1$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đừng nhầm vế phải bằng $1$ với bằng $0$ như ở phương trình tổng quát."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 4
+    },
+    {
+        "id": 125110211,
+        "family_id": 125110211,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, điểm $ M\\left(1; -3; 2\\right)$ thuộc mặt phẳng có phương trình nào sau đây?",
+        "options": [
+            "A. $2x + y - z + 3 = 0$.",
+            "B. $3x - y + z - 2 = 0$.",
+            "C. $2x + y - z + 4 = 0$.",
+            "D. $x - 2y - z + 1 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $M\\left(1; -3; 2\\right)$ vào các phương trình, ta thấy phương trình $ 2x + y - z + 3 = 0 $ thỏa mãn vì $ 2 \\cdot 1 + \\left(-3\\right) - 2 + 3 = 0$.</p><p>Vậy $M $ thuộc mặt phẳng có phương trình $ 2x + y - z + 3 = 0$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|cho_diem_tim_mp__multiple_choice_NB",
+        "family_title": "Cho điểm M, tìm mặt phẳng chứa M",
+        "family_description": "Thay tọa độ điểm M vào từng phương trình ở các phương án",
+        "family_label": "Cho điểm M, tìm mặt phẳng chứa M",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
+            "sourceQuestionNumber": 7,
+            "family_title": "Cho điểm M, tìm mặt phẳng chứa M",
+            "family_description": "Thay tọa độ điểm M vào từng phương trình ở các phương án",
+            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+        },
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thay lần lượt tọa độ điểm $M(x_0; y_0; z_0)$ vào vế trái phương trình từng mặt phẳng."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M$ thuộc mặt phẳng $Ax+By+Cz+D=0$ khi và chỉ khi $Ax_0+By_0+Cz_0+D=0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tính cẩn thận dấu của từng số hạng âm khi nhân với tọa độ âm."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 5
+    },
+    {
+        "id": 125110213,
+        "family_id": 125110213,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz$, mặt phẳng nào sau đây đi qua gốc tọa độ?",
+        "options": [
+            "A. $x + 20 = 0$.",
+            "B. $x - 2024 = 0$.",
+            "C. $y + 2025 = 0$.",
+            "D. $2x + 5y - 8z = 0$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ gốc tọa độ $O\\left(0; 0; 0\\right)$ vào các phương trình, chỉ có mặt phẳng $ 2x + 5y - 8z = 0 $ thỏa mãn đẳng thức $ 2\\cdot 0 + 5\\cdot 0 - 8\\cdot 0 = 0$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|qua_goc_O__multiple_choice_NB",
+        "family_title": "Nhận diện mặt phẳng đi qua gốc tọa độ O",
+        "family_description": "Mặt phẳng đi qua O(0;0;0) khi và chỉ khi hệ số tự do D = 0",
+        "family_label": "Nhận diện mặt phẳng đi qua gốc tọa độ O",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 10,
+            "family_title": "Nhận diện mặt phẳng đi qua gốc tọa độ O",
+            "family_description": "Mặt phẳng đi qua O(0;0;0) khi và chỉ khi hệ số tự do D = 0",
+            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+        },
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thay tọa độ gốc tọa độ $O(0; 0; 0)$ vào các phương trình."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng $Ax+By+Cz+D=0$ đi qua gốc $O(0;0;0)$ khi và chỉ khi hệ số tự do $D=0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Quan sát nhanh phương trình nào khuyết hằng số tự do."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 6
+    },
+    {
+        "id": 1251109,
+        "family_id": 1251109,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, tập hợp tất cả các điểm $ M\\left(a; b; a + b\\right)$ (với $ a, b \\in \\mathbb{R}$ ) là",
+        "options": [
+            "A. Một mặt cầu.",
+            "B. Một đường tròn.",
+            "C. Một mặt phẳng.",
+            "D. Một đường thẳng."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M\\left(x; y; z\\right)$ thuộc tập hợp đã cho, khi đó $ x = a $, $ y = b $ và $ z = a + b$.</p><p>Suy ra $x + y - z = 0 $ với mọi $ a, b \\in \\mathbb{R}$. Đây là phương trình tổng quát của một mặt phẳng đi qua gốc tọa độ.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DIEM|tap_hop_diem_mp__multiple_choice_TH",
+        "family_title": "Nhận diện tập hợp điểm tạo thành mặt phẳng",
+        "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oxy)",
+        "family_label": "Nhận diện tập hợp điểm tạo thành mặt phẳng",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 8,
+            "family_title": "Phương trình mặt phẳng tọa độ (Oxy)",
+            "family_description": "Xác định ẩn bằng 0 đặc trưng cho mặt phẳng (Oxy)",
+            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
+        },
+        "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+        "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Nhớ phương trình đặc trưng của ba mặt phẳng tọa độ và điều kiện $A^2 + B^2 + C^2 > 0$ của phương trình tổng quát bậc nhất."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng $\\left(Oxy\\right)$: $ z = 0 $ (VTPT $\\overrightarrow{k}=\\left(0;0;1\\right)$ ); $\\left(Oxz\\right)$: $ y = 0 $ (VTPT $\\overrightarrow{j}=\\left(0;1;0\\right)$ ); $\\left(Oyz\\right)$: $ x = 0 $ (VTPT $\\overrightarrow{i}=\\left(1;0;0\\right)$ )."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Mặt phẳng tọa độ có phương trình chỉ gồm biến còn thiếu trong tên mặt phẳng, còn tập hợp điểm $M\\left(x; y; z\\right)$ thỏa mãn hệ thức bậc nhất giữa $ x, y, z$ là một mặt phẳng."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 7
+    },
+    {
+        "id": 1251105,
+        "family_id": 1251105,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(ABCD\\right)$?",
+        "options": [
+            "A. $\\overrightarrow{AC}$.",
+            "B. $\\overrightarrow{AC'}$.",
+            "C. $\\overrightarrow{AA'}$.",
+            "D. $\\overrightarrow{AD'}$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trong hình lập phương $ABCD.A'B'C'D'$, cạnh bên $ AA' \\perp \\left(ABCD\\right)$.</p><p>Do đó vectơ $\\overrightarrow{AA'}$ khác $\\overrightarrow{0}$ và có giá vuông góc với mặt phẳng $\\left(ABCD\\right)$, nên $\\overrightarrow{AA'}$ là một vectơ pháp tuyến của $\\left(ABCD\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTCP|hinh_lap_phuong_abcd__multiple_choice_NB",
+        "family_title": "VTPT mặt đáy (ABCD) hình lập phương",
+        "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 1,
+            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
+        },
+        "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
+        "cluster_title": "VTPT từ hình học không gian, cặp VTCP và 3 điểm",
+        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định hai vectơ chỉ phương không cùng phương hoặc cặp vectơ trong công thức hình học/vật lí, sau đó tính tích có hướng."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $\\overrightarrow{u} = \\left(u_1; u_2; u_3\\right)$ và $\\overrightarrow{v} = \\left(v_1; v_2; v_3\\right)$, tích có hướng là $\\left[\\overrightarrow{u}, \\overrightarrow{v}\\right] = \\left(u_2 v_3 - u_3 v_2; u_3 v_1 - u_1 v_3; u_1 v_2 - u_2 v_1\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra lại kết quả bằng phép thử tích vô hướng $\\overrightarrow{n}\\cdot\\overrightarrow{u} = 0 $ và $\\overrightarrow{n}\\cdot\\overrightarrow{v} = 0$ để tránh sai dấu hoành độ hoặc tung độ."
+            }
+        ],
+        "cluster_order": 6,
+        "family_order": 1
+    },
+    {
+        "id": 125110501,
+        "family_id": 125110501,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(ADD'A'\\right)$?",
+        "options": [
+            "A. $\\overrightarrow{CC'}$.",
+            "B. $\\overrightarrow{AD}$.",
+            "C. $\\overrightarrow{BC'}$.",
+            "D. $\\overrightarrow{AB}$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trong hình lập phương $ABCD.A'B'C'D'$, ta có $ AB \\perp AD $ và $ AB \\perp AA'$.</p><p>Suy ra $AB \\perp \\left(ADD'A'\\right)$, nên $\\overrightarrow{AB}$ là một vectơ pháp tuyến của mặt phẳng $\\left(ADD'A'\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTCP|hinh_lap_phuong_adda__multiple_choice_NB",
+        "family_title": "VTPT mặt bên (ADD'A') hình lập phương",
+        "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 2,
+            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
+        },
+        "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
+        "cluster_title": "VTPT từ hình học không gian, cặp VTCP và 3 điểm",
+        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Tìm một đường thẳng vuông góc với mặt phẳng $(ADD'A')$ trong hình lập phương."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Cạnh $AB \\perp AD$ và $AB \\perp AA'$ nên $AB \\perp (ADD'A')$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Mọi vectơ nằm trên đường thẳng vuông góc với mặt phẳng đều là VTPT của mặt phẳng đó."
+            }
+        ],
+        "cluster_order": 6,
+        "family_order": 2
+    },
+    {
+        "id": 125110402,
+        "family_id": 125110402,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của $\\left(P\\right)$, biết $\\overrightarrow{a} = \\left(-1; -2; -2\\right)$ và $\\overrightarrow{b} = \\left(-1; 0; -1\\right)$ là cặp vectơ chỉ phương của $\\left(P\\right)$?",
+        "options": [
+            "A. $\\overrightarrow{n} = \\left(2; 1; 2\\right)$.",
+            "B. $\\overrightarrow{n} = \\left(2; -1; -2\\right)$.",
+            "C. $\\overrightarrow{n} = \\left(2; 1; -2\\right)$.",
+            "D. $\\overrightarrow{n} = \\left(-2; 1; -2\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{a}, \\overrightarrow{b}\\right] = \\left(2; 1; -2\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTCP|tu_cap_vtcp__multiple_choice_TH",
+        "family_title": "Tìm VTPT từ cặp VTCP cho trước",
+        "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 16,
+            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
+        },
+        "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
+        "cluster_title": "VTPT từ hình học không gian, cặp VTCP và 3 điểm",
+        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "cluster_order": 6,
+        "family_order": 3,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định hai vectơ chỉ phương không cùng phương hoặc cặp vectơ trong công thức hình học/vật lí, sau đó tính tích có hướng."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $\\overrightarrow{u} = \\left(u_1; u_2; u_3\\right)$ và $\\overrightarrow{v} = \\left(v_1; v_2; v_3\\right)$, tích có hướng là $\\left[\\overrightarrow{u}, \\overrightarrow{v}\\right] = \\left(u_2 v_3 - u_3 v_2; u_3 v_1 - u_1 v_3; u_1 v_2 - u_2 v_1\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra lại kết quả bằng phép thử tích vô hướng $\\overrightarrow{n}\\cdot\\overrightarrow{u} = 0 $ và $\\overrightarrow{n}\\cdot\\overrightarrow{v} = 0$ để tránh sai dấu hoành độ hoặc tung độ."
+            }
+        ],
+        "variant_count": 0
     },
     {
         "id": 1251104,
         "family_id": 1251104,
         "is_master": true,
-        "variant_count": 3,
+        "variant_count": 0,
         "material_id": 12511,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -187,8 +1593,8 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(OAB\\right)$ đi qua $ O\\left(0;0;0\\right)$, có cặp vectơ chỉ phương là $\\overrightarrow{OA}=\\left(1;0;5\\right)$ và $\\overrightarrow{OB}=\\left(0;4;-4\\right)$.</p><p>Một vectơ pháp tuyến của mặt phẳng $\\left(OAB\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{OA}, \\overrightarrow{OB}\\right] = \\left(-20;4;4\\right)$.</p>",
         "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_TH",
-        "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "family_key": "14.1|VTCP|tu_3_diem_oab__multiple_choice_TH",
+        "family_title": "Tìm VTPT của mặt phẳng (OAB) qua gốc O",
         "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
         "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
         "source_type": "docx",
@@ -214,14 +1620,16 @@
             }
         ],
         "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-        "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực."
+        "cluster_title": "VTPT từ hình học không gian, cặp VTCP và 3 điểm",
+        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "cluster_order": 6,
+        "family_order": 4
     },
     {
-        "id": 1251105,
-        "family_id": 1251105,
+        "id": 125110401,
+        "family_id": 125110401,
         "is_master": true,
-        "variant_count": 2,
+        "variant_count": 0,
         "material_id": 12511,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -230,32 +1638,89 @@
         "topic_code": "14.1",
         "chuyen_de_id": 14,
         "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(ABCD\\right)$?",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(3; 2; 1\\right)$, $ B\\left(-1; 4; 1\\right)$, $ C\\left(3; -2; 5\\right)$. Tọa độ nào sau đây là tọa độ một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$?",
         "options": [
-            "A. $\\overrightarrow{AC}$.",
-            "B. $\\overrightarrow{AC'}$.",
-            "C. $\\overrightarrow{AA'}$.",
-            "D. $\\overrightarrow{AD'}$."
+            "A. $\\left(1; 2; 2\\right)$.",
+            "B. $\\left(8; -16; 16\\right)$.",
+            "C. $\\left(-1; 2; -2\\right)$.",
+            "D. $\\left(1; 4; 4\\right)$."
         ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trong hình lập phương $ABCD.A'B'C'D'$, cạnh bên $ AA' \\perp \\left(ABCD\\right)$.</p><p>Do đó vectơ $\\overrightarrow{AA'}$ khác $\\overrightarrow{0}$ và có giá vuông góc với mặt phẳng $\\left(ABCD\\right)$, nên $\\overrightarrow{AA'}$ là một vectơ pháp tuyến của $\\left(ABCD\\right)$.</p>",
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có cặp vectơ chỉ phương của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{AB} = \\left(-4; 2; 0\\right)$ và $\\overrightarrow{AC} = \\left(0; -4; 4\\right)$.</p><p>Suy ra $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(8; 16; 16\\right) = 8\\left(1; 2; 2\\right)$.</p><p>Vậy $\\left(1; 2; 2\\right)$ là tọa độ một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$.</p>",
         "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_NB",
-        "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "family_key": "14.1|VTCP|tu_3_diem_abc__multiple_choice_TH",
+        "family_title": "Tìm VTPT của mặt phẳng qua 3 điểm A, B, C",
         "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
         "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
         "source_type": "pdf_curated",
         "source_metadata": {
             "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 1,
+            "sourceQuestionNumber": 4,
             "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
             "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
             "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
         },
         "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-        "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "cluster_title": "VTPT từ hình học không gian, cặp VTCP và 3 điểm",
         "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng $(ABC)$ có cặp vectơ chỉ phương là $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính tích có hướng $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$ để tìm một VTPT của $(ABC)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Có thể rút gọn VTPT tìm được bằng cách chia cho ước chung."
+            }
+        ],
+        "cluster_order": 6,
+        "family_order": 5
+    },
+    {
+        "id": 125110403,
+        "family_id": 125110403,
+        "is_master": true,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $ (đơn vị mét), nếu tác động tại vị trí $ P $ thỏa mãn $\\overrightarrow{OP} = \\left(2; -1; 3\\right)$ một lực $\\overrightarrow{F} = \\left(1; 4; -2\\right)$ để vặn một con ốc ở vị trí $ O $ thì vectơ moment lực $\\overrightarrow{M} = \\left[\\overrightarrow{OP}, \\overrightarrow{F}\\right]$ có tọa độ là",
+        "options": [
+            "A. $\\left(-10; 7; 9\\right)$.",
+            "B. $\\left(-10; -7; 9\\right)$.",
+            "C. $\\left(10; 7; -9\\right)$.",
+            "D. $\\left(14; 7; 9\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Theo công thức moment lực, ta tính tích có hướng $\\overrightarrow{M} = \\left[\\overrightarrow{OP}, \\overrightarrow{F}\\right]$ với $\\overrightarrow{OP} = \\left(2; -1; 3\\right)$ và $\\overrightarrow{F} = \\left(1; 4; -2\\right)$:</p><p>$\\overrightarrow{M} = \\left(\\left(-1\\right)\\left(-2\\right) - 3\\cdot 4;\\; 3\\cdot 1 - 2\\left(-2\\right);\\; 2\\cdot 4 - \\left(-1\\right)\\cdot 1\\right) = \\left(-10; 7; 9\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|VTCP|moment_luc_thuc_te__multiple_choice_TH",
+        "family_title": "Ứng dụng tích có hướng: Moment lực trong không gian",
+        "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 16,
+            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
+        },
+        "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
+        "cluster_title": "VTPT từ hình học không gian, cặp VTCP và 3 điểm",
+        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "cluster_order": 6,
+        "family_order": 6,
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
@@ -269,61 +1734,8 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Kiểm tra lại kết quả bằng phép thử tích vô hướng $\\overrightarrow{n}\\cdot\\overrightarrow{u} = 0 $ và $\\overrightarrow{n}\\cdot\\overrightarrow{v} = 0$ để tránh sai dấu hoành độ hoặc tung độ."
             }
-        ]
-    },
-    {
-        "id": 1251106,
-        "family_id": 1251106,
-        "is_master": true,
-        "variant_count": 20,
-        "material_id": 12511,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1401,
-        "topic_code": "14.1",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ x+y-\\dfrac{z}{2}=1$. Một vectơ pháp tuyến của mặt phẳng là",
-        "options": [
-            "A. $\\overrightarrow{n}_3=\\left(1;1;2\\right)$.",
-            "B. $\\overrightarrow{n}_4=\\left(2;2;1\\right)$.",
-            "C. $\\overrightarrow{n}_1=\\left(2;2;-1\\right)$.",
-            "D. $\\overrightarrow{n}_2=\\left(1;1;-2\\right)$."
         ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có phương trình $ x+y-\\dfrac{1}{2}z-1=0$.</p><p>Suy ra $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(1; 1; -\\dfrac{1}{2}\\right)$.</p><p>Chọn một vectơ pháp tuyến khác cùng phương với $\\overrightarrow{n}$ là $\\overrightarrow{n}_1 = 2\\overrightarrow{n} = \\left(2;2;-1\\right)$.</p>",
-        "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-        "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-        "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-        "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 15,
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với phương trình dạng đoạn chắn $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\frac{1}{a}; \\frac{1}{b}; \\frac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
-            }
-        ],
-        "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-        "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-        "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
+        "variant_count": 0
     },
     {
         "id": 1251107,
@@ -375,117 +1787,11 @@
                 "content": "Kiểm tra kỹ dấu của hằng số tự do khi chuyển vế từ vế trái sang vế phải."
             }
         ],
-        "cluster_key": "14.1|TS|tham_so_diem_thuoc_tn",
-        "cluster_title": "Liên hệ tham số khi điểm thuộc mặt phẳng (TN)",
-        "cluster_description": "Thay tọa độ điểm chứa ẩn (m, n) vào phương trình mặt phẳng để rút ra giá trị biểu thức yêu cầu."
-    },
-    {
-        "id": 1251108,
-        "family_id": 1251108,
-        "is_master": true,
-        "variant_count": 6,
-        "material_id": 12511,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1401,
-        "topic_code": "14.1",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, phương trình nào sau đây là phương trình tổng quát của một mặt phẳng?",
-        "options": [
-            "A. $\\dfrac{x-2}{2} = \\dfrac{y-1}{2} = \\dfrac{z}{1}$.",
-            "B. $x-1=0$.",
-            "C. $x^2+y^2+z^2-4=0$.",
-            "D. $\\dfrac{2}{x} + \\dfrac{1}{y} - \\dfrac{3}{z} = 0$."
-        ],
-        "correct_option": 1,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình tổng quát của mặt phẳng có dạng $Ax + By + Cz + D = 0 $ với $ A^2 + B^2 + C^2 > 0$.</p><p>Trong các phương án, chỉ có phương trình $x - 1 = 0 $ là phương trình tổng quát của một mặt phẳng (với $ A=1, B=0, C=0, D=-1$).</p>",
-        "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-        "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-        "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-        "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 35,
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Nhớ phương trình đặc trưng của ba mặt phẳng tọa độ và điều kiện $A^2 + B^2 + C^2 > 0$ của phương trình tổng quát bậc nhất."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Mặt phẳng $\\left(Oxy\\right)$: $ z = 0 $ (VTPT $\\overrightarrow{k}=\\left(0;0;1\\right)$ ); $\\left(Oxz\\right)$: $ y = 0 $ (VTPT $\\overrightarrow{j}=\\left(0;1;0\\right)$ ); $\\left(Oyz\\right)$: $ x = 0 $ (VTPT $\\overrightarrow{i}=\\left(1;0;0\\right)$ )."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Mặt phẳng tọa độ có phương trình chỉ gồm biến còn thiếu trong tên mặt phẳng, còn tập hợp điểm $M\\left(x; y; z\\right)$ thỏa mãn hệ thức bậc nhất giữa $ x, y, z$ là một mặt phẳng."
-            }
-        ],
-        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-        "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-    },
-    {
-        "id": 1251109,
-        "family_id": 1251109,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12511,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1401,
-        "topic_code": "14.1",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, tập hợp tất cả các điểm $ M\\left(a; b; a + b\\right)$ (với $ a, b \\in \\mathbb{R}$ ) là",
-        "options": [
-            "A. Một mặt cầu.",
-            "B. Một đường tròn.",
-            "C. Một mặt phẳng.",
-            "D. Một đường thẳng."
-        ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M\\left(x; y; z\\right)$ thuộc tập hợp đã cho, khi đó $ x = a $, $ y = b $ và $ z = a + b$.</p><p>Suy ra $x + y - z = 0 $ với mọi $ a, b \\in \\mathbb{R}$. Đây là phương trình tổng quát của một mặt phẳng đi qua gốc tọa độ.</p>",
-        "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_TH",
-        "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-        "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-        "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 8,
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-        },
-        "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-        "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-        "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Nhớ phương trình đặc trưng của ba mặt phẳng tọa độ và điều kiện $A^2 + B^2 + C^2 > 0$ của phương trình tổng quát bậc nhất."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Mặt phẳng $\\left(Oxy\\right)$: $ z = 0 $ (VTPT $\\overrightarrow{k}=\\left(0;0;1\\right)$ ); $\\left(Oxz\\right)$: $ y = 0 $ (VTPT $\\overrightarrow{j}=\\left(0;1;0\\right)$ ); $\\left(Oyz\\right)$: $ x = 0 $ (VTPT $\\overrightarrow{i}=\\left(1;0;0\\right)$ )."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Mặt phẳng tọa độ có phương trình chỉ gồm biến còn thiếu trong tên mặt phẳng, còn tập hợp điểm $M\\left(x; y; z\\right)$ thỏa mãn hệ thức bậc nhất giữa $ x, y, z$ là một mặt phẳng."
-            }
-        ]
+        "cluster_key": "14.1|TS|tham_so_diem_thuoc",
+        "cluster_title": "Liên hệ tham số khi điểm thuộc mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm chứa ẩn (m, n) vào phương trình mặt phẳng để rút ra giá trị biểu thức yêu cầu.",
+        "cluster_order": 7,
+        "family_order": 1
     },
     {
         "id": 1251110,
@@ -532,15 +1838,17 @@
                 "content": "Đối chiếu hệ số trước $a, b$ xem biểu thức thu được có khớp trực tiếp hoặc tỉ lệ với biểu thức đề hỏi hay không."
             }
         ],
-        "cluster_key": "14.1|TS|tham_so_diem_thuoc_tln",
-        "cluster_title": "Tính biểu thức tham số điểm thuộc mặt phẳng (TLN)",
-        "cluster_description": "Thay tọa độ điểm chứa tham số vào phương trình tổng quát mặt phẳng để tìm giá trị biểu thức số."
+        "cluster_key": "14.1|TS|tham_so_diem_thuoc",
+        "cluster_title": "Liên hệ tham số khi điểm thuộc mặt phẳng",
+        "cluster_description": "Thay tọa độ điểm chứa tham số vào phương trình tổng quát mặt phẳng để tìm giá trị biểu thức số.",
+        "cluster_order": 7,
+        "family_order": 2
     },
     {
         "id": 1251111,
         "family_id": 1251111,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12511,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -577,8 +1885,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Mặt phẳng $\\left(P\\right): 2x - 4z + 8 = 0 $ có VTPT $\\overrightarrow{n}_0 = \\left(2; 0; -4\\right) = 2\\left(1; 0; -2\\right)$, nên $\\overrightarrow{n} = \\left(1; 0; -2\\right)$ là một VTPT của $\\left(P\\right)$.</p><p>b) Sai.</p><p>Phương trình khuyết biến $y $ nên thành phần tung độ của VTPT phải bằng $ 0 $; vectơ $\\left(2; -4; 8\\right)$ không cùng phương với $\\left(1; 0; -2\\right)$.</p><p>c) Đúng.</p><p>Thay $M\\left(-2; 5; 1\\right)$ vào phương trình $\\left(P\\right)$ ta được $ 2\\left(-2\\right) - 4\\left(1\\right) + 8 = 0$ (thỏa mãn).</p><p>d) Sai.</p><p>Thay $B\\left(0; 2; 0\\right)$ vào phương trình $\\left(P\\right)$ được $ 2\\cdot 0 - 4\\cdot 0 + 8 = 8 \\neq 0 $; hơn nữa phương trình khuyết $ y $ và $ 8 \\neq 0 $ nên $\\left(P\\right)$ song song với $ Oy$.</p>",
         "skill_tag": "Dạng 14.1",
-        "family_key": "14.1|DS|dung_sai_vtpt_diem__true_false_TH",
-        "family_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
+        "family_key": "14.1|DS|dung_sai_vtpt_khuyet_y__true_false_TH",
+        "family_title": "Đúng/Sai: VTPT & điểm thuộc mặt phẳng khuyết y",
         "family_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
         "family_label": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
         "source_type": "pdf_curated",
@@ -605,7 +1913,82 @@
         ],
         "cluster_key": "14.1|DS|dung_sai_vtpt_diem",
         "cluster_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
-        "cluster_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng."
+        "cluster_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
+        "cluster_order": 8,
+        "family_order": 1
+    },
+    {
+        "id": 125111101,
+        "family_id": 125111101,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12511,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1401,
+        "topic_code": "14.1",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 0; -1\\right)$, $ B\\left(2; 1; 1\\right)$ và $ C\\left(-1; 2; 0\\right)$.",
+        "options": [
+            {
+                "text": "a) $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$ và $\\overrightarrow{AC} = \\left(-2; 2; 1\\right)$ là một cặp vectơ chỉ phương của $\\left(ABC\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ vuông góc với nhau.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Vectơ $\\overrightarrow{n} = \\left(3; 5; -4\\right)$ là một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Gốc tọa độ $O\\left(0; 0; 0\\right)$ nằm trên mặt phẳng $\\left(ABC\\right)$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$ và $\\overrightarrow{AC} = \\left(-2; 2; 1\\right)$ không cùng phương nên tạo thành cặp vectơ chỉ phương của $\\left(ABC\\right)$.</p><p>b) Sai.</p><p>Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 1\\left(-2\\right) + 1\\cdot 2 + 2\\cdot 1 = 2 \\neq 0 $ nên $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ không vuông góc.</p><p>c) Đúng.</p><p>Tích có hướng $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(-3; -5; 4\\right) = -\\left(3; 5; -4\\right)$, suy ra $\\overrightarrow{n} = \\left(3; 5; -4\\right)$ là một VTPT của $\\left(ABC\\right)$.</p><p>d) Sai.</p><p>Mặt phẳng $\\left(ABC\\right)$ qua $ A\\left(1; 0; -1\\right)$ có phương trình $ 3x + 5y - 4z - 7 = 0 $; thay $ O\\left(0; 0; 0\\right)$ được $-7 \\neq 0 $ nên $ O \\notin \\left(ABC\\right)$.</p>",
+        "skill_tag": "Dạng 14.1",
+        "family_key": "14.1|DS|dung_sai_3_diem_vtpt__true_false_TH",
+        "family_title": "Đúng/Sai: Cặp VTCP & VTPT mặt phẳng (ABC)",
+        "family_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
+        "family_label": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "13.1-Tong-hop-curated",
+            "sourceQuestionNumber": 2,
+            "family_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
+            "family_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc"
+        },
+        "cluster_key": "14.1|DS|dung_sai_vtpt_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
+        "cluster_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Kiểm tra độc lập từng mệnh đề a), b), c), d) bằng cách tính $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hai vectơ vuông góc khi tích vô hướng bằng $0$; VTPT của $(ABC)$ cùng phương với $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Để kiểm tra $O \\in (ABC)$, viết phương trình $(ABC)$ hoặc kiểm tra $\\overrightarrow{OA}, \\overrightarrow{OB}, \\overrightarrow{OC}$ đồng phẳng."
+            }
+        ],
+        "cluster_order": 8,
+        "family_order": 2
     }
 ];
 
@@ -615,7 +1998,6 @@
             "id": 125110101,
             "family_id": 1251101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -635,67 +2017,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): -2x+2y-z-3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(-2;2;-1\\right)$.</p><p>Ta thấy vectơ $\\overrightarrow{n}_1 = \\left(4;-4;2\\right) = -2\\overrightarrow{n}$ cũng là một vectơ pháp tuyến của $\\left(P\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|cung_phuong__multiple_choice_NB",
+            "family_key": "14.1|VTPT|cung_phuong_khang_dinh__multiple_choice_NB",
             "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-            "family_label": "Nhận diện VTPT cùng phương với (A; B; C)",
+            "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+            "family_label": "Nhận diện vectơ KHÔNG phải VTPT",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 2,
-                "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-                "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+                "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+                "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
                 "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
             },
             "cluster_key": "14.1|VTPT|cung_phuong",
-            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng."
-        },
-        {
-            "id": 125110102,
-            "family_id": 1251101,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $ cho mặt phẳng $\\left(P\\right): 3x-y+2z-1=0 $. Vectơ nào dưới đây <strong>không</strong> phải là $ 1 $ vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$?",
-            "options": [
-                "A. $\\overrightarrow{n}=\\left(-3;1;-2\\right)$.",
-                "B. $\\overrightarrow{n}=\\left(3;-1;2\\right)$.",
-                "C. $\\overrightarrow{n}=\\left(3;1;2\\right)$.",
-                "D. $\\overrightarrow{n}=\\left(6;-2;4\\right)$."
+            "cluster_title": "Nhận diện VTPT cùng phương & phủ định",
+            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+            "cluster_order": 2,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2} = \\dfrac{z_1}{z_2}$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
+                }
             ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 3x-y+2z-1=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left(3;-1;2\\right)$.</p><p>Ta thấy $\\overrightarrow{n} = \\left(3;1;2\\right)$ không cùng phương với $\\overrightarrow{n}_P $ nên không phải là vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|cung_phuong__multiple_choice_NB",
-            "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-            "family_label": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 10,
-                "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-                "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-                "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
-            },
-            "cluster_key": "14.1|VTPT|cung_phuong",
-            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng."
+            "variant_count": 0
         },
         {
             "id": 125110103,
             "family_id": 1251101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -715,27 +2073,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x-y+4z-1=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;-1;4\\right)$.</p><p>Ta thấy $\\overrightarrow{n}_1 = \\left(-2;1;-4\\right) = -1 \\cdot \\left(2;-1;4\\right) = -\\overrightarrow{n}$ nên $\\overrightarrow{n}_1 $ cũng là một vectơ pháp tuyến của $\\left(P\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|cung_phuong__multiple_choice_NB",
+            "family_key": "14.1|VTPT|cung_phuong_khang_dinh__multiple_choice_NB",
             "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-            "family_label": "Nhận diện VTPT cùng phương với (A; B; C)",
+            "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+            "family_label": "Nhận diện vectơ KHÔNG phải VTPT",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 46,
-                "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-                "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+                "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+                "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
                 "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
             },
             "cluster_key": "14.1|VTPT|cung_phuong",
-            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng."
+            "cluster_title": "Nhận diện VTPT cùng phương & phủ định",
+            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+            "cluster_order": 2,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2} = \\dfrac{z_1}{z_2}$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110104,
             "family_id": 1251101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -755,109 +2129,45 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 3x-5y-2z+1=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(3;-5;-2\\right)$.</p><p>Suy ra vectơ $\\overrightarrow{n}_2 = -1 \\cdot \\overrightarrow{n} = \\left(-3;5;2\\right)$ cũng là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|cung_phuong__multiple_choice_NB",
+            "family_key": "14.1|VTPT|cung_phuong_khang_dinh__multiple_choice_NB",
             "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-            "family_label": "Nhận diện VTPT cùng phương với (A; B; C)",
+            "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+            "family_label": "Nhận diện vectơ KHÔNG phải VTPT",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 25,
-                "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-                "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+                "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+                "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
                 "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
             },
             "cluster_key": "14.1|VTPT|cung_phuong",
-            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng."
-        },
-        {
-            "id": 125110105,
-            "family_id": 1251101,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây <strong>không</strong> phải là vectơ pháp tuyến của mặt phẳng $\\left(P\\right): x + 3y - 5z + 2 = 0$?",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(-1; -3; 5\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(2; 6; -10\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(-2; -6; -10\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(-3; -9; 15\\right)$."
+            "cluster_title": "Nhận diện VTPT cùng phương & phủ định",
+            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+            "cluster_order": 2,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2} = \\dfrac{z_1}{z_2}$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
+                }
             ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left(1; 3; -5\\right)$.</p><p>Ta thấy $\\left(-2; -6; -10\\right)$ không cùng phương với $\\overrightarrow{n}_P $ (do $\\dfrac{-2}{1} = \\dfrac{-6}{3} \\neq \\dfrac{-10}{-5}$ ) nên không phải là vectơ pháp tuyến của $\\left(P\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|cung_phuong__multiple_choice_NB",
-            "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-            "family_label": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 15,
-                "family_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-                "family_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
-                "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
-            },
-            "cluster_key": "14.1|VTPT|cung_phuong",
-            "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)",
-            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng."
+            "variant_count": 0
         }
     ],
     "1251102": [
         {
-            "id": 125110201,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ 3\\left(x-2\\right)+2\\left(y-2\\right)-4\\left(z+3\\right)=0 $. Điểm nào sau đây thuộc mặt phẳng $\\left(P\\right)$?",
-            "options": [
-                "A. $Q\\left(-2;-3;4\\right)$.",
-                "B. $N\\left(-2;-2;3\\right)$.",
-                "C. $M\\left(2;2;-3\\right)$.",
-                "D. $P\\left(3;2;-4\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay toạ độ điểm $M\\left(2;2;-3\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$ ta được:</p><p>$3\\left(2-2\\right)+2\\left(2-2\\right)-4\\left(-3+3\\right) = 0 \\Leftrightarrow 0 = 0$ (luôn đúng).</p><p>Vậy điểm $M\\left(2;2;-3\\right)$ thuộc mặt phẳng $\\left(P\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 13,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
             "id": 125110202,
             "family_id": 1251102,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -867,197 +2177,53 @@
             "chuyen_de_id": 14,
             "question_type": "multiple_choice",
             "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(Q\\right)$ có phương trình $ 7x - 43y - 6z + 264 = 0 $. Điểm nào trong các điểm sau <strong>không</strong> thuộc mặt phẳng $\\left(Q\\right)$?",
+            "question_text": "Trong không gian $Oxyz$, cho mặt phẳng $(Q)$ có phương trình $2x - 3y + z - 5 = 0$. Điểm nào trong các điểm sau <strong>không</strong> thuộc mặt phẳng $(Q)$?",
             "options": [
-                "A. $B\\left(7; 7; 2\\right)$.",
-                "B. $C\\left(-1; 5; 7\\right)$.",
-                "C. $H\\left(-7; 5; 0\\right)$.",
-                "D. $D\\left(0; -1; -5\\right)$."
+                "A. $B(1; -1; 0)$.",
+                "B. $C(2; 0; 1)$.",
+                "C. $H(3; 1; 2)$.",
+                "D. $D(1; 1; 1)$."
             ],
             "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay lần lượt tọa độ các điểm vào phương trình mặt phẳng $\\left(Q\\right): 7x - 43y - 6z + 264 = 0$:</p><p>- Với $B\\left(7; 7; 2\\right)$: $ 7\\cdot 7 - 43\\cdot 7 - 6\\cdot 2 + 264 = 49 - 301 - 12 + 264 = 0$ (thuộc).</p><p>- Với $C\\left(-1; 5; 7\\right)$: $ 7\\cdot\\left(-1\\right) - 43\\cdot 5 - 6\\cdot 7 + 264 = -7 - 215 - 42 + 264 = 0$ (thuộc).</p><p>- Với $H\\left(-7; 5; 0\\right)$: $ 7\\cdot\\left(-7\\right) - 43\\cdot 5 - 6\\cdot 0 + 264 = -49 - 215 + 264 = 0$ (thuộc).</p><p>- Với $D\\left(0; -1; -5\\right)$: $ 7\\cdot 0 - 43\\cdot\\left(-1\\right) - 6\\cdot\\left(-5\\right) + 264 = 0 + 43 + 30 + 264 = 337 \\neq 0$ (không thuộc).</p><p>Vậy điểm $D\\left(0; -1; -5\\right)$ không thuộc mặt phẳng $\\left(Q\\right)$.</p>",
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $D(1; 1; 1)$ vào phương trình mặt phẳng $(Q)$: $2\\cdot 1 - 3\\cdot 1 + 1 - 5 = -5 \\neq 0$.</p><p>Vậy điểm $D(1; 1; 1)$ không thuộc mặt phẳng $(Q)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
+            "family_key": "14.1|DIEM|khong_thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 18,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
                 "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
             },
             "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110203,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): x+y+z-3=0$ đi qua điểm nào dưới đây?",
-            "options": [
-                "A. $M\\left(-1;-1;-1\\right)$.",
-                "B. $N\\left(1;1;1\\right)$.",
-                "C. $P\\left(-3;0;0\\right)$.",
-                "D. $Q\\left(0;0;-3\\right)$."
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
             ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $N\\left(1;1;1\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$, ta được: $ 1+1+1-3 = 0$ (thỏa mãn).</p><p>Vậy mặt phẳng $\\left(P\\right)$ đi qua điểm $ N\\left(1;1;1\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 20,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110204,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x+y+z-4=0 $. Điểm nào sau đây thuộc mặt phẳng $\\left(\\alpha\\right)$?",
-            "options": [
-                "A. $N\\left(2;3;0\\right)$.",
-                "B. $P\\left(4;1;1\\right)$.",
-                "C. $Q\\left(2;2;1\\right)$.",
-                "D. $M\\left(1;2;1\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ các điểm vào phương trình mặt phẳng $\\left(\\alpha\\right)$: - Với $ N\\left(2;3;0\\right)$: $ 2 + 3 + 0 - 4 = 1 \\neq 0 \\Rightarrow N \\notin \\left(\\alpha\\right)$.</p><p>- Với $P\\left(4;1;1\\right)$: $ 4 + 1 + 1 - 4 = 2 \\neq 0 \\Rightarrow P \\notin \\left(\\alpha\\right)$.</p><p>- Với $Q\\left(2;2;1\\right)$: $ 2 + 2 + 1 - 4 = 1 \\neq 0 \\Rightarrow Q \\notin \\left(\\alpha\\right)$.</p><p>- Với $M\\left(1;2;1\\right)$: $ 1 + 2 + 1 - 4 = 0 \\Rightarrow M \\in \\left(\\alpha\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 39,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110205,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, điểm nào dưới đây nằm trên mặt phẳng $\\left(\\alpha\\right): x + 2y - 3z + 2 = 0$?",
-            "options": [
-                "A. $N\\left(3; 4; -2\\right)$.",
-                "B. $M\\left(-1; 3; 0\\right)$.",
-                "C. $P\\left(2; -3; 1\\right)$.",
-                "D. $K\\left(1; 0; 1\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ các điểm vào phương trình mặt phẳng $\\left(\\alpha\\right)$: - Với $ N\\left(3; 4; -2\\right)$: $ 3 + 2\\left(4\\right) - 3\\left(-2\\right) + 2 = 19 \\neq 0$.</p><p>- Với $M\\left(-1; 3; 0\\right)$: $-1 + 2\\left(3\\right) - 3\\left(0\\right) + 2 = 7 \\neq 0$.</p><p>- Với $P\\left(2; -3; 1\\right)$: $ 2 + 2\\left(-3\\right) - 3\\left(1\\right) + 2 = -5 \\neq 0$.</p><p>- Với $K\\left(1; 0; 1\\right)$: $ 1 + 2\\left(0\\right) - 3\\left(1\\right) + 2 = 0$ (thỏa mãn).</p><p>Vậy điểm $K\\left(1; 0; 1\\right)$ nằm trên mặt phẳng $\\left(\\alpha\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 41,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110206,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(Q\\right)$ có phương trình $-4x - 3y - z - 15 = 0 $. Điểm nào trong các điểm sau thuộc mặt phẳng $\\left(Q\\right)$?",
-            "options": [
-                "A. $D\\left(-3; -1; 0\\right)$.",
-                "B. $H\\left(-5; 4; 0\\right)$.",
-                "C. $C\\left(4; 3; 2\\right)$.",
-                "D. $E\\left(-4; -1; 2\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $D\\left(-3; -1; 0\\right)$ vào phương trình mặt phẳng $\\left(Q\\right)$, ta được $-4 \\cdot \\left(-3\\right) - 3 \\cdot \\left(-1\\right) - 0 - 15 = 0$ (thỏa mãn).</p><p>Vậy điểm $D\\left(-3; -1; 0\\right)$ thuộc mặt phẳng $\\left(Q\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 10,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
+            "variant_count": 0
         },
         {
             "id": 125110207,
             "family_id": 1251102,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1077,307 +2243,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $M\\left(1;1;1\\right)$ vào phương trình mặt phẳng ta được: $ 1 - 2\\cdot 1 + 1 - 4 = -4 \\ne 0$.</p><p>Vậy điểm $M\\left(1;1;1\\right)$ không thuộc mặt phẳng đã cho.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
+            "family_key": "14.1|DIEM|khong_thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 19,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
                 "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
             },
             "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110208,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, điểm nào dưới đây nằm trên mặt phẳng $\\left(P\\right): 2x-y+z-2=0$?",
-            "options": [
-                "A. $P\\left(2;-1;-1\\right)$.",
-                "B. $N\\left(1;-1;-1\\right)$.",
-                "C. $M\\left(1;1;-1\\right)$.",
-                "D. $Q\\left(1;-2;2\\right)$."
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
             ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $N\\left(1;-1;-1\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$, ta được $ 2\\cdot 1 - \\left(-1\\right) + \\left(-1\\right) - 2 = 0$ (đúng).</p><p>Vậy điểm $N\\left(1;-1;-1\\right)$ nằm trên mặt phẳng $\\left(P\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 22,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110209,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, điểm nào dưới đây thuộc mặt phẳng $\\left(\\alpha\\right): 3x - y + z + 3 = 0$?",
-            "options": [
-                "A. Điểm $P\\left(-1;1;1\\right)$.",
-                "B. Điểm $N\\left(0;-2;1\\right)$.",
-                "C. Điểm $Q\\left(-1;0;1\\right)$.",
-                "D. Điểm $M\\left(-1;-1;1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $P\\left(-1;1;1\\right)$ vào phương trình mặt phẳng $\\left(\\alpha\\right)$ ta được $ 3 \\cdot \\left(-1\\right) - 1 + 1 + 3 = 0$ (luôn đúng).</p><p>Vậy điểm $P\\left(-1;1;1\\right)$ thuộc mặt phẳng $\\left(\\alpha\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
-                "sourceQuestionNumber": 4,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110210,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x - 2y + 2z - 3 = 0 $. Điểm nào sau đây thuộc mặt phẳng $\\left(\\alpha\\right)$?",
-            "options": [
-                "A. $M\\left(2; 0; 1\\right)$.",
-                "B. $Q\\left(2; 1; 1\\right)$.",
-                "C. $P\\left(2; -1; 1\\right)$.",
-                "D. $N\\left(1; 0; 1\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $N\\left(1; 0; 1\\right)$ vào phương trình mặt phẳng $\\left(\\alpha\\right)$, ta được $ 1 - 2\\cdot 0 + 2\\cdot 1 - 3 = 0$ (luôn đúng).</p><p>Vậy điểm $N\\left(1; 0; 1\\right)$ thuộc mặt phẳng $\\left(\\alpha\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
-                "sourceQuestionNumber": 5,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110211,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, điểm $ M\\left(1; -3; 2\\right)$ thuộc mặt phẳng có phương trình nào sau đây?",
-            "options": [
-                "A. $2x + y - z + 3 = 0$.",
-                "B. $3x - y + z - 2 = 0$.",
-                "C. $2x + y - z + 4 = 0$.",
-                "D. $x - 2y - z + 1 = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $M\\left(1; -3; 2\\right)$ vào các phương trình, ta thấy phương trình $ 2x + y - z + 3 = 0 $ thỏa mãn vì $ 2 \\cdot 1 + \\left(-3\\right) - 2 + 3 = 0$.</p><p>Vậy $M $ thuộc mặt phẳng có phương trình $ 2x + y - z + 3 = 0$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
-                "sourceQuestionNumber": 7,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110212,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): \\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$ không đi qua điểm nào dưới đây?",
-            "options": [
-                "A. $P\\left(0; 2; 0\\right)$.",
-                "B. $Q\\left(0; 0; 3\\right)$.",
-                "C. $M\\left(1; 2; 3\\right)$.",
-                "D. $N\\left(1; 0; 0\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ các điểm vào phương trình mặt phẳng $\\left(P\\right): \\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$:</p><p>- Với $P\\left(0; 2; 0\\right)$: $\\dfrac{0}{1} + \\dfrac{2}{2} + \\dfrac{0}{3} = 1 $ (thuộc $\\left(P\\right)$ ).</p><p>- Với $Q\\left(0; 0; 3\\right)$: $\\dfrac{0}{1} + \\dfrac{0}{2} + \\dfrac{3}{3} = 1 $ (thuộc $\\left(P\\right)$ ).</p><p>- Với $M\\left(1; 2; 3\\right)$: $\\dfrac{1}{1} + \\dfrac{2}{2} + \\dfrac{3}{3} = 3 \\neq 1 $ (không thuộc $\\left(P\\right)$ ).</p><p>- Với $N\\left(1; 0; 0\\right)$: $\\dfrac{1}{1} + \\dfrac{0}{2} + \\dfrac{0}{3} = 1 $ (thuộc $\\left(P\\right)$ ).</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 9,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110213,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz$, mặt phẳng nào sau đây đi qua gốc tọa độ?",
-            "options": [
-                "A. $x + 20 = 0$.",
-                "B. $x - 2024 = 0$.",
-                "C. $y + 2025 = 0$.",
-                "D. $2x + 5y - 8z = 0$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ gốc tọa độ $O\\left(0; 0; 0\\right)$ vào các phương trình, chỉ có mặt phẳng $ 2x + 5y - 8z = 0 $ thỏa mãn đẳng thức $ 2\\cdot 0 + 5\\cdot 0 - 8\\cdot 0 = 0$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 10,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
-        },
-        {
-            "id": 125110214,
-            "family_id": 1251102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): x - 2y + z - 5 = 0 $. Điểm nào sau đây thuộc $\\left(P\\right)$?",
-            "options": [
-                "A. $M\\left(1; 1; 6\\right)$.",
-                "B. $N\\left(-5; 0; 0\\right)$.",
-                "C. $P\\left(0; 0; -5\\right)$.",
-                "D. $Q\\left(2; -1; 5\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ $M\\left(1; 1; 6\\right)$ vào phương trình $\\left(P\\right)$ ta được $ 1 - 2\\cdot 1 + 6 - 5 = 0$ (đúng).</p><p>Vậy điểm $M\\left(1; 1; 6\\right)$ thuộc mặt phẳng $\\left(P\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 31,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
-            },
-            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
+            "variant_count": 0
         },
         {
             "id": 125110215,
             "family_id": 1251102,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1397,21 +2299,38 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ $M\\left(1; -1; 1\\right)$ vào phương trình $\\left(\\alpha\\right)$ ta được $ 1 + \\left(-1\\right) + 1 - 6 = -5 \\neq 0$.</p><p>Vậy điểm $M\\left(1; -1; 1\\right)$ không thuộc mặt phẳng $\\left(\\alpha\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DIEM|thuoc_mat_phang__multiple_choice_NB",
-            "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
-            "family_label": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
+            "family_key": "14.1|DIEM|khong_thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
                 "sourceQuestionNumber": 32,
-                "family_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-                "family_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
                 "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
             },
             "cluster_key": "14.1|DIEM|thuoc_mat_phang",
-            "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng",
-            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức."
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
         }
     ],
     "1251103": [
@@ -1419,7 +2338,6 @@
             "id": 125110301,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1441,25 +2359,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 6,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110302,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1481,25 +2415,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 7,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110303,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1521,25 +2471,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 8,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110304,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1561,25 +2527,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 11,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110305,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1601,25 +2583,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 12,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110306,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1641,25 +2639,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 14,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110307,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1681,25 +2695,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 22,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110308,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1721,25 +2751,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 23,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110309,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1761,25 +2807,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 24,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110310,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1801,25 +2863,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 25,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110311,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1841,25 +2919,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 26,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110312,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1881,25 +2975,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 28,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110313,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1921,25 +3031,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 29,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110314,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1961,25 +3087,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 32,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110315,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2001,25 +3143,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 37,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110316,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2041,25 +3199,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 38,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110317,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2081,25 +3255,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 42,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110318,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2121,25 +3311,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 44,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110319,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2161,25 +3367,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 45,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110320,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2201,25 +3423,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 1,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110321,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2241,25 +3479,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 5,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110322,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2281,25 +3535,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 7,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110323,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2321,25 +3591,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 11,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110324,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2361,25 +3647,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 12,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110325,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2401,25 +3703,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 16,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110326,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2441,25 +3759,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 17,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110327,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2481,25 +3815,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 20,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110328,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2521,25 +3871,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 21,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110329,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2561,25 +3927,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 27,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110330,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2601,25 +3983,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 28,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110331,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2641,25 +4039,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 32,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110332,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2681,25 +4095,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 33,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110333,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2721,25 +4151,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 39,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110334,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2761,25 +4207,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 40,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110335,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2801,65 +4263,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 42,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
-        },
-        {
-            "id": 125110336,
-            "family_id": 1251103,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng nào dưới đây nhận $\\overrightarrow{n}=\\left(3;1;-7\\right)$ là một vectơ pháp tuyến?",
-            "options": [
-                "A. $3x+y-7=0$.",
-                "B. $3x+y-7z-3=0$.",
-                "C. $3x+z+7=0$.",
-                "D. $3x-y-7z+1=0$."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
             ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $3x+y-7z-3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(3;1;-7\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
-            "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
-            "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 44,
-                "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
-                "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
-            },
-            "cluster_key": "14.1|VTPT|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "variant_count": 0
         },
         {
             "id": 125110337,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2881,25 +4319,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 47,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110338,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2921,25 +4375,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 48,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110339,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2961,25 +4431,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
                 "sourceQuestionNumber": 3,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110340,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3001,25 +4487,41 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
                 "sourceQuestionNumber": 12,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110341,
             "family_id": 1251103,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3041,271 +4543,43 @@
             "skill_tag": "Dạng 14.1",
             "family_key": "14.1|VTPT|doc_truc_tiep__multiple_choice_NB",
             "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
             "family_label": "Đọc trực tiếp VTPT từ phương trình tổng quát",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
                 "sourceQuestionNumber": 1,
                 "family_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-                "family_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+                "family_description": "Đọc đúng bộ hệ số (A; B; C) trước x, y, z",
                 "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát"
             },
             "cluster_key": "14.1|VTPT|doc_truc_tiep",
             "cluster_title": "Đọc trực tiếp VTPT từ phương trình tổng quát",
-            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến."
+            "cluster_description": "Xác định vectơ pháp tuyến (A; B; C) từ phương trình tổng quát mặt phẳng, kể cả trường hợp đảo thứ tự biến.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đưa phương trình mặt phẳng về đúng dạng chuẩn $Ax + By + Cz + D = 0 $ theo thứ tự biến $ x, y, z$ rồi đọc bộ hệ số đứng trước ba biến này."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(P\\right): Ax + By + Cz + D = 0 $ (với $ A^2 + B^2 + C^2 > 0 $ ) có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(A; B; C\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài đảo thứ tự các hạng tử (ví dụ viết $z $ trước $ y $ ) và tuyệt đối không lấy nhầm hằng số tự do $ D$ làm thành phần thứ ba của VTPT."
+                }
+            ],
+            "variant_count": 0
         }
     ],
-    "1251104": [
-        {
-            "id": 125110401,
-            "family_id": 1251104,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(3; 2; 1\\right)$, $ B\\left(-1; 4; 1\\right)$, $ C\\left(3; -2; 5\\right)$. Tọa độ nào sau đây là tọa độ một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$?",
-            "options": [
-                "A. $\\left(1; 2; 2\\right)$.",
-                "B. $\\left(8; -16; 16\\right)$.",
-                "C. $\\left(-1; 2; -2\\right)$.",
-                "D. $\\left(1; 4; 4\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có cặp vectơ chỉ phương của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{AB} = \\left(-4; 2; 0\\right)$ và $\\overrightarrow{AC} = \\left(0; -4; 4\\right)$.</p><p>Suy ra $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(8; 16; 16\\right) = 8\\left(1; 2; 2\\right)$.</p><p>Vậy $\\left(1; 2; 2\\right)$ là tọa độ một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_TH",
-            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-            "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 4,
-                "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-                "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-                "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
-            },
-            "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực."
-        },
-        {
-            "id": 125110402,
-            "family_id": 1251104,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của $\\left(P\\right)$, biết $\\overrightarrow{a} = \\left(-1; -2; -2\\right)$ và $\\overrightarrow{b} = \\left(-1; 0; -1\\right)$ là cặp vectơ chỉ phương của $\\left(P\\right)$?",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(2; 1; 2\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(2; -1; -2\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(2; 1; -2\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(-2; 1; -2\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{a}, \\overrightarrow{b}\\right] = \\left(2; 1; -2\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_TH",
-            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-            "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 16,
-                "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-                "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-                "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
-            },
-            "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực."
-        },
-        {
-            "id": 125110403,
-            "family_id": 1251104,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $ (đơn vị mét), nếu tác động tại vị trí $ P $ thỏa mãn $\\overrightarrow{OP} = \\left(2; -1; 3\\right)$ một lực $\\overrightarrow{F} = \\left(1; 4; -2\\right)$ để vặn một con ốc ở vị trí $ O $ thì vectơ moment lực $\\overrightarrow{M} = \\left[\\overrightarrow{OP}, \\overrightarrow{F}\\right]$ có tọa độ là",
-            "options": [
-                "A. $\\left(-10; 7; 9\\right)$.",
-                "B. $\\left(-10; -7; 9\\right)$.",
-                "C. $\\left(10; 7; -9\\right)$.",
-                "D. $\\left(14; 7; 9\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Theo công thức moment lực, ta tính tích có hướng $\\overrightarrow{M} = \\left[\\overrightarrow{OP}, \\overrightarrow{F}\\right]$ với $\\overrightarrow{OP} = \\left(2; -1; 3\\right)$ và $\\overrightarrow{F} = \\left(1; 4; -2\\right)$:</p><p>$\\overrightarrow{M} = \\left(\\left(-1\\right)\\left(-2\\right) - 3\\cdot 4;\\; 3\\cdot 1 - 2\\left(-2\\right);\\; 2\\cdot 4 - \\left(-1\\right)\\cdot 1\\right) = \\left(-10; 7; 9\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_TH",
-            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-            "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 16,
-                "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-                "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-                "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
-            },
-            "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực."
-        }
-    ],
-    "1251105": [
-        {
-            "id": 125110501,
-            "family_id": 1251105,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(ADD'A'\\right)$?",
-            "options": [
-                "A. $\\overrightarrow{CC'}$.",
-                "B. $\\overrightarrow{AD}$.",
-                "C. $\\overrightarrow{BC'}$.",
-                "D. $\\overrightarrow{AB}$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trong hình lập phương $ABCD.A'B'C'D'$, ta có $ AB \\perp AD $ và $ AB \\perp AA'$.</p><p>Suy ra $AB \\perp \\left(ADD'A'\\right)$, nên $\\overrightarrow{AB}$ là một vectơ pháp tuyến của mặt phẳng $\\left(ADD'A'\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_NB",
-            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-            "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 2,
-                "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-                "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-                "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
-            },
-            "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực."
-        },
-        {
-            "id": 125110502,
-            "family_id": 1251105,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(3; 0; 0\\right)$, $ B\\left(0; 4; 0\\right)$, $ C\\left(0; 0; 5\\right)$. Tọa độ nào sau đây là tọa độ một vectơ chỉ phương của mặt phẳng $\\left(ABC\\right)$?",
-            "options": [
-                "A. $\\left(3; 4; 5\\right)$.",
-                "B. $\\left(0; 4; 5\\right)$.",
-                "C. $\\left(-3; 4; 0\\right)$.",
-                "D. $\\left(-3; 0; -5\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có vectơ $\\overrightarrow{AB} = \\left(0 - 3; 4 - 0; 0 - 0\\right) = \\left(-3; 4; 0\\right)$ có giá nằm trong mặt phẳng $\\left(ABC\\right)$.</p><p>Do đó $\\left(-3; 4; 0\\right)$ là tọa độ một vectơ chỉ phương của mặt phẳng $\\left(ABC\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTCP|cap_vtcp_hinh_hoc__multiple_choice_NB",
-            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-            "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 3,
-                "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-                "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
-                "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
-            },
-            "cluster_key": "14.1|VTCP|cap_vtcp_hinh_hoc",
-            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
-            "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực."
-        }
-    ],
-    "1251106": [
-        {
-            "id": 125110601,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): 2x - z + 1 = 0 $. Tọa độ một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(2; 0; 1\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(2; -1; 0\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(2; 0; -1\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(2; -1; 1\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x - z + 1 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2; 0; -1\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 17,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
+    "125110601": [
         {
             "id": 125110602,
-            "family_id": 1251106,
+            "family_id": 125110601,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3325,227 +4599,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right): 2x-3z+1=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(2;0;-3\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|khuyet_y__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+            "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn y",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 19,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+                "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110603,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): y+2z-1=0$ có một vectơ pháp tuyến là",
-            "options": [
-                "A. $\\overrightarrow{n}=\\left(0;1;2\\right)$.",
-                "B. $\\overrightarrow{n}=\\left(1;0;2\\right)$.",
-                "C. $\\overrightarrow{n}=\\left(1;2;-1\\right)$.",
-                "D. $\\overrightarrow{n}=\\left(2;1;-1\\right)$."
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): y+2z-1=0 $ có phương trình dạng $ Ax+By+Cz+D=0 $ với $ A=0 $, $ B=1 $, $ C=2$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n}=\\left(0;1;2\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 30,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110604,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ x-3y+5=0 $. Xác định vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.",
-            "options": [
-                "A. $\\overrightarrow{n}=\\left(1;-3;0\\right)$.",
-                "B. $\\overrightarrow{n}=\\left(1;0;-3\\right)$.",
-                "C. $\\overrightarrow{n}=\\left(1;-3;5\\right)$.",
-                "D. $\\overrightarrow{n}=\\left(1;0;5\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x - 3y + 5 = 0 $ có thể viết lại dưới dạng $ 1 \\cdot x - 3 \\cdot y + 0 \\cdot z + 5 = 0$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; -3; 0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 33,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110605,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): x - 2y - 4 = 0 $, khi đó một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(-1; 2; 4\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(1; -2; 0\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(1; -2; -4\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(-1; 2; -4\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x - 2y - 4 = 0 $ có phương trình dạng $ Ax + By + Cz + D = 0 $ với $ A = 1 $, $ B = -2 $, $ C = 0$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; -2; 0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 34,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110606,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right): 11x - 3y - 2026 = 0$?",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(11; -3; 2026\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(11; -3; -2026\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(11; -3; 0\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(11; 3; 0\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 11x - 3y - 2026 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(11; -3; 0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 43,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110607,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right): \\dfrac{x}{-2} + \\dfrac{y}{-1} + \\dfrac{z}{3} = 1$?",
-            "options": [
-                "A. $\\overrightarrow{n}_4 = \\left(3;6;-2\\right)$.",
-                "B. $\\overrightarrow{n}_2 = \\left(-3;-6;-2\\right)$.",
-                "C. $\\overrightarrow{n}_1 = \\left(2;-1;3\\right)$.",
-                "D. $\\overrightarrow{n}_3 = \\left(-2;-1;3\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có phương trình đoạn chắn nên nhận vectơ $\\overrightarrow{n} = \\left(-\\dfrac{1}{2}; -1; \\dfrac{1}{3}\\right)$ làm một vectơ pháp tuyến.</p><p>Chọn vectơ pháp tuyến $\\overrightarrow{n}_4 = -6\\overrightarrow{n} = \\left(3; 6; -2\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 47,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
+            "variant_count": 0
         },
         {
             "id": 125110608,
-            "family_id": 1251106,
+            "family_id": 125110601,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3565,27 +4655,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x - 3z - 5 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2; 0; -3\\right)$.</p><p>Đối chiếu với các phương án, ta chọn $\\overrightarrow{u} = \\left(2; 0; -3\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|khuyet_y__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+            "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn y",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 48,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+                "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110609,
-            "family_id": 1251106,
+            "family_id": 125110601,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3605,307 +4711,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 3x - z + 2 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(3;0;-1\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|khuyet_y__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+            "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn y",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 2,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+                "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110610,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): \\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{-2} = 1$ có một vectơ pháp tuyến là",
-            "options": [
-                "A. $\\overrightarrow{n}=\\left(2;3;2\\right)$.",
-                "B. $\\overrightarrow{n}=\\left(3;2;3\\right)$.",
-                "C. $\\overrightarrow{n}=\\left(2;3;-2\\right)$.",
-                "D. $\\overrightarrow{n}=\\left(3;2;-3\\right)$."
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
             ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}' = \\left(\\dfrac{1}{2}; \\dfrac{1}{3}; -\\dfrac{1}{2}\\right)$.</p><p>Chọn $\\overrightarrow{n} = 6\\overrightarrow{n}' = \\left(3; 2; -3\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 4,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110611,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): x - y + 3 = 0 $. Một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(-1; 1; -3\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(1; -1; 3\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(1; 1; 0\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(1; -1; 0\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x - y + 3 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(1; -1; 0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 8,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110612,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): 2x + y - 1 = 0$ có một vectơ pháp tuyến là",
-            "options": [
-                "A. $\\overrightarrow{n}_4 = \\left(2;1;0\\right)$.",
-                "B. $\\overrightarrow{n}_2 = \\left(2;1;-1\\right)$.",
-                "C. $\\overrightarrow{n}_3 = \\left(1;2;0\\right)$.",
-                "D. $\\overrightarrow{n}_1 = \\left(-2;-1;1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x + y - 1 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;1;0\\right)$.</p><p>Quan sát các phương án, ta thấy $\\overrightarrow{n}_4 = \\left(2;1;0\\right)$ là một vectơ pháp tuyến của $\\left(P\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 9,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110613,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ 2x + 3y - 5 = 0 $. Một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
-            "options": [
-                "A. $\\overrightarrow{q} = \\left(3; 0; -5\\right)$.",
-                "B. $\\overrightarrow{m} = \\left(2; 3; 0\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(2; 3; -5\\right)$.",
-                "D. $\\overrightarrow{p} = \\left(2; 0; -5\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x + 3y - 5 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2; 3; 0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 23,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110614,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right): 2x+y-3=0$?",
-            "options": [
-                "A. $\\overrightarrow{n} = \\left(2;1;-3\\right)$.",
-                "B. $\\overrightarrow{n} = \\left(-2;-1;3\\right)$.",
-                "C. $\\overrightarrow{n} = \\left(2;0;1\\right)$.",
-                "D. $\\overrightarrow{n} = \\left(2;1;0\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x+y-3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;1;0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 24,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110615,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ y - z + 3 = 0 $. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$?",
-            "options": [
-                "A. $\\overrightarrow{n}_1\\left(1;-1;3\\right)$.",
-                "B. $\\overrightarrow{n}_2\\left(0;1;-1\\right)$.",
-                "C. $\\overrightarrow{n}_3\\left(0;-1;3\\right)$.",
-                "D. $\\overrightarrow{n}_4\\left(-1;1;3\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ phương trình mặt phẳng $\\left(P\\right): y - z + 3 = 0 $, ta thấy một vectơ pháp tuyến của $\\left(P\\right)$ là $\\overrightarrow{n}_2 = \\left(0;1;-1\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 26,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
-        {
-            "id": 125110616,
-            "family_id": 1251106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x-2y+3=0 $. Một vectơ pháp tuyến của mặt phẳng $\\left(\\alpha\\right)$ là",
-            "options": [
-                "A. $\\overrightarrow{n}=\\left(1;-2;3\\right)$.",
-                "B. $\\overrightarrow{n}=\\left(1;-2;0\\right)$.",
-                "C. $\\overrightarrow{n}=\\left(1;2;0\\right)$.",
-                "D. $\\overrightarrow{n}=\\left(1;2;3\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right): x-2y+3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(1;-2;0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 29,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
-            },
-            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
-            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
+            "variant_count": 0
         },
         {
             "id": 125110617,
-            "family_id": 1251106,
+            "family_id": 125110601,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3925,27 +4767,45 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x-2z+2=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}\\left(1;0;-2\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|khuyet_y__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+            "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn y",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 31,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "family_title": "VTPT của mặt phẳng khuyết ẩn y",
+                "family_description": "Phương trình khuyết y nên tung độ VTPT bằng 0: n = (A; 0; C)",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        },
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125110603": [
         {
-            "id": 125110618,
-            "family_id": 1251106,
+            "id": 125110615,
+            "family_id": 125110603,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -3955,37 +4815,447 @@
             "chuyen_de_id": 14,
             "question_type": "multiple_choice",
             "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(R\\right)$ có phương trình $-8y+3z+7=0 $. Mặt phẳng $\\left(R\\right)$ nhận vectơ nào trong các vectơ sau làm vectơ pháp tuyến.",
+            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ y - z + 3 = 0 $. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$?",
             "options": [
-                "A. $\\overrightarrow{n}_1=\\left(-8;3;7\\right)$.",
-                "B. $\\overrightarrow{n}_1=\\left(0;24;-9\\right)$.",
-                "C. $\\overrightarrow{n}_1=\\left(-8;0;7\\right)$.",
-                "D. $\\overrightarrow{n}_1=\\left(0;8;3\\right)$."
+                "A. $\\overrightarrow{n}_1\\left(1;-1;3\\right)$.",
+                "B. $\\overrightarrow{n}_2\\left(0;1;-1\\right)$.",
+                "C. $\\overrightarrow{n}_3\\left(0;-1;3\\right)$.",
+                "D. $\\overrightarrow{n}_4\\left(-1;1;3\\right)$."
             ],
             "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(R\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(0;-8;3\\right)$.</p><p>Ta thấy vectơ $\\overrightarrow{n}_1=\\left(0;24;-9\\right) = -3\\left(0;-8;3\\right) = -3\\overrightarrow{n}$, nên $\\overrightarrow{n}_1 $ cùng phương với $\\overrightarrow{n}$ và cũng là một vectơ pháp tuyến của mặt phẳng $\\left(R\\right)$.</p>",
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ phương trình mặt phẳng $\\left(P\\right): y - z + 3 = 0 $, ta thấy một vectơ pháp tuyến của $\\left(P\\right)$ là $\\overrightarrow{n}_2 = \\left(0;1;-1\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|khuyet_x__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn x",
+            "family_description": "Phương trình khuyết x nên hoành độ VTPT bằng 0: n = (0; B; C)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn x",
             "source_type": "docx",
             "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
-                "sourceQuestionNumber": 1,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 26,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn x",
+                "family_description": "Phương trình khuyết x nên hoành độ VTPT bằng 0: n = (0; B; C)",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125110604": [
+        {
+            "id": 125110605,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): x - 2y - 4 = 0 $, khi đó một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
+            "options": [
+                "A. $\\overrightarrow{n} = \\left(-1; 2; 4\\right)$.",
+                "B. $\\overrightarrow{n} = \\left(1; -2; 0\\right)$.",
+                "C. $\\overrightarrow{n} = \\left(1; -2; -4\\right)$.",
+                "D. $\\overrightarrow{n} = \\left(-1; 2; -4\\right)$."
+            ],
+            "correct_option": 1,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x - 2y - 4 = 0 $ có phương trình dạng $ Ax + By + Cz + D = 0 $ với $ A = 1 $, $ B = -2 $, $ C = 0$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; -2; 0\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 34,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110606,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right): 11x - 3y - 2026 = 0$?",
+            "options": [
+                "A. $\\overrightarrow{n} = \\left(11; -3; 2026\\right)$.",
+                "B. $\\overrightarrow{n} = \\left(11; -3; -2026\\right)$.",
+                "C. $\\overrightarrow{n} = \\left(11; -3; 0\\right)$.",
+                "D. $\\overrightarrow{n} = \\left(11; 3; 0\\right)$."
+            ],
+            "correct_option": 2,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 11x - 3y - 2026 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(11; -3; 0\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 43,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110611,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): x - y + 3 = 0 $. Một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
+            "options": [
+                "A. $\\overrightarrow{n} = \\left(-1; 1; -3\\right)$.",
+                "B. $\\overrightarrow{n} = \\left(1; -1; 3\\right)$.",
+                "C. $\\overrightarrow{n} = \\left(1; 1; 0\\right)$.",
+                "D. $\\overrightarrow{n} = \\left(1; -1; 0\\right)$."
+            ],
+            "correct_option": 3,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): x - y + 3 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(1; -1; 0\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 8,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110612,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): 2x + y - 1 = 0$ có một vectơ pháp tuyến là",
+            "options": [
+                "A. $\\overrightarrow{n}_4 = \\left(2;1;0\\right)$.",
+                "B. $\\overrightarrow{n}_2 = \\left(2;1;-1\\right)$.",
+                "C. $\\overrightarrow{n}_3 = \\left(1;2;0\\right)$.",
+                "D. $\\overrightarrow{n}_1 = \\left(-2;-1;1\\right)$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x + y - 1 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;1;0\\right)$.</p><p>Quan sát các phương án, ta thấy $\\overrightarrow{n}_4 = \\left(2;1;0\\right)$ là một vectơ pháp tuyến của $\\left(P\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 9,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110613,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình $ 2x + 3y - 5 = 0 $. Một vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$ là",
+            "options": [
+                "A. $\\overrightarrow{q} = \\left(3; 0; -5\\right)$.",
+                "B. $\\overrightarrow{m} = \\left(2; 3; 0\\right)$.",
+                "C. $\\overrightarrow{n} = \\left(2; 3; -5\\right)$.",
+                "D. $\\overrightarrow{p} = \\left(2; 0; -5\\right)$."
+            ],
+            "correct_option": 1,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x + 3y - 5 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2; 3; 0\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 23,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110614,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $\\left(P\\right): 2x+y-3=0$?",
+            "options": [
+                "A. $\\overrightarrow{n} = \\left(2;1;-3\\right)$.",
+                "B. $\\overrightarrow{n} = \\left(-2;-1;3\\right)$.",
+                "C. $\\overrightarrow{n} = \\left(2;0;1\\right)$.",
+                "D. $\\overrightarrow{n} = \\left(2;1;0\\right)$."
+            ],
+            "correct_option": 3,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): 2x+y-3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;1;0\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 24,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110616,
+            "family_id": 125110604,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x-2y+3=0 $. Một vectơ pháp tuyến của mặt phẳng $\\left(\\alpha\\right)$ là",
+            "options": [
+                "A. $\\overrightarrow{n}=\\left(1;-2;3\\right)$.",
+                "B. $\\overrightarrow{n}=\\left(1;-2;0\\right)$.",
+                "C. $\\overrightarrow{n}=\\left(1;2;0\\right)$.",
+                "D. $\\overrightarrow{n}=\\left(1;2;3\\right)$."
+            ],
+            "correct_option": 1,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right): x-2y+3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n}=\\left(1;-2;0\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 29,
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110619,
-            "family_id": 1251106,
+            "family_id": 125110604,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -4005,27 +5275,553 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right): 2x - y - 3 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;-1;0\\right)$.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|khuyet_z__multiple_choice_NB",
+            "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+            "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
+            "family_label": "VTPT của mặt phẳng khuyết ẩn z",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
                 "sourceQuestionNumber": 8,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "family_title": "VTPT của mặt phẳng khuyết ẩn z",
+                "family_description": "Phương trình khuyết z nên cao độ VTPT bằng 0: n = (A; B; 0)",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125110102": [
+        {
+            "id": 125110105,
+            "family_id": 125110102,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, vectơ nào sau đây <strong>không</strong> phải là vectơ pháp tuyến của mặt phẳng $\\left(P\\right): x + 3y - 5z + 2 = 0$?",
+            "options": [
+                "A. $\\overrightarrow{n} = \\left(-1; -3; 5\\right)$.",
+                "B. $\\overrightarrow{n} = \\left(2; 6; -10\\right)$.",
+                "C. $\\overrightarrow{n} = \\left(-2; -6; -10\\right)$.",
+                "D. $\\overrightarrow{n} = \\left(-3; -9; 15\\right)$."
+            ],
+            "correct_option": 2,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left(1; 3; -5\\right)$.</p><p>Ta thấy $\\left(-2; -6; -10\\right)$ không cùng phương với $\\overrightarrow{n}_P $ (do $\\dfrac{-2}{1} = \\dfrac{-6}{3} \\neq \\dfrac{-10}{-5}$ ) nên không phải là vectơ pháp tuyến của $\\left(P\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|phu_dinh_khong_la_vtpt__multiple_choice_NB",
+            "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+            "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+            "family_label": "Nhận diện vectơ KHÔNG phải VTPT",
+            "source_type": "pdf_curated",
+            "source_metadata": {
+                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+                "sourceQuestionNumber": 15,
+                "family_title": "Nhận diện vectơ KHÔNG phải VTPT",
+                "family_description": "Kiểm tra hệ số tỉ lệ để loại vectơ không cùng phương với VTPT",
+                "cluster_title": "Nhận diện VTPT cùng phương với (A; B; C)"
+            },
+            "cluster_key": "14.1|VTPT|cung_phuong",
+            "cluster_title": "Nhận diện VTPT cùng phương & phủ định",
+            "cluster_description": "Tìm vectơ k·n khác 0 cùng phương hoặc chỉ ra vectơ không cùng phương với VTPT chuẩn của mặt phẳng.",
+            "cluster_order": 2,
+            "family_order": 2,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đọc VTPT gốc $\\overrightarrow{n}_0 = \\left(A; B; C\\right)$ từ phương trình, sau đó kiểm tra xem phương án nào tỉ lệ với $\\overrightarrow{n}_0$ (hoặc không tỉ lệ nếu đề hỏi phủ định)."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Nếu $\\overrightarrow{n}_0 $ là một VTPT của mặt phẳng thì $\\overrightarrow{n} = k\\overrightarrow{n}_0 $ ($ k \\neq 0 $ ) cũng là VTPT; hai vectơ cùng phương khi $\\dfrac{x_1}{x_2} = \\dfrac{y_1}{y_2} = \\dfrac{z_1}{z_2}$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Phải kiểm tra tỉ lệ trên cả ba tọa độ $x, y, z $; chỉ cần một thành phần sai dấu so với hệ số tỉ lệ $ k$ thì không còn cùng phương."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125110203": [
+        {
+            "id": 125110204,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x+y+z-4=0 $. Điểm nào sau đây thuộc mặt phẳng $\\left(\\alpha\\right)$?",
+            "options": [
+                "A. $N\\left(2;3;0\\right)$.",
+                "B. $P\\left(4;1;1\\right)$.",
+                "C. $Q\\left(2;2;1\\right)$.",
+                "D. $M\\left(1;2;1\\right)$."
+            ],
+            "correct_option": 3,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ các điểm vào phương trình mặt phẳng $\\left(\\alpha\\right)$: - Với $ N\\left(2;3;0\\right)$: $ 2 + 3 + 0 - 4 = 1 \\neq 0 \\Rightarrow N \\notin \\left(\\alpha\\right)$.</p><p>- Với $P\\left(4;1;1\\right)$: $ 4 + 1 + 1 - 4 = 2 \\neq 0 \\Rightarrow P \\notin \\left(\\alpha\\right)$.</p><p>- Với $Q\\left(2;2;1\\right)$: $ 2 + 2 + 1 - 4 = 1 \\neq 0 \\Rightarrow Q \\notin \\left(\\alpha\\right)$.</p><p>- Với $M\\left(1;2;1\\right)$: $ 1 + 2 + 1 - 4 = 0 \\Rightarrow M \\in \\left(\\alpha\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 39,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110205,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, điểm nào dưới đây nằm trên mặt phẳng $\\left(\\alpha\\right): x + 2y - 3z + 2 = 0$?",
+            "options": [
+                "A. $N\\left(3; 4; -2\\right)$.",
+                "B. $M\\left(-1; 3; 0\\right)$.",
+                "C. $P\\left(2; -3; 1\\right)$.",
+                "D. $K\\left(1; 0; 1\\right)$."
+            ],
+            "correct_option": 3,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ các điểm vào phương trình mặt phẳng $\\left(\\alpha\\right)$: - Với $ N\\left(3; 4; -2\\right)$: $ 3 + 2\\left(4\\right) - 3\\left(-2\\right) + 2 = 19 \\neq 0$.</p><p>- Với $M\\left(-1; 3; 0\\right)$: $-1 + 2\\left(3\\right) - 3\\left(0\\right) + 2 = 7 \\neq 0$.</p><p>- Với $P\\left(2; -3; 1\\right)$: $ 2 + 2\\left(-3\\right) - 3\\left(1\\right) + 2 = -5 \\neq 0$.</p><p>- Với $K\\left(1; 0; 1\\right)$: $ 1 + 2\\left(0\\right) - 3\\left(1\\right) + 2 = 0$ (thỏa mãn).</p><p>Vậy điểm $K\\left(1; 0; 1\\right)$ nằm trên mặt phẳng $\\left(\\alpha\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 41,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110206,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(Q\\right)$ có phương trình $-4x - 3y - z - 15 = 0 $. Điểm nào trong các điểm sau thuộc mặt phẳng $\\left(Q\\right)$?",
+            "options": [
+                "A. $D\\left(-3; -1; 0\\right)$.",
+                "B. $H\\left(-5; 4; 0\\right)$.",
+                "C. $C\\left(4; 3; 2\\right)$.",
+                "D. $E\\left(-4; -1; 2\\right)$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $D\\left(-3; -1; 0\\right)$ vào phương trình mặt phẳng $\\left(Q\\right)$, ta được $-4 \\cdot \\left(-3\\right) - 3 \\cdot \\left(-1\\right) - 0 - 15 = 0$ (thỏa mãn).</p><p>Vậy điểm $D\\left(-3; -1; 0\\right)$ thuộc mặt phẳng $\\left(Q\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 10,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110208,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, điểm nào dưới đây nằm trên mặt phẳng $\\left(P\\right): 2x-y+z-2=0$?",
+            "options": [
+                "A. $P\\left(2;-1;-1\\right)$.",
+                "B. $N\\left(1;-1;-1\\right)$.",
+                "C. $M\\left(1;1;-1\\right)$.",
+                "D. $Q\\left(1;-2;2\\right)$."
+            ],
+            "correct_option": 1,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $N\\left(1;-1;-1\\right)$ vào phương trình mặt phẳng $\\left(P\\right)$, ta được $ 2\\cdot 1 - \\left(-1\\right) + \\left(-1\\right) - 2 = 0$ (đúng).</p><p>Vậy điểm $N\\left(1;-1;-1\\right)$ nằm trên mặt phẳng $\\left(P\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 22,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110209,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, điểm nào dưới đây thuộc mặt phẳng $\\left(\\alpha\\right): 3x - y + z + 3 = 0$?",
+            "options": [
+                "A. Điểm $P\\left(-1;1;1\\right)$.",
+                "B. Điểm $N\\left(0;-2;1\\right)$.",
+                "C. Điểm $Q\\left(-1;0;1\\right)$.",
+                "D. Điểm $M\\left(-1;-1;1\\right)$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $P\\left(-1;1;1\\right)$ vào phương trình mặt phẳng $\\left(\\alpha\\right)$ ta được $ 3 \\cdot \\left(-1\\right) - 1 + 1 + 3 = 0$ (luôn đúng).</p><p>Vậy điểm $P\\left(-1;1;1\\right)$ thuộc mặt phẳng $\\left(\\alpha\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
+                "sourceQuestionNumber": 4,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110210,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x - 2y + 2z - 3 = 0 $. Điểm nào sau đây thuộc mặt phẳng $\\left(\\alpha\\right)$?",
+            "options": [
+                "A. $M\\left(2; 0; 1\\right)$.",
+                "B. $Q\\left(2; 1; 1\\right)$.",
+                "C. $P\\left(2; -1; 1\\right)$.",
+                "D. $N\\left(1; 0; 1\\right)$."
+            ],
+            "correct_option": 3,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ điểm $N\\left(1; 0; 1\\right)$ vào phương trình mặt phẳng $\\left(\\alpha\\right)$, ta được $ 1 - 2\\cdot 0 + 2\\cdot 1 - 3 = 0$ (luôn đúng).</p><p>Vậy điểm $N\\left(1; 0; 1\\right)$ thuộc mặt phẳng $\\left(\\alpha\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 3 (Giải).docx",
+                "sourceQuestionNumber": 5,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125110214,
+            "family_id": 125110203,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho mặt phẳng $\\left(P\\right): x - 2y + z - 5 = 0 $. Điểm nào sau đây thuộc $\\left(P\\right)$?",
+            "options": [
+                "A. $M\\left(1; 1; 6\\right)$.",
+                "B. $N\\left(-5; 0; 0\\right)$.",
+                "C. $P\\left(0; 0; -5\\right)$.",
+                "D. $Q\\left(2; -1; 5\\right)$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay tọa độ $M\\left(1; 1; 6\\right)$ vào phương trình $\\left(P\\right)$ ta được $ 1 - 2\\cdot 1 + 6 - 5 = 0$ (đúng).</p><p>Vậy điểm $M\\left(1; 1; 6\\right)$ thuộc mặt phẳng $\\left(P\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|DIEM|thuoc_pttq__multiple_choice_NB",
+            "family_title": "Tìm điểm thuộc mặt phẳng (PTTQ)",
+            "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+            "family_label": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+            "source_type": "pdf_curated",
+            "source_metadata": {
+                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+                "sourceQuestionNumber": 31,
+                "family_title": "Tìm điểm KHÔNG thuộc mặt phẳng (PTTQ)",
+                "family_description": "Thay tọa độ điểm vào Ax+By+Cz+D để tìm điểm cho kết quả khác 0",
+                "cluster_title": "Kiểm tra điểm thuộc hay không thuộc mặt phẳng"
+            },
+            "cluster_key": "14.1|DIEM|thuoc_mat_phang",
+            "cluster_title": "Kiểm tra điểm thuộc, không thuộc & tập hợp điểm mặt phẳng",
+            "cluster_description": "Thay tọa độ điểm vào vế trái phương trình tổng quát hoặc phương trình đoạn chắn để kiểm tra đẳng thức.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thế trực tiếp tọa độ $\\left(x_0; y_0; z_0\\right)$ của từng điểm ở các phương án vào phương trình mặt phẳng đã cho để kiểm tra."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Điểm $M\\left(x_0; y_0; z_0\\right) \\in \\left(P\\right): Ax + By + Cz + D = 0 \\Leftrightarrow Ax_0 + By_0 + Cz_0 + D = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đọc kỹ yêu cầu tìm điểm \"thuộc\" (bằng $0 $ ) hay \"không thuộc\" (khác $ 0 $ ); nếu phương trình có dạng tổng nhân tử $ A\\left(x-x_0\\right)+\\dots=0 $ có thể nhẩm nhanh điểm làm các ngoặc bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125110607": [
+        {
+            "id": 125110610,
+            "family_id": 125110607,
+            "is_master": false,
+            "material_id": 12511,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1401,
+            "topic_code": "14.1",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right): \\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{-2} = 1$ có một vectơ pháp tuyến là",
+            "options": [
+                "A. $\\overrightarrow{n}=\\left(2;3;2\\right)$.",
+                "B. $\\overrightarrow{n}=\\left(3;2;3\\right)$.",
+                "C. $\\overrightarrow{n}=\\left(2;3;-2\\right)$.",
+                "D. $\\overrightarrow{n}=\\left(3;2;-3\\right)$."
+            ],
+            "correct_option": 3,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}' = \\left(\\dfrac{1}{2}; \\dfrac{1}{3}; -\\dfrac{1}{2}\\right)$.</p><p>Chọn $\\overrightarrow{n} = 6\\overrightarrow{n}' = \\left(3; 2; -3\\right)$.</p>",
+            "skill_tag": "Dạng 14.1",
+            "family_key": "14.1|VTPT|doan_chan_chuan__multiple_choice_NB",
+            "family_title": "VTPT từ phương trình đoạn chắn chuẩn",
+            "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+            "family_label": "VTPT từ phương trình mặt phẳng chứa phân số",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 4,
+                "family_title": "VTPT từ phương trình mặt phẳng chứa phân số",
+                "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+                "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
+            },
+            "cluster_key": "14.1|VTPT|khu_an_doan_chan",
+            "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 5,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125110620,
-            "family_id": 1251106,
+            "family_id": 125110607,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12511,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -4045,325 +5841,38 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right): \\dfrac{x}{4} + \\dfrac{y}{6} + \\dfrac{z}{2} - 1 = 0 \\Leftrightarrow 3x + 2y + 6z - 12 = 0$.</p><p>Do đó $\\left(P\\right)$ nhận $\\overrightarrow{n} = \\left(3; 2; 6\\right)$ làm một vectơ pháp tuyến.</p>",
             "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|VTPT|khu_an_doan_chan__multiple_choice_NB",
-            "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
-            "family_label": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
+            "family_key": "14.1|VTPT|doan_chan_chuan__multiple_choice_NB",
+            "family_title": "VTPT từ phương trình đoạn chắn chuẩn",
+            "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
+            "family_label": "VTPT từ phương trình mặt phẳng chứa phân số",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
                 "sourceQuestionNumber": 6,
-                "family_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-                "family_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+                "family_title": "VTPT từ phương trình mặt phẳng chứa phân số",
+                "family_description": "Quy đồng khử mẫu phương trình đoạn chắn/phân số để lấy VTPT nguyên",
                 "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn"
             },
             "cluster_key": "14.1|VTPT|khu_an_doan_chan",
             "cluster_title": "VTPT từ phương trình khuyết ẩn hoặc đoạn chắn",
-            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT."
-        }
-    ],
-    "1251107": [],
-    "1251108": [
-        {
-            "id": 125110801,
-            "family_id": 1251108,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oxz\\right)$ có phương trình là",
-            "options": [
-                "A. $y=0$.",
-                "B. $z=0$.",
-                "C. $x=0$.",
-                "D. $x+y+z=0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxz\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ và nhận vectơ đơn vị $\\overrightarrow{j} = \\left(0;1;0\\right)$ của trục $ Oy$ làm vectơ pháp tuyến.</p><p>Do đó mặt phẳng $\\left(Oxz\\right)$ có phương trình là $ y=0$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 36,
-                "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-                "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-                "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-            },
-            "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-        },
-        {
-            "id": 125110802,
-            "family_id": 1251108,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Phương trình nào sau đây là phương trình mặt phẳng $\\left(Oyz\\right)$?",
-            "options": [
-                "A. $x = 0$.",
-                "B. $z = 0$.",
-                "C. $y = 0$.",
-                "D. $x + y = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trong không gian $Oxyz $, phương trình của mặt phẳng tọa độ $\\left(Oyz\\right)$ thiếu biến $ x $, do đó phương trình của nó là $ x = 0$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 14,
-                "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-                "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-                "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-            },
-            "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-        },
-        {
-            "id": 125110803,
-            "family_id": 1251108,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng $\\left(Oxy\\right)$ có phương trình là",
-            "options": [
-                "A. $x = 0$.",
-                "B. $y = 0$.",
-                "C. $z = 0$.",
-                "D. $x+y+z=0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxy\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ và nhận vectơ $\\overrightarrow{k}\\left(0;0;1\\right)$ làm vectơ pháp tuyến.</p><p>Do đó, mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ z = 0$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 15,
-                "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-                "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-                "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-            },
-            "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-        },
-        {
-            "id": 125110804,
-            "family_id": 1251108,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oxz\\right)$ có một vectơ pháp tuyến là",
-            "options": [
-                "A. $\\overrightarrow{n}_4 = \\left(0; 0; 1\\right)$.",
-                "B. $\\overrightarrow{n}_2 = \\left(1; 0; 1\\right)$.",
-                "C. $\\overrightarrow{n}_3 = \\left(1; 0; 0\\right)$.",
-                "D. $\\overrightarrow{n}_1 = \\left(0; 1; 0\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxz\\right)$ có phương trình là $ y = 0$.</p><p>Do đó, mặt phẳng $\\left(Oxz\\right)$ nhận vectơ đơn vị trên trục $ Oy $ là $\\overrightarrow{j} = \\left(0; 1; 0\\right)$ làm một vectơ pháp tuyến.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 34,
-                "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-                "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-                "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-            },
-            "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-        },
-        {
-            "id": 125110805,
-            "family_id": 1251108,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oyz\\right)$ có một vectơ pháp tuyến là",
-            "options": [
-                "A. $\\overrightarrow{n}_3\\left(1;1;1\\right)$.",
-                "B. $\\overrightarrow{n}_2\\left(0;0;0\\right)$.",
-                "C. $\\overrightarrow{n}_1\\left(0;1;1\\right)$.",
-                "D. $\\overrightarrow{n}_4\\left(1;0;0\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(Oyz\\right)$ là $ x = 0$.</p><p>Do đó, một vectơ pháp tuyến của mặt phẳng này có tọa độ là $\\left(1;0;0\\right)$.</p><p>Vậy chọn vectơ $\\overrightarrow{n}_4\\left(1;0;0\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Xác định véc tơ pháp tuyến hoặc kiểm tra điểm thuộc mặt phẳng_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 43,
-                "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-                "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-                "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-            },
-            "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-        },
-        {
-            "id": 125110806,
-            "family_id": 1251108,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(Oxy\\right)$ đi qua điểm nào sau đây?",
-            "options": [
-                "A. $M\\left(1; 2; 0\\right)$.",
-                "B. $N\\left(3; 2; -1\\right)$.",
-                "C. $P\\left(1; 0; -3\\right)$.",
-                "D. $Q\\left(0; 2; -5\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxy\\right)$ có phương trình $ z = 0$.</p><p>Trong các điểm đã cho, chỉ có điểm $M\\left(1; 2; 0\\right)$ có cao độ $ z = 0 $ nên thuộc mặt phẳng $\\left(Oxy\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|MPTD|mat_phang_toa_do__multiple_choice_NB",
-            "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-            "family_label": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 11,
-                "family_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-                "family_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng.",
-                "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ"
-            },
-            "cluster_key": "14.1|MPTD|mat_phang_toa_do",
-            "cluster_title": "Phương trình, VTPT và tập hợp điểm mặt phẳng tọa độ",
-            "cluster_description": "Nhận dạng phương trình tổng quát, các mặt phẳng tọa độ (Oxy), (Oxz), (Oyz) và tập hợp điểm phẳng."
-        }
-    ],
-    "1251109": [],
-    "1251110": [],
-    "1251111": [
-        {
-            "id": 125111101,
-            "family_id": 1251111,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12511,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1401,
-            "topic_code": "14.1",
-            "chuyen_de_id": 14,
-            "question_type": "true_false",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 0; -1\\right)$, $ B\\left(2; 1; 1\\right)$ và $ C\\left(-1; 2; 0\\right)$.",
-            "options": [
+            "cluster_description": "Đặt hệ số bằng 0 tại ẩn khuyết hoặc quy đồng phương trình đoạn chắn trước khi đọc tọa độ VTPT.",
+            "cluster_order": 3,
+            "family_order": 5,
+            "pedagogical_hints": [
                 {
-                    "text": "a) $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$ và $\\overrightarrow{AC} = \\left(-2; 2; 1\\right)$ là một cặp vectơ chỉ phương của $\\left(ABC\\right)$.",
-                    "is_correct": true
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định hệ số của từng biến $x, y, z $: biến nào vắng mặt trong phương trình thì thành phần tương ứng của VTPT bằng $ 0$."
                 },
                 {
-                    "text": "b) Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ vuông góc với nhau.",
-                    "is_correct": false
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Với phương trình dạng đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $, lấy VTPT $\\overrightarrow{n}' = \\left(\\dfrac{1}{a}; \\dfrac{1}{b}; \\dfrac{1}{c}\\right)$ rồi nhân với bội chung của $ a, b, c$ để khử mẫu."
                 },
                 {
-                    "text": "c) Vectơ $\\overrightarrow{n} = \\left(3; 5; -4\\right)$ là một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$.",
-                    "is_correct": true
-                },
-                {
-                    "text": "d) Gốc tọa độ $O\\left(0; 0; 0\\right)$ nằm trên mặt phẳng $\\left(ABC\\right)$.",
-                    "is_correct": false
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Khi khuyết một biến (như thiếu $y $ ), đừng gán nhầm hệ số tự do $ D $ vào vị trí của $ z $ hoặc bỏ qua số $ 0$ ở vị trí biến khuyết."
                 }
             ],
-            "correct_option": [
-                1,
-                0,
-                1,
-                0
-            ],
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$ và $\\overrightarrow{AC} = \\left(-2; 2; 1\\right)$ không cùng phương nên tạo thành cặp vectơ chỉ phương của $\\left(ABC\\right)$.</p><p>b) Sai.</p><p>Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 1\\left(-2\\right) + 1\\cdot 2 + 2\\cdot 1 = 2 \\neq 0 $ nên $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ không vuông góc.</p><p>c) Đúng.</p><p>Tích có hướng $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(-3; -5; 4\\right) = -\\left(3; 5; -4\\right)$, suy ra $\\overrightarrow{n} = \\left(3; 5; -4\\right)$ là một VTPT của $\\left(ABC\\right)$.</p><p>d) Sai.</p><p>Mặt phẳng $\\left(ABC\\right)$ qua $ A\\left(1; 0; -1\\right)$ có phương trình $ 3x + 5y - 4z - 7 = 0 $; thay $ O\\left(0; 0; 0\\right)$ được $-7 \\neq 0 $ nên $ O \\notin \\left(ABC\\right)$.</p>",
-            "skill_tag": "Dạng 14.1",
-            "family_key": "14.1|DS|dung_sai_vtpt_diem__true_false_TH",
-            "family_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
-            "family_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
-            "family_label": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "13.1-Tong-hop-curated",
-                "sourceQuestionNumber": 2,
-                "family_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
-                "family_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng.",
-                "cluster_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc"
-            },
-            "cluster_key": "14.1|DS|dung_sai_vtpt_diem",
-            "cluster_title": "Đúng/Sai tổng hợp: VTPT, cặp VTCP và điểm thuộc",
-            "cluster_description": "Kiểm tra đồng thời VTPT, tính cùng phương, tích có hướng cặp VTCP và điểm thuộc mặt phẳng."
+            "variant_count": 0
         }
     ]
 };

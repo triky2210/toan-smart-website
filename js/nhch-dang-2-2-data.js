@@ -59,63 +59,6 @@
         "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
     },
     {
-        "id": 1212202,
-        "family_id": 1212202,
-        "is_master": true,
-        "variant_count": 9,
-        "material_id": 12122,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 202,
-        "topic_code": "2.2",
-        "chuyen_de_id": 2,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;5\\right]$ và có đồ thị như hình vẽ bên dưới.\n[[HINH]]\nTổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;5\\right]$ bằng",
-        "options": [
-            "A. $-5$.",
-            "B. $5$.",
-            "C. $-1$.",
-            "D. $1$."
-        ],
-        "correct_option": 3,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;5\\right]$, ta thấy: - Giá trị lớn nhất của hàm số là $\\max\\limits_{\\left[-1;5\\right]} f\\left(x\\right) = f\\left(4\\right) = 3$.</p><p>- Giá trị nhỏ nhất của hàm số là $\\min\\limits_{\\left[-1;5\\right]} f\\left(x\\right) = f\\left(-1\\right) = f\\left(2\\right) = -2$.</p><p>Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;5\\right]$ là $3 + \\left(-2\\right) = 1$.</p>",
-        "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (5.8,0) node[below]{$x$};\n\\draw[->] (0,-3) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (4,-0.08) -- (4,0.08) node[below]{$4$};\n\\draw (5,-0.08) -- (5,0.08) node[below]{$5$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,-2) -- (2,-2) -- (2,0);\n\\draw[dashed] (4,0) -- (4,3) -- (0,3);\n\\draw[dashed] (5,0) -- (5,1) -- (0,1);\n\\fill (-1,-2) circle (1.5pt); \\fill (0,1) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (4,3) circle (1.5pt); \\fill (5,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:0, smooth] plot (\\x, {1 - 3*(\\x)^2});\n\\draw[blue, line width=1.6pt, domain=0:2, smooth] plot (\\x, {1 - 3*((\\x)/2)^2*(3 - 2*((\\x)/2))});\n\\draw[blue, line width=1.6pt, domain=2:4, smooth] plot (\\x, {-2 + 5*((\\x-2)/2)^2*(3 - 2*((\\x-2)/2))});\n\\draw[blue, line width=1.6pt, domain=4:5, smooth] plot (\\x, {3 - 2*(\\x-4)^2});\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "skill_tag": "Dạng 2.2",
-        "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-        "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 1,
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-        },
-        "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g00.webp",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
-            }
-        ],
-        "cluster_key": "2.2|CL|tinh_bieu_thuc",
-        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-        "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-    },
-    {
         "id": 1212203,
         "family_id": 1212203,
         "is_master": true,
@@ -171,6 +114,63 @@
         "cluster_key": "2.2|CL|doc_truc_tiep",
         "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
         "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
+    },
+    {
+        "id": 1212202,
+        "family_id": 1212202,
+        "is_master": true,
+        "variant_count": 9,
+        "material_id": 12122,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 202,
+        "topic_code": "2.2",
+        "chuyen_de_id": 2,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;5\\right]$ và có đồ thị như hình vẽ bên dưới.\n[[HINH]]\nTổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;5\\right]$ bằng",
+        "options": [
+            "A. $-5$.",
+            "B. $5$.",
+            "C. $-1$.",
+            "D. $1$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;5\\right]$, ta thấy: - Giá trị lớn nhất của hàm số là $\\max\\limits_{\\left[-1;5\\right]} f\\left(x\\right) = f\\left(4\\right) = 3$.</p><p>- Giá trị nhỏ nhất của hàm số là $\\min\\limits_{\\left[-1;5\\right]} f\\left(x\\right) = f\\left(-1\\right) = f\\left(2\\right) = -2$.</p><p>Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;5\\right]$ là $3 + \\left(-2\\right) = 1$.</p>",
+        "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (5.8,0) node[below]{$x$};\n\\draw[->] (0,-3) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (4,-0.08) -- (4,0.08) node[below]{$4$};\n\\draw (5,-0.08) -- (5,0.08) node[below]{$5$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,-2) -- (2,-2) -- (2,0);\n\\draw[dashed] (4,0) -- (4,3) -- (0,3);\n\\draw[dashed] (5,0) -- (5,1) -- (0,1);\n\\fill (-1,-2) circle (1.5pt); \\fill (0,1) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (4,3) circle (1.5pt); \\fill (5,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:0, smooth] plot (\\x, {1 - 3*(\\x)^2});\n\\draw[blue, line width=1.6pt, domain=0:2, smooth] plot (\\x, {1 - 3*((\\x)/2)^2*(3 - 2*((\\x)/2))});\n\\draw[blue, line width=1.6pt, domain=2:4, smooth] plot (\\x, {-2 + 5*((\\x-2)/2)^2*(3 - 2*((\\x-2)/2))});\n\\draw[blue, line width=1.6pt, domain=4:5, smooth] plot (\\x, {3 - 2*(\\x-4)^2});\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "skill_tag": "Dạng 2.2",
+        "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+        },
+        "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g00.webp",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+            }
+        ],
+        "cluster_key": "2.2|CL|tinh_bieu_thuc",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+        "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
     },
     {
         "id": 1212204,
@@ -346,918 +346,1212 @@
 ];
 
     global.NHCH_DANG_2_2_VARIANTS = {
-    "1212201": [
+  "1212201": [
+    {
+      "id": 121220101,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Xác định giá trị nhỏ nhất trên đoạn $\\left[-1;1\\right]$ của hàm số $y = f\\left(x\\right)$ có đồ thị như hình dưới.\n[[HINH]]",
+      "options": [
+        "A. $-1$.",
+        "B. $-4$.",
+        "C. $0$.",
+        "D. $-2$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1; 1\\right]$, ta quan sát thấy: - Tại $x = -1$, giá trị của hàm số là $y = -4$.</p><p>- Tại $x = 1$, giá trị của hàm số là $y = 0$.</p><p>- Trên khoảng $\\left(-1; 1\\right)$, đồ thị hàm số đi lên liên tục từ điểm $\\left(-1; -4\\right)$ đến điểm $\\left(1; 0\\right)$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1; 1\\right]$ là $-4$, đạt được tại $x = -1$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (2.2,0) node[below]{$x$};\n\\draw[->] (0,-4.8) -- (0,1.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (-0.08,-4) -- (0.08,-4) node[right]{$-4$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw[dashed] (-1,0) -- (-1,-4) -- (0,-4);\n\\fill (-1,-4) circle (1.5pt); \\fill (0,-2) circle (1.5pt); \\fill (1,0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.22:1.95, smooth] plot (\\x, {-(\\x)^3+3*(\\x)-2});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 9,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g08.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
         {
-            "id": 121220101,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Xác định giá trị nhỏ nhất trên đoạn $\\left[-1;1\\right]$ của hàm số $y = f\\left(x\\right)$ có đồ thị như hình dưới.\n[[HINH]]",
-            "options": [
-                "A. $-1$.",
-                "B. $-4$.",
-                "C. $0$.",
-                "D. $-2$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1; 1\\right]$, ta quan sát thấy: - Tại $x = -1$, giá trị của hàm số là $y = -4$.</p><p>- Tại $x = 1$, giá trị của hàm số là $y = 0$.</p><p>- Trên khoảng $\\left(-1; 1\\right)$, đồ thị hàm số đi lên liên tục từ điểm $\\left(-1; -4\\right)$ đến điểm $\\left(1; 0\\right)$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1; 1\\right]$ là $-4$, đạt được tại $x = -1$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (2.2,0) node[below]{$x$};\n\\draw[->] (0,-4.8) -- (0,1.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (-0.08,-4) -- (0.08,-4) node[right]{$-4$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw[dashed] (-1,0) -- (-1,-4) -- (0,-4);\n\\fill (-1,-4) circle (1.5pt); \\fill (0,-2) circle (1.5pt); \\fill (1,0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.22:1.95, smooth] plot (\\x, {-(\\x)^3+3*(\\x)-2});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 9,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g08.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
         },
         {
-            "id": 121220102,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-2;3\\right]$ và có đồ thị trong hình bên.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;3\\right]$ bằng bao nhiêu?",
-            "options": [
-                "A. $1$.",
-                "B. $3$.",
-                "C. $-3$.",
-                "D. $2$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2;3\\right]$, ta thấy điểm cao nhất của đồ thị trên đoạn này có tọa độ là $\\left(3;2\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;3\\right]$ bằng $2$ (đạt được tại $x=3$).</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.6,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-3.8) -- (0,2.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-2,0) -- (-2,1) -- (1,1) -- (1,0);\n\\draw[dashed] (-1,0) -- (-1,-3) -- (2,-3) -- (2,0);\n\\draw[dashed] (3,0) -- (3,2) -- (0,2);\n\\fill (-2,1) circle (1.5pt); \\fill (-1,-3) circle (1.5pt); \\fill (1,1) circle (1.5pt); \\fill (2,-3) circle (1.5pt); \\fill (3,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:-1, smooth] plot (\\x, {-3 + 4*(\\x+1)^2});\n\\draw[blue, line width=1.6pt, domain=-1:1, smooth] plot (\\x, {-1 + 3*\\x - (\\x)^3});\n\\draw[blue, line width=1.6pt, domain=1:2, smooth] plot (\\x, {1 - 4*(\\x-1)^2*(3 - 2*(\\x-1))});\n\\draw[blue, line width=1.6pt] (2,-3) -- (3,2);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 10,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g09.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
         },
         {
-            "id": 121220103,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\left[-1; +\\infty\\right)$ và có đồ thị như hình vẽ.\n[[HINH]]\nTìm giá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên $\\left[1; 4\\right]$.",
-            "options": [
-                "A. $0$.",
-                "B. $1$.",
-                "C. $4$.",
-                "D. $3$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[1; 4\\right]$, ta thấy đồ thị là một đường cong đi từ điểm có tọa độ $\\left(1; -1\\right)$ lên đến điểm cao nhất có tọa độ $\\left(3; 3\\right)$, sau đó đi xuống và cắt trục hoành trong khoảng $\\left(3; 6\\right)$.</p><p>Tại $x=1$, hàm số đạt giá trị $f\\left(1\\right)=-1$.</p><p>Tại $x=3$, hàm số đạt giá trị $f\\left(3\\right)=3$.</p><p>Dễ thấy trên đoạn $\\left[1; 4\\right]$, điểm cao nhất của đồ thị có tung độ bằng $3$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[1; 4\\right]$ là $3$, đạt được tại $x=3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (6.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};\n\\node[above right] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (6,-0.08) -- (6,0.08) node[above]{$6$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,3) -- (3,3) -- (3,0);\n\\draw[dashed] (1,0) -- (1,-1) -- (0,-1);\n\\draw[dashed] (6,0) -- (6,-2) -- (0,-2);\n\\fill (-1,3) circle (1.5pt); \\fill (1,-1) circle (1.5pt); \\fill (3,3) circle (1.5pt); \\fill (6,-2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:3, smooth] plot (\\x, {(\\x-1)^2-1});\n\\draw[blue, line width=1.6pt] (3,3) -- (6,-2);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 12,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g11.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
-        },
-        {
-            "id": 121220104,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục và có đồ thị trên đoạn $\\left[-4; 3\\right]$ như hình vẽ.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[-4; 1\\right]$ bằng",
-            "options": [
-                "A. $1$.",
-                "B. $-1$.",
-                "C. $0$.",
-                "D. $2$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số $y = f\\left(x\\right)$ xét riêng trên đoạn $\\left[-4; 1\\right]$, ta thấy:</p><p>Đồ thị hàm số đi từ điểm $\\left(-4; -3\\right)$ tăng dần lên đến điểm $\\left(0; -1\\right)$, sau đó giảm xuống điểm $\\left(1; -2\\right)$.</p><p>Hàm số đạt giá trị cao nhất trên đoạn $\\left[-4; 1\\right]$ tại $x = 0$ và tung độ tương ứng là $y = -1$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-4; 1\\right]$ bằng $-1$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-4.6,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-3.6) -- (0,2.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-4,-0.08) -- (-4,0.08) node[below]{$-4$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-4,0) -- (-4,-3) -- (0,-3);\n\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,2) -- (0,2);\n\\fill (-4,-3) circle (1.5pt); \\fill (0,-1) circle (1.5pt); \\fill (1,-2) circle (1.5pt); \\fill (3,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt] (-4,-3) -- (0,-1);\n\\draw[blue, line width=1.6pt, domain=0:3, smooth] plot (\\x, {(\\x-1)^2-2});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 16,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g15.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
-        },
-        {
-            "id": 121220105,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;3\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nGiá trị lớn nhất của hàm số đã cho trên đoạn $\\left[-1;3\\right]$ bằng",
-            "options": [
-                "A. $2$.",
-                "B. $0$.",
-                "C. $1$.",
-                "D. $3$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1;3\\right]$, ta thấy điểm cao nhất của đồ thị có tung độ bằng $3$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[-1;3\\right]$ bằng $3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.2,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (-1,1) circle (1.5pt); \\fill (0,2) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:2, smooth] plot (\\x, {2-(\\x)^2});\n\\draw[blue, line width=1.6pt] (2,-2) -- (3,3);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 21,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g20.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
-        },
-        {
-            "id": 121220106,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;2\\right]$ và có đồ thị như hình vẽ sau.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;2\\right]$ là",
-            "options": [
-                "A. $-1$.",
-                "B. $1$.",
-                "C. $3$.",
-                "D. $2$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1;2\\right]$, ta thấy điểm cao nhất của đồ thị có tung độ bằng $3$.</p><p>Do đó, giá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;2\\right]$ là $3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-2.6) -- (0,3.6) node[left]{$y$};\n\\node[above left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (1,0) -- (1,3) -- (0,3);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\fill (-1,1) circle (1.5pt); \\fill (0,-1) circle (1.5pt); \\fill (1,3) circle (1.5pt); \\fill (2,-2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:1, smooth] plot (\\x, {3*(\\x)^2+(\\x)-1});\n\\draw[blue, line width=1.6pt] (1,3) -- (2,-2);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 35,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g34.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
-        },
-        {
-            "id": 121220107,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có đồ thị như hình vẽ.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;0\\right]$ bằng",
-            "options": [
-                "A. $1$.",
-                "B. $4$.",
-                "C. $-2$.",
-                "D. $-1$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-2;0\\right]$, ta thấy điểm cao nhất của đồ thị có tọa độ $\\left(-1;4\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[-2;0\\right]$ bằng $4$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.6,0) -- (2.4,0) node[below]{$x$};\n\\draw[->] (0,-0.8) -- (0,4.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (-0.08,4) -- (0.08,4) node[right]{$4$};\n\\draw[dashed] (-1,0) -- (-1,4) -- (0,4);\n\\fill (-2,0) circle (1.5pt); \\fill (-1,4) circle (1.5pt); \\fill (0,2) circle (1.5pt); \\fill (1,0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.1:2.05, smooth] plot (\\x, {(\\x)^3-3*(\\x)+2});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 44,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g43.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
-        },
-        {
-            "id": 121220108,
-            "family_id": 1212201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ xác định trên $\\left[-2;4\\right]$ có đồ thị như hình vẽ bên.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[0;4\\right]$ là",
-            "options": [
-                "A. $3$.",
-                "B. $2$.",
-                "C. $-2$.",
-                "D. $7$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[0;4\\right]$, ta thấy đồ thị hàm số đạt điểm cao nhất tại tọa độ $\\left(3;2\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[0;4\\right]$ bằng $2$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (4.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,4.2) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[above]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[above]{$4$};\n\\draw (-0.08,3.5) -- (0.08,3.5) node[right]{$7$};\n\\draw (-0.08,1.0) -- (0.08,1.0) node[left]{$2$};\n\\draw (-0.08,-1.0) -- (0.08,-1.0) node[left]{$-2$};\n\\draw (-0.08,-2.0) -- (0.08,-2.0) node[left]{$-4$};\n\\draw[dashed] (-2,0) -- (-2,3.5) -- (0,3.5);\n\\draw[dashed] (1,0) -- (1,-1.0) -- (0,-1.0);\n\\draw[dashed] (3,0) -- (3,1.0) -- (0,1.0);\n\\draw[dashed] (4,0) -- (4,-2.0) -- (0,-2.0);\n\\fill (-2,3.5) circle (1.5pt); \\fill (1,-1.0) circle (1.5pt); \\fill (3,1.0) circle (1.5pt); \\fill (4,-2.0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:3, smooth] plot (\\x, {0.5*(\\x-1)^2 - 1});\n\\draw[blue, line width=1.6pt] (3,1.0) -- (4,-2.0);\n\\node[above] at (2.8,2.2) {$y = f(x)$};\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
-            "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-            "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 1,
-                "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
-                "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g50.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
         }
-    ],
-    "1212202": [
+      ]
+    },
+    {
+      "id": 121220102,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-2;3\\right]$ và có đồ thị trong hình bên.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;3\\right]$ bằng bao nhiêu?",
+      "options": [
+        "A. $1$.",
+        "B. $3$.",
+        "C. $-3$.",
+        "D. $2$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2;3\\right]$, ta thấy điểm cao nhất của đồ thị trên đoạn này có tọa độ là $\\left(3;2\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;3\\right]$ bằng $2$ (đạt được tại $x=3$).</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.6,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-3.8) -- (0,2.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-2,0) -- (-2,1) -- (1,1) -- (1,0);\n\\draw[dashed] (-1,0) -- (-1,-3) -- (2,-3) -- (2,0);\n\\draw[dashed] (3,0) -- (3,2) -- (0,2);\n\\fill (-2,1) circle (1.5pt); \\fill (-1,-3) circle (1.5pt); \\fill (1,1) circle (1.5pt); \\fill (2,-3) circle (1.5pt); \\fill (3,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:-1, smooth] plot (\\x, {-3 + 4*(\\x+1)^2});\n\\draw[blue, line width=1.6pt, domain=-1:1, smooth] plot (\\x, {-1 + 3*\\x - (\\x)^3});\n\\draw[blue, line width=1.6pt, domain=1:2, smooth] plot (\\x, {1 - 4*(\\x-1)^2*(3 - 2*(\\x-1))});\n\\draw[blue, line width=1.6pt] (2,-3) -- (3,2);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 10,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g09.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
         {
-            "id": 121220201,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;5\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $\\left[-1;5\\right]$. Giá trị của $M-m$ bằng",
-            "options": [
-                "A. $1$.",
-                "B. $4$.",
-                "C. $6$.",
-                "D. $5$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1;5\\right]$, ta có:</p><p>Giá trị lớn nhất của hàm số là $M = 3$ (đạt được tại $x=4$ ).</p><p>Giá trị nhỏ nhất của hàm số là $m = -2$ (đạt được tại $x=-1$ và $x=2$ ).</p><p>Vậy $M - m = 3 - \\left(-2\\right) = 5$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (5.8,0) node[below]{$x$};\n\\draw[->] (0,-3.2) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[below]{$4$};\n\\draw (5,-0.08) -- (5,0.08) node[below]{$5$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,-2) -- (2,-2) -- (2,0);\n\\draw[dashed] (4,0) -- (4,3) -- (0,3);\n\\draw[dashed] (3,0) -- (3,1) -- (5,1) -- (5,0);\n\\draw[dashed] (0,1) -- (3,1);\n\\fill (-1,-2) circle (1.5pt); \\fill (0,1) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,1) circle (1.5pt); \\fill (4,3) circle (1.5pt); \\fill (5,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1.22:0, smooth] plot (\\x, {1 - 3*(\\x)^2});\n\\draw[blue, line width=1.6pt, domain=0:2, smooth] plot (\\x, {1 - 3*((\\x)/2)^2*(3 - 2*((\\x)/2))});\n\\draw[blue, line width=1.6pt, domain=2:4, smooth] plot (\\x, {-2 + 5*((\\x-2)/2)^2*(3 - 2*((\\x-2)/2)) + 8*((\\x-2)/2)^2*(1 - (\\x-2)/2)^2});\n\\draw[blue, line width=1.6pt, domain=4:5.58, smooth] plot (\\x, {3 - 2*(\\x-4)^2});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 3,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g02.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
         },
         {
-            "id": 121220202,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\left[-2;4\\right]$ có đồ thị như hình vẽ bên.\n[[HINH]]\nTổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[0;4\\right]$ là",
-            "options": [
-                "A. $3$.",
-                "B. $2$.",
-                "C. $-2$.",
-                "D. $7$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ đồ thị hàm số trên đoạn $\\left[0;4\\right]$, ta xác định được giá trị lớn nhất của hàm số là $\\max\\limits_{\\left[0;4\\right]} f\\left(x\\right) = f\\left(3\\right) = 2$.</p><p>Đồng thời, giá trị nhỏ nhất của hàm số trên đoạn này là $\\min\\limits_{\\left[0;4\\right]} f\\left(x\\right) = f\\left(4\\right) = -4$.</p><p>Do đó, tổng giá trị lớn nhất và giá trị nhỏ nhất là $2 + \\left(-4\\right) = -2$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (4.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,4.2) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[above]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[above]{$4$};\n\\draw (-0.08,3.5) -- (0.08,3.5) node[right]{$7$};\n\\draw (-0.08,1.0) -- (0.08,1.0) node[left]{$2$};\n\\draw (-0.08,-1.0) -- (0.08,-1.0) node[left]{$-2$};\n\\draw (-0.08,-2.0) -- (0.08,-2.0) node[left]{$-4$};\n\\draw[dashed] (-2,0) -- (-2,3.5) -- (0,3.5);\n\\draw[dashed] (1,0) -- (1,-1.0) -- (0,-1.0);\n\\draw[dashed] (3,0) -- (3,1.0) -- (0,1.0);\n\\draw[dashed] (4,0) -- (4,-2.0) -- (0,-2.0);\n\\fill (-2,3.5) circle (1.5pt); \\fill (1,-1.0) circle (1.5pt); \\fill (3,1.0) circle (1.5pt); \\fill (4,-2.0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:3, smooth] plot (\\x, {0.5*(\\x-1)^2 - 1});\n\\draw[blue, line width=1.6pt] (3,1.0) -- (4,-2.0);\n\\node[above] at (2.8,2.2) {$y = f(x)$};\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 5,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g04.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
         },
         {
-            "id": 121220203,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có đồ thị như hình vẽ.\n[[HINH]]\nTổng của giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên đoạn $\\left[-2;2\\right]$ bằng",
-            "options": [
-                "A. $0$.",
-                "B. $-1$.",
-                "C. $-5$.",
-                "D. $-6$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2;2\\right]$, ta thấy: - Giá trị lớn nhất của hàm số là $M = -1$ (đạt được tại $x=-1$ và $x=2$ ).</p><p>- Giá trị nhỏ nhất của hàm số là $m = -5$ (đạt được tại $x=-2$ và $x=1$ ).</p><p>Tổng giá trị lớn nhất và nhỏ nhất là $M + m = -1 + \\left(-5\\right) = -6$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-6.0) -- (0,1.2) node[left]{$y$};\n\\node[above right] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[above]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (-0.08,-5) -- (0.08,-5) node[left]{$-5$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-1) -- (0.08,-1) node[right]{$-1$};\n\\draw[dashed] (-2,0) -- (-2,-5) -- (1,-5) -- (1,0);\n\\draw[dashed] (-1,0) -- (-1,-1) -- (2,-1) -- (2,0);\n\\fill (-2,-5) circle (1.5pt); \\fill (-1,-1) circle (1.5pt); \\fill (1,-5) circle (1.5pt); \\fill (2,-1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.15:2.15, smooth] plot (\\x, {(\\x)^3-3*(\\x)-3});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 11,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g10.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-        },
-        {
-            "id": 121220204,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $\\left[0; 3\\right]$ và có đồ thị như hình vẽ bên.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $\\left[0; 3\\right]$. Giá trị của $M + m$ bằng",
-            "options": [
-                "A. $2$.",
-                "B. $5$.",
-                "C. $3$.",
-                "D. $1$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[0; 3\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = 3$ đạt được tại $x = 3$.</p><p>Giá trị nhỏ nhất của hàm số là $m = -2$ đạt được tại $x = 2$.</p><p>Vậy $M + m = 3 + \\left(-2\\right) = 1$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-0.9,0) -- (3.6,0) node[below]{$x$};\n\\draw[->] (0,-2.5) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (1,0) -- (1,-1) -- (0,-1);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (0,0) circle (1.5pt); \\fill (1,-1) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1.05:0, smooth] plot (\\x, {-3*(\\x)^3});\n\\draw[blue, line width=1.6pt, domain=0:1, smooth] plot (\\x, {-(\\x)^3});\n\\draw[blue, line width=1.6pt, domain=1:2, smooth] plot (\\x, {-2.857*(\\x-1.325)^2 - 0.698});\n\\draw[blue, line width=1.6pt, domain=2:3.08, smooth] plot (\\x, {2*(\\x-2)^2 + 3*(\\x-2) - 2});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 13,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g12.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-        },
-        {
-            "id": 121220205,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$, có đồ thị trên đoạn $\\left[-2;2\\right]$ như hình vẽ.\n[[HINH]]\nGọi giá trị lớn nhất và giá trị nhỏ nhất của hàm số $f\\left(x\\right)$ trên $\\left[-2;2\\right]$ lần lượt là $M$ và $m$. Khi đó $M-m$ bằng",
-            "options": [
-                "A. $5$.",
-                "B. $-4$.",
-                "C. $0$.",
-                "D. $3$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-2;2\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = 1$.</p><p>Giá trị nhỏ nhất của hàm số là $m = -4$.</p><p>Vậy $M - m = 1 - \\left(-4\\right) = 5$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (3.0,0) node[below]{$x$};\n\\draw[->] (0,-4.6) -- (0,1.8) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[above]{$-2$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (-0.08,-4) -- (0.08,-4) node[right]{$-4$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[right]{$1$};\n\\draw[dashed] (-2,0) -- (-2,-4) -- (0,-4);\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (0,-2) -- (2,-2) -- (2,0);\n\\fill (-2,-4) circle (1.5pt); \\fill (-1,1) circle (1.5pt); \\fill (0,-2) circle (1.5pt); \\fill (2,-2) circle (1.5pt);\n\\draw[blue, line width=1.6pt] (-2,-4) -- (-1,1);\n\\draw[blue, line width=1.6pt, domain=-1:2, smooth] plot (\\x, {(\\x-1)^2-3});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 15,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g14.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-        },
-        {
-            "id": 121220206,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;3\\right]$ và có đồ thị như hình vẽ bên.\n[[HINH]]\nGọi $M, m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;3\\right]$. Khi đó $M+m$ bằng",
-            "options": [
-                "A. $-6$.",
-                "B. $-2$.",
-                "C. $-3$.",
-                "D. $2$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-1;3\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(-1\\right) = 2$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(2\\right) = -4$.</p><p>Khi đó $M+m = 2 + \\left(-4\\right) = -2$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-4.6) -- (0,2.8) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-4) -- (0.08,-4) node[left]{$-4$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-1,0) -- (-1,2) -- (0,2);\n\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\\draw[dashed] (2,0) -- (2,-4) -- (0,-4);\n\\draw[dashed] (3,0) -- (3,1) -- (0,1);\n\\fill (-1,2) circle (1.5pt); \\fill (0,-3) circle (1.5pt); \\fill (1,-2) circle (1.5pt); \\fill (2,-4) circle (1.5pt); \\fill (3,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:0, smooth] plot (\\x, {-3 + 5*(\\x)^2});\n\\draw[blue, line width=1.6pt, domain=0:1, smooth] plot (\\x, {-3 + (\\x)^2*(3 - 2*\\x)});\n\\draw[blue, line width=1.6pt] (1,-2) -- (2,-4) -- (3,1);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 19,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g18.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-        },
-        {
-            "id": 121220207,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;3\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $\\left[-1;3\\right]$. Tính giá trị $M-m$ bằng",
-            "options": [
-                "A. $4$.",
-                "B. $0$.",
-                "C. $1$.",
-                "D. $5$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ đồ thị hàm số trên đoạn $\\left[-1;3\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(3\\right) = 3$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(2\\right) = -2$.</p><p>Vậy $M - m = 3 - \\left(-2\\right) = 5$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (-1,1) circle (1.5pt); \\fill (0,2) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:2, smooth] plot (\\x, {2-(\\x)^2});\n\\draw[blue, line width=1.6pt] (2,-2) -- (3,3);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 23,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g22.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-        },
-        {
-            "id": 121220208,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $\\left[-2; 3\\right]$ có đồ thị như hình vẽ dưới đây.\n[[HINH]]\nGọi $m$, $M$ lần lượt là giá trị nhỏ nhất và giá trị lớn nhất của hàm số trên đoạn $\\left[-2; 3\\right]$. Giá trị của $2m - 3M$ bằng",
-            "options": [
-                "A. $-13$.",
-                "B. $-18$.",
-                "C. $-16$.",
-                "D. $-15$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2; 3\\right]$, ta thấy:</p><p>Giá trị nhỏ nhất của hàm số là $m = -3$ (đạt được tại $x = -2$ ).</p><p>Giá trị lớn nhất của hàm số là $M = 4$ (đạt được tại $x = -1$ ).</p><p>Khi đó, giá trị của $2m - 3M = 2 \\cdot \\left(-3\\right) - 3 \\cdot 4 = -6 - 12 = -18$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-3.8) -- (0,4.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[above]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-3) -- (0.08,-3) node[right]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw (-0.08,4) -- (0.08,4) node[right]{$4$};\n\\draw[dashed] (-2,0) -- (-2,-3) -- (0,-3);\n\\draw[dashed] (-1,0) -- (-1,4) -- (0,4);\n\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (-2,-3) circle (1.5pt); \\fill (-1,4) circle (1.5pt); \\fill (1,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:-1, smooth] plot (\\x, {4 - 7*(\\x+1)^2});\n\\draw[blue, line width=1.6pt, domain=-1:1, smooth] plot (\\x, {1 - 4.5*\\x + 1.5*(\\x)^3});\n\\draw[blue, line width=1.6pt] (1,-2) -- (3,3);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 25,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g24.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
-        },
-        {
-            "id": 121220209,
-            "family_id": 1212202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có đồ thị trên đoạn $\\left[-2;4\\right]$ như hình vẽ bên.\n[[HINH]]\nTổng giá trị lớn nhất và nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;4\\right]$ bằng",
-            "options": [
-                "A. $-2$.",
-                "B. $5$.",
-                "C. $3$.",
-                "D. $0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2;4\\right]$, ta có:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\limits_{\\left[-2;4\\right]} f\\left(x\\right) = f\\left(-2\\right) = 7$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\limits_{\\left[-2;4\\right]} f\\left(x\\right) = f\\left(4\\right) = -4$.</p><p>Vậy tổng giá trị lớn nhất và nhỏ nhất của hàm số trên đoạn $\\left[-2;4\\right]$ là $M + m = 7 + \\left(-4\\right) = 3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (4.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,4.2) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[above]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[above]{$4$};\n\\draw (-0.08,3.5) -- (0.08,3.5) node[right]{$7$};\n\\draw (-0.08,1.0) -- (0.08,1.0) node[left]{$2$};\n\\draw (-0.08,-1.0) -- (0.08,-1.0) node[left]{$-2$};\n\\draw (-0.08,-2.0) -- (0.08,-2.0) node[left]{$-4$};\n\\draw[dashed] (-2,0) -- (-2,3.5) -- (0,3.5);\n\\draw[dashed] (1,0) -- (1,-1.0) -- (0,-1.0);\n\\draw[dashed] (3,0) -- (3,1.0) -- (0,1.0);\n\\draw[dashed] (4,0) -- (4,-2.0) -- (0,-2.0);\n\\fill (-2,3.5) circle (1.5pt); \\fill (1,-1.0) circle (1.5pt); \\fill (3,1.0) circle (1.5pt); \\fill (4,-2.0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:3, smooth] plot (\\x, {0.5*(\\x-1)^2 - 1});\n\\draw[blue, line width=1.6pt] (3,1.0) -- (4,-2.0);\n\\node[above] at (2.8,2.2) {$y = f(x)$};\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
-            "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-            "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 42,
-                "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
-                "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
-                "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g41.webp",
-            "cluster_key": "2.2|CL|tinh_bieu_thuc",
-            "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
-            "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
         }
-    ],
-    "1212203": [
+      ]
+    },
+    {
+      "id": 121220103,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\left[-1; +\\infty\\right)$ và có đồ thị như hình vẽ.\n[[HINH]]\nTìm giá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên $\\left[1; 4\\right]$.",
+      "options": [
+        "A. $0$.",
+        "B. $1$.",
+        "C. $4$.",
+        "D. $3$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[1; 4\\right]$, ta thấy đồ thị là một đường cong đi từ điểm có tọa độ $\\left(1; -1\\right)$ lên đến điểm cao nhất có tọa độ $\\left(3; 3\\right)$, sau đó đi xuống và cắt trục hoành trong khoảng $\\left(3; 6\\right)$.</p><p>Tại $x=1$, hàm số đạt giá trị $f\\left(1\\right)=-1$.</p><p>Tại $x=3$, hàm số đạt giá trị $f\\left(3\\right)=3$.</p><p>Dễ thấy trên đoạn $\\left[1; 4\\right]$, điểm cao nhất của đồ thị có tung độ bằng $3$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[1; 4\\right]$ là $3$, đạt được tại $x=3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (6.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};\n\\node[above right] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (6,-0.08) -- (6,0.08) node[above]{$6$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,3) -- (3,3) -- (3,0);\n\\draw[dashed] (1,0) -- (1,-1) -- (0,-1);\n\\draw[dashed] (6,0) -- (6,-2) -- (0,-2);\n\\fill (-1,3) circle (1.5pt); \\fill (1,-1) circle (1.5pt); \\fill (3,3) circle (1.5pt); \\fill (6,-2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:3, smooth] plot (\\x, {(\\x-1)^2-1});\n\\draw[blue, line width=1.6pt] (3,3) -- (6,-2);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 12,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g11.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
         {
-            "id": 121220301,
-            "family_id": 1212203,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-3;1\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nTrên đoạn $\\left[-3;1\\right]$ hàm số đạt giá trị nhỏ nhất tại điểm nào dưới đây?",
-            "options": [
-                "A. $x=-3$.",
-                "B. $x=-2$.",
-                "C. $x=0$.",
-                "D. $x=1$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-3;1\\right]$, ta thấy điểm thấp nhất của đồ thị có tọa độ là $\\left(-3; -3\\right)$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-3; 1\\right]$ là $-3$, đạt được tại $x = -3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-3.6,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-3.6) -- (0,2.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-3,-0.08) -- (-3,0.08) node[below]{$-3$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\fill (-3,-3) circle (1.5pt); \\fill (-2,2) circle (1.5pt); \\fill (0,-2) circle (1.5pt); \\fill (2,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt] (-3,-3) -- (-2,2);\n\\draw[blue, line width=1.6pt, domain=-2:2, smooth] plot (\\x, {(\\x)^2-2});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tim_diem_x0__multiple_choice_NB",
-            "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
-            "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
-            "family_label": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 26,
-                "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
-                "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g25.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
         },
         {
-            "id": 121220302,
-            "family_id": 1212203,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[1;5\\right]$ và có đồ thị như hình vẽ sau:\n[[HINH]]\nTrên đoạn $\\left[1;5\\right]$, hàm số đã cho đạt giá trị lớn nhất tại điểm.",
-            "options": [
-                "A. $x=4$.",
-                "B. $x=1$.",
-                "C. $x=2$.",
-                "D. $x=5$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[1;5\\right]$, ta thấy điểm cao nhất của đồ thị là $\\left(2;4\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[1;5\\right]$ bằng $4$, đạt được tại $x = 2$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-0.8,0) -- (5.8,0) node[below]{$x$};\n\\draw[->] (0,-0.6) -- (0,4.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (4,-0.08) -- (4,0.08) node[below]{$4$};\n\\draw (5,-0.08) -- (5,0.08) node[below]{$5$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw (-0.08,4) -- (0.08,4) node[left]{$4$};\n\\draw[dashed] (1,0) -- (1,3) -- (0,3);\n\\draw[dashed] (2,0) -- (2,4) -- (0,4);\n\\draw[dashed] (5,0) -- (5,2) -- (0,2);\n\\fill (1,3) circle (1.5pt); \\fill (2,4) circle (1.5pt); \\fill (4,0) circle (1.5pt); \\fill (5,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=1:4, smooth] plot (\\x, {-(\\x-2)^2+4});\n\\draw[blue, line width=1.6pt] (4,0) -- (5,2);\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_tim_diem_x0__multiple_choice_NB",
-            "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
-            "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
-            "family_label": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 38,
-                "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
-                "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
-                "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g37.webp",
-            "cluster_key": "2.2|CL|doc_truc_tiep",
-            "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
-            "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b]."
-        }
-    ],
-    "1212204": [
-        {
-            "id": 121220401,
-            "family_id": 1212204,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có đồ thị là đường cong trong hình vẽ.\n[[HINH]]\nGiá trị nhỏ nhất của hàm số đã cho trên đoạn $\\left[-2; 2\\right]$ bằng",
-            "options": [
-                "A. $f\\left(0\\right)$.",
-                "B. $f\\left(-1\\right)$.",
-                "C. $f\\left(1\\right)$.",
-                "D. $f\\left(2\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2; 2\\right]$, ta thấy điểm thấp nhất của đồ thị có tung độ bằng $-3$ đạt được tại $x = 1$ và $x = -2$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2; 2\\right]$ là $-3 = f\\left(1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-4.0) -- (0,2.4) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[right]{$1$};\n\\draw[dashed] (-2,0) -- (-2,-3);\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (1,0) -- (1,-3) -- (0,-3);\n\\draw[dashed] (2,0) -- (2,1);\n\\fill (-2,-3) circle (1.5pt); \\fill (-1,1) circle (1.5pt); \\fill (1,-3) circle (1.5pt); \\fill (2,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.15:2.15, smooth] plot (\\x, {(\\x)^3-3*(\\x)-1});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_dang_f_x0_va_menh_de__multiple_choice_TH",
-            "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
-            "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
-            "family_label": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 32,
-                "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
-                "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
-                "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g31.webp",
-            "cluster_key": "2.2|CL|menh_de_khoang",
-            "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị",
-            "cluster_description": "Đọc giá trị dạng f(x₀), tập giá trị [m; M] và xét GTLN/GTNN trên khoảng vô hạn."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
         },
         {
-            "id": 121220402,
-            "family_id": 1212204,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12122,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 202,
-            "topic_code": "2.2",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có đồ thị như hình vẽ.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
-            "options": [
-                "A. Giá trị lớn nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $1$.",
-                "B. Giá trị lớn nhất của hàm số đã cho trên $\\mathbb{R}$ bằng $2$.",
-                "C. Giá trị lớn nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $2$.",
-                "D. Giá trị nhỏ nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $-1$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số, trên đoạn $\\left[-1; 1\\right]$, đồ thị hàm số có điểm cao nhất là $\\left(1; 2\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[-1; 1\\right]$ bằng $2$ đạt được tại $x = 1$.</p><p>Vậy khẳng định \" Giá trị lớn nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $2$ \" là đúng.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.4,0) -- (2.6,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,2.8) node[left]{$y$};\n\\node[above left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (-0.08,-2) -- (0.08,-2) node[right]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[right]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-1,0) -- (-1,-2) -- (0,-2);\n\\draw[dashed] (1,0) -- (1,2) -- (0,2);\n\\fill (-1,-2) circle (1.5pt); \\fill (1,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.05:2.05, smooth] plot (\\x, {-(\\x)^3+3*(\\x)});\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.2",
-            "family_key": "2.2|GRAPH|doan_dang_f_x0_va_menh_de__multiple_choice_TH",
-            "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
-            "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
-            "family_label": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 34,
-                "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
-                "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
-                "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị"
-            },
-            "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g33.webp",
-            "cluster_key": "2.2|CL|menh_de_khoang",
-            "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị",
-            "cluster_description": "Đọc giá trị dạng f(x₀), tập giá trị [m; M] và xét GTLN/GTNN trên khoảng vô hạn."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
         }
-    ],
-    "1212205": [],
-    "1212206": []
+      ]
+    },
+    {
+      "id": 121220104,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục và có đồ thị trên đoạn $\\left[-4; 3\\right]$ như hình vẽ.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[-4; 1\\right]$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $-1$.",
+        "C. $0$.",
+        "D. $2$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số $y = f\\left(x\\right)$ xét riêng trên đoạn $\\left[-4; 1\\right]$, ta thấy:</p><p>Đồ thị hàm số đi từ điểm $\\left(-4; -3\\right)$ tăng dần lên đến điểm $\\left(0; -1\\right)$, sau đó giảm xuống điểm $\\left(1; -2\\right)$.</p><p>Hàm số đạt giá trị cao nhất trên đoạn $\\left[-4; 1\\right]$ tại $x = 0$ và tung độ tương ứng là $y = -1$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-4; 1\\right]$ bằng $-1$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-4.6,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-3.6) -- (0,2.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-4,-0.08) -- (-4,0.08) node[below]{$-4$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-4,0) -- (-4,-3) -- (0,-3);\n\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,2) -- (0,2);\n\\fill (-4,-3) circle (1.5pt); \\fill (0,-1) circle (1.5pt); \\fill (1,-2) circle (1.5pt); \\fill (3,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt] (-4,-3) -- (0,-1);\n\\draw[blue, line width=1.6pt, domain=0:3, smooth] plot (\\x, {(\\x-1)^2-2});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 16,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g15.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
+        }
+      ]
+    },
+    {
+      "id": 121220105,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;3\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nGiá trị lớn nhất của hàm số đã cho trên đoạn $\\left[-1;3\\right]$ bằng",
+      "options": [
+        "A. $2$.",
+        "B. $0$.",
+        "C. $1$.",
+        "D. $3$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1;3\\right]$, ta thấy điểm cao nhất của đồ thị có tung độ bằng $3$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[-1;3\\right]$ bằng $3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.2,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (-1,1) circle (1.5pt); \\fill (0,2) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:2, smooth] plot (\\x, {2-(\\x)^2});\n\\draw[blue, line width=1.6pt] (2,-2) -- (3,3);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 21,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g20.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
+        }
+      ]
+    },
+    {
+      "id": 121220106,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;2\\right]$ và có đồ thị như hình vẽ sau.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;2\\right]$ là",
+      "options": [
+        "A. $-1$.",
+        "B. $1$.",
+        "C. $3$.",
+        "D. $2$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1;2\\right]$, ta thấy điểm cao nhất của đồ thị có tung độ bằng $3$.</p><p>Do đó, giá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-1;2\\right]$ là $3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-2.6) -- (0,3.6) node[left]{$y$};\n\\node[above left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (1,0) -- (1,3) -- (0,3);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\fill (-1,1) circle (1.5pt); \\fill (0,-1) circle (1.5pt); \\fill (1,3) circle (1.5pt); \\fill (2,-2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:1, smooth] plot (\\x, {3*(\\x)^2+(\\x)-1});\n\\draw[blue, line width=1.6pt] (1,3) -- (2,-2);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 35,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g34.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
+        }
+      ]
+    },
+    {
+      "id": 121220107,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có đồ thị như hình vẽ.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;0\\right]$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $4$.",
+        "C. $-2$.",
+        "D. $-1$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-2;0\\right]$, ta thấy điểm cao nhất của đồ thị có tọa độ $\\left(-1;4\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[-2;0\\right]$ bằng $4$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.6,0) -- (2.4,0) node[below]{$x$};\n\\draw[->] (0,-0.8) -- (0,4.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (-0.08,4) -- (0.08,4) node[right]{$4$};\n\\draw[dashed] (-1,0) -- (-1,4) -- (0,4);\n\\fill (-2,0) circle (1.5pt); \\fill (-1,4) circle (1.5pt); \\fill (0,2) circle (1.5pt); \\fill (1,0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.1:2.05, smooth] plot (\\x, {(\\x)^3-3*(\\x)+2});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 44,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g43.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
+        }
+      ]
+    },
+    {
+      "id": 121220108,
+      "family_id": 1212201,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ xác định trên $\\left[-2;4\\right]$ có đồ thị như hình vẽ bên.\n[[HINH]]\nGiá trị lớn nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[0;4\\right]$ là",
+      "options": [
+        "A. $3$.",
+        "B. $2$.",
+        "C. $-2$.",
+        "D. $7$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[0;4\\right]$, ta thấy đồ thị hàm số đạt điểm cao nhất tại tọa độ $\\left(3;2\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[0;4\\right]$ bằng $2$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (4.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,4.2) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[above]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[above]{$4$};\n\\draw (-0.08,3.5) -- (0.08,3.5) node[right]{$7$};\n\\draw (-0.08,1.0) -- (0.08,1.0) node[left]{$2$};\n\\draw (-0.08,-1.0) -- (0.08,-1.0) node[left]{$-2$};\n\\draw (-0.08,-2.0) -- (0.08,-2.0) node[left]{$-4$};\n\\draw[dashed] (-2,0) -- (-2,3.5) -- (0,3.5);\n\\draw[dashed] (1,0) -- (1,-1.0) -- (0,-1.0);\n\\draw[dashed] (3,0) -- (3,1.0) -- (0,1.0);\n\\draw[dashed] (4,0) -- (4,-2.0) -- (0,-2.0);\n\\fill (-2,3.5) circle (1.5pt); \\fill (1,-1.0) circle (1.5pt); \\fill (3,1.0) circle (1.5pt); \\fill (4,-2.0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:3, smooth] plot (\\x, {0.5*(\\x-1)^2 - 1});\n\\draw[blue, line width=1.6pt] (3,1.0) -- (4,-2.0);\n\\node[above] at (2.8,2.2) {$y = f(x)$};\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_doc_gtln_gtnn__multiple_choice_NB",
+      "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+      "family_label": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
+        "sourceQuestionNumber": 1,
+        "family_title": "Đọc GTLN hoặc GTNN từ đồ thị hàm số trên đoạn [a; b]",
+        "family_description": "Giới hạn đúng phần đồ thị ứng với x ∈ [a; b], đọc tung độ y của điểm cao nhất / thấp nhất.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g50.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Chỉ quan sát phần đồ thị nằm trong dải hoành độ $x \\in \\left[a; b\\right]$ rồi xác định điểm cao nhất (GTLN) hoặc thấp nhất (GTNN)."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm cao nhất (hoặc thấp nhất) trên phần đồ thị vừa khoanh, gióng ngang sang trục $Oy$ để đọc đúng tung độ $y$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc tung độ trên trục $Oy$ (không nhầm với hoành độ trên trục $Ox$) và cẩn thận khi đoạn cần tìm nhỏ hơn toàn bộ hình vẽ."
+        }
+      ]
+    }
+  ],
+  "1212202": [
+    {
+      "id": 121220201,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;5\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $\\left[-1;5\\right]$. Giá trị của $M-m$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $4$.",
+        "C. $6$.",
+        "D. $5$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-1;5\\right]$, ta có:</p><p>Giá trị lớn nhất của hàm số là $M = 3$ (đạt được tại $x=4$ ).</p><p>Giá trị nhỏ nhất của hàm số là $m = -2$ (đạt được tại $x=-1$ và $x=2$ ).</p><p>Vậy $M - m = 3 - \\left(-2\\right) = 5$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (5.8,0) node[below]{$x$};\n\\draw[->] (0,-3.2) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[below]{$4$};\n\\draw (5,-0.08) -- (5,0.08) node[below]{$5$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,-2) -- (2,-2) -- (2,0);\n\\draw[dashed] (4,0) -- (4,3) -- (0,3);\n\\draw[dashed] (3,0) -- (3,1) -- (5,1) -- (5,0);\n\\draw[dashed] (0,1) -- (3,1);\n\\fill (-1,-2) circle (1.5pt); \\fill (0,1) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,1) circle (1.5pt); \\fill (4,3) circle (1.5pt); \\fill (5,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1.22:0, smooth] plot (\\x, {1 - 3*(\\x)^2});\n\\draw[blue, line width=1.6pt, domain=0:2, smooth] plot (\\x, {1 - 3*((\\x)/2)^2*(3 - 2*((\\x)/2))});\n\\draw[blue, line width=1.6pt, domain=2:4, smooth] plot (\\x, {-2 + 5*((\\x-2)/2)^2*(3 - 2*((\\x-2)/2)) + 8*((\\x-2)/2)^2*(1 - (\\x-2)/2)^2});\n\\draw[blue, line width=1.6pt, domain=4:5.58, smooth] plot (\\x, {3 - 2*(\\x-4)^2});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 3,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g02.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220202,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\left[-2;4\\right]$ có đồ thị như hình vẽ bên.\n[[HINH]]\nTổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[0;4\\right]$ là",
+      "options": [
+        "A. $3$.",
+        "B. $2$.",
+        "C. $-2$.",
+        "D. $7$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ đồ thị hàm số trên đoạn $\\left[0;4\\right]$, ta xác định được giá trị lớn nhất của hàm số là $\\max\\limits_{\\left[0;4\\right]} f\\left(x\\right) = f\\left(3\\right) = 2$.</p><p>Đồng thời, giá trị nhỏ nhất của hàm số trên đoạn này là $\\min\\limits_{\\left[0;4\\right]} f\\left(x\\right) = f\\left(4\\right) = -4$.</p><p>Do đó, tổng giá trị lớn nhất và giá trị nhỏ nhất là $2 + \\left(-4\\right) = -2$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (4.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,4.2) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[above]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[above]{$4$};\n\\draw (-0.08,3.5) -- (0.08,3.5) node[right]{$7$};\n\\draw (-0.08,1.0) -- (0.08,1.0) node[left]{$2$};\n\\draw (-0.08,-1.0) -- (0.08,-1.0) node[left]{$-2$};\n\\draw (-0.08,-2.0) -- (0.08,-2.0) node[left]{$-4$};\n\\draw[dashed] (-2,0) -- (-2,3.5) -- (0,3.5);\n\\draw[dashed] (1,0) -- (1,-1.0) -- (0,-1.0);\n\\draw[dashed] (3,0) -- (3,1.0) -- (0,1.0);\n\\draw[dashed] (4,0) -- (4,-2.0) -- (0,-2.0);\n\\fill (-2,3.5) circle (1.5pt); \\fill (1,-1.0) circle (1.5pt); \\fill (3,1.0) circle (1.5pt); \\fill (4,-2.0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:3, smooth] plot (\\x, {0.5*(\\x-1)^2 - 1});\n\\draw[blue, line width=1.6pt] (3,1.0) -- (4,-2.0);\n\\node[above] at (2.8,2.2) {$y = f(x)$};\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 5,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g04.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220203,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có đồ thị như hình vẽ.\n[[HINH]]\nTổng của giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên đoạn $\\left[-2;2\\right]$ bằng",
+      "options": [
+        "A. $0$.",
+        "B. $-1$.",
+        "C. $-5$.",
+        "D. $-6$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2;2\\right]$, ta thấy: - Giá trị lớn nhất của hàm số là $M = -1$ (đạt được tại $x=-1$ và $x=2$ ).</p><p>- Giá trị nhỏ nhất của hàm số là $m = -5$ (đạt được tại $x=-2$ và $x=1$ ).</p><p>Tổng giá trị lớn nhất và nhỏ nhất là $M + m = -1 + \\left(-5\\right) = -6$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-6.0) -- (0,1.2) node[left]{$y$};\n\\node[above right] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[above]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (-0.08,-5) -- (0.08,-5) node[left]{$-5$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-1) -- (0.08,-1) node[right]{$-1$};\n\\draw[dashed] (-2,0) -- (-2,-5) -- (1,-5) -- (1,0);\n\\draw[dashed] (-1,0) -- (-1,-1) -- (2,-1) -- (2,0);\n\\fill (-2,-5) circle (1.5pt); \\fill (-1,-1) circle (1.5pt); \\fill (1,-5) circle (1.5pt); \\fill (2,-1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.15:2.15, smooth] plot (\\x, {(\\x)^3-3*(\\x)-3});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 11,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g10.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220204,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $\\left[0; 3\\right]$ và có đồ thị như hình vẽ bên.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $\\left[0; 3\\right]$. Giá trị của $M + m$ bằng",
+      "options": [
+        "A. $2$.",
+        "B. $5$.",
+        "C. $3$.",
+        "D. $1$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[0; 3\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = 3$ đạt được tại $x = 3$.</p><p>Giá trị nhỏ nhất của hàm số là $m = -2$ đạt được tại $x = 2$.</p><p>Vậy $M + m = 3 + \\left(-2\\right) = 1$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-0.9,0) -- (3.6,0) node[below]{$x$};\n\\draw[->] (0,-2.5) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (1,0) -- (1,-1) -- (0,-1);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (0,0) circle (1.5pt); \\fill (1,-1) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1.05:0, smooth] plot (\\x, {-3*(\\x)^3});\n\\draw[blue, line width=1.6pt, domain=0:1, smooth] plot (\\x, {-(\\x)^3});\n\\draw[blue, line width=1.6pt, domain=1:2, smooth] plot (\\x, {-2.857*(\\x-1.325)^2 - 0.698});\n\\draw[blue, line width=1.6pt, domain=2:3.08, smooth] plot (\\x, {2*(\\x-2)^2 + 3*(\\x-2) - 2});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 13,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g12.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220205,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$, có đồ thị trên đoạn $\\left[-2;2\\right]$ như hình vẽ.\n[[HINH]]\nGọi giá trị lớn nhất và giá trị nhỏ nhất của hàm số $f\\left(x\\right)$ trên $\\left[-2;2\\right]$ lần lượt là $M$ và $m$. Khi đó $M-m$ bằng",
+      "options": [
+        "A. $5$.",
+        "B. $-4$.",
+        "C. $0$.",
+        "D. $3$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-2;2\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = 1$.</p><p>Giá trị nhỏ nhất của hàm số là $m = -4$.</p><p>Vậy $M - m = 1 - \\left(-4\\right) = 5$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (3.0,0) node[below]{$x$};\n\\draw[->] (0,-4.6) -- (0,1.8) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[above]{$-2$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (-0.08,-4) -- (0.08,-4) node[right]{$-4$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[right]{$1$};\n\\draw[dashed] (-2,0) -- (-2,-4) -- (0,-4);\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (0,-2) -- (2,-2) -- (2,0);\n\\fill (-2,-4) circle (1.5pt); \\fill (-1,1) circle (1.5pt); \\fill (0,-2) circle (1.5pt); \\fill (2,-2) circle (1.5pt);\n\\draw[blue, line width=1.6pt] (-2,-4) -- (-1,1);\n\\draw[blue, line width=1.6pt, domain=-1:2, smooth] plot (\\x, {(\\x-1)^2-3});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 15,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g14.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220206,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;3\\right]$ và có đồ thị như hình vẽ bên.\n[[HINH]]\nGọi $M, m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;3\\right]$. Khi đó $M+m$ bằng",
+      "options": [
+        "A. $-6$.",
+        "B. $-2$.",
+        "C. $-3$.",
+        "D. $2$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-1;3\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(-1\\right) = 2$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(2\\right) = -4$.</p><p>Khi đó $M+m = 2 + \\left(-4\\right) = -2$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-4.6) -- (0,2.8) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-4) -- (0.08,-4) node[left]{$-4$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-1,0) -- (-1,2) -- (0,2);\n\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\\draw[dashed] (2,0) -- (2,-4) -- (0,-4);\n\\draw[dashed] (3,0) -- (3,1) -- (0,1);\n\\fill (-1,2) circle (1.5pt); \\fill (0,-3) circle (1.5pt); \\fill (1,-2) circle (1.5pt); \\fill (2,-4) circle (1.5pt); \\fill (3,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:0, smooth] plot (\\x, {-3 + 5*(\\x)^2});\n\\draw[blue, line width=1.6pt, domain=0:1, smooth] plot (\\x, {-3 + (\\x)^2*(3 - 2*\\x)});\n\\draw[blue, line width=1.6pt] (1,-2) -- (2,-4) -- (3,1);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 19,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g18.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220207,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-1;3\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số đã cho trên $\\left[-1;3\\right]$. Tính giá trị $M-m$ bằng",
+      "options": [
+        "A. $4$.",
+        "B. $0$.",
+        "C. $1$.",
+        "D. $5$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ đồ thị hàm số trên đoạn $\\left[-1;3\\right]$, ta thấy:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(3\\right) = 3$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(2\\right) = -2$.</p><p>Vậy $M - m = 3 - \\left(-2\\right) = 5$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-1.8,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,3.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (2,-0.08) -- (2,0.08) node[above]{$2$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (2,0) -- (2,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (-1,1) circle (1.5pt); \\fill (0,2) circle (1.5pt); \\fill (2,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-1:2, smooth] plot (\\x, {2-(\\x)^2});\n\\draw[blue, line width=1.6pt] (2,-2) -- (3,3);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 23,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g22.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220208,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ liên tục trên đoạn $\\left[-2; 3\\right]$ có đồ thị như hình vẽ dưới đây.\n[[HINH]]\nGọi $m$, $M$ lần lượt là giá trị nhỏ nhất và giá trị lớn nhất của hàm số trên đoạn $\\left[-2; 3\\right]$. Giá trị của $2m - 3M$ bằng",
+      "options": [
+        "A. $-13$.",
+        "B. $-18$.",
+        "C. $-16$.",
+        "D. $-15$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2; 3\\right]$, ta thấy:</p><p>Giá trị nhỏ nhất của hàm số là $m = -3$ (đạt được tại $x = -2$ ).</p><p>Giá trị lớn nhất của hàm số là $M = 4$ (đạt được tại $x = -1$ ).</p><p>Khi đó, giá trị của $2m - 3M = 2 \\cdot \\left(-3\\right) - 3 \\cdot 4 = -6 - 12 = -18$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (3.8,0) node[below]{$x$};\n\\draw[->] (0,-3.8) -- (0,4.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[above]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[below]{$3$};\n\\draw (-0.08,-3) -- (0.08,-3) node[right]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw (-0.08,4) -- (0.08,4) node[right]{$4$};\n\\draw[dashed] (-2,0) -- (-2,-3) -- (0,-3);\n\\draw[dashed] (-1,0) -- (-1,4) -- (0,4);\n\\draw[dashed] (1,0) -- (1,-2) -- (0,-2);\n\\draw[dashed] (3,0) -- (3,3) -- (0,3);\n\\fill (-2,-3) circle (1.5pt); \\fill (-1,4) circle (1.5pt); \\fill (1,-2) circle (1.5pt); \\fill (3,3) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:-1, smooth] plot (\\x, {4 - 7*(\\x+1)^2});\n\\draw[blue, line width=1.6pt, domain=-1:1, smooth] plot (\\x, {1 - 4.5*\\x + 1.5*(\\x)^3});\n\\draw[blue, line width=1.6pt] (1,-2) -- (3,3);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 25,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g24.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    },
+    {
+      "id": 121220209,
+      "family_id": 1212202,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có đồ thị trên đoạn $\\left[-2;4\\right]$ như hình vẽ bên.\n[[HINH]]\nTổng giá trị lớn nhất và nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[-2;4\\right]$ bằng",
+      "options": [
+        "A. $-2$.",
+        "B. $5$.",
+        "C. $3$.",
+        "D. $0$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2;4\\right]$, ta có:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\limits_{\\left[-2;4\\right]} f\\left(x\\right) = f\\left(-2\\right) = 7$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\limits_{\\left[-2;4\\right]} f\\left(x\\right) = f\\left(4\\right) = -4$.</p><p>Vậy tổng giá trị lớn nhất và nhỏ nhất của hàm số trên đoạn $\\left[-2;4\\right]$ là $M + m = 7 + \\left(-4\\right) = 3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (4.8,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,4.2) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (3,-0.08) -- (3,0.08) node[above]{$3$};\n\\draw (4,-0.08) -- (4,0.08) node[above]{$4$};\n\\draw (-0.08,3.5) -- (0.08,3.5) node[right]{$7$};\n\\draw (-0.08,1.0) -- (0.08,1.0) node[left]{$2$};\n\\draw (-0.08,-1.0) -- (0.08,-1.0) node[left]{$-2$};\n\\draw (-0.08,-2.0) -- (0.08,-2.0) node[left]{$-4$};\n\\draw[dashed] (-2,0) -- (-2,3.5) -- (0,3.5);\n\\draw[dashed] (1,0) -- (1,-1.0) -- (0,-1.0);\n\\draw[dashed] (3,0) -- (3,1.0) -- (0,1.0);\n\\draw[dashed] (4,0) -- (4,-2.0) -- (0,-2.0);\n\\fill (-2,3.5) circle (1.5pt); \\fill (1,-1.0) circle (1.5pt); \\fill (3,1.0) circle (1.5pt); \\fill (4,-2.0) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2:3, smooth] plot (\\x, {0.5*(\\x-1)^2 - 1});\n\\draw[blue, line width=1.6pt] (3,1.0) -- (4,-2.0);\n\\node[above] at (2.8,2.2) {$y = f(x)$};\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tong_hieu_M_m__multiple_choice_NB",
+      "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+      "family_label": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 42,
+        "family_title": "Đọc M, m từ đồ thị trên đoạn rồi tính M ± m, aM + bm",
+        "family_description": "Xác định chính xác cả tung độ lớn nhất M và nhỏ nhất m trên đoạn trước khi thay vào biểu thức.",
+        "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g41.webp",
+      "cluster_key": "2.2|CL|tinh_bieu_thuc",
+      "cluster_title": "Tính biểu thức M ± m, aM + bm từ đồ thị",
+      "cluster_description": "Đọc chính xác M và m trên đoạn [a; b] rồi tính giá trị biểu thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm riêng lẻ tung độ lớn nhất $M$ và tung độ nhỏ nhất $m$ của đồ thị trong đúng đoạn đề bài yêu cầu, rồi thay vào biểu thức cần tính."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Gióng hai đầu đoạn $\\left[a; b\\right]$ lên đồ thị, đối chiếu tung độ của hai đầu mút với các điểm cực trị nằm giữa."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Chú ý dấu trừ khi $m < 0$ (ví dụ $M - m$ hay $2m - 3M$) và kiểm tra xem đoạn đề hỏi có trùng với toàn miền đồ thị hay không."
+        }
+      ]
+    }
+  ],
+  "1212203": [
+    {
+      "id": 121220301,
+      "family_id": 1212203,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-3;1\\right]$ và có đồ thị như hình vẽ.\n[[HINH]]\nTrên đoạn $\\left[-3;1\\right]$ hàm số đạt giá trị nhỏ nhất tại điểm nào dưới đây?",
+      "options": [
+        "A. $x=-3$.",
+        "B. $x=-2$.",
+        "C. $x=0$.",
+        "D. $x=1$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[-3;1\\right]$, ta thấy điểm thấp nhất của đồ thị có tọa độ là $\\left(-3; -3\\right)$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-3; 1\\right]$ là $-3$, đạt được tại $x = -3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-3.6,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-3.6) -- (0,2.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (-3,-0.08) -- (-3,0.08) node[below]{$-3$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-2) -- (0.08,-2) node[left]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\fill (-3,-3) circle (1.5pt); \\fill (-2,2) circle (1.5pt); \\fill (0,-2) circle (1.5pt); \\fill (2,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt] (-3,-3) -- (-2,2);\n\\draw[blue, line width=1.6pt, domain=-2:2, smooth] plot (\\x, {(\\x)^2-2});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tim_diem_x0__multiple_choice_NB",
+      "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
+      "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
+      "family_label": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 26,
+        "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
+        "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g25.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm điểm thấp nhất (hoặc cao nhất) của đồ thị trên đoạn $\\left[a; b\\right]$, sau đó đọc hoành độ $x_0$ của điểm đó."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm đạt cực trị/đầu mút thấp nhất (hoặc cao nhất), gióng thẳng đứng xuống trục $Ox$ để đọc giá trị $x$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Phân biệt rõ đề hỏi \"đạt tại điểm nào\" (đọc $x$) với \"giá trị bằng bao nhiêu\" (đọc $y$)."
+        }
+      ]
+    },
+    {
+      "id": 121220302,
+      "family_id": 1212203,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[1;5\\right]$ và có đồ thị như hình vẽ sau:\n[[HINH]]\nTrên đoạn $\\left[1;5\\right]$, hàm số đã cho đạt giá trị lớn nhất tại điểm.",
+      "options": [
+        "A. $x=4$.",
+        "B. $x=1$.",
+        "C. $x=2$.",
+        "D. $x=5$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số trên đoạn $\\left[1;5\\right]$, ta thấy điểm cao nhất của đồ thị là $\\left(2;4\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[1;5\\right]$ bằng $4$, đạt được tại $x = 2$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-0.8,0) -- (5.8,0) node[below]{$x$};\n\\draw[->] (0,-0.6) -- (0,4.8) node[left]{$y$};\n\\node[below left] at (0,0) {$O$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (4,-0.08) -- (4,0.08) node[below]{$4$};\n\\draw (5,-0.08) -- (5,0.08) node[below]{$5$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw (-0.08,3) -- (0.08,3) node[left]{$3$};\n\\draw (-0.08,4) -- (0.08,4) node[left]{$4$};\n\\draw[dashed] (1,0) -- (1,3) -- (0,3);\n\\draw[dashed] (2,0) -- (2,4) -- (0,4);\n\\draw[dashed] (5,0) -- (5,2) -- (0,2);\n\\fill (1,3) circle (1.5pt); \\fill (2,4) circle (1.5pt); \\fill (4,0) circle (1.5pt); \\fill (5,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=1:4, smooth] plot (\\x, {-(\\x-2)^2+4});\n\\draw[blue, line width=1.6pt] (4,0) -- (5,2);\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_tim_diem_x0__multiple_choice_NB",
+      "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
+      "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
+      "family_label": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 38,
+        "family_title": "Tìm hoành độ x₀ đạt GTLN/GTNN trên đoạn [a; b] từ đồ...",
+        "family_description": "Tìm điểm cao nhất/thấp nhất trên đoạn rồi gióng xuống trục hoành Ox để đọc x₀.",
+        "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g37.webp",
+      "cluster_key": "2.2|CL|doc_truc_tiep",
+      "cluster_title": "Đọc trực tiếp M, m hoặc x₀ từ đồ thị trên đoạn",
+      "cluster_description": "Xác định tung độ cao nhất, thấp nhất hoặc hoành độ đạt cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Tìm điểm thấp nhất (hoặc cao nhất) của đồ thị trên đoạn $\\left[a; b\\right]$, sau đó đọc hoành độ $x_0$ của điểm đó."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Từ điểm đạt cực trị/đầu mút thấp nhất (hoặc cao nhất), gióng thẳng đứng xuống trục $Ox$ để đọc giá trị $x$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Phân biệt rõ đề hỏi \"đạt tại điểm nào\" (đọc $x$) với \"giá trị bằng bao nhiêu\" (đọc $y$)."
+        }
+      ]
+    }
+  ],
+  "1212204": [
+    {
+      "id": 121220401,
+      "family_id": 1212204,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có đồ thị là đường cong trong hình vẽ.\n[[HINH]]\nGiá trị nhỏ nhất của hàm số đã cho trên đoạn $\\left[-2; 2\\right]$ bằng",
+      "options": [
+        "A. $f\\left(0\\right)$.",
+        "B. $f\\left(-1\\right)$.",
+        "C. $f\\left(1\\right)$.",
+        "D. $f\\left(2\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào đồ thị hàm số trên đoạn $\\left[-2; 2\\right]$, ta thấy điểm thấp nhất của đồ thị có tung độ bằng $-3$ đạt được tại $x = 1$ và $x = -2$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2; 2\\right]$ là $-3 = f\\left(1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.8,0) -- (2.8,0) node[below]{$x$};\n\\draw[->] (0,-4.0) -- (0,2.4) node[left]{$y$};\n\\node[below right] at (0,0) {$O$};\n\\draw (-2,-0.08) -- (-2,0.08) node[below]{$-2$};\n\\draw (-1,-0.08) -- (-1,0.08) node[below]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[above]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (-0.08,-3) -- (0.08,-3) node[left]{$-3$};\n\\draw (-0.08,-1) -- (0.08,-1) node[left]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[right]{$1$};\n\\draw[dashed] (-2,0) -- (-2,-3);\n\\draw[dashed] (-1,0) -- (-1,1) -- (0,1);\n\\draw[dashed] (1,0) -- (1,-3) -- (0,-3);\n\\draw[dashed] (2,0) -- (2,1);\n\\fill (-2,-3) circle (1.5pt); \\fill (-1,1) circle (1.5pt); \\fill (1,-3) circle (1.5pt); \\fill (2,1) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.15:2.15, smooth] plot (\\x, {(\\x)^3-3*(\\x)-1});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_dang_f_x0_va_menh_de__multiple_choice_TH",
+      "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
+      "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
+      "family_label": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 32,
+        "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
+        "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
+        "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g31.webp",
+      "cluster_key": "2.2|CL|menh_de_khoang",
+      "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị",
+      "cluster_description": "Đọc giá trị dạng f(x₀), tập giá trị [m; M] và xét GTLN/GTNN trên khoảng vô hạn.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "So sánh trực tiếp cao độ các điểm đặc biệt trên phần đồ thị thuộc đoạn đang xét để tìm vị trí cao nhất hoặc thấp nhất."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Nếu các phương án viết dạng $f\\left(x_0\\right)$, xác định hoành độ $x_0$ ứng với điểm cao/thấp nhất; nếu là mệnh đề, đối chiếu miền $\\left[a; b\\right]$ hay $\\mathbb{R}$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Cẩn thận bẫy khẳng định GTLN trên $\\mathbb{R}$ khi hai nhánh đồ thị vẫn đi ra $\\pm\\infty$."
+        }
+      ]
+    },
+    {
+      "id": 121220402,
+      "family_id": 1212204,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12122,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 202,
+      "topic_code": "2.2",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có đồ thị như hình vẽ.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
+      "options": [
+        "A. Giá trị lớn nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $1$.",
+        "B. Giá trị lớn nhất của hàm số đã cho trên $\\mathbb{R}$ bằng $2$.",
+        "C. Giá trị lớn nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $2$.",
+        "D. Giá trị nhỏ nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $-1$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát đồ thị hàm số, trên đoạn $\\left[-1; 1\\right]$, đồ thị hàm số có điểm cao nhất là $\\left(1; 2\\right)$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[-1; 1\\right]$ bằng $2$ đạt được tại $x = 1$.</p><p>Vậy khẳng định \" Giá trị lớn nhất của hàm số đã cho trên $\\left[-1; 1\\right]$ bằng $2$ \" là đúng.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\draw[->] (-2.4,0) -- (2.6,0) node[below]{$x$};\n\\draw[->] (0,-2.8) -- (0,2.8) node[left]{$y$};\n\\node[above left] at (0,0) {$O$};\n\\draw (-1,-0.08) -- (-1,0.08) node[above]{$-1$};\n\\draw (1,-0.08) -- (1,0.08) node[below]{$1$};\n\\draw (2,-0.08) -- (2,0.08) node[below]{$2$};\n\\draw (-0.08,-2) -- (0.08,-2) node[right]{$-2$};\n\\draw (-0.08,-1) -- (0.08,-1) node[right]{$-1$};\n\\draw (-0.08,1) -- (0.08,1) node[left]{$1$};\n\\draw (-0.08,2) -- (0.08,2) node[left]{$2$};\n\\draw[dashed] (-1,0) -- (-1,-2) -- (0,-2);\n\\draw[dashed] (1,0) -- (1,2) -- (0,2);\n\\fill (-1,-2) circle (1.5pt); \\fill (1,2) circle (1.5pt);\n\\draw[blue, line width=1.6pt, domain=-2.05:2.05, smooth] plot (\\x, {-(\\x)^3+3*(\\x)});\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.2",
+      "family_key": "2.2|GRAPH|doan_dang_f_x0_va_menh_de__multiple_choice_TH",
+      "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
+      "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
+      "family_label": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 34,
+        "family_title": "Đọc GTLN/GTNN dạng f(x₀) hoặc chọn mệnh đề đúng từ đ...",
+        "family_description": "So sánh độ cao trực quan trên đồ thị khi trục tung không ghi số hoặc kiểm tra đồng thời nhiều khẳng định.",
+        "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị"
+      },
+      "fallback_image_url": "assets/images/nhch/bai-2/ref-2-1-g33.webp",
+      "cluster_key": "2.2|CL|menh_de_khoang",
+      "cluster_title": "Mệnh đề, tập giá trị & khoảng vô hạn từ đồ thị",
+      "cluster_description": "Đọc giá trị dạng f(x₀), tập giá trị [m; M] và xét GTLN/GTNN trên khoảng vô hạn.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "So sánh trực tiếp cao độ các điểm đặc biệt trên phần đồ thị thuộc đoạn đang xét để tìm vị trí cao nhất hoặc thấp nhất."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Nếu các phương án viết dạng $f\\left(x_0\\right)$, xác định hoành độ $x_0$ ứng với điểm cao/thấp nhất; nếu là mệnh đề, đối chiếu miền $\\left[a; b\\right]$ hay $\\mathbb{R}$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Cẩn thận bẫy khẳng định GTLN trên $\\mathbb{R}$ khi hai nhánh đồ thị vẫn đi ra $\\pm\\infty$."
+        }
+      ]
+    }
+  ],
+  "1212205": [],
+  "1212206": []
 };
 })(typeof window !== 'undefined' ? window : this);

@@ -11,6 +11,7 @@ if (SUPABASE_URL !== "YOUR_SUPABASE_URL" && SUPABASE_KEY !== "YOUR_SUPABASE_ANON
         // Cần tải thư viện Supabase JS SDK trước khi file này chạy
         if (typeof supabase !== 'undefined') {
             supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+            window.supabaseClient = supabaseClient;
             
             // Bọc bảo vệ hàm getSession() với Timeout 1.5s để tránh làm treo ứng dụng khi Supabase bị Pause hoặc mất mạng
             if (supabaseClient && supabaseClient.auth) {

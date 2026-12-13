@@ -2033,6 +2033,8 @@ function syncQBExportSelectionUI() {
     const sel = window.selectedQBQuestionIds || new Set();
     const countEl = document.getElementById('qbSelectedExportCount');
     const btn = document.getElementById('qbExportWordBtn');
+    const assignCountEl = document.getElementById('qbSelectedAssignCount');
+    const assignBtn = document.getElementById('qbAssignClassBtn');
     const allCb = document.getElementById('qbSelectAllCheckbox');
 
     if (countEl) countEl.textContent = String(sel.size);
@@ -2040,6 +2042,12 @@ function syncQBExportSelectionUI() {
         btn.disabled = sel.size === 0;
         btn.style.opacity = sel.size === 0 ? '0.55' : '1';
         btn.style.cursor = sel.size === 0 ? 'not-allowed' : 'pointer';
+    }
+    if (assignCountEl) assignCountEl.textContent = String(sel.size);
+    if (assignBtn) {
+        assignBtn.disabled = sel.size === 0;
+        assignBtn.style.opacity = sel.size === 0 ? '0.55' : '1';
+        assignBtn.style.cursor = sel.size === 0 ? 'not-allowed' : 'pointer';
     }
 
     const rowCbs = document.querySelectorAll('#questionsTableBody .qb-row-checkbox');
@@ -2076,6 +2084,21 @@ window.exportSelectedQBQuestionsToWord = function () {
         return;
     }
     DocxExporter.openExportModal(chosen, { title: 'Đề ôn tập Toán' });
+};
+
+window.assignSelectedQBQuestionsToClass = function () {
+    const sel = window.selectedQBQuestionIds || new Set();
+    const map = window.qbQuestionsById || new Map();
+    const chosen = Array.from(sel).map(id => map.get(String(id))).filter(Boolean);
+    if (!chosen.length) {
+        alert('Vui lòng tick chọn ít nhất 1 câu hỏi để giao cho lớp!');
+        return;
+    }
+    if (typeof ClassroomAssignModal === 'undefined' || typeof ClassroomAssignModal.openWithQuestions !== 'function') {
+        alert('Chưa tải được module giao bài lớp học (js/classroom-assign-modal.js).');
+        return;
+    }
+    ClassroomAssignModal.openWithQuestions(chosen, { title: `Bài tập tự chọn (${chosen.length} câu)` });
 };
 
 

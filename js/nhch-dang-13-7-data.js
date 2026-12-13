@@ -2,161 +2,6 @@
 (function(global) {
     global.NHCH_DANG_13_7_MASTERS = [
     {
-        "id": 1251701,
-        "family_id": 1251701,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Một sân vận động được xây dựng theo mô hình là hình chóp cụt $OAGD.BCFE $ có hai đáy song song với nhau. Mặt sân $ OAGD $ là hình chữ nhật và được gắn hệ trục $ Oxyz $ như hình vẽ dưới (đơn vị trên mỗi trục tọa độ là mét). Mặt sân $ OAGD $ có chiều dài $ OA = 100 \\text{ m}$, chiều rộng $ OD = 60 \\text{ m}$ và tọa độ điểm $ B\\left(10; 10; 8\\right)$. Tính khoảng cách từ điểm $ G $ đến mặt phẳng $\\left(OBED\\right)$ theo đơn vị $\\text{m}$? (Làm tròn đến hàng phần mười).\n[[HINH]]",
-        "options": [],
-        "correct_option": "62,5",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ giả thiết ta có $O\\left(0; 0; 0\\right)$, $ D\\left(0; 60; 0\\right)$, $ G\\left(100; 60; 0\\right)$ và $ B\\left(10; 10; 8\\right)$.</p><p>Mặt phẳng $\\left(OBED\\right)$ chính là mặt phẳng $\\left(OBD\\right)$, có cặp vectơ chỉ phương $\\overrightarrow{OB} = \\left(10; 10; 8\\right)$ và $\\overrightarrow{OD} = \\left(0; 60; 0\\right)$.</p><p>Tích có hướng $\\left[\\overrightarrow{OB}, \\overrightarrow{OD}\\right] = \\left(-480; 0; 600\\right) = -120\\left(4; 0; -5\\right)$, suy ra phương trình $\\left(OBED\\right): 4x - 5z = 0$.</p><p>Khoảng cách $d\\left(G, \\left(OBED\\right)\\right) = \\dfrac{\\left|4\\cdot 100 - 5\\cdot 0\\right|}{\\sqrt{4^2 + \\left(-5\\right)^2}} = \\dfrac{400}{\\sqrt{41}} \\approx 62{,}5\\text{ m}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q01",
-        "family_title": "Một sân vận động được xây dựng theo mô hình là hì...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Một sân vận động được xây dựng theo mô hình là hì...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "5. Tính khoảng cách từ một điểm đến mặt phẳng (Giải).docx",
-            "sourceQuestionNumber": 2,
-            "family_title": "Một sân vận động được xây dựng theo mô hình là hì...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}\n\\coordinate (O) at (0, 0);\n\\coordinate (A) at (4.4, 1.15);\n\\coordinate (D) at (-3.1, 1.65);\n\\coordinate (G) at (1.3, 2.8);\n\\coordinate (B) at (0.65, 2.25);\n\\coordinate (C) at (4.1, 3.05);\n\\coordinate (E) at (-2.05, 3.35);\n\\coordinate (F) at (1.4, 4.15);\n\\fill[blue!10, fill opacity=0.45] (O) -- (A) -- (C) -- (B) -- cycle;\n\\fill[blue!12, fill opacity=0.45] (O) -- (D) -- (E) -- (B) -- cycle;\n\\fill[blue!22, fill opacity=0.55] (B) -- (C) -- (F) -- (E) -- cycle;\n\\draw[dashed] (D) -- (G) -- (A) (G) -- (F);\n\\draw[thick] (O) -- (B) (A) -- (C) (D) -- (E) (B) -- (C) -- (F) -- (E) -- cycle;\n\\draw[->, thick, red!75!black] (O) -- (5.2, 1.36) node[below] {$x$};\n\\draw[->, thick, red!75!black] (O) -- (-3.9, 2.08) node[left] {$y$};\n\\draw[->, thick, red!75!black] (O) -- (0, 4.4) node[left] {$z$};\n\\fill (O) circle (1.5pt) (A) circle (1.5pt) (D) circle (1.5pt) (G) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt) (E) circle (1.5pt) (F) circle (1.5pt);\n\\node[below] at (O) {$O$};\n\\node[below right] at (A) {$A$};\n\\node[below left] at (D) {$D$};\n\\node[right] at (G) {$G$};\n\\node[below left] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\node[above left] at (E) {$E$};\n\\node[above] at (F) {$F$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-f5-q2.webp",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ],
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế."
-    },
-    {
-        "id": 1251702,
-        "family_id": 1251702,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Hình vẽ bên minh hoạ hình ảnh một toà nhà trong không gian với hệ toạ độ $Oxyz $ (đơn vị trên mỗi trục toạ độ là mét). Biết $ OABC.DEFG $ là hình chóp cụt có hai đáy nằm trên hai mặt phẳng song song, $ OABC $ là hình chữ nhật nằm trong mặt phẳng $\\left(Oxy\\right)$, $ OA = 100\\,\\text{m}$, $ OC = 60\\,\\text{m}$ và điểm $ D\\left(10; 10; 8\\right)$. Khoảng cách từ $ B $ đến mặt phẳng $\\left(OCGD\\right)$ bằng bao nhiêu mét (kết quả làm tròn đến hàng phần chục)?\n[[HINH]]",
-        "options": [],
-        "correct_option": "62,5",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ giả thiết, toà nhà được đặt trong hệ trục toạ độ $Oxyz $ với $ O\\left(0; 0; 0\\right)$.</p><p>Do $OABC $ là hình chữ nhật nằm trong mặt phẳng $\\left(Oxy\\right)$ và $ OA = 100 $, $ OC = 60 $ nên ta có toạ độ các đỉnh: $ A\\left(100; 0; 0\\right)$, $ C\\left(0; 60; 0\\right)$.</p><p>Suy ra đỉnh $B $ có toạ độ là $ B\\left(100; 60; 0\\right)$.</p><p>Mặt phẳng $\\left(OCGD\\right)$ đi qua các điểm $ O $, $ C $ và $ D\\left(10; 10; 8\\right)$.</p><p>Ta có $\\overrightarrow{OC} = \\left(0; 60; 0\\right)$ và $\\overrightarrow{OD} = \\left(10; 10; 8\\right)$.</p><p>Một vectơ pháp tuyến của mặt phẳng $\\left(OCGD\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{OC}, \\overrightarrow{OD}\\right] = \\left(480; 0; -600\\right)$.</p><p>Chọn vectơ pháp tuyến $\\overrightarrow{n}_1 = \\left(4; 0; -5\\right)$, phương trình mặt phẳng $\\left(OCGD\\right)$ là $ 4x - 5z = 0$.</p><p>Khoảng cách từ điểm $B\\left(100; 60; 0\\right)$ đến mặt phẳng $\\left(OCGD\\right)$ là:</p><p>$d\\left(B, \\left(OCGD\\right)\\right) = \\dfrac{|4 \\cdot 100 - 5 \\cdot 0|}{\\sqrt{4^2 + 0^2 + \\left(-5\\right)^2}} = \\dfrac{400}{\\sqrt{41}} \\approx 62{,}469$.</p><p>Làm tròn kết quả đến hàng phần chục, ta được $62{,}5\\,\\text{m}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q02",
-        "family_title": "Hình vẽ bên minh hoạ hình ảnh một toà nhà trong k...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Hình vẽ bên minh hoạ hình ảnh một toà nhà trong k...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "5. Tính khoảng cách từ một điểm đến mặt phẳng (Giải).docx",
-            "sourceQuestionNumber": 8,
-            "family_title": "Hình vẽ bên minh hoạ hình ảnh một toà nhà trong k...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}\n\\coordinate (O) at (0, 0);\n\\coordinate (A) at (4.0, 0.95);\n\\coordinate (C) at (-3.1, 0.72);\n\\coordinate (B) at (0.9, 1.67);\n\\coordinate (D) at (0.28, 2.15);\n\\coordinate (E) at (2.8, 2.75);\n\\coordinate (G) at (-1.55, 2.58);\n\\coordinate (F) at (0.95, 3.18);\n\\fill[blue!10, fill opacity=0.45] (O) -- (A) -- (E) -- (D) -- cycle;\n\\fill[blue!12, fill opacity=0.45] (O) -- (C) -- (G) -- (D) -- cycle;\n\\fill[blue!22, fill opacity=0.55] (D) -- (E) -- (F) -- (G) -- cycle;\n\\draw[dashed] (C) -- (B) -- (A) (B) -- (F) (O) -- (0, 2.15);\n\\draw[thick] (C) -- (O) -- (A) -- (E) (O) -- (D) (C) -- (G) (D) -- (E) -- (F) -- (G) -- cycle;\n\\draw[->] (A) -- (4.75, 1.13) node[above left] {$x$};\n\\draw[->] (C) -- (-3.85, 0.9) node[above] {$y$};\n\\draw[->] (0, 2.15) -- (0, 3.7) node[left] {$z$};\n\\fill (O) circle (1.5pt) (A) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt) (D) circle (1.5pt) (E) circle (1.5pt) (F) circle (1.5pt) (G) circle (1.5pt);\n\\node[below] at (O) {$O$};\n\\node[below right] at (A) {$A$};\n\\node[above right] at (B) {$B$};\n\\node[below left] at (C) {$C$};\n\\node[left] at (D) {$D$};\n\\node[right] at (E) {$E$};\n\\node[above] at (F) {$F$};\n\\node[above left] at (G) {$G$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-f5-q8.webp",
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ]
-    },
-    {
-        "id": 1251703,
-        "family_id": 1251703,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Để treo một chậu cây người ta cần lấy trên miệng của chậu cây đó $3 $ điểm và sử dụng $ 3 $ đoạn dây có độ dài bằng nhau để nối $ 3 $ điểm đó với một điểm treo (xem hình minh hoạ). Giả sử trong không gian với hệ toạ độ $ Oxyz $, ba điểm trên miệng của chậu cây là $ A\\left(0;1;2\\right), B\\left(2;-2;1\\right), C\\left(-2;0;1\\right)$; điểm treo $ M\\left(a;b;c\\right)$ nằm trên mặt phẳng $\\left(\\alpha\\right): 2x+2y+z-3=0 $. Bình phương khoảng cách từ điểm $ M $ đến gốc toạ độ $ O$ bằng bao nhiêu?\n[[HINH]]",
-        "options": [],
-        "correct_option": "62",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M\\left(a; b; c\\right)$ thỏa mãn $ MA = MB = MC $ và $ M \\in \\left(\\alpha\\right)$, ta có hệ phương trình:</p><p>$\\begin{cases} a^2 + \\left(b-1\\right)^2 + \\left(c-2\\right)^2 = \\left(a-2\\right)^2 + \\left(b+2\\right)^2 + \\left(c-1\\right)^2 \\\\ a^2 + \\left(b-1\\right)^2 + \\left(c-2\\right)^2 = \\left(a+2\\right)^2 + b^2 + \\left(c-1\\right)^2 \\\\ 2a + 2b + c = 3 \\end{cases} \\Leftrightarrow \\begin{cases} 2a - 3b - c = 2 \\\\ 2a + b + c = 0 \\\\ 2a + 2b + c = 3 \\end{cases}$.</p><p>Giải hệ được $a = 2, b = 3, c = -7 \\Rightarrow M\\left(2; 3; -7\\right)$.</p><p>Vậy bình phương khoảng cách từ $M $ đến $ O $ là $ OM^2 = 2^2 + 3^2 + \\left(-7\\right)^2 = 62$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q03",
-        "family_title": "Để treo một chậu cây người ta cần lấy trên miệng...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Để treo một chậu cây người ta cần lấy trên miệng...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 11,
-            "family_title": "Để treo một chậu cây người ta cần lấy trên miệng...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}\n\\coordinate (P1) at (-2.4, 1.85);\n\\coordinate (P2) at (1.9, 1.85);\n\\coordinate (P3) at (3.0, 3.15);\n\\coordinate (P4) at (-1.3, 3.15);\n\\coordinate (M) at (0.3, 2.45);\n\\coordinate (A) at (-0.9, 0.25);\n\\coordinate (B) at (1.45, 0.1);\n\\coordinate (C) at (0.55, 0.72);\n\\fill[blue!8, fill opacity=0.55] (P1) -- (P2) -- (P3) -- (P4) -- cycle;\n\\draw[thick] (P1) -- (P2) -- (P3) -- (P4) -- cycle;\n\\draw[dashed] (M) -- (C) (A) -- (C) -- (B);\n\\draw[thick] (M) -- (A) -- (B) -- (M);\n\\draw[thick, blue!60!black] (-1.05, 0.3) -- (-0.75, -0.75) -- (1.15, -0.75) -- (1.55, 0.15);\n\\fill (M) circle (1.6pt) (A) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt);\n\\node[left] at (P1) {(α)};\n\\node[above] at (M) {$M$};\n\\node[left] at (A) {$A$};\n\\node[right] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ]
-    },
-    {
         "id": 1251704,
         "family_id": 1251704,
         "is_master": true,
@@ -176,7 +21,7 @@
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng trần viết lại thành $2x - y - 2z + \\dfrac{121}{2} = 0 $, song song với mặt phẳng sàn $ 2x - y - 2z + 11 = 0$.</p><p>Chiều cao lớn nhất của chiếc tủ bằng khoảng cách giữa sàn và trần căn phòng:</p><p>$h_{\\max} = \\dfrac{\\left|\\frac{121}{2} - 11\\right|}{\\sqrt{2^2 + \\left(-1\\right)^2 + \\left(-2\\right)^2}} = \\dfrac{\\frac{99}{2}}{3} = \\dfrac{33}{2} = 16{,}5\\text{ m}$.</p>",
         "skill_tag": "Dạng 14.7",
         "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q04",
-        "family_title": "$ (đơn vị mét), sàn của một căn phòng nằm trên mặ...",
+        "family_title": "Trong không gian $Oxyz $ (đơn vị mét), sàn của một căn phòng nằm...",
         "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
         "family_label": "$ (đơn vị mét), sàn của một căn phòng nằm trên mặ...",
         "source_type": "pdf_curated",
@@ -205,215 +50,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
             }
-        ]
-    },
-    {
-        "id": 1251705,
-        "family_id": 1251705,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "[[HINH]]Trong một buổi tập bóng chuyền, Bình đứng tại gốc tọa độ $O(0;0;0)$, An đứng tại điểm $ A(2\\sqrt{5};0;0)$ trên trục $ Ox $ (đơn vị mét, mặt sân là $(Oxy)$). Bóng rơi xuống điểm $ H $ có tung độ dương trên mặt sân, cách Bình $ 4{,}5\\text{ m}$ và cách An $ 0{,}5\\text{ m}$. Mặt phẳng $(\\alpha): x + by + cz + d = 0 $ đi qua $ O $, $ H $ và vuông góc với mặt sân $(Oxy)$. Tính giá trị của biểu thức $ T = 6b^2 - 2c^2 + 6d^2$.",
-        "options": [],
-        "correct_option": "480",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $H(x;y;0)$ với $ y > 0 $. Ta có $ x^2 + y^2 = 4{,}5^2 = 20{,}25 $ và $(x - 2\\sqrt{5})^2 + y^2 = 0{,}5^2 = 0{,}25$.</p><p>Trừ hai phương trình được $x = 2\\sqrt{5}$, suy ra $ y = 0{,}5 $. Vậy $ H(2\\sqrt{5}; 0{,}5; 0)$.</p><p>Do $(\\alpha)$ qua $ O(0;0;0)$ và vuông góc $(Oxy)$ nên $ d = 0, c = 0 $. Thay $ H $ vào $(\\alpha)$ được $ 2\\sqrt{5} + 0{,}5b = 0 \\Rightarrow b = -4\\sqrt{5}$.</p><p>Khi đó $T = 6(-4\\sqrt{5})^2 - 0 + 0 = 480$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q05",
-        "family_title": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 13,
-            "family_title": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\draw[->, thick] (0,0) -- (2.8,-0.8);\n\\draw[->, thick] (0,0) -- (2.45,1.0);\n\\draw[->, thick] (0,0) -- (0,2.7);\n\\node[below left] at (2.65,-0.75) {$x$};\n\\node[above left] at (2.3,0.95) {$y$};\n\\node[right] at (0.06,2.5) {$z$};\n\\coordinate (O) at (0,0);\n\\coordinate (An) at (2.1,-0.6);\n\\coordinate (H) at (1.7,0.3);\n\\draw[dashed] (O) -- (H) -- (An);\n\\filldraw[color=blue] (O) circle (2pt);\n\\filldraw[color=red] (An) circle (2pt);\n\\filldraw[color=green] (H) circle (2pt);\n\\node[below left] at (O) {$O$ (Bình)};\n\\node[below] at (An) {$A$ (An)};\n\\node[above right] at (H) {$H$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-ee1-q13.webp",
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ]
-    },
-    {
-        "id": 1251706,
-        "family_id": 1251706,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "[[HINH]]Góc quan sát ngang của một camera là $115^\\circ $. Trong không gian $ Oxyz $ (đơn vị mét), camera được đặt tại điểm $ C(1;2;4)$ và chiếu thẳng về phía mặt phẳng $(P): x + 2y + 2z + 3 = 0 $. Hỏi vùng quan sát được trên mặt phẳng $(P)$ của camera là hình tròn có bán kính bằng bao nhiêu mét (làm tròn kết quả đến chữ số thập phân thứ nhất)?",
-        "options": [],
-        "correct_option": "8,4",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Khoảng cách từ camera $C(1;2;4)$ đến $(P)$ là $ d = \\dfrac{|1 + 4 + 8 + 3|}{\\sqrt{1^2+2^2+2^2}} = \\dfrac{16}{3}\\text{ m}$.</p><p>Nửa góc quét của camera là $\\dfrac{115^\\circ}{2} = 57{,}5^\\circ$.</p><p>Bán kính vùng quan sát là $R = d \\cdot \\tan 57{,}5^\\circ = \\dfrac{16}{3}\\tan 57{,}5^\\circ \\approx 8{,}37 \\approx 8{,}4\\text{ m}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q06",
-        "family_title": "Góc quan sát ngang của một camera là $115^\\circ $...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Góc quan sát ngang của một camera là $115^\\circ $...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 19,
-            "family_title": "Góc quan sát ngang của một camera là $115^\\circ $...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (C) at (0,2.4);\n\\coordinate (H) at (0,0.4);\n\\draw[thick, fill=gray, opacity=0.12] (-2.2,-0.2) -- (2.2,-0.2) -- (2.6,1.0) -- (-1.8,1.0) -- cycle;\n\\draw[thick] (0,0.4) ellipse (1.4 and 0.45);\n\\draw[dashed] (C) -- (H);\n\\draw[thick, color=blue] (C) -- (-1.4,0.4);\n\\draw[thick, color=blue] (C) -- (1.4,0.4);\n\\draw[->, color=red] (H) -- (1.4,0.4);\n\\filldraw[color=blue] (C) circle (2pt);\n\\node[above] at (C) {$C(1;2;4)$};\n\\node[below] at (H) {$H$};\n\\node[below right] at (0.6,0.4) {$R$};\n\\node[above right] at (0.1,1.7) {$115^\\circ$};\n\\node[below] at (0,-0.25) {Mặt phẳng $(P)$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-te1-q19.webp",
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ]
-    },
-    {
-        "id": 1251707,
-        "family_id": 1251707,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "[[HINH]]Một phần sân trường phẳng có dạng hình thang vuông $ABCD $ vuông tại $ A $ và $ B $ với $ AD = 25\\text{ m}$, $ AB = 15\\text{ m}$, $ BC = 18\\text{ m}$. Do yêu cầu kĩ thuật thoát nước, người ta lấy độ cao ở các điểm $ B $, $ D $, $ C $ xuống thấp hơn so với độ cao ở $ A $ lần lượt là $ 10\\text{ cm}$, $ 6\\text{ cm}$ và $ a\\text{ cm}$. Giá trị của $ a$ bằng bao nhiêu?",
-        "options": [],
-        "correct_option": "14,32",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Chọn hệ trục $Oxyz $ với $ A(0;0;0)$, $ B(15;0;-10)$, $ D(0;25;-6)$, $ C(15;18;-a)$ (cao độ tính theo $\\text{cm}$).</p><p>Mặt phẳng $(ABD)$ qua $ A(0;0;0)$ có dạng $ z = px + qy $. Thay $ B, D $ được $ p = -\\dfrac{2}{3}, q = -\\dfrac{6}{25}$.</p><p>Do $C \\in (ABD)$ nên $-a = 15\\left(-\\dfrac{2}{3}\\right) + 18\\left(-\\dfrac{6}{25}\\right) = -14{,}32 \\Rightarrow a = 14{,}32$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q07",
-        "family_title": "Một phần sân trường phẳng có dạng hình thang vuôn...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Một phần sân trường phẳng có dạng hình thang vuôn...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 22,
-            "family_title": "Một phần sân trường phẳng có dạng hình thang vuôn...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\draw[->, thick] (0,0) -- (2.6,-0.7);\n\\draw[->, thick] (0,0) -- (2.5,0.9);\n\\draw[->, thick] (0,0) -- (0,2.2);\n\\node[below left] at (2.45,-0.65) {$x$};\n\\node[above left] at (2.35,0.85) {$y$};\n\\node[right] at (0.06,2.0) {$z$};\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (1.8,-0.5);\n\\coordinate (D) at (2.0,0.7);\n\\coordinate (C) at (2.8,0.2);\n\\draw[thick, fill=blue, opacity=0.1] (A) -- (B) -- (C) -- (D) -- cycle;\n\\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n\\node[below left] at (A) {$A$};\n\\node[below] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\node[above] at (D) {$D$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-te1-q22.webp",
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ]
-    },
-    {
-        "id": 1251708,
-        "family_id": 1251708,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "[[HINH]]Bạn An muốn trưng bày một mô hình tháp Eiffel trong một cái hộp có dạng hình chóp tam giác đều $S.ABC $ với cạnh bên bằng $ 20\\text{ cm}$, các mặt bên là các tam giác vuông tại $ S $ và chân tháp nằm trên mặt đáy $(ABC)$ của cái hộp. Chiều cao tối đa của mô hình tháp để đặt lọt trong hộp là bao nhiêu $\\text{cm}$ (làm tròn kết quả đến hàng phần mười)?",
-        "options": [],
-        "correct_option": "11,5",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Chọn hệ trục $Oxyz $ với $ S(0;0;0)$ và $ A(20;0;0), B(0;20;0), C(0;0;20)$ (do các mặt bên vuông tại $ S$).</p><p>Phương trình mặt phẳng đáy $(ABC): x + y + z - 20 = 0$.</p><p>Chiều cao của hộp là $d(S, (ABC)) = \\dfrac{20}{\\sqrt{3}} \\approx 11{,}55\\text{ cm}$. Làm tròn đến hàng phần mười được $ 11{,}5\\text{ cm}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q08",
-        "family_title": "Bạn An muốn trưng bày một mô hình tháp Eiffel tro...",
-        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "family_label": "Bạn An muốn trưng bày một mô hình tháp Eiffel tro...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 48,
-            "family_title": "Bạn An muốn trưng bày một mô hình tháp Eiffel tro...",
-            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
-        },
-        "tikz_code": "\\begin{tikzpicture}[scale=0.95]\n\\draw[->, thick] (0,0) -- (-1.9,-1.05);\n\\draw[->, thick] (0,0) -- (2.35,0);\n\\draw[->, thick] (0,0) -- (0,2.6);\n\\node[above left] at (-1.7,-0.92) {$x$};\n\\node[above] at (2.15,0.06) {$y$};\n\\node[right] at (0.06,2.4) {$z$};\n\\coordinate (S) at (0,0);\n\\coordinate (A) at (-1.35,-0.75);\n\\coordinate (B) at (1.75,0);\n\\coordinate (C) at (0,1.85);\n\\draw[thick, color=blue] (A) -- (B) -- (C) -- cycle;\n\\draw[dashed] (S) -- (0.15,0.35);\n\\node[below left] at (S) {$S$};\n\\node[below] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[left] at (C) {$C$};\n\\node[right] at (0.18,0.35) {$H$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-ee2-q48.webp",
-        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
-        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
-        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
-            }
-        ]
+        ],
+        "cluster_order": 1,
+        "family_order": 4
     },
     {
         "id": 1251709,
@@ -428,14 +67,14 @@
         "topic_code": "14.7",
         "chuyen_de_id": 14,
         "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "[[HINH]]Trong không gian $Oxyz $ (đơn vị mét), mái che một sân khấu ngoài trời nằm trên mặt phẳng $(P): 2x + 3y + 4z - 36 = 0 $. Điểm cao nhất trên vòm trang trí đặt tại gốc tọa độ $ O(0;0;0)$. Tính khoảng cách ngắn nhất từ điểm $ O $ đến mái che $(P)$ (làm tròn kết quả đến hàng phần trăm).",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $ (đơn vị mét), mái che một sân khấu ngoài trời nằm trên mặt phẳng $(P): 2x + 3y + 4z - 36 = 0 $. Điểm cao nhất trên vòm trang trí đặt tại gốc tọa độ $ O(0;0;0)$.\n[[HINH]]\nTính khoảng cách ngắn nhất từ điểm $ O $ đến mái che $(P)$ (làm tròn kết quả đến hàng phần trăm).",
         "options": [],
         "correct_option": "6,69",
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Khoảng cách ngắn nhất từ $O(0;0;0)$ đến $(P): 2x + 3y + 4z - 36 = 0 $ chính là $ d(O,(P))$.</p><p>Ta có $d(O,(P)) = \\dfrac{|-36|}{\\sqrt{2^2 + 3^2 + 4^2}} = \\dfrac{36}{\\sqrt{29}} \\approx 6{,}685 \\approx 6{,}69\\text{ m}$.</p>",
         "skill_tag": "Dạng 14.7",
         "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q09",
-        "family_title": "$ (đơn vị mét), mái che một sân khấu ngoài trời n...",
+        "family_title": "Trong không gian $Oxyz $ (đơn vị mét), mái che một sân khấu ngoà...",
         "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
         "family_label": "$ (đơn vị mét), mái che một sân khấu ngoài trời n...",
         "source_type": "pdf_curated",
@@ -465,7 +104,332 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
             }
-        ]
+        ],
+        "cluster_order": 1,
+        "family_order": 9
+    },
+    {
+        "id": 1251701,
+        "family_id": 1251701,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Một sân vận động được xây dựng theo mô hình là hình chóp cụt $OAGD.BCFE $ có hai đáy song song với nhau. Mặt sân $ OAGD $ là hình chữ nhật và được gắn hệ trục $ Oxyz $ như hình vẽ dưới (đơn vị trên mỗi trục tọa độ là mét). Mặt sân $ OAGD $ có chiều dài $ OA = 100 \\text{ m}$, chiều rộng $ OD = 60 \\text{ m}$ và tọa độ điểm $ B\\left(10; 10; 8\\right)$. Tính khoảng cách từ điểm $ G $ đến mặt phẳng $\\left(OBED\\right)$ theo đơn vị $\\text{m}$? (Làm tròn đến hàng phần mười).\n[[HINH]]",
+        "options": [],
+        "correct_option": "62,5",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ giả thiết ta có $O\\left(0; 0; 0\\right)$, $ D\\left(0; 60; 0\\right)$, $ G\\left(100; 60; 0\\right)$ và $ B\\left(10; 10; 8\\right)$.</p><p>Mặt phẳng $\\left(OBED\\right)$ chính là mặt phẳng $\\left(OBD\\right)$, có cặp vectơ chỉ phương $\\overrightarrow{OB} = \\left(10; 10; 8\\right)$ và $\\overrightarrow{OD} = \\left(0; 60; 0\\right)$.</p><p>Tích có hướng $\\left[\\overrightarrow{OB}, \\overrightarrow{OD}\\right] = \\left(-480; 0; 600\\right) = -120\\left(4; 0; -5\\right)$, suy ra phương trình $\\left(OBED\\right): 4x - 5z = 0$.</p><p>Khoảng cách $d\\left(G, \\left(OBED\\right)\\right) = \\dfrac{\\left|4\\cdot 100 - 5\\cdot 0\\right|}{\\sqrt{4^2 + \\left(-5\\right)^2}} = \\dfrac{400}{\\sqrt{41}} \\approx 62{,}5\\text{ m}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q01",
+        "family_title": "Một sân vận động được xây dựng theo mô hình là hình chóp cụt...",
+        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "family_label": "Một sân vận động được xây dựng theo mô hình là hì...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "5. Tính khoảng cách từ một điểm đến mặt phẳng (Giải).docx",
+            "sourceQuestionNumber": 2,
+            "family_title": "Một sân vận động được xây dựng theo mô hình là hì...",
+            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
+        },
+        "tikz_code": "\\begin{tikzpicture}\n\\coordinate (O) at (0, 0);\n\\coordinate (A) at (4.4, 1.15);\n\\coordinate (D) at (-3.1, 1.65);\n\\coordinate (G) at (1.3, 2.8);\n\\coordinate (B) at (0.65, 2.25);\n\\coordinate (C) at (4.1, 3.05);\n\\coordinate (E) at (-2.05, 3.35);\n\\coordinate (F) at (1.4, 4.15);\n\\fill[blue!10, fill opacity=0.45] (O) -- (A) -- (C) -- (B) -- cycle;\n\\fill[blue!12, fill opacity=0.45] (O) -- (D) -- (E) -- (B) -- cycle;\n\\fill[blue!22, fill opacity=0.55] (B) -- (C) -- (F) -- (E) -- cycle;\n\\draw[dashed] (D) -- (G) -- (A) (G) -- (F);\n\\draw[thick] (O) -- (B) (A) -- (C) (D) -- (E) (B) -- (C) -- (F) -- (E) -- cycle;\n\\draw[->, thick, red!75!black] (O) -- (5.2, 1.36) node[below] {$x$};\n\\draw[->, thick, red!75!black] (O) -- (-3.9, 2.08) node[left] {$y$};\n\\draw[->, thick, red!75!black] (O) -- (0, 4.4) node[left] {$z$};\n\\fill (O) circle (1.5pt) (A) circle (1.5pt) (D) circle (1.5pt) (G) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt) (E) circle (1.5pt) (F) circle (1.5pt);\n\\node[below] at (O) {$O$};\n\\node[below right] at (A) {$A$};\n\\node[below left] at (D) {$D$};\n\\node[right] at (G) {$G$};\n\\node[below left] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\node[above left] at (E) {$E$};\n\\node[above] at (F) {$F$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-f5-q2.webp",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
+            }
+        ],
+        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
+        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
+        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "cluster_order": 1,
+        "family_order": 1
+    },
+    {
+        "id": 1251703,
+        "family_id": 1251703,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Để treo một chậu cây người ta cần lấy trên miệng của chậu cây đó $3 $ điểm và sử dụng $ 3 $ đoạn dây có độ dài bằng nhau để nối $ 3 $ điểm đó với một điểm treo (xem hình minh hoạ). Giả sử trong không gian với hệ toạ độ $ Oxyz $, ba điểm trên miệng của chậu cây là $ A\\left(0;1;2\\right), B\\left(2;-2;1\\right), C\\left(-2;0;1\\right)$; điểm treo $ M\\left(a;b;c\\right)$ nằm trên mặt phẳng $\\left(\\alpha\\right): 2x+2y+z-3=0 $. Bình phương khoảng cách từ điểm $ M $ đến gốc toạ độ $ O$ bằng bao nhiêu?\n[[HINH]]",
+        "options": [],
+        "correct_option": "62",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M\\left(a; b; c\\right)$ thỏa mãn $ MA = MB = MC $ và $ M \\in \\left(\\alpha\\right)$, ta có hệ phương trình:</p><p>$\\begin{cases} a^2 + \\left(b-1\\right)^2 + \\left(c-2\\right)^2 = \\left(a-2\\right)^2 + \\left(b+2\\right)^2 + \\left(c-1\\right)^2 \\\\ a^2 + \\left(b-1\\right)^2 + \\left(c-2\\right)^2 = \\left(a+2\\right)^2 + b^2 + \\left(c-1\\right)^2 \\\\ 2a + 2b + c = 3 \\end{cases} \\Leftrightarrow \\begin{cases} 2a - 3b - c = 2 \\\\ 2a + b + c = 0 \\\\ 2a + 2b + c = 3 \\end{cases}$.</p><p>Giải hệ được $a = 2, b = 3, c = -7 \\Rightarrow M\\left(2; 3; -7\\right)$.</p><p>Vậy bình phương khoảng cách từ $M $ đến $ O $ là $ OM^2 = 2^2 + 3^2 + \\left(-7\\right)^2 = 62$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q03",
+        "family_title": "Để treo một chậu cây người ta cần lấy trên miệng của chậu cây đó...",
+        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "family_label": "Để treo một chậu cây người ta cần lấy trên miệng...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 11,
+            "family_title": "Để treo một chậu cây người ta cần lấy trên miệng...",
+            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
+        },
+        "tikz_code": "\\begin{tikzpicture}\n\\coordinate (P1) at (-2.4, 1.85);\n\\coordinate (P2) at (1.9, 1.85);\n\\coordinate (P3) at (3.0, 3.15);\n\\coordinate (P4) at (-1.3, 3.15);\n\\coordinate (M) at (0.3, 2.45);\n\\coordinate (A) at (-0.9, 0.25);\n\\coordinate (B) at (1.45, 0.1);\n\\coordinate (C) at (0.55, 0.72);\n\\fill[blue!8, fill opacity=0.55] (P1) -- (P2) -- (P3) -- (P4) -- cycle;\n\\draw[thick] (P1) -- (P2) -- (P3) -- (P4) -- cycle;\n\\draw[dashed] (M) -- (C) (A) -- (C) -- (B);\n\\draw[thick] (M) -- (A) -- (B) -- (M);\n\\draw[thick, blue!60!black] (-1.05, 0.3) -- (-0.75, -0.75) -- (1.15, -0.75) -- (1.55, 0.15);\n\\fill (M) circle (1.6pt) (A) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt);\n\\node[left] at (P1) {(α)};\n\\node[above] at (M) {$M$};\n\\node[left] at (A) {$A$};\n\\node[right] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
+        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
+        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 3
+    },
+    {
+        "id": 1251705,
+        "family_id": 1251705,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc tọa độ $O(0;0;0)$, An đứng tại điểm $ A(2\\sqrt{5};0;0)$ trên trục $ Ox $ (đơn vị mét, mặt sân là $(Oxy)$). Bóng rơi xuống điểm $ H $ có tung độ dương trên mặt sân, cách Bình $ 4{,}5\\text{ m}$ và cách An $ 0{,}5\\text{ m}$. Mặt phẳng $(\\alpha): x + by + cz + d = 0 $ đi qua $ O $, $ H $ và vuông góc với mặt sân $(Oxy)$.\n[[HINH]]\nTính giá trị của biểu thức $ T = 6b^2 - 2c^2 + 6d^2$.",
+        "options": [],
+        "correct_option": "480",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $H(x;y;0)$ với $ y > 0 $. Ta có $ x^2 + y^2 = 4{,}5^2 = 20{,}25 $ và $(x - 2\\sqrt{5})^2 + y^2 = 0{,}5^2 = 0{,}25$.</p><p>Trừ hai phương trình được $x = 2\\sqrt{5}$, suy ra $ y = 0{,}5 $. Vậy $ H(2\\sqrt{5}; 0{,}5; 0)$.</p><p>Do $(\\alpha)$ qua $ O(0;0;0)$ và vuông góc $(Oxy)$ nên $ d = 0, c = 0 $. Thay $ H $ vào $(\\alpha)$ được $ 2\\sqrt{5} + 0{,}5b = 0 \\Rightarrow b = -4\\sqrt{5}$.</p><p>Khi đó $T = 6(-4\\sqrt{5})^2 - 0 + 0 = 480$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q05",
+        "family_title": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc tọa độ...",
+        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "family_label": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 13,
+            "family_title": "Trong một buổi tập bóng chuyền, Bình đứng tại gốc...",
+            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
+        },
+        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\draw[->, thick] (0,0) -- (2.8,-0.8);\n\\draw[->, thick] (0,0) -- (2.45,1.0);\n\\draw[->, thick] (0,0) -- (0,2.7);\n\\node[below left] at (2.65,-0.75) {$x$};\n\\node[above left] at (2.3,0.95) {$y$};\n\\node[right] at (0.06,2.5) {$z$};\n\\coordinate (O) at (0,0);\n\\coordinate (An) at (2.1,-0.6);\n\\coordinate (H) at (1.7,0.3);\n\\draw[dashed] (O) -- (H) -- (An);\n\\filldraw[color=blue] (O) circle (2pt);\n\\filldraw[color=red] (An) circle (2pt);\n\\filldraw[color=green] (H) circle (2pt);\n\\node[below left] at (O) {$O$ (Bình)};\n\\node[below] at (An) {$A$ (An)};\n\\node[above right] at (H) {$H$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-ee1-q13.webp",
+        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
+        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
+        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 5
+    },
+    {
+        "id": 1251706,
+        "family_id": 1251706,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Góc quan sát ngang của một camera là $115^\\circ $. Trong không gian $ Oxyz $ (đơn vị mét), camera được đặt tại điểm $ C(1;2;4)$ và chiếu thẳng về phía mặt phẳng $(P): x + 2y + 2z + 3 = 0 $.\n[[HINH]]\nHỏi vùng quan sát được trên mặt phẳng $(P)$ của camera là hình tròn có bán kính bằng bao nhiêu mét (làm tròn kết quả đến chữ số thập phân thứ nhất)?",
+        "options": [],
+        "correct_option": "8,4",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Khoảng cách từ camera $C(1;2;4)$ đến $(P)$ là $ d = \\dfrac{|1 + 4 + 8 + 3|}{\\sqrt{1^2+2^2+2^2}} = \\dfrac{16}{3}\\text{ m}$.</p><p>Nửa góc quét của camera là $\\dfrac{115^\\circ}{2} = 57{,}5^\\circ$.</p><p>Bán kính vùng quan sát là $R = d \\cdot \\tan 57{,}5^\\circ = \\dfrac{16}{3}\\tan 57{,}5^\\circ \\approx 8{,}37 \\approx 8{,}4\\text{ m}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q06",
+        "family_title": "Góc quan sát ngang của một camera là $115^\\circ $. Trong không g...",
+        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "family_label": "Góc quan sát ngang của một camera là $115^\\circ $...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 19,
+            "family_title": "Góc quan sát ngang của một camera là $115^\\circ $...",
+            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
+        },
+        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (C) at (0,2.4);\n\\coordinate (H) at (0,0.4);\n\\draw[thick, fill=gray, opacity=0.12] (-2.2,-0.2) -- (2.2,-0.2) -- (2.6,1.0) -- (-1.8,1.0) -- cycle;\n\\draw[thick] (0,0.4) ellipse (1.4 and 0.45);\n\\draw[dashed] (C) -- (H);\n\\draw[thick, color=blue] (C) -- (-1.4,0.4);\n\\draw[thick, color=blue] (C) -- (1.4,0.4);\n\\draw[->, color=red] (H) -- (1.4,0.4);\n\\filldraw[color=blue] (C) circle (2pt);\n\\node[above] at (C) {$C(1;2;4)$};\n\\node[below] at (H) {$H$};\n\\node[below right] at (0.6,0.4) {$R$};\n\\node[above right] at (0.1,1.7) {$115^\\circ$};\n\\node[below] at (0,-0.25) {Mặt phẳng $(P)$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-te1-q19.webp",
+        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
+        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
+        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 6
+    },
+    {
+        "id": 1251707,
+        "family_id": 1251707,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Một phần sân trường phẳng có dạng hình thang vuông $ABCD $ vuông tại $ A $ và $ B $ với $ AD = 25\\text{ m}$, $ AB = 15\\text{ m}$, $ BC = 18\\text{ m}$. Do yêu cầu kĩ thuật thoát nước, người ta lấy độ cao ở các điểm $ B $, $ D $, $ C $ xuống thấp hơn so với độ cao ở $ A $ lần lượt là $ 10\\text{ cm}$, $ 6\\text{ cm}$ và $ a\\text{ cm}$.\n[[HINH]]\nGiá trị của $ a$ bằng bao nhiêu?",
+        "options": [],
+        "correct_option": "14,32",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Chọn hệ trục $Oxyz $ với $ A(0;0;0)$, $ B(15;0;-10)$, $ D(0;25;-6)$, $ C(15;18;-a)$ (cao độ tính theo $\\text{cm}$).</p><p>Mặt phẳng $(ABD)$ qua $ A(0;0;0)$ có dạng $ z = px + qy $. Thay $ B, D $ được $ p = -\\dfrac{2}{3}, q = -\\dfrac{6}{25}$.</p><p>Do $C \\in (ABD)$ nên $-a = 15\\left(-\\dfrac{2}{3}\\right) + 18\\left(-\\dfrac{6}{25}\\right) = -14{,}32 \\Rightarrow a = 14{,}32$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q07",
+        "family_title": "Một phần sân trường phẳng có dạng hình thang vuông $ABCD $ vuông...",
+        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "family_label": "Một phần sân trường phẳng có dạng hình thang vuôn...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 22,
+            "family_title": "Một phần sân trường phẳng có dạng hình thang vuôn...",
+            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
+        },
+        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\draw[->, thick] (0,0) -- (2.6,-0.7);\n\\draw[->, thick] (0,0) -- (2.5,0.9);\n\\draw[->, thick] (0,0) -- (0,2.2);\n\\node[below left] at (2.45,-0.65) {$x$};\n\\node[above left] at (2.35,0.85) {$y$};\n\\node[right] at (0.06,2.0) {$z$};\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (1.8,-0.5);\n\\coordinate (D) at (2.0,0.7);\n\\coordinate (C) at (2.8,0.2);\n\\draw[thick, fill=blue, opacity=0.1] (A) -- (B) -- (C) -- (D) -- cycle;\n\\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n\\node[below left] at (A) {$A$};\n\\node[below] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\node[above] at (D) {$D$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-te1-q22.webp",
+        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
+        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
+        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 7
+    },
+    {
+        "id": 1251708,
+        "family_id": 1251708,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Bạn An muốn trưng bày một mô hình tháp Eiffel trong một cái hộp có dạng hình chóp tam giác đều $S.ABC $ với cạnh bên bằng $ 20\\text{ cm}$, các mặt bên là các tam giác vuông tại $ S $ và chân tháp nằm trên mặt đáy $(ABC)$ của cái hộp.\n[[HINH]]\nChiều cao tối đa của mô hình tháp để đặt lọt trong hộp là bao nhiêu $\\text{cm}$ (làm tròn kết quả đến hàng phần mười)?",
+        "options": [],
+        "correct_option": "11,5",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Chọn hệ trục $Oxyz $ với $ S(0;0;0)$ và $ A(20;0;0), B(0;20;0), C(0;0;20)$ (do các mặt bên vuông tại $ S$).</p><p>Phương trình mặt phẳng đáy $(ABC): x + y + z - 20 = 0$.</p><p>Chiều cao của hộp là $d(S, (ABC)) = \\dfrac{20}{\\sqrt{3}} \\approx 11{,}55\\text{ cm}$. Làm tròn đến hàng phần mười được $ 11{,}5\\text{ cm}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz__q08",
+        "family_title": "Bạn An muốn trưng bày một mô hình tháp Eiffel trong một cái hộp...",
+        "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "family_label": "Bạn An muốn trưng bày một mô hình tháp Eiffel tro...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 48,
+            "family_title": "Bạn An muốn trưng bày một mô hình tháp Eiffel tro...",
+            "family_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+            "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz"
+        },
+        "tikz_code": "\\begin{tikzpicture}[scale=0.95]\n\\draw[->, thick] (0,0) -- (-1.9,-1.05);\n\\draw[->, thick] (0,0) -- (2.35,0);\n\\draw[->, thick] (0,0) -- (0,2.6);\n\\node[above left] at (-1.7,-0.92) {$x$};\n\\node[above] at (2.15,0.06) {$y$};\n\\node[right] at (0.06,2.4) {$z$};\n\\coordinate (S) at (0,0);\n\\coordinate (A) at (-1.35,-0.75);\n\\coordinate (B) at (1.75,0);\n\\coordinate (C) at (0,1.85);\n\\draw[thick, color=blue] (A) -- (B) -- (C) -- cycle;\n\\draw[dashed] (S) -- (0.15,0.35);\n\\node[below left] at (S) {$S$};\n\\node[below] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[left] at (C) {$C$};\n\\node[right] at (0.18,0.35) {$H$};\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-ee2-q48.webp",
+        "cluster_key": "14.7|THUCTE|ung_dung_thuc_te_oxyz",
+        "cluster_title": "Bài toán thực tế mô hình hóa bằng hệ trục Oxyz",
+        "cluster_description": "Đọc tọa độ mô hình kiến trúc, dây treo hoặc sàn-trần từ giả thiết, viết PTMP và tính khoảng cách thực tế.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển bài toán thực tế về tọa độ $Oxyz$: xác định tọa độ các điểm trên hình hộp, hình chóp cụt, sàn-trần hoặc điểm treo dây rồi áp dụng công thức khoảng cách hoặc hệ đẳng thức độ dài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với mô hình gắn $Oxyz $, đọc tọa độ đỉnh đáy $\\left(x; y; 0\\right)$ từ kích thước dài-rộng; với dây treo bằng nhau, giải hệ $ MA^2 = MB^2 = MC^2 $ kết hợp $ M \\in \\left(\\alpha\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra đơn vị đo và yêu cầu làm tròn ở kết quả cuối cùng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 8
     },
     {
         "id": 1251710,
@@ -508,8 +472,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Mặt phẳng $\\left(P\\right): 2x+y+2z-3=0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(2;1;2\\right)$.</p><p>b) Sai.</p><p>Thay tọa độ $M\\left(1;-1;-1\\right)$ vào phương trình $\\left(P\\right)$ ta được: $ 2\\left(1\\right) + \\left(-1\\right) + 2\\left(-1\\right) - 3 = -4 \\neq 0$.</p><p>Suy ra điểm $M $ không thuộc mặt phẳng $\\left(P\\right)$.</p><p>c) Sai.</p><p>Mặt phẳng $\\left(Q\\right)$ song song với $\\left(P\\right)$ nên có phương trình dạng $ 2x+y+2z+D=0 $ với $ D \\neq -3$.</p><p>Do điểm $A\\left(2;3;-1\\right)$ thuộc mặt phẳng $\\left(Q\\right)$ nên $ 2\\left(2\\right) + 3 + 2\\left(-1\\right) + D = 0 \\Leftrightarrow 5 + D = 0 \\Leftrightarrow D = -5$.</p><p>Vậy phương trình mặt phẳng $\\left(Q\\right)$ là $ 2x+y+2z-5=0$.</p><p>d) Đúng.</p><p>Trục $Ox $ có một vectơ chỉ phương là $\\overrightarrow{i} = \\left(1;0;0\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ vuông góc với $\\left(P\\right)$ và chứa trục $ Ox $ nên nhận cặp vectơ chỉ phương là $\\overrightarrow{i}$ và $\\overrightarrow{n}_P = \\left(2;1;2\\right)$.</p><p>Suy ra $\\left(\\alpha\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_{\\alpha} = \\left[\\overrightarrow{i}, \\overrightarrow{n}_P\\right] = \\left(0;-2;1\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ có phương trình là $-2y+z=0 \\Leftrightarrow 4y-2z=0$.</p><p>Đối chiếu với dạng $ax+by-2z+d=0 $, ta suy ra $ a=0 $, $ b=4 $, $ d=0$.</p><p>Khi đó giá trị biểu thức là $T = a-3b+d = 0 - 3\\left(4\\right) + 0 = -12$.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q01",
-        "family_title": "$, cho mặt phẳng $\\left(P\\right)$ có phương trình...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251710",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phươ...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho mặt phẳng $\\left(P\\right)$ có phương trình...",
         "source_type": "docx",
@@ -523,20 +487,22 @@
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
         ],
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng."
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "cluster_order": 2,
+        "family_order": 10
     },
     {
         "id": 1251711,
@@ -567,7 +533,7 @@
                 "is_correct": false
             },
             {
-                "text": "d) Mặt phẳng $\\left(P\\right)$ đi qua hai điểm $ H\\left(6;2;5\\right),C\\left(2;2;-3\\right)$ và vuông góc với $\\left(Q\\right)$ có phương trình dạng $ ax+by+cz-1308=0 $. Khi đó $ a+b+c=224$.",
+                "text": "d) Mặt phẳng $(R)$ đi qua hai điểm $ H\\left(6;2;5\\right),C\\left(2;2;-3\\right)$ và vuông góc với $\\left(Q\\right)$ có phương trình dạng $ ax+by+cz-1308=0 $. Khi đó $ a+b+c=224$.",
                 "is_correct": true
             }
         ],
@@ -579,8 +545,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai. Mặt phẳng $\\left(Q\\right): -10x + 43y - 7z - 1 = 0 $ có VTPT $\\overrightarrow{n}_Q = \\left(-10; 43; -7\\right)$, nên $\\overrightarrow{n} = -\\overrightarrow{n}_Q = \\left(10; -43; 7\\right)$ cũng là một VTPT của $\\left(Q\\right)$.</p><p>b) Sai. Thay $K\\left(5; 2; 5\\right)$ vào $\\left(Q\\right)$ được $-50 + 86 - 35 - 1 = 0 $, nên $ K \\in \\left(Q\\right)$.</p><p>c) Sai. Vì $\\dfrac{-20}{-10} = \\dfrac{86}{43} = \\dfrac{-14}{-7} \\neq \\dfrac{-1}{-1}$ nên $\\left(P\\right)$ và $\\left(Q\\right)$ song song nhau.</p><p>d) Đúng. Ta có $\\overrightarrow{HC} = \\left(-4; 0; -8\\right) = -4\\left(1; 0; 2\\right)$ và $\\overrightarrow{n}_Q = \\left(-10; 43; -7\\right) \\Rightarrow \\left[\\left(1;0;2\\right), \\overrightarrow{n}_Q\\right] = \\left(-86; -13; 43\\right)$.</p><p>Phương trình qua $H\\left(6; 2; 5\\right)$ là $-86x - 13y + 43z + 327 = 0 \\Leftrightarrow 344x + 52y - 172z - 1308 = 0 $, suy ra $ a + b + c = 344 + 52 - 172 = 224$.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q02",
-        "family_title": "$, cho mặt phẳng $\\left(Q\\right)$ có phương trình...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251711",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(Q\\right)$ có phươ...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho mặt phẳng $\\left(Q\\right)$ có phương trình...",
         "source_type": "docx",
@@ -591,94 +557,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
-    },
-    {
-        "id": 1251712,
-        "family_id": 1251712,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(2;2;1\\right)$, $ C\\left(0;-1;4\\right)$.",
-        "options": [
-            {
-                "text": "a) Mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ x+y=0$.",
-                "is_correct": false
-            },
-            {
-                "text": "b) Hình chiếu vuông góc của $B $ trên mặt phẳng $\\left(Oyz\\right)$ là điểm $ B'\\left(0;2;1\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Mặt phẳng đi qua $C $ và vuông góc với $ AB $ có phương trình là $ 3x+2y-z+6=0$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Gọi $\\left(\\alpha\\right)$ là mặt phẳng chứa trục $ Ox $ và song song với đường thẳng $ AC $. Khoảng cách từ điểm $ B $ đến mặt phẳng $\\left(\\alpha\\right)$ bằng $\\sqrt{5}$.",
-                "is_correct": true
-            }
         ],
-        "correct_option": [
-            0,
-            1,
-            1,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ z=0$. Mệnh đề a sai.</p><p>b) Hình chiếu vuông góc của $B\\left(2;2;1\\right)$ trên mặt phẳng $\\left(Oyz\\right)$ (có phương trình $ x=0 $) là điểm $ B'\\left(0;2;1\\right)$. Mệnh đề b đúng.</p><p>c) Ta có $\\overrightarrow{AB} = \\left(3;2;-1\\right)$. Mặt phẳng đi qua $ C\\left(0;-1;4\\right)$ và vuông góc với $ AB $ nhận $\\overrightarrow{AB}$ làm vectơ pháp tuyến, có phương trình: $ 3\\left(x-0\\right) + 2\\left(y+1\\right) - 1\\left(z-4\\right) = 0 \\Leftrightarrow 3x + 2y - z + 6 = 0$. Mệnh đề c đúng.</p><p>d) Trục $Ox $ có vectơ chỉ phương $\\overrightarrow{i} = \\left(1;0;0\\right)$ và đi qua $ O\\left(0;0;0\\right)$.</p><p>Đường thẳng $AC $ có vectơ chỉ phương $\\overrightarrow{AC} = \\left(1;-1;2\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ chứa $ Ox $ và song song với $ AC $ nhận $\\overrightarrow{n} = \\left[\\overrightarrow{i}, \\overrightarrow{AC}\\right] = \\left(0;-2;-1\\right)$ làm vectơ pháp tuyến. Chọn $\\overrightarrow{n} = \\left(0;2;1\\right)$.</p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ đi qua $ O\\left(0;0;0\\right)$ là: $ 2y + z = 0$.</p><p>Khoảng cách từ $B\\left(2;2;1\\right)$ đến $\\left(\\alpha\\right)$ là: $ d(B, \\left(\\alpha\\right)) = \\dfrac{|2\\left(2\\right) + 1|}{\\sqrt{0^2 + 2^2 + 1^2}} = \\dfrac{5}{\\sqrt{5}} = \\sqrt{5}$. Mệnh đề d đúng.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q03",
-        "family_title": "$, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 6,
-            "family_title": "$, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
+        "cluster_order": 2,
+        "family_order": 11
     },
     {
         "id": 1251713,
@@ -721,8 +618,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Mặt phẳng $\\left(P\\right): 3x - 2y + z + 4 = 0 $ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(3; -2; 1\\right)$.</p><p>b) Đúng. Thay tọa độ $M\\left(1; -1; 2\\right)$ vào vế trái của $\\left(P\\right)$ ta được $ 3\\left(1\\right) - 2\\left(-1\\right) + 2 + 4 = 11 \\neq 0 $, nên $ M \\notin \\left(P\\right)$.</p><p>c) Sai. Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right)$ qua $ M\\left(1; -1; 2\\right)$ có dạng $ 3x - 2y + z + D = 0 $ ($ D \\neq 4 $ ); thay $ M $ vào được $ 7 + D = 0 \\Leftrightarrow D = -7 $, tức $ 3x - 2y + z - 7 = 0$.</p><p>d) Đúng. Mặt phẳng $\\left(R\\right) \\parallel \\left(P\\right)$ có dạng $ 3x - 2y + z + D = 0 $ ($ D \\neq 4 $ ). Khoảng cách $ d\\left(M, \\left(R\\right)\\right) = \\dfrac{\\left|D + 7\\right|}{\\sqrt{14}} = \\dfrac{11}{\\sqrt{14}} \\Leftrightarrow \\left|D + 7\\right| = 11 \\Leftrightarrow D = 4 $ (loại vì trùng $\\left(P\\right)$ ) hoặc $ D = -18 $ (nhận). Vậy $\\left(R\\right): 3x - 2y + z - 18 = 0$.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q04",
-        "family_title": "$, cho điểm $ M\\left(1;-1;2\\right)$ và mặt phẳng...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251713",
+        "family_title": "Trong không gian $Oxyz $, cho điểm $ M\\left(1;-1;2\\right)$ và mặ...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho điểm $ M\\left(1;-1;2\\right)$ và mặt phẳng...",
         "source_type": "docx",
@@ -733,662 +630,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
-    },
-    {
-        "id": 1251714,
-        "family_id": 1251714,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1;3;1\\right)$. Gọi $\\left(P\\right)$ là mặt phẳng đi qua hai điểm $ A,B $ và song song với trục $ Oy$. Xét tính đúng sai của các mệnh đề sau:",
-        "options": [
-            {
-                "text": "a) Phương trình mặt phẳng $\\left(P\\right): 2x+z+3=0$.",
-                "is_correct": false
-            },
-            {
-                "text": "b) Vectơ $\\overrightarrow{AB}$ có giá vuông góc với vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Mặt phẳng $\\left(Q\\right)$ chứa trục $ Oy $, cách điểm $ A $ một khoảng lớn nhất có phương trình là $ 2x+by+cz+d=0 $. Khi đó $ b+c+d=1$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Khoảng cách từ $M\\left(-3;2;-2\\right)$ tới mặt phẳng $\\left(P\\right)$ bằng $\\dfrac{11\\sqrt{5}}{5}$.",
-                "is_correct": true
-            }
         ],
-        "correct_option": [
-            0,
-            1,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-1;2;2\\right)$ và vectơ chỉ phương của trục $ Oy $ là $\\overrightarrow{j} = \\left(0;1;0\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ A, B $ và song song với trục $ Oy $ nên có vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left[\\overrightarrow{AB}, \\overrightarrow{j}\\right] = \\left(-2;0;-1\\right)$.</p><p>Chọn $\\overrightarrow{n}_P = \\left(2;0;1\\right)$, phương trình mặt phẳng $\\left(P\\right)$ là $ 2\\left(x-2\\right) + 0\\left(y-1\\right) + 1\\left(z+1\\right) = 0 \\Leftrightarrow 2x+z-3=0$.</p><p>a) Sai.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ là $ 2x+z-3=0$.</p><p>b) Đúng.</p><p>Vì mặt phẳng $\\left(P\\right)$ chứa hai điểm $ A, B $ nên đường thẳng $ AB $ nằm trong mặt phẳng $\\left(P\\right)$. Do đó, giá của vectơ $\\overrightarrow{AB}$ vuông góc với vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.</p><p>c) Sai.</p><p>Gọi $K $ là hình chiếu vuông góc của $ A $ lên trục $ Oy $, ta có $ K\\left(0;1;0\\right)$ và $\\overrightarrow{KA} = \\left(2;0;-1\\right)$. Khoảng cách từ $ A $ đến mặt phẳng $\\left(Q\\right)$ chứa trục $ Oy $ lớn nhất khi $\\left(Q\\right)$ vuông góc với $ KA $, tức là $\\left(Q\\right)$ nhận $\\overrightarrow{KA}$ làm vectơ pháp tuyến. Khi đó, phương trình mặt phẳng $\\left(Q\\right)$ là $ 2\\left(x-0\\right) + 0\\left(y-0\\right) - 1\\left(z-0\\right) = 0 \\Leftrightarrow 2x-z=0 $. So sánh với dạng $ 2x+by+cz+d=0 $, ta được $ b=0 $, $ c=-1 $, $ d=0 $. Vậy $ b+c+d = -1 \\neq 1$.</p><p>d) Đúng.</p><p>Khoảng cách từ $M\\left(-3;2;-2\\right)$ đến mặt phẳng $\\left(P\\right)$ là $\\mathrm{d}\\left(M,\\left(P\\right)\\right) = \\dfrac{|2\\cdot\\left(-3\\right) + \\left(-2\\right) - 3|}{\\sqrt{2^2+0^2+1^2}} = \\dfrac{11}{\\sqrt{5}} = \\dfrac{11\\sqrt{5}}{5}$.</p><p>Khoảng cách $d\\left(M, \\left(P\\right)\\right) = \\dfrac{\\left|2\\left(-3\\right) - 2 - 3\\right|}{\\sqrt{2^2 + 1^2}} = \\dfrac{11}{\\sqrt{5}} = \\dfrac{11\\sqrt{5}}{5}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q05",
-        "family_title": "$, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 8,
-            "family_title": "$, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251715,
-        "family_id": 1251715,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0;b;0\\right)$, $ C\\left(0;0;c\\right)$ với $ a,b,c$ đều dương.",
-        "options": [
-            {
-                "text": "a) Mặt phẳng $\\left(ABC\\right)$ đi qua điểm $ M\\left(2;-2;3\\right)$ sao cho độ dài $ OA,OB,OC $ theo thứ tự lập thành cấp số cộng có công sai bằng $ 2 $. Khoảng cách từ điểm $ D\\left(1;1;1\\right)$ tới mặt phẳng $\\left(ABC\\right)$ bằng $\\dfrac{m}{n}$ với $\\dfrac{m}{n}$ là phân số tối giản. Khi đó $ T = m+n = 8$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Mặt phẳng $\\left(ABC\\right)$ có phương trình $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Mặt phẳng $\\left(ABC\\right)$ đi qua điểm $ H\\left(1;1;1\\right)$ sao cho $ H $ là trực tâm tam giác $ ABC $ là $ x+y+z-3=0$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Mặt phẳng $\\left(ABC\\right)$ đi qua điểm $ G\\left(1;2;3\\right)$ sao cho $ G $ là trọng tâm tam giác $ ABC $ là $ 6x+3y+2z+18=0$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            1,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Theo giả thiết $OA=a $, $ OB=b $, $ OC=c $ lập thành cấp số cộng có công sai là $ 2 $ nên $ b=a+2 $ và $ c=a+4$.</p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{a} + \\dfrac{y}{a+2} + \\dfrac{z}{a+4} = 1$.</p><p>Vì $M\\left(2;-2;3\\right) \\in \\left(ABC\\right)$ nên ta có:</p><p>$\\dfrac{2}{a} - \\dfrac{2}{a+2} + \\dfrac{3}{a+4} = 1 \\Rightarrow 2\\left(a+2\\right)\\left(a+4\\right) - 2a\\left(a+4\\right) + 3a\\left(a+2\\right) = a\\left(a+2\\right)\\left(a+4\\right)$.</p><p>Khai triển và rút gọn ta được $a^3+3a^2-2a-16=0 \\Rightarrow a=2$.</p><p>Từ đó ta có $b=4 $, $ c=6 $ nên phương trình $\\left(ABC\\right)$ là $\\dfrac{x}{2} + \\dfrac{y}{4} + \\dfrac{z}{6} = 1 \\Leftrightarrow 6x+3y+2z-12=0$.</p><p>Khoảng cách từ $D\\left(1;1;1\\right)$ đến $\\left(ABC\\right)$ là $ d = \\dfrac{|6 \\cdot 1 + 3 \\cdot 1 + 2 \\cdot 1 - 12|}{\\sqrt{6^2+3^2+2^2}} = \\dfrac{1}{7} = \\dfrac{m}{n}$.</p><p>Suy ra $m=1 $, $ n=7 \\Rightarrow T=m+n=8$.</p><p>b) Đúng.</p><p>Đây chính là phương trình mặt phẳng theo đoạn chắn đi qua ba điểm nằm trên ba trục tọa độ.</p><p>c) Đúng.</p><p>Khi $H\\left(1;1;1\\right)$ là trực tâm của tam giác $ ABC $ (với $ A,B,C $ thuộc ba trục tọa độ) thì $ OH \\perp \\left(ABC\\right)$.</p><p>Mặt phẳng $\\left(ABC\\right)$ đi qua $ H\\left(1;1;1\\right)$ và nhận $\\overrightarrow{OH}=\\left(1;1;1\\right)$ làm vectơ pháp tuyến có phương trình:</p><p>$1\\left(x-1\\right) + 1\\left(y-1\\right) + 1\\left(z-1\\right) = 0 \\Leftrightarrow x+y+z-3=0$.</p><p>d) Sai.</p><p>Vì $G\\left(1;2;3\\right)$ là trọng tâm tam giác $ ABC $ nên tọa độ các đỉnh là $ A\\left(3;0;0\\right)$, $ B\\left(0;6;0\\right)$, $ C\\left(0;0;9\\right)$.</p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ là $\\dfrac{x}{3}+\\dfrac{y}{6}+\\dfrac{z}{9}=1 \\Leftrightarrow 6x+3y+2z-18=0$.</p><p>Mệnh đề đã cho có hệ số tự do là $+18=0$ nên sai.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q06",
-        "family_title": "$, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 9,
-            "family_title": "$, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251716,
-        "family_id": 1251716,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(3;4;1\\right)$, $ C\\left(5;6;7\\right)$.",
-        "options": [
-            {
-                "text": "a) Mặt phẳng trung trực của đoạn thẳng $AC $ có phương trình là $ 3x+2y+z-20=0$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Tọa độ vectơ $\\overrightarrow{BC}\\left(8;10;8\\right)$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Trọng tâm $G $ của tam giác $ ABC $ có tung độ bằng $ 4$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Tam giác $ABC$ là tam giác tù.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            1,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Trung điểm của $AC $ là $ I\\left(2; 4; 6\\right)$, $\\overrightarrow{AC} = \\left(6; 4; 2\\right) = 2\\left(3; 2; 1\\right)$, nên mặt phẳng trung trực là $ 3\\left(x-2\\right) + 2\\left(y-4\\right) + \\left(z-6\\right) = 0 \\Leftrightarrow 3x + 2y + z - 20 = 0$.</p><p>b) Sai. Ta có $\\overrightarrow{BC} = \\left(2; 2; 6\\right)$.</p><p>c) Đúng. Tung độ trọng tâm $G $ là $ y_G = \\dfrac{2 + 4 + 6}{3} = 4$.</p><p>d) Sai. Vì $AB = 6 $, $ AC = 2\\sqrt{14}$, $ BC = 2\\sqrt{11}$ và tổng bình phương hai cạnh bất kỳ đều lớn hơn bình phương cạnh còn lại ($ 36 + 44 = 80 > 56 $ ) nên $\\triangle ABC$ có cả ba góc nhọn.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q07",
-        "family_title": "$ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 11,
-            "family_title": "$ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251717,
-        "family_id": 1251717,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left(2;0;0\\right), B\\left(0;2;0\\right), C\\left(0;0;3\\right)$.",
-        "options": [
-            {
-                "text": "a) Một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{n}=\\left(3;3;2\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Mặt phẳng đi qua $C $ và vuông góc với đường thẳng $ AB $ có phương trình là $ x-y=0$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Mặt phẳng chứa đường thẳng $AB $ và vuông góc với mặt phẳng $\\left(ABC\\right)$ có phương trình là $ x+y-3z+2=0$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Gọi $M\\left(a;b;c\\right) \\in \\left(Oyz\\right)$ sao cho $\\left| \\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} \\right|$ nhỏ nhất. Khi đó $ 3\\left(a+b\\right)+c=5$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{2} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1 \\Leftrightarrow 3x + 3y + 2z - 6 = 0 $, có một VTPT là $\\overrightarrow{n} = \\left(3; 3; 2\\right)$.</p><p>b) Đúng. $\\overrightarrow{AB} = \\left(-2; 2; 0\\right) = -2\\left(1; -1; 0\\right)$, qua $ C\\left(0; 0; 3\\right)$ cho phương trình $ x - y = 0$.</p><p>c) Sai. $\\left[\\overrightarrow{AB}, \\overrightarrow{n}\\right] = \\left(4; 4; -12\\right) = 4\\left(1; 1; -3\\right)$, đi qua $ A\\left(2; 0; 0\\right)$ có phương trình $ x + y - 3z - 2 = 0$.</p><p>d) Sai. Trọng tâm $G\\left(\\dfrac{2}{3}; \\dfrac{2}{3}; 1\\right)$, hình chiếu của $ G $ lên $\\left(Oyz\\right)$ là $ M\\left(0; \\dfrac{2}{3}; 1\\right)$, suy ra $ 3\\left(a+b\\right) + c = 2 + 1 = 3$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q08",
-        "family_title": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 13,
-            "family_title": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251718,
-        "family_id": 1251718,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left(2;-1;3\\right)$, $ K\\left(0;1;-2\\right)$.",
-        "options": [
-            {
-                "text": "a) Vectơ $\\overrightarrow{MN} = \\left(-1;-1;-2\\right)$.",
-                "is_correct": false
-            },
-            {
-                "text": "b) Tích có hướng của hai vectơ $\\overrightarrow{MN}$ và $\\overrightarrow{MK}$ là $\\left[\\overrightarrow{MN}, \\overrightarrow{MK}\\right] = \\left(-9;1;4\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Phương trình tổng quát của mặt phẳng $\\left(MNK\\right)$ là $ 9x - y - 4z - 7 = 0$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Chiều cao của tứ diện $OMNK $ kẻ từ đỉnh $ O $ bằng $ 7$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            0,
-            1,
-            1,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai. $\\overrightarrow{MN} = \\left(2 - 1; -1 - \\left(-2\\right); 3 - 1\\right) = \\left(1; 1; 2\\right)$.</p><p>b) Đúng. $\\overrightarrow{MK} = \\left(-1; 3; -3\\right) \\Rightarrow \\left[\\overrightarrow{MN}, \\overrightarrow{MK}\\right] = \\left(-9; 1; 4\\right)$.</p><p>c) Đúng. Mặt phẳng $\\left(MNK\\right)$ qua $ M\\left(1; -2; 1\\right)$ với VTPT $\\left(-9; 1; 4\\right)$ là $ 9x - y - 4z - 7 = 0$.</p><p>d) Sai. Chiều cao $h = d\\left(O, \\left(MNK\\right)\\right) = \\dfrac{|-7|}{\\sqrt{9^2 + 1 + 16}} = \\dfrac{7}{\\sqrt{98}} = \\dfrac{\\sqrt{2}}{2}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q09",
-        "family_title": "$, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 14,
-            "family_title": "$, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251719,
-        "family_id": 1251719,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\left(2; 0; 0\\right)$, $ C\\left(0; 0; 2\\right)$, $ D\\left(1; -1; 1\\right)$. Khi đó:",
-        "options": [
-            {
-                "text": "a) $\\overrightarrow{AB} = \\left(1; 2; 0\\right), \\overrightarrow{AC} = \\left(-1; 2; 2\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Phương trình mặt phẳng $\\left(ABC\\right): 2x - y + 2z - 4 = 0$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Khoảng cách từ điểm $D $ đến mặt phẳng $\\left(ABC\\right)$ bằng $ 3$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Sin của góc hợp bởi trục hoành $Ox $ và mặt phẳng $\\left(ABC\\right)$ bằng $ 1/3$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. $\\overrightarrow{AB} = \\left(1; 2; 0\\right)$ và $\\overrightarrow{AC} = \\left(-1; 2; 2\\right)$.</p><p>b) Đúng. $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(4; -2; 4\\right) = 2\\left(2; -1; 2\\right)$, qua $ B\\left(2; 0; 0\\right)$ có phương trình $ 2x - y + 2z - 4 = 0$.</p><p>c) Sai. $d\\left(D, \\left(ABC\\right)\\right) = \\dfrac{|2\\cdot 1 - \\left(-1\\right) + 2\\cdot 1 - 4|}{3} = \\dfrac{1}{3}$.</p><p>d) Sai. $\\sin\\left(Ox, \\left(ABC\\right)\\right) = \\dfrac{\\left|1\\cdot 2\\right|}{1\\cdot 3} = \\dfrac{2}{3}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q10",
-        "family_title": "$ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\lef...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\lef...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 15,
-            "family_title": "$ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\lef...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251720,
-        "family_id": 1251720,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1;3;1\\right)$, $ C\\left(2;-1;2\\right)$.",
-        "options": [
-            {
-                "text": "a) $A,B,C $ là $ 3$ điểm không thẳng hàng.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{n}=\\left(1;1;3\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Phương trình mặt phẳng $\\left(ABC\\right)$ là $ x+y+3z+7=0$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Gọi $\\alpha $ là góc giữa mặt phẳng $\\left(ABC\\right)$ với mặt phẳng $ Oxy $, ta có $\\cos \\alpha = \\dfrac{3}{\\sqrt{11}}$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. $\\overrightarrow{AB} = \\left(0; 3; -1\\right)$, $\\overrightarrow{AC} = \\left(1; -1; 0\\right)$ có tích có hướng $\\left(-1; -1; -3\\right) \\neq \\overrightarrow{0}$ nên không thẳng hàng.</p><p>b) Đúng. Chọn $\\overrightarrow{n} = -\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(1; 1; 3\\right)$.</p><p>c) Sai. Qua $A\\left(1; 0; 2\\right)$ có phương trình $\\left(x - 1\\right) + y + 3\\left(z - 2\\right) = 0 \\Leftrightarrow x + y + 3z - 7 = 0$.</p><p>d) Đúng. $\\cos\\alpha = \\dfrac{|1\\cdot 0 + 1\\cdot 0 + 3\\cdot 1|}{\\sqrt{1^2+1^2+3^2}\\cdot 1} = \\dfrac{3}{\\sqrt{11}}$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q11",
-        "family_title": "$, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 16,
-            "family_title": "$, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251721,
-        "family_id": 1251721,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left(0;1;-3\\right)$ và mặt phẳng $\\left(P\\right): x-y-3=0$. Xét tính đúng sai của các mệnh đề sau?",
-        "options": [
-            {
-                "text": "a) Điểm $A $ thuộc mặt phẳng $\\left(P\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Mặt phẳng $\\left(P\\right)$ song song với trục $ Oz$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Mặt phẳng $\\left(\\alpha\\right)$ đi qua $ A,B $ vuông góc với mặt phẳng $\\left(P\\right): 2x+2y+z-1=0$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right)$, cách $\\left(P\\right)$ một khoảng bằng $ 2\\sqrt{2}$ và cắt trục $ Ox $ tại điểm có hoành độ dương có phương trình: $\\left(Q\\right): x-y-1=0$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Thay $A\\left(1; -2; 1\\right)$ vào $\\left(P\\right): x - y - 3 = 0 $ được $ 1 - \\left(-2\\right) - 3 = 0$.</p><p>b) Đúng. $\\overrightarrow{n}_P = \\left(1; -1; 0\\right) \\perp \\overrightarrow{k} = \\left(0; 0; 1\\right)$ và $ O\\left(0; 0; 0\\right) \\notin \\left(P\\right)$ nên $\\left(P\\right) \\parallel Oz$.</p><p>c) Sai. $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(-4; -4; -2\\right) = -2\\left(2; 2; 1\\right)$, qua $ A\\left(1; -2; 1\\right)$ được $ 2x + 2y + z + 1 = 0$.</p><p>d) Sai. $\\left(Q\\right): x - y + D = 0 $ cách $\\left(P\\right)$ một khoảng $ 2\\sqrt{2} \\Leftrightarrow \\dfrac{|D+3|}{\\sqrt{2}} = 2\\sqrt{2} \\Leftrightarrow D = 1 $ hoặc $ D = -7 $. Để cắt $ Ox $ tại hoành độ dương ($-D > 0 $ ) chọn $ D = -7 $, tức $ x - y - 7 = 0$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q12",
-        "family_title": "$, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 20,
-            "family_title": "$, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251722,
-        "family_id": 1251722,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left(-1;0;1\\right)$.",
-        "options": [
-            {
-                "text": "a) Hình chiếu của điểm $M $ trên mặt phẳng $\\left(Oyz\\right)$ có tọa độ là $\\left(0;3;-1\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Tọa độ điểm $Q $ thuộc mặt phẳng $\\left(Oyz\\right)$ sao cho $ Q, M, N $ thẳng hàng là $ Q\\left(0;1;\\dfrac{1}{3}\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Cho $P\\left(5;m+1;3\\right)$. Tam giác $ MNP $ vuông tại $ N $ khi và chỉ khi $ m=1$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Gọi $\\left(\\alpha\\right)$ là mặt phẳng trung trực của đoạn $ MN $. Khi đó $\\left(\\alpha\\right)$ có phương trình: $ 3x + 3y - 2z + 6 = 0$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Hình chiếu vuông góc của $M\\left(2; 3; -1\\right)$ lên $\\left(Oyz\\right)$ có tọa độ là $\\left(0; 3; -1\\right)$.</p><p>b) Đúng. Với $Q\\left(0; y; z\\right) \\in \\left(Oyz\\right)$, ta có $\\overrightarrow{MN} = \\left(-3; -3; 2\\right)$ và $\\overrightarrow{MQ} = \\left(-2; y - 3; z + 1\\right)$.</p><p>Ba điểm $Q, M, N $ thẳng hàng khi $\\dfrac{-2}{-3} = \\dfrac{y - 3}{-3} = \\dfrac{z + 1}{2} \\Leftrightarrow \\begin{cases} y - 3 = -2 \\\\ z + 1 = \\dfrac{4}{3} \\end{cases} \\Leftrightarrow \\begin{cases} y = 1 \\\\ z = \\dfrac{1}{3} \\end{cases}$, suy ra $ Q\\left(0; 1; \\dfrac{1}{3}\\right)$.</p><p>c) Sai. $\\overrightarrow{NM} = \\left(3; 3; -2\\right)$, $\\overrightarrow{NP} = \\left(6; m + 1; 2\\right)$; tam giác $ MNP $ vuông tại $ N \\Leftrightarrow 3\\cdot 6 + 3\\left(m + 1\\right) + \\left(-2\\right)\\cdot 2 = 0 \\Leftrightarrow 3m + 17 = 0 \\Leftrightarrow m = -\\dfrac{17}{3} \\neq 1$.</p><p>d) Sai. Trung điểm của $MN $ là $ I\\left(\\dfrac{1}{2}; \\dfrac{3}{2}; 0\\right)$, VTPT $\\overrightarrow{MN} = \\left(-3; -3; 2\\right)$, mặt phẳng trung trực là $-3\\left(x - \\dfrac{1}{2}\\right) - 3\\left(y - \\dfrac{3}{2}\\right) + 2z = 0 \\Leftrightarrow 3x + 3y - 2z - 6 = 0$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q13",
-        "family_title": "$, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 22,
-            "family_title": "$, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
+        "cluster_order": 2,
+        "family_order": 13
     },
     {
         "id": 1251723,
@@ -1419,7 +679,7 @@
                 "is_correct": true
             },
             {
-                "text": "d) Mặt phẳng $\\left(R\\right)$ đi qua hai điểm $ C\\left(-4;5;5\\right), M\\left(2;1;-2\\right)$ và vuông góc với $\\left(Q\\right)$ có phương trình là $ 85x + 75y + 30z - 183 = 0$.",
+                "text": "d) Mặt phẳng $(S)$ đi qua hai điểm $ C\\left(-4;5;5\\right), M\\left(2;1;-2\\right)$ và vuông góc với $\\left(Q\\right)$ có phương trình là $ 85x + 75y + 30z - 183 = 0$.",
                 "is_correct": false
             }
         ],
@@ -1429,10 +689,10 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ có phương trình $-3x+7y-9z-5=0 $, có một vectơ pháp tuyến là $\\overrightarrow{n}_{\\left(Q\\right)} = \\left(-3;7;-9\\right)$.</p><p>a) Đúng.</p><p>Thay tọa độ điểm $A\\left(-5;5;6\\right)$ vào phương trình mặt phẳng $\\left(Q\\right)$, ta được:</p><p>$-3\\cdot\\left(-5\\right) + 7\\cdot 5 - 9\\cdot 6 - 5 = -9 \\neq 0$.</p><p>Vậy điểm $A $ không thuộc mặt phẳng $\\left(Q\\right)$.</p><p>b) Sai.</p><p>Mặt phẳng $\\left(Q\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_{\\left(Q\\right)} = \\left(-3;7;-9\\right)$.</p><p>Vectơ $\\overrightarrow{n} = \\left(-3;7;-5\\right)$ không cùng phương với $\\overrightarrow{n}_{\\left(Q\\right)}$ nên không phải là vectơ pháp tuyến của $\\left(Q\\right)$.</p><p>c) Đúng.</p><p>Mặt phẳng $\\left(R\\right)$ có phương trình $ 6x-14y+18z+12=0 \\Leftrightarrow -3x+7y-9z-6=0$.</p><p>Ta thấy hai mặt phẳng $\\left(Q\\right)$ và $\\left(R\\right)$ có cùng các hệ số của $ x, y, z $ nhưng hệ số tự do khác nhau ($-5 \\neq -6$).</p><p>Do đó, mặt phẳng $\\left(Q\\right)$ và mặt phẳng $\\left(R\\right)$ song song với nhau.</p><p>d) Sai.</p><p>Ta có $\\overrightarrow{CM} = \\left(6;-4;-7\\right)$.</p><p>Vì mặt phẳng $\\left(R\\right)$ đi qua hai điểm $ C, M $ và vuông góc với $\\left(Q\\right)$ nên $\\left(R\\right)$ có một vectơ pháp tuyến là:</p><p>$\\overrightarrow{n}_{\\left(R\\right)} = \\left[\\overrightarrow{CM}, \\overrightarrow{n}_{\\left(Q\\right)}\\right] = \\left(85;75;30\\right)$.</p><p>Phương trình mặt phẳng $\\left(R\\right)$ đi qua điểm $ M\\left(2;1;-2\\right)$ và nhận $\\overrightarrow{n}_{\\left(R\\right)}$ làm vectơ pháp tuyến là:</p><p>$85\\left(x-2\\right) + 75\\left(y-1\\right) + 30\\left(z+2\\right) = 0 \\Leftrightarrow 85x + 75y + 30z - 185 = 0$.</p><p>Do đó phương trình cho ở đề bài là sai.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ có phương trình $-3x+7y-9z-5=0 $, có một vectơ pháp tuyến là $\\overrightarrow{n}_{\\left(Q\\right)} = \\left(-3;7;-9\\right)$.</p><p>a) Đúng.</p><p>Thay tọa độ điểm $A\\left(-5;5;6\\right)$ vào phương trình mặt phẳng $\\left(Q\\right)$, ta được:</p><p>$-3\\cdot\\left(-5\\right) + 7\\cdot 5 - 9\\cdot 6 - 5 = -9 \\neq 0$.</p><p>Vậy điểm $A $ không thuộc mặt phẳng $\\left(Q\\right)$.</p><p>b) Sai.</p><p>Mặt phẳng $\\left(Q\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_{\\left(Q\\right)} = \\left(-3;7;-9\\right)$.</p><p>Vectơ $\\overrightarrow{n} = \\left(-3;7;-5\\right)$ không cùng phương với $\\overrightarrow{n}_{\\left(Q\\right)}$ nên không phải là vectơ pháp tuyến của $\\left(Q\\right)$.</p><p>c) Đúng.</p><p>Mặt phẳng $(S)$ có phương trình $ 6x-14y+18z+12=0 \\Leftrightarrow -3x+7y-9z-6=0$.</p><p>Ta thấy hai mặt phẳng $\\left(Q\\right)$ và $\\left(R\\right)$ có cùng các hệ số của $ x, y, z $ nhưng hệ số tự do khác nhau ($-5 \\neq -6$).</p><p>Do đó, mặt phẳng $\\left(Q\\right)$ và mặt phẳng $\\left(R\\right)$ song song với nhau.</p><p>d) Sai.</p><p>Ta có $\\overrightarrow{CM} = \\left(6;-4;-7\\right)$.</p><p>Vì mặt phẳng $\\left(R\\right)$ đi qua hai điểm $ C, M $ và vuông góc với $\\left(Q\\right)$ nên $\\left(R\\right)$ có một vectơ pháp tuyến là:</p><p>$\\overrightarrow{n}_{\\left(R\\right)} = \\left[\\overrightarrow{CM}, \\overrightarrow{n}_{\\left(Q\\right)}\\right] = \\left(85;75;30\\right)$.</p><p>Phương trình mặt phẳng $\\left(R\\right)$ đi qua điểm $ M\\left(2;1;-2\\right)$ và nhận $\\overrightarrow{n}_{\\left(R\\right)}$ làm vectơ pháp tuyến là:</p><p>$85\\left(x-2\\right) + 75\\left(y-1\\right) + 30\\left(z+2\\right) = 0 \\Leftrightarrow 85x + 75y + 30z - 185 = 0$.</p><p>Do đó phương trình cho ở đề bài là sai.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q14",
-        "family_title": "$, cho mặt phẳng $\\left(Q\\right)$ có phương trình...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251723",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(Q\\right)$ có phươ...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho mặt phẳng $\\left(Q\\right)$ có phương trình...",
         "source_type": "docx",
@@ -1443,165 +703,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
-    },
-    {
-        "id": 1251724,
-        "family_id": 1251724,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(5;2;3\\right)$ và mặt phẳng $\\left(P\\right): 2x-y+z-4=0$.",
-        "options": [
-            {
-                "text": "a) $\\mathrm{d}\\left(A,\\left(P\\right)\\right) > \\mathrm{d}\\left(B,\\left(P\\right)\\right)$.",
-                "is_correct": false
-            },
-            {
-                "text": "b) Mặt phẳng trung trực của đoạn thẳng $AB $ có phương trình là: $ 2x+y+z-9=0$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Mặt phẳng $\\left(P\\right)$ cắt trục $ Ox $ tại điểm có hoành độ bằng $ 3$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A,B $ và vuông góc với mặt phẳng $\\left(P\\right)$ có phương trình là $\\left(Q\\right): x-2z+1=0$.",
-                "is_correct": true
-            }
         ],
-        "correct_option": [
-            0,
-            1,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $\\mathrm{d}\\left(A,\\left(P\\right)\\right) = \\dfrac{|2\\left(1\\right) - 0 + 1 - 4|}{\\sqrt{2^2+\\left(-1\\right)^2+1^2}} = \\dfrac{1}{\\sqrt{6}}$.</p><p>$\\mathrm{d}\\left(B,\\left(P\\right)\\right) = \\dfrac{|2\\left(5\\right) - 2 + 3 - 4|}{\\sqrt{2^2+\\left(-1\\right)^2+1^2}} = \\dfrac{7}{\\sqrt{6}}$.</p><p>Do đó $\\mathrm{d}\\left(A,\\left(P\\right)\\right) < \\mathrm{d}\\left(B,\\left(P\\right)\\right)$.</p><p>b) Đúng.</p><p>Gọi $I $ là trung điểm của $ AB $, ta có $ I\\left(3;1;2\\right)$.</p><p>$\\overrightarrow{AB} = \\left(4;2;2\\right) = 2\\left(2;1;1\\right)$.</p><p>Mặt phẳng trung trực của $AB $ đi qua $ I\\left(3;1;2\\right)$ và nhận $\\overrightarrow{n} = \\left(2;1;1\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng là: $2\\left(x-3\\right) + 1\\left(y-1\\right) + 1\\left(z-2\\right) = 0 \\Leftrightarrow 2x+y+z-9=0$.</p><p>c) Sai.</p><p>Giao điểm của $\\left(P\\right)$ và trục $ Ox $ có tọa độ dạng $ M\\left(x;0;0\\right)$.</p><p>Thay vào phương trình $\\left(P\\right)$ ta được: $ 2x - 0 + 0 - 4 = 0 \\Leftrightarrow x = 2$.</p><p>Vậy $\\left(P\\right)$ cắt trục $ Ox $ tại điểm có hoành độ bằng $ 2$.</p><p>d) Đúng.</p><p>Mặt phẳng $\\left(P\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_P = \\left(2;-1;1\\right)$.</p><p>Vectơ chỉ phương của $AB $ là $\\overrightarrow{u} = \\dfrac{1}{2}\\overrightarrow{AB} = \\left(2;1;1\\right)$.</p><p>Vì $\\left(Q\\right)$ đi qua $ A, B $ và vuông góc với $\\left(P\\right)$ nên $\\left(Q\\right)$ nhận $\\overrightarrow{n}_Q = \\left[\\overrightarrow{u}, \\overrightarrow{n}_P\\right] = \\left(2;0;-4\\right) = 2\\left(1;0;-2\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng $\\left(Q\\right)$ đi qua $ A\\left(1;0;1\\right)$ là: $ 1\\left(x-1\\right) - 2\\left(z-1\\right) = 0 \\Leftrightarrow x - 2z + 1 = 0$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q15",
-        "family_title": "$, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 25,
-            "family_title": "$, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251725,
-        "family_id": 1251725,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1;0;0\\right), B\\left(0;0;1\\right), C\\left(2;1;1\\right)$. Xét tính đúng sai của các mệnh đề:",
-        "options": [
-            {
-                "text": "a) Diện tích của tam giác $ABC $ bằng $\\dfrac{\\sqrt{6}}{2}$ (đvdt).",
-                "is_correct": true
-            },
-            {
-                "text": "b) Gọi $D\\left(x;y;z\\right)$ sao cho tứ giác $ ABCD $ là một hình bình hành khi đó $ x+y+z=3$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Độ dài đường cao của tam giác $ABC $ hạ từ $ A $ bằng $ AH = \\dfrac{\\sqrt{30}}{5}$ (đơn vị dài).",
-                "is_correct": true
-            },
-            {
-                "text": "d) Thể tích của khối chóp $SABCD $ với đỉnh $ S\\left(0;3;4\\right)$ bằng $ 2$ (đvtt).",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            1,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB}=\\left(-1;0;1\\right)$, $\\overrightarrow{AC}=\\left(1;1;1\\right)$, $\\overrightarrow{BC}=\\left(2;1;0\\right)$.</p><p>a) Đúng.</p><p>Ta có $\\left[\\overrightarrow{AB},\\overrightarrow{AC}\\right] = \\left(-1;2;-1\\right)$.</p><p>Diện tích tam giác $ABC $ là $ S = \\dfrac{1}{2}|\\left[\\overrightarrow{AB},\\overrightarrow{AC}\\right]| = \\dfrac{1}{2}\\sqrt{\\left(-1\\right)^2+2^2+\\left(-1\\right)^2} = \\dfrac{\\sqrt{6}}{2}$.</p><p>b) Sai.</p><p>Tứ giác $ABCD $ là hình bình hành khi và chỉ khi $\\overrightarrow{AD} = \\overrightarrow{BC}$.</p><p>Ta có $\\overrightarrow{AD} = \\left(x-1;y;z\\right)$.</p><p>Suy ra $\\left\\{\\begin{array}{l}x-1=2\\\\y=1\\\\z=0\\end{array}\\right.$$\\Leftrightarrow \\left\\{\\begin{array}{l}x=3\\\\y=1\\\\z=0\\end{array}\\right.$.</p><p>Khi đó $x+y+z = 3+1+0 = 4 \\neq 3$.</p><p>c) Đúng.</p><p>Ta có $BC = |\\overrightarrow{BC}| = \\sqrt{2^2+1^2+0^2} = \\sqrt{5}$.</p><p>Độ dài đường cao $AH $ của tam giác $ ABC $ là $ AH = \\dfrac{2S}BC = \\dfrac{\\sqrt{6}}{\\sqrt{5}} = \\dfrac{\\sqrt{30}}{5}$.</p><p>d) Sai.</p><p>Diện tích hình bình hành $ABCD $ là $ S_{ABCD} = 2S_{ABC} = \\sqrt{6}$.</p><p>Mặt phẳng $\\left(ABCD\\right)$ đi qua $ A\\left(1;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left[\\overrightarrow{AB},\\overrightarrow{AC}\\right] = \\left(-1;2;-1\\right)$.</p><p>Phương trình mặt phẳng $\\left(ABCD\\right)$ là $-\\left(x-1\\right)+2y-z=0 \\Leftrightarrow -x+2y-z+1=0$.</p><p>Khoảng cách từ $S\\left(0;3;4\\right)$ đến mặt phẳng $\\left(ABCD\\right)$ là $ h = \\dfrac{|-0+2\\cdot 3-4+1|}{\\sqrt{\\left(-1\\right)^2+2^2+\\left(-1\\right)^2}} = \\dfrac{3}{\\sqrt{6}} = \\dfrac{\\sqrt{6}}{2}$.</p><p>Thể tích khối chóp $S.ABCD $ là $ V = \\dfrac{1}{3}S_{ABCD}\\cdot h = \\dfrac{1}{3}\\sqrt{6}\\cdot \\dfrac{\\sqrt{6}}{2} = 1 \\neq 2$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q16",
-        "family_title": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "8. Bài tập tổng hợp (Giải).docx",
-            "sourceQuestionNumber": 27,
-            "family_title": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
+        "cluster_order": 2,
+        "family_order": 23
     },
     {
         "id": 1251726,
@@ -1644,8 +764,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Hai mặt phẳng có cùng VTPT $\\overrightarrow{n} = \\left(1; -1; 2\\right)$ và hệ số tự do $-3 \\neq 3$ nên song song với nhau.</p><p>b) Sai. Khoảng cách giữa hai mặt phẳng là $d\\left(\\left(P\\right), \\left(Q\\right)\\right) = \\dfrac{\\left|3 - \\left(-3\\right)\\right|}{\\sqrt{1^2 + \\left(-1\\right)^2 + 2^2}} = \\dfrac{6}{\\sqrt{6}} = \\sqrt{6} \\neq 1$.</p><p>c) Sai. Thay $O\\left(0; 0; 0\\right)$ vào hai vế trái được $-3 < 0 $ và $+3 > 0 $ trái dấu nhau, nên $ O $ nằm khác phía (nằm giữa) hai mặt phẳng $\\left(P\\right), \\left(Q\\right)$.</p><p>d) Sai. Với $M\\left(x; 0; 0\\right) \\in Ox $, điều kiện trở thành $\\dfrac{\\left|x - 3\\right| + \\left|x + 3\\right|}{\\sqrt{6}} = \\sqrt{6} \\Leftrightarrow \\left|x - 3\\right| + \\left|x + 3\\right| = 6 \\Leftrightarrow -3 \\le x \\le 3 $. Vì $ x \\in \\mathbb{Z}$ nên có $ 7 $ điểm thỏa mãn (ứng với $ x \\in \\{-3; -2; -1; 0; 1; 2; 3\\}$ ), không phải $ 5$ điểm.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q17",
-        "family_title": "$, cho hai mặt phẳng $\\left(P\\right): x - y + 2z...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251726",
+        "family_title": "Trong không gian $Oxyz $, cho hai mặt phẳng...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho hai mặt phẳng $\\left(P\\right): x - y + 2z...",
         "source_type": "pdf_curated",
@@ -1656,23 +776,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 26
     },
     {
         "id": 1251727,
@@ -1691,19 +813,19 @@
         "question_text": "Trong không gian $Oxyz $, cho hai mặt phẳng $(P): x + y - z + 1 = 0 $ và $(Q): x - y + z - 5 = 0$. Xét tính đúng sai của các khẳng định sau:",
         "options": [
             {
-                "text": "Một vectơ pháp tuyến của mặt phẳng $(Q)$ là $\\vec{n}_Q = (1;-1;1)$.",
+                "text": "a) Một vectơ pháp tuyến của mặt phẳng $(Q)$ là $\\vec{n}_Q = (1;-1;1)$.",
                 "is_correct": true
             },
             {
-                "text": "Điểm $A(1;1;3)$ thuộc mặt phẳng $(P)$.",
+                "text": "b) Điểm $A(1;1;3)$ thuộc mặt phẳng $(P)$.",
                 "is_correct": true
             },
             {
-                "text": "Mặt phẳng $(\\alpha)$ đi qua gốc tọa độ $ O $ và vuông góc với cả $(P)$ và $(Q)$ có một vectơ pháp tuyến là $(1;1;0)$.",
+                "text": "c) Mặt phẳng $(\\alpha)$ đi qua gốc tọa độ $ O $ và vuông góc với cả $(P)$ và $(Q)$ có một vectơ pháp tuyến là $(1;1;0)$.",
                 "is_correct": false
             },
             {
-                "text": "Điểm $M \\in Oy $ cách đều hai mặt phẳng $(P)$ và $(Q)$ có khoảng cách đến $(P)$ bằng $\\dfrac{2\\sqrt{3}}{3}$.",
+                "text": "d) Điểm $M \\in Oy $ cách đều hai mặt phẳng $(P)$ và $(Q)$ có khoảng cách đến $(P)$ bằng $\\dfrac{2\\sqrt{3}}{3}$.",
                 "is_correct": true
             }
         ],
@@ -1715,8 +837,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ $(Q): x - y + z - 5 = 0 $ suy ra $\\vec{n}_Q = (1;-1;1)$ (a đúng).</p><p>Thay $A(1;1;3)$ vào $(P)$: $ 1 + 1 - 3 + 1 = 0$ (b đúng).</p><p>$[\\vec{n}_P, \\vec{n}_Q] = (0;-2;-2) = -2(0;1;1)$, không cùng phương $(1;1;0)$ (c sai).</p><p>$M(0;m;0) \\Rightarrow |m+1| = |-m-5| \\Rightarrow m = -3 \\Rightarrow d(M,(P)) = \\dfrac{|-3+1|}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}$ (d đúng).</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q18",
-        "family_title": "$, cho hai mặt phẳng $(P): x + y - z + 1 = 0 $ và...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251727",
+        "family_title": "Trong không gian $Oxyz $, cho hai mặt phẳng...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho hai mặt phẳng $(P): x + y - z + 1 = 0 $ và...",
         "source_type": "pdf_curated",
@@ -1727,94 +849,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
-    },
-    {
-        "id": 1251728,
-        "family_id": 1251728,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($ a, b, c \\neq 0 $) đi qua hai điểm $ A(0;0;3)$ và $ B(-3;0;0)$. Xét tính đúng sai của các khẳng định sau:",
-        "options": [
-            {
-                "text": "Mặt phẳng $(P)$ cắt trục $ Ox $ tại điểm có hoành độ $ x = -\\dfrac{d}{a}$.",
-                "is_correct": true
-            },
-            {
-                "text": "$a - c = 0$.",
-                "is_correct": false
-            },
-            {
-                "text": "Nếu $(P)$ chứa gốc tọa độ $ O $ thì $(P)$ chứa trục $ Oz$.",
-                "is_correct": true
-            },
-            {
-                "text": "Khoảng cách từ gốc tọa độ $O $ đến $(P)$ lớn hơn $ 1 $ nếu $(P)$ vuông góc với mặt phẳng $(Q): 2x + y - z + 1 = 0$.",
-                "is_correct": false
-            }
         ],
-        "correct_option": [
-            1,
-            0,
-            1,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Cho $y = z = 0 \\Rightarrow ax + d = 0 \\Rightarrow x = -\\dfrac{d}{a}$ (a đúng).</p><p>Thay $A, B $ vào $(P)$: $ 3c + d = 0 $ và $-3a + d = 0 \\Rightarrow c = -a \\Rightarrow a - c = 2a \\neq 0$ (b sai).</p><p>Nếu $O \\in (P)$ thì $(P)$ chứa cả hai điểm $ O $ và $ A(0;0;3) \\in Oz $, nên $ Oz \\subset (P)$ (c đúng).</p><p>$(P) \\perp (Q) \\Rightarrow 2a + b - c = 0 \\Rightarrow b = -3a $, $ d = 3a \\Rightarrow (P): x - 3y - z + 3 = 0 \\Rightarrow d(O,(P)) = \\dfrac{3}{\\sqrt{11}} < 1$ (d sai).</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q19",
-        "family_title": "$, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($...",
-        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 27,
-            "family_title": "$, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($...",
-            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
-        },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
-        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
-            }
-        ]
+        "cluster_order": 2,
+        "family_order": 27
     },
     {
         "id": 1251729,
@@ -1833,19 +886,19 @@
         "question_text": "Trong không gian $Oxyz $, cho ba mặt phẳng $(R): mx + (m-1)y - z + 2m = 0 $, $(Q): mx - 2y + z + m - 1 = 0 $ và $(P): x + y + z - 6 = 0$. Xét tính đúng sai của các khẳng định sau:",
         "options": [
             {
-                "text": "Mặt phẳng $(Q)$ luôn đi qua điểm $ N(-1;0;1)$ với mọi $ m$.",
+                "text": "a) Mặt phẳng $(Q)$ luôn đi qua điểm $ N(-1;0;1)$ với mọi $ m$.",
                 "is_correct": true
             },
             {
-                "text": "Tồn tại giá trị thực $m $ để mặt phẳng $(Q)$ song song với mặt phẳng $(P)$.",
+                "text": "b) Tồn tại giá trị thực $m $ để mặt phẳng $(Q)$ song song với mặt phẳng $(P)$.",
                 "is_correct": false
             },
             {
-                "text": "Không tồn tại giá trị thực $m$ để ba mặt phẳng đã cho đôi một vuông góc nhau.",
+                "text": "c) Không tồn tại giá trị thực $m$ để ba mặt phẳng đã cho đôi một vuông góc nhau.",
                 "is_correct": false
             },
             {
-                "text": "Tồn tại $m $ để điểm $ I(1;2;3)$ là giao điểm chung của cả ba mặt phẳng.",
+                "text": "d) Tồn tại $m $ để điểm $ I(1;2;3)$ là giao điểm chung của cả ba mặt phẳng.",
                 "is_correct": true
             }
         ],
@@ -1857,8 +910,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay $N(-1;0;1)$ vào $(Q)$: $-m + 0 + 1 + m - 1 = 0 $ đúng với mọi $ m$ (a đúng).</p><p>Nếu $(Q) \\parallel (P)$ thì $\\dfrac{m}{1} = \\dfrac{-2}{1} = \\dfrac{1}{1}$ (vô lý) $\\Rightarrow$ b) sai.</p><p>Với $m = 1 $: $\\vec{n}_R=(1;0;-1), \\vec{n}_Q=(1;-2;1), \\vec{n}_P=(1;1;1)$ đôi một trực giao $\\Rightarrow$ c) sai.</p><p>Với $m = 1 $, thay $ I(1;2;3)$ vào cả ba phương trình đều thỏa mãn $\\Rightarrow$ d) đúng.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q20",
-        "family_title": "$, cho ba mặt phẳng $(R): mx + (m-1)y - z + 2m =...",
+        "family_key": "14.7|DS|mp_cho_truoc_1251729",
+        "family_title": "Trong không gian $Oxyz $, cho ba mặt phẳng...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho ba mặt phẳng $(R): mx + (m-1)y - z + 2m =...",
         "source_type": "pdf_curated",
@@ -1869,27 +922,29 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_mp_cho_truoc",
+        "cluster_title": "Đúng/Sai tổng hợp: Từ 1 hoặc 2 mặt phẳng cho trước",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 29
     },
     {
-        "id": 1251730,
-        "family_id": 1251730,
+        "id": 1251712,
+        "family_id": 1251712,
         "is_master": true,
         "variant_count": 0,
         "material_id": 12517,
@@ -1900,63 +955,722 @@
         "topic_code": "14.7",
         "chuyen_de_id": 14,
         "question_type": "true_false",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3)$ và cắt các trục $ Ox, Oy, Oz $ lần lượt tại $ A(a;0;0), B(0;b;0), C(0;0;c)$ (khác gốc tọa độ $ O $) sao cho $ M $ là trực tâm tam giác $ ABC$. Xét tính đúng sai của các khẳng định sau:",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(2;2;1\\right)$, $ C\\left(0;-1;4\\right)$.",
         "options": [
             {
-                "text": "$OM = \\sqrt{14}$.",
+                "text": "a) Mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ x+y=0$.",
+                "is_correct": false
+            },
+            {
+                "text": "b) Hình chiếu vuông góc của $B $ trên mặt phẳng $\\left(Oyz\\right)$ là điểm $ B'\\left(0;2;1\\right)$.",
                 "is_correct": true
             },
             {
-                "text": "Phương trình mặt phẳng $(ABC)$ có dạng $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.",
+                "text": "c) Mặt phẳng đi qua $C $ và vuông góc với $ AB $ có phương trình là $ 3x+2y-z+6=0$.",
                 "is_correct": true
             },
             {
-                "text": "$OM \\perp (\\alpha)$.",
+                "text": "d) Gọi $\\left(\\alpha\\right)$ là mặt phẳng chứa trục $ Ox $ và song song với đường thẳng $ AC $. Khoảng cách từ điểm $ B $ đến mặt phẳng $\\left(\\alpha\\right)$ bằng $\\sqrt{5}$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            0,
+            1,
+            1,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ z=0$. Mệnh đề a sai.</p><p>b) Hình chiếu vuông góc của $B\\left(2;2;1\\right)$ trên mặt phẳng $\\left(Oyz\\right)$ (có phương trình $ x=0 $) là điểm $ B'\\left(0;2;1\\right)$. Mệnh đề b đúng.</p><p>c) Ta có $\\overrightarrow{AB} = \\left(3;2;-1\\right)$. Mặt phẳng đi qua $ C\\left(0;-1;4\\right)$ và vuông góc với $ AB $ nhận $\\overrightarrow{AB}$ làm vectơ pháp tuyến, có phương trình: $ 3\\left(x-0\\right) + 2\\left(y+1\\right) - 1\\left(z-4\\right) = 0 \\Leftrightarrow 3x + 2y - z + 6 = 0$. Mệnh đề c đúng.</p><p>d) Trục $Ox $ có vectơ chỉ phương $\\overrightarrow{i} = \\left(1;0;0\\right)$ và đi qua $ O\\left(0;0;0\\right)$.</p><p>Đường thẳng $AC $ có vectơ chỉ phương $\\overrightarrow{AC} = \\left(1;-1;2\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ chứa $ Ox $ và song song với $ AC $ nhận $\\overrightarrow{n} = \\left[\\overrightarrow{i}, \\overrightarrow{AC}\\right] = \\left(0;-2;-1\\right)$ làm vectơ pháp tuyến. Chọn $\\overrightarrow{n} = \\left(0;2;1\\right)$.</p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ đi qua $ O\\left(0;0;0\\right)$ là: $ 2y + z = 0$.</p><p>Khoảng cách từ $B\\left(2;2;1\\right)$ đến $\\left(\\alpha\\right)$ là: $ d(B, \\left(\\alpha\\right)) = \\dfrac{|2\\left(2\\right) + 1|}{\\sqrt{0^2 + 2^2 + 1^2}} = \\dfrac{5}{\\sqrt{5}} = \\sqrt{5}$. Mệnh đề d đúng.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251712",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 6,
+            "family_title": "$, cho ba điểm $ A\\left(-1;0;2\\right)$, $ B\\left(...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 12
+    },
+    {
+        "id": 1251714,
+        "family_id": 1251714,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1;3;1\\right)$. Gọi $\\left(P\\right)$ là mặt phẳng đi qua hai điểm $ A,B $ và song song với trục $ Oy$. Xét tính đúng sai của các mệnh đề sau:",
+        "options": [
+            {
+                "text": "a) Phương trình mặt phẳng $\\left(P\\right): 2x+z+3=0$.",
+                "is_correct": false
+            },
+            {
+                "text": "b) Vectơ $\\overrightarrow{AB}$ có giá vuông góc với vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.",
                 "is_correct": true
             },
             {
-                "text": "Nếu phương trình $(\\alpha)$ có dạng $ mx + ny + pz + 28 = 0 $ thì $ m + n + p = -12$.",
+                "text": "c) Mặt phẳng $\\left(Q\\right)$ chứa trục $ Oy $, cách điểm $ A $ một khoảng lớn nhất có phương trình là $ 2x+by+cz+d=0 $. Khi đó $ b+c+d=1$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Khoảng cách từ $M\\left(-3;2;-2\\right)$ tới mặt phẳng $\\left(P\\right)$ bằng $\\dfrac{11\\sqrt{5}}{5}$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            0,
+            1,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-1;2;2\\right)$ và vectơ chỉ phương của trục $ Oy $ là $\\overrightarrow{j} = \\left(0;1;0\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ A, B $ và song song với trục $ Oy $ nên có vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left[\\overrightarrow{AB}, \\overrightarrow{j}\\right] = \\left(-2;0;-1\\right)$.</p><p>Chọn $\\overrightarrow{n}_P = \\left(2;0;1\\right)$, phương trình mặt phẳng $\\left(P\\right)$ là $ 2\\left(x-2\\right) + 0\\left(y-1\\right) + 1\\left(z+1\\right) = 0 \\Leftrightarrow 2x+z-3=0$.</p><p>a) Sai.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ là $ 2x+z-3=0$.</p><p>b) Đúng.</p><p>Vì mặt phẳng $\\left(P\\right)$ chứa hai điểm $ A, B $ nên đường thẳng $ AB $ nằm trong mặt phẳng $\\left(P\\right)$. Do đó, giá của vectơ $\\overrightarrow{AB}$ vuông góc với vectơ pháp tuyến của mặt phẳng $\\left(P\\right)$.</p><p>c) Sai.</p><p>Gọi $K $ là hình chiếu vuông góc của $ A $ lên trục $ Oy $, ta có $ K\\left(0;1;0\\right)$ và $\\overrightarrow{KA} = \\left(2;0;-1\\right)$. Khoảng cách từ $ A $ đến mặt phẳng $\\left(Q\\right)$ chứa trục $ Oy $ lớn nhất khi $\\left(Q\\right)$ vuông góc với $ KA $, tức là $\\left(Q\\right)$ nhận $\\overrightarrow{KA}$ làm vectơ pháp tuyến. Khi đó, phương trình mặt phẳng $\\left(Q\\right)$ là $ 2\\left(x-0\\right) + 0\\left(y-0\\right) - 1\\left(z-0\\right) = 0 \\Leftrightarrow 2x-z=0 $. So sánh với dạng $ 2x+by+cz+d=0 $, ta được $ b=0 $, $ c=-1 $, $ d=0 $. Vậy $ b+c+d = -1 \\neq 1$.</p><p>d) Đúng.</p><p>Khoảng cách từ $M\\left(-3;2;-2\\right)$ đến mặt phẳng $\\left(P\\right)$ là $\\mathrm{d}\\left(M,\\left(P\\right)\\right) = \\dfrac{|2\\cdot\\left(-3\\right) + \\left(-2\\right) - 3|}{\\sqrt{2^2+0^2+1^2}} = \\dfrac{11}{\\sqrt{5}} = \\dfrac{11\\sqrt{5}}{5}$.</p><p>Khoảng cách $d\\left(M, \\left(P\\right)\\right) = \\dfrac{\\left|2\\left(-3\\right) - 2 - 3\\right|}{\\sqrt{2^2 + 1^2}} = \\dfrac{11}{\\sqrt{5}} = \\dfrac{11\\sqrt{5}}{5}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251714",
+        "family_title": "Trong không gian $Oxyz $, cho điểm $ A\\left(2;1;-1\\right)$ và...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 8,
+            "family_title": "$, cho điểm $ A\\left(2;1;-1\\right)$ và $ B\\left(1...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 14
+    },
+    {
+        "id": 1251716,
+        "family_id": 1251716,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(3;4;1\\right)$, $ C\\left(5;6;7\\right)$.",
+        "options": [
+            {
+                "text": "a) Mặt phẳng trung trực của đoạn thẳng $AC $ có phương trình là $ 3x+2y+z-20=0$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Tọa độ vectơ $\\overrightarrow{BC}\\left(8;10;8\\right)$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Trọng tâm $G $ của tam giác $ ABC $ có tung độ bằng $ 4$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Tam giác $ABC$ là tam giác tù.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Trung điểm của $AC $ là $ I\\left(2; 4; 6\\right)$, $\\overrightarrow{AC} = \\left(6; 4; 2\\right) = 2\\left(3; 2; 1\\right)$, nên mặt phẳng trung trực là $ 3\\left(x-2\\right) + 2\\left(y-4\\right) + \\left(z-6\\right) = 0 \\Leftrightarrow 3x + 2y + z - 20 = 0$.</p><p>b) Sai. Ta có $\\overrightarrow{BC} = \\left(2; 2; 6\\right)$.</p><p>c) Đúng. Tung độ trọng tâm $G $ là $ y_G = \\dfrac{2 + 4 + 6}{3} = 4$.</p><p>d) Sai. Vì $AB = 6 $, $ AC = 2\\sqrt{14}$, $ BC = 2\\sqrt{11}$ và tổng bình phương hai cạnh bất kỳ đều lớn hơn bình phương cạnh còn lại ($ 36 + 44 = 80 > 56 $ ) nên $\\triangle ABC$ có cả ba góc nhọn.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251716",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $ cho các điểm...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 11,
+            "family_title": "$ cho các điểm $ A\\left(-1;2;5\\right)$, $ B\\left(...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 16
+    },
+    {
+        "id": 1251718,
+        "family_id": 1251718,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left(2;-1;3\\right)$, $ K\\left(0;1;-2\\right)$.",
+        "options": [
+            {
+                "text": "a) Vectơ $\\overrightarrow{MN} = \\left(-1;-1;-2\\right)$.",
+                "is_correct": false
+            },
+            {
+                "text": "b) Tích có hướng của hai vectơ $\\overrightarrow{MN}$ và $\\overrightarrow{MK}$ là $\\left[\\overrightarrow{MN}, \\overrightarrow{MK}\\right] = \\left(-9;1;4\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Phương trình tổng quát của mặt phẳng $\\left(MNK\\right)$ là $ 9x - y - 4z - 7 = 0$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Chiều cao của tứ diện $OMNK $ kẻ từ đỉnh $ O $ bằng $ 7$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            0,
+            1,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai. $\\overrightarrow{MN} = \\left(2 - 1; -1 - \\left(-2\\right); 3 - 1\\right) = \\left(1; 1; 2\\right)$.</p><p>b) Đúng. $\\overrightarrow{MK} = \\left(-1; 3; -3\\right) \\Rightarrow \\left[\\overrightarrow{MN}, \\overrightarrow{MK}\\right] = \\left(-9; 1; 4\\right)$.</p><p>c) Đúng. Mặt phẳng $\\left(MNK\\right)$ qua $ M\\left(1; -2; 1\\right)$ với VTPT $\\left(-9; 1; 4\\right)$ là $ 9x - y - 4z - 7 = 0$.</p><p>d) Sai. Chiều cao $h = d\\left(O, \\left(MNK\\right)\\right) = \\dfrac{|-7|}{\\sqrt{9^2 + 1 + 16}} = \\dfrac{7}{\\sqrt{98}} = \\dfrac{\\sqrt{2}}{2}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251718",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho các điểm...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 14,
+            "family_title": "$, cho các điểm $ M\\left(1;-2;1\\right)$, $ N\\left...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 18
+    },
+    {
+        "id": 1251719,
+        "family_id": 1251719,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\left(2; 0; 0\\right)$, $ C\\left(0; 0; 2\\right)$, $ D\\left(1; -1; 1\\right)$. Khi đó:",
+        "options": [
+            {
+                "text": "a) $\\overrightarrow{AB} = \\left(1; 2; 0\\right), \\overrightarrow{AC} = \\left(-1; 2; 2\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Phương trình mặt phẳng $\\left(ABC\\right): 2x - y + 2z - 4 = 0$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Khoảng cách từ điểm $D $ đến mặt phẳng $\\left(ABC\\right)$ bằng $ 3$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Mặt phẳng $(Q)$ đi qua điểm $D$ và song song với mặt phẳng $(ABC)$ có phương trình là $2x - y + 2z - 5 = 0$.",
                 "is_correct": true
             }
         ],
         "correct_option": [
             1,
             1,
-            1,
+            0,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$OM = \\sqrt{1^2 + 2^2 + 3^2} = \\sqrt{14}$ (a đúng).</p><p>Mặt phẳng $(ABC)$ cắt ba trục tại $ A(a;0;0), B(0;b;0), C(0;0;c)$ có phương trình đoạn chắn $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$ (b đúng).</p><p>Do $OABC $ là tứ diện vuông tại $ O $ có $ M $ là trực tâm $\\triangle ABC $ nên $ OM \\perp (\\alpha)$ (c đúng).</p><p>$(\\alpha): 1(x-1)+2(y-2)+3(z-3)=0 \\Leftrightarrow x+2y+3z-14=0 \\Leftrightarrow -2x-4y-6z+28=0 \\Rightarrow m+n+p=-12$ (d đúng).</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. $\\overrightarrow{AB} = \\left(1; 2; 0\\right)$ và $\\overrightarrow{AC} = \\left(-1; 2; 2\\right)$.</p><p>b) Đúng. $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(4; -2; 4\\right) = 2\\left(2; -1; 2\\right)$, qua $ B\\left(2; 0; 0\\right)$ có phương trình $ 2x - y + 2z - 4 = 0$.</p><p>c) Sai. $d\\left(D, \\left(ABC\\right)\\right) = \\dfrac{|2\\cdot 1 - \\left(-1\\right) + 2\\cdot 1 - 4|}{3} = \\dfrac{1}{3}$.</p><p>d) Đúng. Mặt phẳng $(Q)$ song song $(ABC)$ có dạng $2x - y + 2z + m = 0$ ($m \\neq -4$). Thay $D(1;-1;1)$ được $2\\cdot 1 - (-1) + 2\\cdot 1 + m = 0 \\Rightarrow m = -5$, nên $(Q): 2x - y + 2z - 5 = 0$.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q21",
-        "family_title": "$, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3...",
+        "family_key": "14.7|DS|lap_ptmp_1251719",
+        "family_title": "Trong không gian $Oxyz $ cho bốn điểm $ A\\left(1; -2; 0\\right)$...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
-        "family_label": "$, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3...",
-        "source_type": "pdf_curated",
+        "family_label": "$ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\lef...",
+        "source_type": "docx",
         "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 30,
-            "family_title": "$, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3...",
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 15,
+            "family_title": "$ cho bốn điểm $ A\\left(1; -2; 0\\right)$, $ B\\lef...",
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 19
+    },
+    {
+        "id": 1251720,
+        "family_id": 1251720,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1;3;1\\right)$, $ C\\left(2;-1;2\\right)$.",
+        "options": [
+            {
+                "text": "a) $A,B,C $ là $ 3$ điểm không thẳng hàng.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{n}=\\left(1;1;3\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Phương trình mặt phẳng $\\left(ABC\\right)$ là $ x+y+3z+7=0$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Khoảng cách từ gốc tọa độ $O(0; 0; 0)$ đến mặt phẳng $(ABC)$ bằng $\\dfrac{7}{\\sqrt{11}}$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. $\\overrightarrow{AB} = \\left(0; 3; -1\\right)$, $\\overrightarrow{AC} = \\left(1; -1; 0\\right)$ có tích có hướng $\\left(-1; -1; -3\\right) \\neq \\overrightarrow{0}$ nên không thẳng hàng.</p><p>b) Đúng. Chọn $\\overrightarrow{n} = -\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(1; 1; 3\\right)$.</p><p>c) Sai. Qua $A\\left(1; 0; 2\\right)$ có phương trình $\\left(x - 1\\right) + y + 3\\left(z - 2\\right) = 0 \\Leftrightarrow x + y + 3z - 7 = 0$.</p><p>d) Đúng. $d(O, (ABC)) = \\dfrac{|-7|}{\\sqrt{1^2+1^2+3^2}} = \\dfrac{7}{\\sqrt{11}}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251720",
+        "family_title": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1;0;2\\right)$...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 16,
+            "family_title": "$, cho ba điểm $ A\\left(1;0;2\\right)$, $ B\\left(1...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 20
+    },
+    {
+        "id": 1251721,
+        "family_id": 1251721,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left(0;1;-3\\right)$ và mặt phẳng $\\left(P\\right): x-y-3=0$. Xét tính đúng sai của các mệnh đề sau:",
+        "options": [
+            {
+                "text": "a) Điểm $A $ thuộc mặt phẳng $\\left(P\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Mặt phẳng $\\left(P\\right)$ song song với trục $ Oz$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Mặt phẳng $(\\alpha)$ đi qua $A, B$ và vuông góc với mặt phẳng $(P)$ có phương trình là $2x+2y+z-1=0$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right)$, cách $\\left(P\\right)$ một khoảng bằng $ 2\\sqrt{2}$ và cắt trục $ Ox $ tại điểm có hoành độ dương có phương trình: $\\left(Q\\right): x-y-1=0$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            0,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Thay $A\\left(1; -2; 1\\right)$ vào $\\left(P\\right): x - y - 3 = 0 $ được $ 1 - \\left(-2\\right) - 3 = 0$.</p><p>b) Đúng. $\\overrightarrow{n}_P = \\left(1; -1; 0\\right) \\perp \\overrightarrow{k} = \\left(0; 0; 1\\right)$ và $ O\\left(0; 0; 0\\right) \\notin \\left(P\\right)$ nên $\\left(P\\right) \\parallel Oz$.</p><p>c) Sai. $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(-4; -4; -2\\right) = -2\\left(2; 2; 1\\right)$, qua $ A\\left(1; -2; 1\\right)$ được $ 2x + 2y + z + 1 = 0$.</p><p>d) Sai. $\\left(Q\\right): x - y + D = 0 $ cách $\\left(P\\right)$ một khoảng $ 2\\sqrt{2} \\Leftrightarrow \\dfrac{|D+3|}{\\sqrt{2}} = 2\\sqrt{2} \\Leftrightarrow D = 1 $ hoặc $ D = -7 $. Để cắt $ Ox $ tại hoành độ dương ($-D > 0 $ ) chọn $ D = -7 $, tức $ x - y - 7 = 0$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251721",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;-2;1\\right)$...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 20,
+            "family_title": "$, cho hai điểm $ A\\left(1;-2;1\\right)$, $ B\\left...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 21
+    },
+    {
+        "id": 1251722,
+        "family_id": 1251722,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left(-1;0;1\\right)$.",
+        "options": [
+            {
+                "text": "a) Hình chiếu của điểm $M $ trên mặt phẳng $\\left(Oyz\\right)$ có tọa độ là $\\left(0;3;-1\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Tọa độ điểm $Q $ thuộc mặt phẳng $\\left(Oyz\\right)$ sao cho $ Q, M, N $ thẳng hàng là $ Q\\left(0;1;\\dfrac{1}{3}\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Cho $P\\left(5;m+1;3\\right)$. Tam giác $ MNP $ vuông tại $ N $ khi và chỉ khi $ m=1$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Gọi $\\left(\\alpha\\right)$ là mặt phẳng trung trực của đoạn $ MN $. Khi đó $\\left(\\alpha\\right)$ có phương trình: $ 3x + 3y - 2z + 6 = 0$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            0,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Hình chiếu vuông góc của $M\\left(2; 3; -1\\right)$ lên $\\left(Oyz\\right)$ có tọa độ là $\\left(0; 3; -1\\right)$.</p><p>b) Đúng. Với $Q\\left(0; y; z\\right) \\in \\left(Oyz\\right)$, ta có $\\overrightarrow{MN} = \\left(-3; -3; 2\\right)$ và $\\overrightarrow{MQ} = \\left(-2; y - 3; z + 1\\right)$.</p><p>Ba điểm $Q, M, N $ thẳng hàng khi $\\dfrac{-2}{-3} = \\dfrac{y - 3}{-3} = \\dfrac{z + 1}{2} \\Leftrightarrow \\begin{cases} y - 3 = -2 \\\\ z + 1 = \\dfrac{4}{3} \\end{cases} \\Leftrightarrow \\begin{cases} y = 1 \\\\ z = \\dfrac{1}{3} \\end{cases}$, suy ra $ Q\\left(0; 1; \\dfrac{1}{3}\\right)$.</p><p>c) Sai. $\\overrightarrow{NM} = \\left(3; 3; -2\\right)$, $\\overrightarrow{NP} = \\left(6; m + 1; 2\\right)$; tam giác $ MNP $ vuông tại $ N \\Leftrightarrow 3\\cdot 6 + 3\\left(m + 1\\right) + \\left(-2\\right)\\cdot 2 = 0 \\Leftrightarrow 3m + 17 = 0 \\Leftrightarrow m = -\\dfrac{17}{3} \\neq 1$.</p><p>d) Sai. Trung điểm của $MN $ là $ I\\left(\\dfrac{1}{2}; \\dfrac{3}{2}; 0\\right)$, VTPT $\\overrightarrow{MN} = \\left(-3; -3; 2\\right)$, mặt phẳng trung trực là $-3\\left(x - \\dfrac{1}{2}\\right) - 3\\left(y - \\dfrac{3}{2}\\right) + 2z = 0 \\Leftrightarrow 3x + 3y - 2z - 6 = 0$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251722",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ M\\left(2;3;-1\\right)$...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 22,
+            "family_title": "$, cho hai điểm $ M\\left(2;3;-1\\right)$, $ N\\left...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 22
+    },
+    {
+        "id": 1251724,
+        "family_id": 1251724,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(5;2;3\\right)$ và mặt phẳng $\\left(P\\right): 2x-y+z-4=0$.",
+        "options": [
+            {
+                "text": "a) $\\mathrm{d}\\left(A,\\left(P\\right)\\right) > \\mathrm{d}\\left(B,\\left(P\\right)\\right)$.",
+                "is_correct": false
+            },
+            {
+                "text": "b) Mặt phẳng trung trực của đoạn thẳng $AB $ có phương trình là: $ 2x+y+z-9=0$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Mặt phẳng $\\left(P\\right)$ cắt trục $ Ox $ tại điểm có hoành độ bằng $ 3$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A,B $ và vuông góc với mặt phẳng $\\left(P\\right)$ có phương trình là $\\left(Q\\right): x-2z+1=0$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            0,
+            1,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $\\mathrm{d}\\left(A,\\left(P\\right)\\right) = \\dfrac{|2\\left(1\\right) - 0 + 1 - 4|}{\\sqrt{2^2+\\left(-1\\right)^2+1^2}} = \\dfrac{1}{\\sqrt{6}}$.</p><p>$\\mathrm{d}\\left(B,\\left(P\\right)\\right) = \\dfrac{|2\\left(5\\right) - 2 + 3 - 4|}{\\sqrt{2^2+\\left(-1\\right)^2+1^2}} = \\dfrac{7}{\\sqrt{6}}$.</p><p>Do đó $\\mathrm{d}\\left(A,\\left(P\\right)\\right) < \\mathrm{d}\\left(B,\\left(P\\right)\\right)$.</p><p>b) Đúng.</p><p>Gọi $I $ là trung điểm của $ AB $, ta có $ I\\left(3;1;2\\right)$.</p><p>$\\overrightarrow{AB} = \\left(4;2;2\\right) = 2\\left(2;1;1\\right)$.</p><p>Mặt phẳng trung trực của $AB $ đi qua $ I\\left(3;1;2\\right)$ và nhận $\\overrightarrow{n} = \\left(2;1;1\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng là: $2\\left(x-3\\right) + 1\\left(y-1\\right) + 1\\left(z-2\\right) = 0 \\Leftrightarrow 2x+y+z-9=0$.</p><p>c) Sai.</p><p>Giao điểm của $\\left(P\\right)$ và trục $ Ox $ có tọa độ dạng $ M\\left(x;0;0\\right)$.</p><p>Thay vào phương trình $\\left(P\\right)$ ta được: $ 2x - 0 + 0 - 4 = 0 \\Leftrightarrow x = 2$.</p><p>Vậy $\\left(P\\right)$ cắt trục $ Ox $ tại điểm có hoành độ bằng $ 2$.</p><p>d) Đúng.</p><p>Mặt phẳng $\\left(P\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_P = \\left(2;-1;1\\right)$.</p><p>Vectơ chỉ phương của $AB $ là $\\overrightarrow{u} = \\dfrac{1}{2}\\overrightarrow{AB} = \\left(2;1;1\\right)$.</p><p>Vì $\\left(Q\\right)$ đi qua $ A, B $ và vuông góc với $\\left(P\\right)$ nên $\\left(Q\\right)$ nhận $\\overrightarrow{n}_Q = \\left[\\overrightarrow{u}, \\overrightarrow{n}_P\\right] = \\left(2;0;-4\\right) = 2\\left(1;0;-2\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng $\\left(Q\\right)$ đi qua $ A\\left(1;0;1\\right)$ là: $ 1\\left(x-1\\right) - 2\\left(z-1\\right) = 0 \\Leftrightarrow x - 2z + 1 = 0$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251724",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;0;1\\right)$...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 25,
+            "family_title": "$, cho hai điểm $ A\\left(1;0;1\\right)$, $ B\\left(...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 24
+    },
+    {
+        "id": 1251725,
+        "family_id": 1251725,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1;0;0\\right), B\\left(0;0;1\\right), C\\left(2;1;1\\right)$. Xét tính đúng sai của các mệnh đề:",
+        "options": [
+            {
+                "text": "a) Diện tích của tam giác $ABC $ bằng $\\dfrac{\\sqrt{6}}{2}$ (đvdt).",
+                "is_correct": true
+            },
+            {
+                "text": "b) Gọi $D\\left(x;y;z\\right)$ sao cho tứ giác $ ABCD $ là một hình bình hành khi đó $ x+y+z=3$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Độ dài đường cao của tam giác $ABC $ hạ từ $ A $ bằng $ AH = \\dfrac{\\sqrt{30}}{5}$ (đơn vị dài).",
+                "is_correct": true
+            },
+            {
+                "text": "d) Thể tích của khối chóp $SABCD $ với đỉnh $ S\\left(0;3;4\\right)$ bằng $ 2$ (đvtt).",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB}=\\left(-1;0;1\\right)$, $\\overrightarrow{AC}=\\left(1;1;1\\right)$, $\\overrightarrow{BC}=\\left(2;1;0\\right)$.</p><p>a) Đúng.</p><p>Ta có $\\left[\\overrightarrow{AB},\\overrightarrow{AC}\\right] = \\left(-1;2;-1\\right)$.</p><p>Diện tích tam giác $ABC $ là $ S = \\dfrac{1}{2}|\\left[\\overrightarrow{AB},\\overrightarrow{AC}\\right]| = \\dfrac{1}{2}\\sqrt{\\left(-1\\right)^2+2^2+\\left(-1\\right)^2} = \\dfrac{\\sqrt{6}}{2}$.</p><p>b) Sai.</p><p>Tứ giác $ABCD $ là hình bình hành khi và chỉ khi $\\overrightarrow{AD} = \\overrightarrow{BC}$.</p><p>Ta có $\\overrightarrow{AD} = \\left(x-1;y;z\\right)$.</p><p>Suy ra $\\left\\{\\begin{array}{l}x-1=2\\\\y=1\\\\z=0\\end{array}\\right.$$\\Leftrightarrow \\left\\{\\begin{array}{l}x=3\\\\y=1\\\\z=0\\end{array}\\right.$.</p><p>Khi đó $x+y+z = 3+1+0 = 4 \\neq 3$.</p><p>c) Đúng.</p><p>Ta có $BC = |\\overrightarrow{BC}| = \\sqrt{2^2+1^2+0^2} = \\sqrt{5}$.</p><p>Độ dài đường cao $AH $ của tam giác $ ABC $ là $ AH = \\dfrac{2S}BC = \\dfrac{\\sqrt{6}}{\\sqrt{5}} = \\dfrac{\\sqrt{30}}{5}$.</p><p>d) Sai.</p><p>Diện tích hình bình hành $ABCD $ là $ S_{ABCD} = 2S_{ABC} = \\sqrt{6}$.</p><p>Mặt phẳng $\\left(ABCD\\right)$ đi qua $ A\\left(1;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left[\\overrightarrow{AB},\\overrightarrow{AC}\\right] = \\left(-1;2;-1\\right)$.</p><p>Phương trình mặt phẳng $\\left(ABCD\\right)$ là $-\\left(x-1\\right)+2y-z=0 \\Leftrightarrow -x+2y-z+1=0$.</p><p>Khoảng cách từ $S\\left(0;3;4\\right)$ đến mặt phẳng $\\left(ABCD\\right)$ là $ h = \\dfrac{|-0+2\\cdot 3-4+1|}{\\sqrt{\\left(-1\\right)^2+2^2+\\left(-1\\right)^2}} = \\dfrac{3}{\\sqrt{6}} = \\dfrac{\\sqrt{6}}{2}$.</p><p>Thể tích khối chóp $S.ABCD $ là $ V = \\dfrac{1}{3}S_{ABCD}\\cdot h = \\dfrac{1}{3}\\sqrt{6}\\cdot \\dfrac{\\sqrt{6}}{2} = 1 \\neq 2$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|lap_ptmp_1251725",
+        "family_title": "Cho $ 3 $ điểm...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 27,
+            "family_title": "Trong hệ trục $Oxyz $, cho $ 3 $ điểm $ A\\left(1...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 25
     },
     {
         "id": 1251731,
@@ -1975,19 +1689,19 @@
         "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;2)$, $ B(0;2;1)$ và mặt phẳng $(P): ay + bz = 0 $ ($ a, b \\neq 0$). Xét tính đúng sai của các khẳng định sau:",
         "options": [
             {
-                "text": "$Ox \\subset (P)$.",
+                "text": "a) $Ox \\subset (P)$.",
                 "is_correct": true
             },
             {
-                "text": "$\\overrightarrow{AB} = (1;0;1)$.",
+                "text": "b) $\\overrightarrow{AB} = (1;0;1)$.",
                 "is_correct": false
             },
             {
-                "text": "Nếu $d(A; (P)) = 2\\sqrt{2}$ thì $ b = 2a$.",
+                "text": "c) Nếu $d(A; (P)) = 2\\sqrt{2}$ thì $ b = 2a$.",
                 "is_correct": false
             },
             {
-                "text": "Nếu $a^2 + b^2 = 8 $ thì $ d(B; (P))$ đạt giá trị lớn nhất bằng $\\sqrt{5}$.",
+                "text": "d) Nếu $a^2 + b^2 = 8 $ thì $ d(B; (P))$ đạt giá trị lớn nhất bằng $\\sqrt{5}$.",
                 "is_correct": true
             }
         ],
@@ -1999,8 +1713,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mọi điểm $(x;0;0) \\in Ox $ đều thỏa $ a\\cdot 0 + b\\cdot 0 = 0 $ nên $ Ox \\subset (P)$ (a đúng).</p><p>$\\overrightarrow{AB} = (-1;0;-1) \\neq (1;0;1)$ (b sai).</p><p>$d(A,(P)) = \\dfrac{|2a+2b|}{\\sqrt{a^2+b^2}} = 2\\sqrt{2} \\Leftrightarrow (a-b)^2 = 0 \\Leftrightarrow b = a$ (c sai).</p><p>$d(B,(P)) = \\dfrac{|2a+b|}{\\sqrt{8}} \\le \\dfrac{\\sqrt{(2^2+1^2)(a^2+b^2)}}{\\sqrt{8}} = \\sqrt{5}$ (d đúng).</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q22",
-        "family_title": "$, cho hai điểm $ A(1;2;2)$, $ B(0;2;1)$ và mặt p...",
+        "family_key": "14.7|DS|lap_ptmp_1251731",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;2)$, $ B(0;2;1)$...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho hai điểm $ A(1;2;2)$, $ B(0;2;1)$ và mặt p...",
         "source_type": "pdf_curated",
@@ -2011,23 +1725,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 31
     },
     {
         "id": 1251732,
@@ -2046,19 +1762,19 @@
         "question_text": "Trong không gian $Oxyz $, cho các điểm $ A(-1;-2;0)$, $ B(0;-4;0)$ và $ C(0;0;-3)$. Xét tính đúng sai của các khẳng định sau:",
         "options": [
             {
-                "text": "$(OAB) \\parallel (Oxy)$.",
+                "text": "a) $(OAB) \\parallel (Oxy)$.",
                 "is_correct": false
             },
             {
-                "text": "Vectơ pháp tuyến của mặt phẳng $(OAB)$ cùng phương với vectơ $\\overrightarrow{OC}$.",
+                "text": "b) Vectơ pháp tuyến của mặt phẳng $(OAB)$ cùng phương với vectơ $\\overrightarrow{OC}$.",
                 "is_correct": true
             },
             {
-                "text": "Mặt phẳng trung trực của $AB $ đi qua điểm $ I(-0{,}5; 1; 0)$.",
+                "text": "c) Mặt phẳng trung trực của $AB $ đi qua điểm $ I(-0{,}5; 1; 0)$.",
                 "is_correct": false
             },
             {
-                "text": "Có $2 $ mặt phẳng đi qua $ A $ và gốc tọa độ $ O $ mà cách đều hai điểm $ B $ và $ C$.",
+                "text": "d) Có $2 $ mặt phẳng đi qua $ A $ và gốc tọa độ $ O $ mà cách đều hai điểm $ B $ và $ C$.",
                 "is_correct": true
             }
         ],
@@ -2070,8 +1786,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Do $A, B \\in (Oxy)$ nên $(OAB)$ trùng với $(Oxy)$, không song song (a sai).</p><p>$(OAB) \\equiv (Oxy)$ có VTPT cùng phương $\\overrightarrow{OC} = (0;0;-3)$ (b đúng).</p><p>Trung điểm $AB $ là $ M(-0{,}5;-3;0)$, $\\overrightarrow{AB}=(1;-2;0) \\Rightarrow $ mp trung trực là $ x-2y-5{,}5=0 $, không qua $ I(-0{,}5;1;0)$ (c sai).</p><p>Mặt phẳng qua $O, A $ cách đều $ B, C $ gồm $ 1 $ mặt phẳng song song $ BC $ và $ 1 $ mặt phẳng đi qua trung điểm $ BC $, nên có $ 2$ mặt phẳng (d đúng).</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_oxyz__q23",
-        "family_title": "$, cho các điểm $ A(-1;-2;0)$, $ B(0;-4;0)$ và $...",
+        "family_key": "14.7|DS|lap_ptmp_1251732",
+        "family_title": "Trong không gian $Oxyz $, cho các điểm $ A(-1;-2;0)$...",
         "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "family_label": "$, cho các điểm $ A(-1;-2;0)$, $ B(0;-4;0)$ và $...",
         "source_type": "pdf_curated",
@@ -2082,23 +1798,25 @@
             "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
             "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "cluster_key": "14.7|DS|dung_sai_tong_hop_oxyz",
-        "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz",
+        "cluster_key": "14.7|DS|dung_sai_lap_ptmp_tu_diem",
+        "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP từ tọa độ các điểm",
         "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, tính khoảng cách hoặc góc giữa mặt phẳng với mặt phẳng/trục tọa độ."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, khoảng cách và góc (lưu ý $\\sin $ góc giữa trục và mặt phẳng hay $\\cos$ góc giữa hai mặt phẳng)."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 32
     },
     {
         "id": 1251733,
@@ -2141,8 +1859,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-1; 3; 1\\right)$ và $\\overrightarrow{AD} = \\left(1; 0; -2\\right)$.</p><p>• Ý a) sai vì $\\overrightarrow{AB} \\cdot \\overrightarrow{AD} = \\left(-1\\right)\\cdot 1 + 3\\cdot 0 + 1\\cdot\\left(-2\\right) = -3 < 0$, nên góc giữa hai vectơ là góc tù.</p><p>• Ý b) đúng. Ta có $\\overrightarrow{A'B'} = \\overrightarrow{AB} = \\left(-1; 3; 1\\right)$. Suy ra $ B' = A' + \\overrightarrow{AB} = \\left(0-1; 1+3; 2+1\\right) = \\left(-1; 4; 3\\right)$.</p><p>• Ý c) đúng vì $\\overrightarrow{AD} = (2-1; -1-\\left(-1\\right); 1-3) = \\left(1; 0; -2\\right)$.</p><p>• Ý d) sai. Ta tìm tọa độ $C $ và $ D'$. $\\overrightarrow{BC} = \\overrightarrow{AD} = \\left(1; 0; -2\\right) \\Rightarrow C = B + \\overrightarrow{AD} = \\left(0+1; 2+0; 4-2\\right) = \\left(1; 2; 2\\right)$. $\\overrightarrow{A'D'} = \\overrightarrow{AD} = \\left(1; 0; -2\\right) \\Rightarrow D' = A' + \\overrightarrow{AD} = \\left(0+1; 1+0; 2-2\\right) = \\left(1; 1; 0\\right)$. Mặt phẳng $\\left(CB'D'\\right)$ đi qua $ C\\left(1;2;2\\right)$, $ B'\\left(-1;4;3\\right)$, $ D'\\left(1;1;0\\right)$. $\\overrightarrow{CB'} = \\left(-2; 2; 1\\right)$, $\\overrightarrow{CD'} = \\left(0; -1; -2\\right)$. Vectơ pháp tuyến $\\overrightarrow{n} = \\left[\\overrightarrow{CB'}, \\overrightarrow{CD'}\\right] = (-4 - \\left(-1\\right); 0 - 4; 2 - 0) = \\left(-3; -4; 2\\right)$. Phương trình mặt phẳng $\\left(CB'D'\\right)$ là: $-3\\left(x-1\\right) - 4\\left(y-2\\right) + 2\\left(z-2\\right) = 0 \\Leftrightarrow -3x - 4y + 2z + 7 = 0 \\Leftrightarrow 3x + 4y - 2z - 7 = 0 $. Đồng nhất với dạng $ ax+by+cz-7=0 $, ta được $ a=3, b=4, c=-2 $. Khi đó $ a+b-c = 3 + 4 - \\left(-2\\right) = 9 \\neq 10$.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian__q01",
-        "family_title": "$, cho hình hộp $ ABCD.A'B'C'D'$ có tọa độ các đỉ...",
+        "family_key": "14.7|DS|hinh_kg_1251733",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho hình hộp...",
         "family_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
         "family_label": "$, cho hình hộp $ ABCD.A'B'C'D'$ có tọa độ các đỉ...",
         "source_type": "docx",
@@ -2171,7 +1889,9 @@
         ],
         "cluster_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian",
         "cluster_title": "Đúng/Sai tổng hợp: Hình hộp, hình chóp gắn hệ Oxyz",
-        "cluster_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách."
+        "cluster_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
+        "cluster_order": 5,
+        "family_order": 33
     },
     {
         "id": 1251734,
@@ -2214,8 +1934,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. $A\\left(0; 0; 0\\right)$, $ B\\left(1; 0; 0\\right)$, $ D\\left(0; 2; 0\\right)$, $ S\\left(0; 0; 3\\right)$, hình chữ nhật $ ABCD $ nên $ C\\left(1; 2; 0\\right)$.</p><p>b) Sai. $\\overrightarrow{SC} = \\left(1; 2; -3\\right)$ và $\\overrightarrow{BD} = \\left(-1; 2; 0\\right)$ nên $\\left[\\overrightarrow{SC}, \\overrightarrow{BD}\\right] = \\left(6; 3; 4\\right)$.</p><p>c) Đúng. Mặt phẳng $\\left(P\\right)$ qua $ S\\left(0; 0; 3\\right)$ với VTPT $\\left(6; 3; 4\\right)$ là $ 6x + 3y + 4z - 12 = 0$.</p><p>d) Sai. $d\\left(BD, \\left(P\\right)\\right) = d\\left(B, \\left(P\\right)\\right) = \\dfrac{|6 - 12|}{\\sqrt{6^2 + 3^2 + 4^2}} = \\dfrac{6}{\\sqrt{61}}$.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian__q02",
-        "family_title": "Cho hình chóp $S.ABCD $ có đáy $ABCD $ là hình ch...",
+        "family_key": "14.7|DS|hinh_kg_1251734",
+        "family_title": "Cho hình chóp $S.ABCD $ có đáy $ABCD $ là hình chữ nhật và cạnh...",
         "family_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
         "family_label": "Cho hình chóp $S.ABCD $ có đáy $ABCD $ là hình ch...",
         "source_type": "docx",
@@ -2245,7 +1965,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Đừng quên dấu căn ở mẫu khi tính khoảng cách trong không gian."
             }
-        ]
+        ],
+        "cluster_order": 5,
+        "family_order": 34
     },
     {
         "id": 1251735,
@@ -2261,22 +1983,22 @@
         "chuyen_de_id": 14,
         "question_type": "true_false",
         "difficulty": "VD",
-        "question_text": "[[HINH]]Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $ 3 $. Chọn hệ trục tọa độ $ Oxyz $ sao cho $ A(0;0;0)$, $ B(3;0;0)$, $ D(0;3;0)$, $ A'(0;0;3)$. Gọi $ M $ là trung điểm của $ BB'$ và $ I $ là tâm của hình vuông $ CDD'C'$. Xét tính đúng sai của các khẳng định sau:",
+        "question_text": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $ 3 $. Chọn hệ trục tọa độ $ Oxyz $ sao cho $ A(0;0;0)$, $ B(3;0;0)$, $ D(0;3;0)$, $ A'(0;0;3)$. Gọi $ M $ là trung điểm của $ BB'$ và $ I $ là tâm của hình vuông $ CDD'C'$. Xét tính đúng sai của các khẳng định sau:\n[[HINH]]",
         "options": [
             {
-                "text": "Tọa độ điểm $I $ là $(1{,}5; 3; 3)$.",
+                "text": "a) Tọa độ điểm $I $ là $(1{,}5; 3; 3)$.",
                 "is_correct": false
             },
             {
-                "text": "Phương trình mặt phẳng $(AMI)$ là $ 2x + y - 4 = 0$.",
+                "text": "b) Phương trình mặt phẳng $(AMI)$ là $ 2x + y - 4 = 0$.",
                 "is_correct": false
             },
             {
-                "text": "Góc giữa mặt phẳng $(AMI)$ và mặt phẳng $(BCC'B')$ nhỏ hơn $ 65^\\circ$.",
+                "text": "c) Mặt phẳng $(AMI)$ vuông góc với mặt phẳng $(Q): x + 2y + z - 5 = 0$.",
                 "is_correct": true
             },
             {
-                "text": "Mặt phẳng $(AMI)$ chia khối lập phương thành hai phần có thể tích $ V_1 $ (chứa $ A'$) và $ V_2 $ thỏa mãn $ 3V_1 = 5V_2$.",
+                "text": "d) Khoảng cách từ đỉnh $A'$ đến mặt phẳng $(AMI)$ bằng $\\dfrac{12}{\\sqrt{21}}$.",
                 "is_correct": true
             }
         ],
@@ -2286,10 +2008,10 @@
             1,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tâm hình vuông $CDD'C'$ là $ I(1{,}5; 3; 1{,}5) \\Rightarrow$ a) sai.</p><p>Ta có $\\overrightarrow{AM} = (3;0;1{,}5)$, $\\overrightarrow{AI} = (1{,}5;3;1{,}5) \\Rightarrow \\vec{n}_{AMI} = (2;1;-4)$, nên $(AMI): 2x + y - 4z = 0 \\Rightarrow$ b) sai.</p><p>$(BCC'B')$ có VTPT $(1;0;0) \\Rightarrow \\cos\\alpha = \\dfrac{2}{\\sqrt{21}} \\Rightarrow \\alpha \\approx 64{,}12^\\circ < 65^\\circ \\Rightarrow$ c) đúng.</p><p>Giao điểm trên $AA', BB', CC', DD'$ có cao độ $ 0; \\dfrac{3}{2}; \\dfrac{9}{4}; \\dfrac{3}{4} \\Rightarrow V_2 = 9\\cdot\\dfrac{9}{8} = \\dfrac{81}{8}$, $ V_1 = \\dfrac{135}{8} \\Rightarrow 3V_1 = 5V_2 \\Rightarrow$ d) đúng.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tâm hình vuông $CDD'C'$ là $I(1{,}5; 3; 1{,}5) \\Rightarrow$ a) sai.</p><p>Ta có $\\overrightarrow{AM} = (3;0;1{,}5)$, $\\overrightarrow{AI} = (1{,}5;3;1{,}5) \\Rightarrow \\vec{n}_{AMI} = (2;1;-4)$, nên $(AMI): 2x + y - 4z = 0 \\Rightarrow$ b) sai.</p><p>Ta có $\\vec{n}_{AMI}\\cdot\\vec{n}_Q = 2\\cdot 1 + 1\\cdot 2 + (-4)\\cdot 1 = 0 \\Rightarrow (AMI) \\perp (Q) \\Rightarrow$ c) đúng.</p><p>Khoảng cách từ $A'(0;0;3)$ đến $(AMI)$ là $d(A',(AMI)) = \\dfrac{|-12|}{\\sqrt{2^2+1^2+(-4)^2}} = \\dfrac{12}{\\sqrt{21}} \\Rightarrow$ d) đúng.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian__q03",
-        "family_title": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $ 3 $. C...",
+        "family_key": "14.7|DS|hinh_kg_1251735",
+        "family_title": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $ 3 $. Chọn hệ trục tọa...",
         "family_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
         "family_label": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $ 3 $. C...",
         "source_type": "pdf_curated",
@@ -2319,7 +2041,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Đừng quên dấu căn ở mẫu khi tính khoảng cách trong không gian."
             }
-        ]
+        ],
+        "cluster_order": 5,
+        "family_order": 35
     },
     {
         "id": 1251736,
@@ -2335,22 +2059,22 @@
         "chuyen_de_id": 14,
         "question_type": "true_false",
         "difficulty": "VD",
-        "question_text": "[[HINH]]Trong không gian $Oxyz $, cho hình hộp chữ nhật $ ABCD.A'B'C'D'$ có đỉnh $ A $ trùng với gốc tọa độ và các đỉnh $ B, D, A'$ tương ứng thuộc các tia $ Ox, Oy, Oz $. Biết $ AB = 2a $, $ AD = 3a $, $ AA' = 4a $ ($ a > 0 $). Gọi $ M, N, P $ lần lượt là các điểm thuộc các tia $ AB, AD, AA'$ sao cho $ AM = a $, $ AN = 2a $, $ AP = 3a$. Xét tính đúng sai của các khẳng định sau:",
+        "question_text": "Trong không gian $Oxyz $, cho hình hộp chữ nhật $ ABCD.A'B'C'D'$ có đỉnh $ A $ trùng với gốc tọa độ và các đỉnh $ B, D, A'$ tương ứng thuộc các tia $ Ox, Oy, Oz $. Biết $ AB = 2a $, $ AD = 3a $, $ AA' = 4a $ ($ a > 0 $). Gọi $ M, N, P $ lần lượt là các điểm thuộc các tia $ AB, AD, AA'$ sao cho $ AM = a $, $ AN = 2a $, $ AP = 3a$. Xét tính đúng sai của các khẳng định sau:\n[[HINH]]",
         "options": [
             {
-                "text": "Vectơ $\\overrightarrow{PN}$ có tọa độ là $(0; 2a; 3a)$.",
+                "text": "a) Vectơ $\\overrightarrow{PN}$ có tọa độ là $(0; 2a; 3a)$.",
                 "is_correct": false
             },
             {
-                "text": "Tọa độ điểm $C'$ là $(2a; 3a; 4a)$.",
+                "text": "b) Tọa độ điểm $C'$ là $(2a; 3a; 4a)$.",
                 "is_correct": true
             },
             {
-                "text": "Phương trình mặt phẳng $(MNP)$ là $ 6x + 2y + 3z - 6a = 0$.",
+                "text": "c) Phương trình mặt phẳng $(MNP)$ là $ 6x + 2y + 3z - 6a = 0$.",
                 "is_correct": false
             },
             {
-                "text": "Khoảng cách từ $C'$ đến mặt phẳng $(MNP)$ bằng $\\dfrac{23a}{7}$.",
+                "text": "d) Khoảng cách từ $C'$ đến mặt phẳng $(MNP)$ bằng $\\dfrac{23a}{7}$.",
                 "is_correct": true
             }
         ],
@@ -2362,8 +2086,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $P(0;0;3a)$, $ N(0;2a;0) \\Rightarrow \\overrightarrow{PN} = (0; 2a; -3a) \\Rightarrow$ a) sai.</p><p>Theo quy tắc hình hộp, $C'(2a; 3a; 4a) \\Rightarrow$ b) đúng.</p><p>Mặt phẳng đoạn chắn $(MNP): \\dfrac{x}{a} + \\dfrac{y}{2a} + \\dfrac{z}{3a} = 1 \\Leftrightarrow 6x + 3y + 2z - 6a = 0 \\Rightarrow$ c) sai.</p><p>$d(C',(MNP)) = \\dfrac{|6(2a) + 3(3a) + 2(4a) - 6a|}{\\sqrt{6^2+3^2+2^2}} = \\dfrac{23a}{7} \\Rightarrow$ d) đúng.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian__q04",
-        "family_title": "$, cho hình hộp chữ nhật $ ABCD.A'B'C'D'$ có đỉnh...",
+        "family_key": "14.7|DS|hinh_kg_1251736",
+        "family_title": "Trong không gian $Oxyz $, cho hình hộp chữ nhật $ ABCD.A'B'C'D'$...",
         "family_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
         "family_label": "$, cho hình hộp chữ nhật $ ABCD.A'B'C'D'$ có đỉnh...",
         "source_type": "pdf_curated",
@@ -2393,7 +2117,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Đừng quên dấu căn ở mẫu khi tính khoảng cách trong không gian."
             }
-        ]
+        ],
+        "cluster_order": 5,
+        "family_order": 36
     },
     {
         "id": 1251737,
@@ -2409,22 +2135,22 @@
         "chuyen_de_id": 14,
         "question_type": "true_false",
         "difficulty": "VD",
-        "question_text": "[[HINH]]Trong không gian $Oxyz $, cho hình chóp $ S.ABCD $ có đáy là hình chữ nhật và các điểm $ A(0;0;0)$, $ B(a;0;0)$, $ D(0;b;0)$, $ S(0;0;c)$ với $ a, b, c $ là các số dương. Gọi $ G $ là trọng tâm tam giác $ SAB$. Xét tính đúng sai của các khẳng định sau:",
+        "question_text": "Trong không gian $Oxyz $, cho hình chóp $ S.ABCD $ có đáy là hình chữ nhật và các điểm $ A(0;0;0)$, $ B(a;0;0)$, $ D(0;b;0)$, $ S(0;0;c)$ với $ a, b, c $ là các số dương. Gọi $ G $ là trọng tâm tam giác $ SAB$. Xét tính đúng sai của các khẳng định sau:\n[[HINH]]",
         "options": [
             {
-                "text": "Độ dài đoạn thẳng $BD $ bằng $ a^2 + b^2$.",
+                "text": "a) Độ dài đoạn thẳng $BD $ bằng $ a^2 + b^2$.",
                 "is_correct": false
             },
             {
-                "text": "Tọa độ trung điểm của đoạn thẳng $BD $ là $\\left(\\dfrac{a}{2}; \\dfrac{b}{2}; 0\\right)$.",
+                "text": "b) Tọa độ trung điểm của đoạn thẳng $BD $ là $\\left(\\dfrac{a}{2}; \\dfrac{b}{2}; 0\\right)$.",
                 "is_correct": true
             },
             {
-                "text": "Phương trình mặt phẳng $(SBD)$ là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} - 1 = 0$.",
+                "text": "c) Phương trình mặt phẳng $(SBD)$ là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} - 1 = 0$.",
                 "is_correct": true
             },
             {
-                "text": "Khoảng cách từ điểm $G $ đến mặt phẳng $(SBD)$ bằng $\\dfrac{abc}{3\\sqrt{a^2b^2 + b^2c^2 + c^2a^2}}$.",
+                "text": "d) Khoảng cách từ điểm $G $ đến mặt phẳng $(SBD)$ bằng $\\dfrac{abc}{3\\sqrt{a^2b^2 + b^2c^2 + c^2a^2}}$.",
                 "is_correct": true
             }
         ],
@@ -2436,8 +2162,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$BD = \\sqrt{a^2 + b^2} \\neq a^2 + b^2 \\Rightarrow$ a) sai.</p><p>Trung điểm $BD $ có tọa độ $\\left(\\dfrac{a}{2}; \\dfrac{b}{2}; 0\\right) \\Rightarrow$ b) đúng.</p><p>Mặt phẳng $(SBD)$ qua $ B(a;0;0), D(0;b;0), S(0;0;c)$ có phương trình đoạn chắn $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}-1=0 \\Rightarrow$ c) đúng.</p><p>$G\\left(\\dfrac{a}{3};0;\\dfrac{c}{3}\\right) \\Rightarrow d(G,(SBD)) = \\dfrac{\\left|\\frac{1}{3}+0+\\frac{1}{3}-1\\right|}{\\sqrt{\\frac{1}{a^2}+\\frac{1}{b^2}+\\frac{1}{c^2}}} = \\dfrac{abc}{3\\sqrt{a^2b^2+b^2c^2+c^2a^2}} \\Rightarrow$ d) đúng.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian__q05",
-        "family_title": "$, cho hình chóp $ S.ABCD $ có đáy là hình chữ nh...",
+        "family_key": "14.7|DS|hinh_kg_1251737",
+        "family_title": "Trong không gian $Oxyz $, cho hình chóp $ S.ABCD $ có đáy là hìn...",
         "family_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
         "family_label": "$, cho hình chóp $ S.ABCD $ có đáy là hình chữ nh...",
         "source_type": "pdf_curated",
@@ -2467,7 +2193,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Đừng quên dấu căn ở mẫu khi tính khoảng cách trong không gian."
             }
-        ]
+        ],
+        "cluster_order": 5,
+        "family_order": 37
     },
     {
         "id": 1251738,
@@ -2486,19 +2214,19 @@
         "question_text": "Trong không gian $Oxyz $, cho bốn điểm $ A(-2;6;3)$, $ B(1;0;6)$, $ C(0;2;-1)$ và $ D(1;4;0)$. Xét tính đúng sai của các khẳng định sau:",
         "options": [
             {
-                "text": "Điểm $B $ nằm trên mặt phẳng $(Oxz)$.",
+                "text": "a) Điểm $B $ nằm trên mặt phẳng $(Oxz)$.",
                 "is_correct": true
             },
             {
-                "text": "Mặt phẳng $(BCD)$ có một vectơ pháp tuyến là $\\vec{n} = (8;-3;2)$.",
+                "text": "b) Mặt phẳng $(BCD)$ có một vectơ pháp tuyến là $\\vec{n} = (8;-3;2)$.",
                 "is_correct": false
             },
             {
-                "text": "Chiều cao $AH $ của tứ diện $ ABCD $ bằng $\\dfrac{36}{\\sqrt{77}}$.",
+                "text": "c) Chiều cao $AH $ của tứ diện $ ABCD $ bằng $\\dfrac{36}{\\sqrt{77}}$.",
                 "is_correct": true
             },
             {
-                "text": "Mặt phẳng chứa $AB $ và song song với $ CD $ có phương trình là $ x - z + 5 = 0$.",
+                "text": "d) Mặt phẳng chứa $AB $ và song song với $ CD $ có phương trình là $ x - z + 5 = 0$.",
                 "is_correct": true
             }
         ],
@@ -2510,8 +2238,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Do $y_B = 0 $ nên $ B(1;0;6) \\in (Oxz) \\Rightarrow$ a) đúng.</p><p>$\\overrightarrow{BC}=(-1;2;-7)$, $\\overrightarrow{BD}=(0;4;-6) \\Rightarrow [\\overrightarrow{BC},\\overrightarrow{BD}] = (16;-6;-4) = 2(8;-3;-2) \\Rightarrow$ b) sai.</p><p>$(BCD): 8x - 3y - 2z + 4 = 0 \\Rightarrow AH = d(A,(BCD)) = \\dfrac{|8(-2)-3(6)-2(3)+4|}{\\sqrt{64+9+4}} = \\dfrac{36}{\\sqrt{77}} \\Rightarrow$ c) đúng.</p><p>$[\\overrightarrow{AB},\\overrightarrow{CD}] = (-12;0;12) = -12(1;0;-1)$, qua $ B(1;0;6)$ cho $ x - z + 5 = 0 \\Rightarrow$ d) đúng.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_tong_hop_hinh_khong_gian__q06",
-        "family_title": "$, cho bốn điểm $ A(-2;6;3)$, $ B(1;0;6)$, $ C(0...",
+        "family_key": "14.7|DS|hinh_kg_1251738",
+        "family_title": "Trong không gian $Oxyz $, cho bốn điểm $ A(-2;6;3)$, $ B(1;0;6)$...",
         "family_description": "Xác định tọa độ các đỉnh trên hệ trục Oxyz rồi kiểm tra song song, vuông góc, phương trình mp và khoảng cách.",
         "family_label": "$, cho bốn điểm $ A(-2;6;3)$, $ B(1;0;6)$, $ C(0...",
         "source_type": "pdf_curated",
@@ -2538,61 +2266,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Đừng quên dấu căn ở mẫu khi tính khoảng cách trong không gian."
             }
-        ]
-    },
-    {
-        "id": 1251739,
-        "family_id": 1251739,
-        "is_master": true,
-        "variant_count": 1,
-        "material_id": 12517,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1407,
-        "topic_code": "14.7",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, góc giữa hai mặt phẳng $\\left(P\\right): x - 2y + 2z - 3 = 0 $ và $\\left(Q\\right): 2x - 2y + 5 = 0$ bằng",
-        "options": [
-            "A. $30^\\circ$.",
-            "B. $45^\\circ$.",
-            "C. $60^\\circ$.",
-            "D. $90^\\circ$."
         ],
-        "correct_option": 1,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ và $\\left(Q\\right)$ có VTPT lần lượt là $\\overrightarrow{n}_P = \\left(1; -2; 2\\right)$ và $\\overrightarrow{n}_Q = \\left(2; -2; 0\\right)$.</p><p>Ta có $\\cos\\left(\\left(P\\right), \\left(Q\\right)\\right) = \\dfrac{\\left|1\\cdot 2 + \\left(-2\\right)\\left(-2\\right) + 2\\cdot 0\\right|}{\\sqrt{1^2 + \\left(-2\\right)^2 + 2^2}\\cdot\\sqrt{2^2 + \\left(-2\\right)^2 + 0^2}} = \\dfrac{6}{3\\cdot 2\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2}$.</p><p>Vậy góc giữa hai mặt phẳng bằng $45^\\circ$.</p>",
-        "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|GOC|goc_giua_hai_mat_phang_tn__multiple_choice_TH",
-        "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-        "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
-        "family_label": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "13.7-Goc-giua-hai-mat-phang-curated",
-            "sourceQuestionNumber": 1,
-            "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-            "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
-            "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Tìm hai VTPT $\\overrightarrow{n}_1, \\overrightarrow{n}_2$ của hai mặt phẳng rồi dùng công thức cosin góc giữa hai mặt phẳng."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "$\\cos\\left(\\left(P\\right), \\left(Q\\right)\\right) = \\frac{\\left|\\overrightarrow{n}_1\\cdot\\overrightarrow{n}_2\\right|}{\\left|\\overrightarrow{n}_1\\right|\\cdot\\left|\\overrightarrow{n}_2\\right|}$ (với góc từ $ 0^\\circ $ đến $ 90^\\circ$ )."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Góc giữa hai mặt phẳng luôn nằm trong $\\left[0^\\circ; 90^\\circ\\right]$ nên tử số phải có dấu giá trị tuyệt đối $\\left|\\overrightarrow{n}_1\\cdot\\overrightarrow{n}_2\\right|$."
-            }
-        ],
-        "cluster_key": "14.7|GOC|goc_giua_hai_mat_phang_tn",
-        "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-        "cluster_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng."
+        "cluster_order": 5,
+        "family_order": 38
     },
     {
         "id": 1251740,
@@ -2608,35 +2284,35 @@
         "chuyen_de_id": 14,
         "question_type": "true_false",
         "difficulty": "VD",
-        "question_text": "[[HINH]]Một ngôi nhà sàn ở Làng Nủ được mô hình hóa trong hệ trục tọa độ $Oxyz $ (đơn vị trên mỗi trục là mét) với mặt đất là $(Oxy)$, trục $ Oz $ hướng thẳng đứng lên trên. Phần mái nghiêng hình chữ nhật $ EFDC $ có các đỉnh $ C(0;4;8)$ và $ F(2;-4;7)$, cạnh $ EC $ song song với trục $ Oy $ và nhận mặt phẳng $(Oxz)$ làm mặt phẳng đối xứng; sàn nhà hình chữ nhật có chiều dài $ GA = 10\\text{ m}$ và chiều rộng bằng độ dài $ EC$. Xét tính đúng sai của các khẳng định sau:",
+        "question_text": "Một ngôi nhà sàn ở Làng Nủ được mô hình hóa trong hệ trục tọa độ $Oxyz $ (đơn vị trên mỗi trục là mét) với mặt đất là $(Oxy)$, trục $ Oz $ hướng thẳng đứng lên trên. Phần mái nghiêng hình chữ nhật $ EFDC $ có các đỉnh $ C(0;4;8)$ và $ F(2;-4;7)$, cạnh $ EC $ song song với trục $ Oy $ và nhận mặt phẳng $(Oxz)$ làm mặt phẳng đối xứng; sàn nhà hình chữ nhật có chiều dài $ GA = 10\\text{ m}$ và chiều rộng bằng độ dài $ EC$. Xét tính đúng sai của các khẳng định sau:\n[[HINH]]",
         "options": [
             {
-                "text": "Điểm $E $ có tọa độ là $(-4;0;8)$.",
+                "text": "a) Điểm $E $ có tọa độ là $(-4;0;8)$.",
                 "is_correct": false
             },
             {
-                "text": "Góc giữa mái nhà $(EFDC)$ và mặt đất $(Oxy)$ (làm tròn đến hàng đơn vị) bằng $ 26^\\circ$.",
+                "text": "b) Mặt phẳng chứa phần mái $(EFDC)$ có phương trình là $x + 2z - 16 = 0$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Diện tích phần mái hình chữ nhật $EFDC $ bằng $ 16\\text{ m}^2$.",
                 "is_correct": false
             },
             {
-                "text": "Diện tích phần mái hình chữ nhật $EFDC $ bằng $ 16\\text{ m}^2$.",
-                "is_correct": false
-            },
-            {
-                "text": "Sàn nhà hình chữ nhật có kích thước là $10\\text{ m} \\times 8\\text{ m}$.",
+                "text": "d) Sàn nhà hình chữ nhật có kích thước là $10\\text{ m} \\times 8\\text{ m}$.",
                 "is_correct": true
             }
         ],
         "correct_option": [
             0,
-            0,
+            1,
             0,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Do $EC \\parallel Oy $ và đối xứng qua $(Oxz)$ nên $ E(0;-4;8) \\Rightarrow$ a) sai.</p><p>Ta có $D(2;4;7)$, $\\overrightarrow{CD}=(2;0;-1)$, $\\overrightarrow{CE}=(0;-8;0) \\Rightarrow \\vec{n}_{EFDC}=(1;0;2)$.</p><p>$\\cos\\alpha = \\dfrac{2}{\\sqrt{5}} \\Rightarrow \\alpha \\approx 26{,}57^\\circ \\approx 27^\\circ \\Rightarrow$ b) sai.</p><p>$CD = \\sqrt{5}$, $ CE = 8 \\Rightarrow S_{EFDC} = 8\\sqrt{5}\\text{ m}^2 \\Rightarrow $ c) sai; sàn nhà $ 10\\text{ m} \\times 8\\text{ m} \\Rightarrow$ d) đúng.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Do $EC \\parallel Oy$ và đối xứng qua $(Oxz)$ nên $E(0;-4;8) \\Rightarrow$ a) sai.</p><p>Ta có $D(2;4;7)$, $\\overrightarrow{CD}=(2;0;-1)$, $\\overrightarrow{CE}=(0;-8;0) \\Rightarrow \\vec{n}_{EFDC}=(1;0;2)$, qua $C(0;4;8)$ nên $(EFDC): x + 2z - 16 = 0 \\Rightarrow$ b) đúng.</p><p>$CD = \\sqrt{5}$, $CE = 8 \\Rightarrow S_{EFDC} = 8\\sqrt{5}\\text{ m}^2 \\Rightarrow$ c) sai; sàn nhà $10\\text{ m} \\times 8\\text{ m} \\Rightarrow$ d) đúng.</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_thuc_te_oxyz__q01",
-        "family_title": "Một ngôi nhà sàn ở Làng Nủ được mô hình hóa trong...",
+        "family_key": "14.7|DS|thuc_te_1251740",
+        "family_title": "Một ngôi nhà sàn ở Làng Nủ được mô hình hóa trong hệ trục tọa độ...",
         "family_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách.",
         "family_label": "Một ngôi nhà sàn ở Làng Nủ được mô hình hóa trong...",
         "source_type": "pdf_curated",
@@ -2666,7 +2342,9 @@
         ],
         "cluster_key": "14.7|DS|dung_sai_thuc_te_oxyz",
         "cluster_title": "Đúng/Sai mô hình hóa thực tế bằng Oxyz",
-        "cluster_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách."
+        "cluster_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách.",
+        "cluster_order": 6,
+        "family_order": 40
     },
     {
         "id": 1251741,
@@ -2682,22 +2360,22 @@
         "chuyen_de_id": 14,
         "question_type": "true_false",
         "difficulty": "VD",
-        "question_text": "[[HINH]]Cho hình chóp cụt tứ giác đều $ABCD.A'B'C'D'$ có chiều cao bằng $ 3\\text{ cm}$, diện tích hai đáy $ A'B'C'D'$ và $ ABCD $ lần lượt là $ 72\\text{ cm}^2 $ và $ 18\\text{ cm}^2 $. Chọn hệ trục tọa độ $ Oxyz $ với $ O $ là tâm đáy lớn $ A'B'C'D'$, tia $ Ox $ cùng hướng $\\overrightarrow{OD'}$, tia $ Oy $ cùng hướng $\\overrightarrow{OC'}$, tia $ Oz $ cùng hướng $\\overrightarrow{OI}$ ($ I $ là tâm đáy nhỏ $ ABCD $, đơn vị trên mỗi trục là $ 1\\text{ cm}$). Xét tính đúng sai của các khẳng định sau:",
+        "question_text": "Cho hình chóp cụt tứ giác đều $ABCD.A'B'C'D'$ có chiều cao bằng $ 3\\text{ cm}$, diện tích hai đáy $ A'B'C'D'$ và $ ABCD $ lần lượt là $ 72\\text{ cm}^2 $ và $ 18\\text{ cm}^2 $. Chọn hệ trục tọa độ $ Oxyz $ với $ O $ là tâm đáy lớn $ A'B'C'D'$, tia $ Ox $ cùng hướng $\\overrightarrow{OD'}$, tia $ Oy $ cùng hướng $\\overrightarrow{OC'}$, tia $ Oz $ cùng hướng $\\overrightarrow{OI}$ ($ I $ là tâm đáy nhỏ $ ABCD $, đơn vị trên mỗi trục là $ 1\\text{ cm}$). Xét tính đúng sai của các khẳng định sau:\n[[HINH]]",
         "options": [
             {
-                "text": "Tọa độ điểm $B'$ là $(-6;0;0)$.",
+                "text": "a) Tọa độ điểm $B'$ là $(-6;0;0)$.",
                 "is_correct": true
             },
             {
-                "text": "Phương trình mặt phẳng $(ABCD)$ là $ z = 3$.",
+                "text": "b) Phương trình mặt phẳng $(ABCD)$ là $ z = 3$.",
                 "is_correct": true
             },
             {
-                "text": "Khoảng cách từ $O $ đến mặt phẳng $(BCC'B')$ bằng $\\sqrt{3}\\text{ cm}$.",
+                "text": "c) Khoảng cách từ $O $ đến mặt phẳng $(BCC'B')$ bằng $\\sqrt{3}\\text{ cm}$.",
                 "is_correct": false
             },
             {
-                "text": "Góc giữa hai mặt phẳng $(BCC'B')$ và $(DCC'D')$ lớn hơn $ 70^\\circ$.",
+                "text": "d) Khoảng cách từ điểm $A'(0; -6; 0)$ đến mặt phẳng $(DCC'D')$ bằng $4\\sqrt{3}\\text{ cm}$.",
                 "is_correct": true
             }
         ],
@@ -2707,10 +2385,10 @@
             0,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đáy lớn có diện tích $72\\text{ cm}^2 \\Rightarrow A'B' = 6\\sqrt{2} \\Rightarrow OD' = 6 \\Rightarrow B'(-6;0;0)$ (a đúng).</p><p>Đáy nhỏ có tâm $I(0;0;3)$ và song song $(Oxy)$ nên $(ABCD): z = 3$ (b đúng).</p><p>$(BCC'B'): x - y - z + 6 = 0 \\Rightarrow d(O,(BCC'B')) = \\dfrac{6}{\\sqrt{3}} = 2\\sqrt{3}\\text{ cm}$ (c sai).</p><p>$(DCC'D'): x + y + z - 6 = 0 \\Rightarrow \\cos\\alpha = \\dfrac{|1-1-1|}{3} = \\dfrac{1}{3} \\Rightarrow \\alpha \\approx 70{,}53^\\circ > 70^\\circ$ (d đúng).</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đáy lớn có diện tích $72\\text{ cm}^2 \\Rightarrow A'B' = 6\\sqrt{2} \\Rightarrow OD' = 6 \\Rightarrow B'(-6;0;0)$ (a đúng).</p><p>Đáy nhỏ có tâm $I(0;0;3)$ và song song $(Oxy)$ nên $(ABCD): z = 3$ (b đúng).</p><p>$(BCC'B'): x - y - z + 6 = 0 \\Rightarrow d(O,(BCC'B')) = \\dfrac{6}{\\sqrt{3}} = 2\\sqrt{3}\\text{ cm}$ (c sai).</p><p>$(DCC'D'): x + y + z - 6 = 0 \\Rightarrow d(A',(DCC'D')) = \\dfrac{|0 - 6 + 0 - 6|}{\\sqrt{3}} = 4\\sqrt{3}\\text{ cm}$ (d đúng).</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_thuc_te_oxyz__q02",
-        "family_title": "Cho hình chóp cụt tứ giác đều $ABCD.A'B'C'D'$ có...",
+        "family_key": "14.7|DS|thuc_te_1251741",
+        "family_title": "Cho hình chóp cụt tứ giác đều $ABCD.A'B'C'D'$ có chiều cao bằng...",
         "family_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách.",
         "family_label": "Cho hình chóp cụt tứ giác đều $ABCD.A'B'C'D'$ có...",
         "source_type": "pdf_curated",
@@ -2740,11 +2418,232 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chú ý yêu cầu làm tròn (hàng đơn vị hay phần mười) và đơn vị kết quả (mét hay $\\text{cm}$)."
             }
-        ]
+        ],
+        "cluster_order": 6,
+        "family_order": 41
     },
     {
-        "id": 1251742,
-        "family_id": 1251742,
+        "id": 1251715,
+        "family_id": 1251715,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0;b;0\\right)$, $ C\\left(0;0;c\\right)$ với $ a,b,c$ đều dương.",
+        "options": [
+            {
+                "text": "a) Mặt phẳng $\\left(ABC\\right)$ đi qua điểm $ M\\left(2;-2;3\\right)$ sao cho độ dài $ OA,OB,OC $ theo thứ tự lập thành cấp số cộng có công sai bằng $ 2 $. Khoảng cách từ điểm $ D\\left(1;1;1\\right)$ tới mặt phẳng $\\left(ABC\\right)$ bằng $\\dfrac{m}{n}$ với $\\dfrac{m}{n}$ là phân số tối giản. Khi đó $ T = m+n = 8$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Mặt phẳng $\\left(ABC\\right)$ có phương trình $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Mặt phẳng $\\left(ABC\\right)$ đi qua điểm $ H\\left(1;1;1\\right)$ sao cho $ H $ là trực tâm tam giác $ ABC $ là $ x+y+z-3=0$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Mặt phẳng $\\left(ABC\\right)$ đi qua điểm $ G\\left(1;2;3\\right)$ sao cho $ G $ là trọng tâm tam giác $ ABC $ là $ 6x+3y+2z+18=0$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Theo giả thiết $OA=a $, $ OB=b $, $ OC=c $ lập thành cấp số cộng có công sai là $ 2 $ nên $ b=a+2 $ và $ c=a+4$.</p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{a} + \\dfrac{y}{a+2} + \\dfrac{z}{a+4} = 1$.</p><p>Vì $M\\left(2;-2;3\\right) \\in \\left(ABC\\right)$ nên ta có:</p><p>$\\dfrac{2}{a} - \\dfrac{2}{a+2} + \\dfrac{3}{a+4} = 1 \\Rightarrow 2\\left(a+2\\right)\\left(a+4\\right) - 2a\\left(a+4\\right) + 3a\\left(a+2\\right) = a\\left(a+2\\right)\\left(a+4\\right)$.</p><p>Khai triển và rút gọn ta được $a^3+3a^2-2a-16=0 \\Rightarrow a=2$.</p><p>Từ đó ta có $b=4 $, $ c=6 $ nên phương trình $\\left(ABC\\right)$ là $\\dfrac{x}{2} + \\dfrac{y}{4} + \\dfrac{z}{6} = 1 \\Leftrightarrow 6x+3y+2z-12=0$.</p><p>Khoảng cách từ $D\\left(1;1;1\\right)$ đến $\\left(ABC\\right)$ là $ d = \\dfrac{|6 \\cdot 1 + 3 \\cdot 1 + 2 \\cdot 1 - 12|}{\\sqrt{6^2+3^2+2^2}} = \\dfrac{1}{7} = \\dfrac{m}{n}$.</p><p>Suy ra $m=1 $, $ n=7 \\Rightarrow T=m+n=8$.</p><p>b) Đúng.</p><p>Đây chính là phương trình mặt phẳng theo đoạn chắn đi qua ba điểm nằm trên ba trục tọa độ.</p><p>c) Đúng.</p><p>Khi $H\\left(1;1;1\\right)$ là trực tâm của tam giác $ ABC $ (với $ A,B,C $ thuộc ba trục tọa độ) thì $ OH \\perp \\left(ABC\\right)$.</p><p>Mặt phẳng $\\left(ABC\\right)$ đi qua $ H\\left(1;1;1\\right)$ và nhận $\\overrightarrow{OH}=\\left(1;1;1\\right)$ làm vectơ pháp tuyến có phương trình:</p><p>$1\\left(x-1\\right) + 1\\left(y-1\\right) + 1\\left(z-1\\right) = 0 \\Leftrightarrow x+y+z-3=0$.</p><p>d) Sai.</p><p>Vì $G\\left(1;2;3\\right)$ là trọng tâm tam giác $ ABC $ nên tọa độ các đỉnh là $ A\\left(3;0;0\\right)$, $ B\\left(0;6;0\\right)$, $ C\\left(0;0;9\\right)$.</p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ là $\\dfrac{x}{3}+\\dfrac{y}{6}+\\dfrac{z}{9}=1 \\Leftrightarrow 6x+3y+2z-18=0$.</p><p>Mệnh đề đã cho có hệ số tự do là $+18=0$ nên sai.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|doan_chan_1251715",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 9,
+            "family_title": "$, cho ba điểm $ A\\left(a;0;0\\right)$, $ B\\left(0...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_doan_chan_tham_so",
+        "cluster_title": "Đúng/Sai tổng hợp: Mặt phẳng đoạn chắn & tham số",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 15
+    },
+    {
+        "id": 1251717,
+        "family_id": 1251717,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left(2;0;0\\right), B\\left(0;2;0\\right), C\\left(0;0;3\\right)$.",
+        "options": [
+            {
+                "text": "a) Một vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{n}=\\left(3;3;2\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Mặt phẳng đi qua $C $ và vuông góc với đường thẳng $ AB $ có phương trình là $ x-y=0$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Mặt phẳng chứa đường thẳng $AB $ và vuông góc với mặt phẳng $\\left(ABC\\right)$ có phương trình là $ x+y-3z+2=0$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Gọi $M\\left(a;b;c\\right) \\in \\left(Oyz\\right)$ sao cho $\\left| \\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} \\right|$ nhỏ nhất. Khi đó $ 3\\left(a+b\\right)+c=5$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            0,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. Mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{2} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1 \\Leftrightarrow 3x + 3y + 2z - 6 = 0 $, có một VTPT là $\\overrightarrow{n} = \\left(3; 3; 2\\right)$.</p><p>b) Đúng. $\\overrightarrow{AB} = \\left(-2; 2; 0\\right) = -2\\left(1; -1; 0\\right)$, qua $ C\\left(0; 0; 3\\right)$ cho phương trình $ x - y = 0$.</p><p>c) Sai. $\\left[\\overrightarrow{AB}, \\overrightarrow{n}\\right] = \\left(4; 4; -12\\right) = 4\\left(1; 1; -3\\right)$, đi qua $ A\\left(2; 0; 0\\right)$ có phương trình $ x + y - 3z - 2 = 0$.</p><p>d) Sai. Trọng tâm $G\\left(\\dfrac{2}{3}; \\dfrac{2}{3}; 1\\right)$, hình chiếu của $ G $ lên $\\left(Oyz\\right)$ là $ M\\left(0; \\dfrac{2}{3}; 1\\right)$, suy ra $ 3\\left(a+b\\right) + c = 2 + 1 = 3$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|doan_chan_1251717",
+        "family_title": "Trong không gian $\\left(Oxyz\\right)$ cho...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "8. Bài tập tổng hợp (Giải).docx",
+            "sourceQuestionNumber": 13,
+            "family_title": "Trong không gian $\\left(Oxyz\\right)$ cho $ A\\left...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_doan_chan_tham_so",
+        "cluster_title": "Đúng/Sai tổng hợp: Mặt phẳng đoạn chắn & tham số",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 17
+    },
+    {
+        "id": 1251728,
+        "family_id": 1251728,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($ a, b, c \\neq 0 $) đi qua hai điểm $ A(0;0;3)$ và $ B(-3;0;0)$. Xét tính đúng sai của các khẳng định sau:",
+        "options": [
+            {
+                "text": "a) Mặt phẳng $(P)$ cắt trục $ Ox $ tại điểm có hoành độ $ x = -\\dfrac{d}{a}$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) $a - c = 0$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Nếu $(P)$ chứa gốc tọa độ $ O $ thì $(P)$ chứa trục $ Oz$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Khoảng cách từ gốc tọa độ $O $ đến $(P)$ lớn hơn $ 1 $ nếu $(P)$ vuông góc với mặt phẳng $(Q): 2x + y - z + 1 = 0$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Cho $y = z = 0 \\Rightarrow ax + d = 0 \\Rightarrow x = -\\dfrac{d}{a}$ (a đúng).</p><p>Thay $A, B $ vào $(P)$: $ 3c + d = 0 $ và $-3a + d = 0 \\Rightarrow c = -a \\Rightarrow a - c = 2a \\neq 0$ (b sai).</p><p>Nếu $O \\in (P)$ thì $(P)$ chứa cả hai điểm $ O $ và $ A(0;0;3) \\in Oz $, nên $ Oz \\subset (P)$ (c đúng).</p><p>$(P) \\perp (Q) \\Rightarrow 2a + b - c = 0 \\Rightarrow b = -3a $, $ d = 3a \\Rightarrow (P): x - 3y - z + 3 = 0 \\Rightarrow d(O,(P)) = \\dfrac{3}{\\sqrt{11}} < 1$ (d sai).</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|DS|doan_chan_1251728",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 27,
+            "family_title": "$, cho mặt phẳng $(P): ax + by + cz + d = 0 $ ($...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
+        },
+        "cluster_key": "14.7|DS|dung_sai_doan_chan_tham_so",
+        "cluster_title": "Đúng/Sai tổng hợp: Mặt phẳng đoạn chắn & tham số",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 28
+    },
+    {
+        "id": 1251730,
+        "family_id": 1251730,
         "is_master": true,
         "variant_count": 0,
         "material_id": 12517,
@@ -2756,151 +2655,66 @@
         "chuyen_de_id": 14,
         "question_type": "true_false",
         "difficulty": "VDC",
-        "question_text": "[[HINH]]Một sân mini golf có mặt sân nghiêng là hình vuông $OPQR $ cạnh $ OP = 125\\text{ cm}$ đặt trong hệ trục $ Oxyz $ (1 đơn vị = $ 10\\text{ cm}$, mặt đất là $(Oxy)$), biết $ P\\left(-10;0;\\dfrac{15}{2}\\right)$ nằm trên mặt phẳng $(Oxz)$ và mặt sân hợp với mặt đất một góc nhọn, điểm $ Q $ có hoành độ âm và cao độ dương. Một quả bóng chuyển động theo quỹ đạo $ S\\left(-5-3k; -8k+\\dfrac{8}{3}k^2; 6k-2k^2\\right)$ ($ k \\ge 0$). Xét tính đúng sai của các khẳng định sau:",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3)$ và cắt các trục $ Ox, Oy, Oz $ lần lượt tại $ A(a;0;0), B(0;b;0), C(0;0;c)$ (khác gốc tọa độ $ O $) sao cho $ M $ là trực tâm tam giác $ ABC$. Xét tính đúng sai của các khẳng định sau:",
         "options": [
             {
-                "text": "Nếu lỗ golf đặt tại vị trí $\\left(-\\dfrac{13}{2}; -\\dfrac{10}{3}; \\dfrac{5}{2}\\right)$ thì quả bóng rơi đúng vào lỗ.",
+                "text": "a) $OM = \\sqrt{14}$.",
                 "is_correct": true
             },
             {
-                "text": "Khi bóng chạm thành $PQ $ thì độ cao của bóng so với mặt đất là $ 2{,}5\\text{ cm}$.",
-                "is_correct": false
+                "text": "b) Phương trình mặt phẳng $(ABC)$ có dạng $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.",
+                "is_correct": true
             },
             {
-                "text": "Góc nghiêng của mặt sân so với mặt đất (làm tròn đến hàng đơn vị) bằng $36^\\circ$.",
-                "is_correct": false
+                "text": "c) $OM \\perp (\\alpha)$.",
+                "is_correct": true
             },
             {
-                "text": "Điểm $Q $ cách mặt đất $ 85\\text{ cm}$.",
-                "is_correct": false
+                "text": "d) Nếu phương trình $(\\alpha)$ có dạng $ mx + ny + pz + 28 = 0 $ thì $ m + n + p = -12$.",
+                "is_correct": true
             }
         ],
         "correct_option": [
             1,
-            0,
-            0,
-            0
+            1,
+            1,
+            1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Với $k = \\dfrac{1}{2}$ ta được $ S\\left(-\\dfrac{13}{2}; -\\dfrac{10}{3}; \\dfrac{5}{2}\\right) \\Rightarrow$ a) đúng.</p><p>Tại $k = \\dfrac{1}{2}$ cao độ $ z = 2{,}5 $ đơn vị $= 25\\text{ cm} \\neq 2{,}5\\text{ cm} \\Rightarrow$ b) sai.</p><p>Do $P\\left(-10;0;\\dfrac{15}{2}\\right)$ và $ OP = 12{,}5 $ nên $\\sin\\alpha = \\dfrac{7{,}5}{12{,}5} = 0{,}6 \\Rightarrow \\alpha \\approx 36{,}87^\\circ \\approx 37^\\circ \\Rightarrow$ c) sai.</p><p>Do $PQ \\parallel Oy $ nên $ z_Q = z_P = 7{,}5 $ đơn vị $= 75\\text{ cm} \\Rightarrow$ d) sai.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$OM = \\sqrt{1^2 + 2^2 + 3^2} = \\sqrt{14}$ (a đúng).</p><p>Mặt phẳng $(ABC)$ cắt ba trục tại $ A(a;0;0), B(0;b;0), C(0;0;c)$ có phương trình đoạn chắn $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$ (b đúng).</p><p>Do $OABC $ là tứ diện vuông tại $ O $ có $ M $ là trực tâm $\\triangle ABC $ nên $ OM \\perp (\\alpha)$ (c đúng).</p><p>$(\\alpha): 1(x-1)+2(y-2)+3(z-3)=0 \\Leftrightarrow x+2y+3z-14=0 \\Leftrightarrow -2x-4y-6z+28=0 \\Rightarrow m+n+p=-12$ (d đúng).</p>",
         "skill_tag": "Dạng 14.7",
-        "family_key": "14.7|DS|dung_sai_thuc_te_oxyz__q03",
-        "family_title": "Một sân mini golf có mặt sân nghiêng là hình vuôn...",
-        "family_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách.",
-        "family_label": "Một sân mini golf có mặt sân nghiêng là hình vuôn...",
+        "family_key": "14.7|DS|doan_chan_1251730",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng $(\\alpha)$ đi qua điểm...",
+        "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+        "family_label": "$, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3...",
         "source_type": "pdf_curated",
         "source_metadata": {
-            "fileName": "EE1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 10,
-            "family_title": "Một sân mini golf có mặt sân nghiêng là hình vuôn...",
-            "family_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách.",
-            "cluster_title": "Đúng/Sai mô hình hóa thực tế bằng Oxyz"
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 30,
+            "family_title": "$, cho mặt phẳng $(\\alpha)$ đi qua điểm $ M(1;2;3...",
+            "family_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp toàn diện về mặt phẳng Oxyz"
         },
-        "tikz_code": "\\begin{tikzpicture}[scale=0.9]\n\\draw[->, thick] (0,0) -- (-2.25,-1.15);\n\\draw[->, thick] (0,0) -- (2.65,0);\n\\draw[->, thick] (0,0) -- (0,2.85);\n\\node[above left] at (-2.05,-1.0) {$x$};\n\\node[above] at (2.45,0.06) {$y$};\n\\node[right] at (0.06,2.65) {$z$};\n\\coordinate (O) at (0,0);\n\\coordinate (P) at (-1.6,-0.8);\n\\coordinate (Q) at (0.6,0.9);\n\\coordinate (R) at (2.2,1.7);\n\\coordinate (S) at (-0.8,0.6);\n\\draw[thick, fill=green, opacity=0.15] (O) -- (P) -- (Q) -- (R) -- cycle;\n\\draw[thick] (O) -- (P) -- (Q) -- (R) -- cycle;\n\\filldraw[color=red] (S) circle (2pt);\n\\node[below left] at (O) {$O$};\n\\node[below] at (P) {$P$};\n\\node[above] at (Q) {$Q$};\n\\node[right] at (R) {$R$};\n\\node[above left] at (S) {$S$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-ee1-q10.webp",
-        "cluster_key": "14.7|DS|dung_sai_thuc_te_oxyz",
-        "cluster_title": "Đúng/Sai mô hình hóa thực tế bằng Oxyz",
-        "cluster_description": "Gắn hệ trục tọa độ Oxyz vào mô hình thực tế, tính tọa độ, góc nghiêng, diện tích và khoảng cách.",
+        "cluster_key": "14.7|DS|dung_sai_doan_chan_tham_so",
+        "cluster_title": "Đúng/Sai tổng hợp: Mặt phẳng đoạn chắn & tham số",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, viết PTMP song song/vuông góc, khoảng cách, vị trí tương đối và góc mặt phẳng.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Gắn hệ trục tọa độ $Oxyz$ hợp lý theo mô tả bài toán thực tế, xác định tọa độ các đỉnh rồi kiểm tra từng phát biểu."
+                "content": "Xử lý độc lập 4 mệnh đề: thường gồm nhận diện VTPT/điểm thuộc, viết PTMP, xét vị trí tương đối (song song, vuông góc) và tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Đổi đúng đơn vị đo trên mỗi trục, tính tích có hướng để tìm VTPT mặt phẳng nghiêng rồi dùng công thức góc và khoảng cách."
+                "content": "Kiểm tra tuần tự từng phép tính $\\overrightarrow{AB}$, $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$, điều kiện song song/vuông góc và công thức khoảng cách từ điểm đến mặt phẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý yêu cầu làm tròn (hàng đơn vị hay phần mười) và đơn vị kết quả (mét hay $\\text{cm}$)."
+                "content": "Chú ý câu bẫy đổi dấu hằng số tự do $D $ hoặc viết thiếu dấu căn $\\sqrt{\\dots}$ ở mẫu công thức khoảng cách."
             }
-        ]
+        ],
+        "cluster_order": 4,
+        "family_order": 30
     }
 ];
 
-    global.NHCH_DANG_13_7_VARIANTS = {
-    "1251701": [],
-    "1251702": [],
-    "1251703": [],
-    "1251704": [],
-    "1251705": [],
-    "1251706": [],
-    "1251707": [],
-    "1251708": [],
-    "1251709": [],
-    "1251710": [],
-    "1251711": [],
-    "1251712": [],
-    "1251713": [],
-    "1251714": [],
-    "1251715": [],
-    "1251716": [],
-    "1251717": [],
-    "1251718": [],
-    "1251719": [],
-    "1251720": [],
-    "1251721": [],
-    "1251722": [],
-    "1251723": [],
-    "1251724": [],
-    "1251725": [],
-    "1251726": [],
-    "1251727": [],
-    "1251728": [],
-    "1251729": [],
-    "1251730": [],
-    "1251731": [],
-    "1251732": [],
-    "1251733": [],
-    "1251734": [],
-    "1251735": [],
-    "1251736": [],
-    "1251737": [],
-    "1251738": [],
-    "1251739": [
-        {
-            "id": 125173901,
-            "family_id": 1251739,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12517,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1407,
-            "topic_code": "14.7",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, côsin của góc giữa hai mặt phẳng $\\left(\\alpha\\right): 2x - y + 2z - 1 = 0 $ và $\\left(\\beta\\right): x + y + 4 = 0$ bằng",
-            "options": [
-                "A. $\\dfrac{\\sqrt{2}}{6}$.",
-                "B. $\\dfrac{1}{6}$.",
-                "C. $\\dfrac{\\sqrt{2}}{3}$.",
-                "D. $\\dfrac{1}{3}$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ có VTPT lần lượt là $\\overrightarrow{n}_{\\alpha} = \\left(2; -1; 2\\right)$ và $\\overrightarrow{n}_{\\beta} = \\left(1; 1; 0\\right)$.</p><p>Khi đó $\\cos\\left(\\left(\\alpha\\right), \\left(\\beta\\right)\\right) = \\dfrac{\\left|2\\cdot 1 + \\left(-1\\right)\\cdot 1 + 2\\cdot 0\\right|}{\\sqrt{2^2 + \\left(-1\\right)^2 + 2^2}\\cdot\\sqrt{1^2 + 1^2}} = \\dfrac{1}{3\\sqrt{2}} = \\dfrac{\\sqrt{2}}{6}$.</p>",
-            "skill_tag": "Dạng 14.7",
-            "family_key": "14.7|GOC|goc_giua_hai_mat_phang_tn__multiple_choice_TH",
-            "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-            "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
-            "family_label": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "13.7-Goc-giua-hai-mat-phang-curated",
-                "sourceQuestionNumber": 2,
-                "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-                "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
-                "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)"
-            },
-            "cluster_key": "14.7|GOC|goc_giua_hai_mat_phang_tn",
-            "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
-            "cluster_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng."
-        }
-    ],
-    "1251740": [],
-    "1251741": [],
-    "1251742": []
-};
+    global.NHCH_DANG_13_7_VARIANTS = {};
 })(typeof window !== 'undefined' ? window : this);

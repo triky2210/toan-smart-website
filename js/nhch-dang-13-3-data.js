@@ -2,64 +2,10 @@
 (function(global) {
     global.NHCH_DANG_13_3_MASTERS = [
     {
-        "id": 1251301,
-        "family_id": 1251301,
-        "is_master": true,
-        "variant_count": 2,
-        "material_id": 12513,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1403,
-        "topic_code": "14.3",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1; -3; 2\\right), B\\left(3; 5; -2\\right)$. Phương trình mặt phẳng trung trực của đoạn thẳng $ AB $ có dạng $ x + ay + bz + c = 0 $. Khi đó $ a + b + c$ bằng",
-        "options": [
-            "A. $-4$.",
-            "B. $-3$.",
-            "C. $2$.",
-            "D. $-2$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M $ là trung điểm của $ AB $, tọa độ của $ M $ là $ M\\left(\\dfrac{1 + 3}{2}; \\dfrac{-3 + 5}{2}; \\dfrac{2 - 2}{2}\\right) \\Rightarrow M\\left(2; 1; 0\\right)$.</p><p>Vectơ $\\overrightarrow{AB} = (3 - 1; 5 - \\left(-3\\right); -2 - 2) = \\left(2; 8; -4\\right)$.</p><p>Mặt phẳng trung trực của $AB $ đi qua $ M\\left(2; 1; 0\\right)$ và nhận vectơ $\\overrightarrow{n} = \\dfrac{1}{2}\\overrightarrow{AB} = \\left(1; 4; -2\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng trung trực của $AB$ là:</p><p>$1\\left(x - 2\\right) + 4\\left(y - 1\\right) - 2\\left(z - 0\\right) = 0 \\Leftrightarrow x + 4y - 2z - 6 = 0$.</p><p>Theo giả thiết phương trình có dạng $x + ay + bz + c = 0 $, suy ra $ a = 4, b = -2, c = -6$.</p><p>Vậy $a + b + c = 4 + \\left(-2\\right) + \\left(-6\\right) = -4$.</p>",
-        "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|TRUNGTRUC|mat_phang_trung_truc__multiple_choice_TH",
-        "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-        "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
-        "family_label": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 34,
-            "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
-            "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Tìm trung điểm $I $ của đoạn thẳng $ AB $ làm điểm đi qua và nhận vectơ $\\overrightarrow{AB}$ (có thể rút gọn cùng phương) làm VTPT."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "$I\\left(\\frac{x_A+x_B}{2}; \\frac{y_A+y_B}{2}; \\frac{z_A+z_B}{2}\\right)$ và $\\overrightarrow{n} = \\overrightarrow{AB} = \\left(x_B-x_A; y_B-y_A; z_B-z_A\\right)$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Không được lấy điểm $A $ hay $ B $ thay vào phương trình; phải kiểm tra bằng cách thay tọa độ trung điểm $ I$ vào kết quả."
-            }
-        ],
-        "cluster_key": "14.3|TRUNGTRUC|mat_phang_trung_truc",
-        "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-        "cluster_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT."
-    },
-    {
         "id": 1251302,
         "family_id": 1251302,
         "is_master": true,
-        "variant_count": 12,
+        "variant_count": 7,
         "material_id": 12513,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -79,16 +25,16 @@
         "correct_option": 3,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ba điểm $B\\left(3;0;0\\right)$, $ A\\left(0;1;0\\right)$ và $ C\\left(0;0;-2\\right)$ lần lượt nằm trên các trục tọa độ $ Ox $, $ Oy $ và $ Oz$.</p><p>Theo phương trình mặt phẳng theo đoạn chắn, mặt phẳng đi qua ba điểm này có phương trình là:</p><p>$\\dfrac{x}{3} + \\dfrac{y}{1} + \\dfrac{z}{-2} = 1$.</p><p>Vậy phương trình mặt phẳng $\\left(ABC\\right)$ là $\\dfrac{x}{3} + \\dfrac{y}{1} + \\dfrac{z}{-2} = 1$.</p>",
         "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-        "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-        "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-        "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+        "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+        "family_title": "Viết PTMP theo phương trình đoạn chắn",
+        "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+        "family_label": "Viết PTMP theo phương trình đoạn chắn",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
             "sourceQuestionNumber": 1,
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
         },
         "pedagogical_hints": [
@@ -98,7 +44,7 @@
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$."
+                "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
@@ -107,7 +53,177 @@
         ],
         "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
         "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-        "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+        "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+        "cluster_order": 1,
+        "family_order": 1
+    },
+    {
+        "id": 125130202,
+        "family_id": 125130202,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua ba điểm $ A\\left(1; 0; 0\\right)$, $ B\\left(0; 2; 0\\right)$, $ C\\left(0; 0; -1\\right)$ là",
+        "options": [
+            "A. $2x + y + z - 2 = 0$.",
+            "B. $x - y - z + 1 = 0$.",
+            "C. $2x + y - 2z - 2 = 0$.",
+            "D. $x + y + z - 1 = 0$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua ba điểm $A\\left(1; 0; 0\\right)$, $ B\\left(0; 2; 0\\right)$, $ C\\left(0; 0; -1\\right)$ có phương trình theo đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{-1} = 1$.</p><p>Quy đồng và rút gọn ta được $2x + y - 2z = 2 \\Leftrightarrow 2x + y - 2z - 2 = 0$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|DOANCHAN|doan_chan_ve_pttq__multiple_choice_NB",
+        "family_title": "PTMP qua 3 điểm trên trục đưa về PTTQ",
+        "family_description": "Viết phương trình đoạn chắn rồi quy đồng về Ax+By+Cz+D=0",
+        "family_label": "PTMP qua 3 điểm trên trục đưa về PTTQ",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
+            "sourceQuestionNumber": 4,
+            "family_title": "PTMP qua 3 điểm trên trục đưa về PTTQ",
+            "family_description": "Viết phương trình đoạn chắn rồi quy đồng về Ax+By+Cz+D=0",
+            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
+        },
+        "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
+        "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
+        "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Viết phương trình mặt phẳng theo đoạn chắn khi biết giao điểm trên ba trục $Ox, Oy, Oz$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Lập $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$ rồi quy đồng mẫu số để đưa về dạng tổng quát $Ax+By+Cz+D=0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý chuyển số hạng tự do sang vế trái để xác định đúng dấu của $D$."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 2
+    },
+    {
+        "id": 125110502,
+        "family_id": 125110502,
+        "is_master": true,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(3; 0; 0\\right)$, $ B\\left(0; 4; 0\\right)$, $ C\\left(0; 0; 5\\right)$. Tọa độ nào sau đây là tọa độ một vectơ chỉ phương của mặt phẳng $\\left(ABC\\right)$?",
+        "options": [
+            "A. $\\left(3; 4; 5\\right)$.",
+            "B. $\\left(0; 4; 5\\right)$.",
+            "C. $\\left(-3; 4; 0\\right)$.",
+            "D. $\\left(-3; 0; -5\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có vectơ $\\overrightarrow{AB} = \\left(0 - 3; 4 - 0; 0 - 0\\right) = \\left(-3; 4; 0\\right)$ có giá nằm trong mặt phẳng $\\left(ABC\\right)$.</p><p>Do đó $\\left(-3; 4; 0\\right)$ là tọa độ một vectơ chỉ phương của mặt phẳng $\\left(ABC\\right)$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|DOANCHAN|vtpt_tu_doan_chan__multiple_choice_NB",
+        "family_title": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
+        "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "family_label": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 3,
+            "family_title": "VTPT từ cặp VTCP hoặc hình học - thực tế",
+            "family_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+            "cluster_title": "VTPT từ cặp VTCP hoặc hình học - thực tế"
+        },
+        "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
+        "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
+        "cluster_description": "Tính tích có hướng [u, v] của cặp vectơ chỉ phương hoặc xác định pháp tuyến trên hình lập phương, moment lực.",
+        "cluster_order": 1,
+        "family_order": 3,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+            }
+        ],
+        "variant_count": 2
+    },
+    {
+        "id": 125130212,
+        "family_id": 125130212,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, mặt phẳng nào trong các mặt phẳng sau đây cắt cả ba trục tọa độ?",
+        "options": [
+            "A. $\\left(P\\right): 3x - 2y + 6z - 6 = 0$.",
+            "B. $\\left(Q\\right): x + 2 = 0$.",
+            "C. $\\left(R\\right): x + 2z - 2 = 0$.",
+            "D. $\\left(S\\right): y - 3z + 3 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cắt cả ba trục tọa độ khi các hệ số $A, B, C $ đều khác $ 0$ (và khi đưa về dạng đoạn chắn, các mẫu đều xác định).</p><p>Ta thấy $\\left(P\\right): 3x - 2y + 6z - 6 = 0 $ cắt $ Ox, Oy, Oz $ lần lượt tại $ A\\left(2; 0; 0\\right), B\\left(0; -3; 0\\right), C\\left(0; 0; 1\\right)$, còn các mặt phẳng $\\left(Q\\right), \\left(R\\right), \\left(S\\right)$ đều khuyết ít nhất một ẩn nên song song hoặc chứa trục tương ứng.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|DOANCHAN|dieu_kien_cat_3_truc__multiple_choice_NB",
+        "family_title": "Điều kiện mặt phẳng cắt cả ba trục tọa độ",
+        "family_description": "Cả 3 hệ số A, B, C đều khác 0 và D khác 0",
+        "family_label": "Điều kiện mặt phẳng cắt cả ba trục tọa độ",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 43,
+            "family_title": "Điều kiện mặt phẳng cắt cả ba trục tọa độ",
+            "family_description": "Cả 3 hệ số A, B, C đều khác 0 và D khác 0",
+            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
+        },
+        "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
+        "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
+        "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng cắt cả ba trục tọa độ $Ox, Oy, Oz$ khi và chỉ khi nó có đủ cả ba ẩn $x, y, z$ với hệ số khác $0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra phương trình $Ax+By+Cz+D=0$ có $A \\neq 0, B \\neq 0, C \\neq 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nếu khuyết ẩn nào thì mặt phẳng sẽ song song hoặc chứa trục tương ứng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 4
     },
     {
         "id": 1251303,
@@ -134,7 +250,7 @@
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hình chiếu vuông góc của điểm $A\\left(-4; 3; 1\\right)$ trên các trục tọa độ $ Ox, Oy, Oz $ lần lượt là $ M\\left(-4; 0; 0\\right)$, $ N\\left(0; 3; 0\\right)$ và $ P\\left(0; 0; 1\\right)$.</p><p>Phương trình mặt phẳng $\\left(MNP\\right)$ theo đoạn chắn là:</p><p>$\\dfrac{x}{-4} + \\dfrac{y}{3} + \\dfrac{z}{1} = 1 \\Leftrightarrow \\dfrac{x}{-4} + \\dfrac{y}{3} + z = 1$.</p>",
         "skill_tag": "Dạng 14.3",
         "family_key": "14.3|HINHCHIEU|hinh_chieu_3_truc__multiple_choice_NB",
-        "family_title": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
+        "family_title": "PTMP qua hình chiếu vuông góc của 1 điểm lên 3 trục",
         "family_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn.",
         "family_label": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
         "source_type": "docx",
@@ -152,7 +268,7 @@
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Hình chiếu của $A\\left(x_0; y_0; z_0\\right)$ lần lượt trên $ Ox, Oy, Oz $ là $\\left(x_0;0;0\\right), \\left(0;y_0;0\\right), \\left(0;0;z_0\\right)$, nên phương trình mặt phẳng là $\\frac{x}{x_0} + \\frac{y}{y_0} + \\frac{z}{z_0} = 1$."
+                "content": "Hình chiếu của $A\\left(x_0; y_0; z_0\\right)$ lần lượt trên $ Ox, Oy, Oz $ là $\\left(x_0;0;0\\right), \\left(0;y_0;0\\right), \\left(0;0;z_0\\right)$, nên phương trình mặt phẳng là $\\dfrac{x}{x_0} + \\dfrac{y}{y_0} + \\dfrac{z}{z_0} = 1$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
@@ -161,7 +277,9 @@
         ],
         "cluster_key": "14.3|HINHCHIEU|hinh_chieu_3_truc",
         "cluster_title": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
-        "cluster_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn."
+        "cluster_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn.",
+        "cluster_order": 2,
+        "family_order": 1
     },
     {
         "id": 1251304,
@@ -188,7 +306,7 @@
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trọng tâm $G $ của tam giác $ ABC $ có tọa độ $\\left(\\dfrac{1-1+6}{3}; \\dfrac{1+0+8}{3}; \\dfrac{1+3-10}{3}\\right) = \\left(2; 3; -2\\right)$.</p><p>Hình chiếu của $G $ lên các trục $ Ox, Oy, Oz $ lần lượt là $ M\\left(2; 0; 0\\right)$, $ N\\left(0; 3; 0\\right)$, $ K\\left(0; 0; -2\\right)$.</p><p>Phương trình $\\left(MNK\\right)$ theo đoạn chắn là $\\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{-2} = 1$.</p>",
         "skill_tag": "Dạng 14.3",
         "family_key": "14.3|HINHCHIEU|hinh_chieu_3_truc__multiple_choice_TH",
-        "family_title": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
+        "family_title": "PTMP qua hình chiếu 3 điểm lên 3 trục tọa độ",
         "family_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn.",
         "family_label": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
         "source_type": "pdf_curated",
@@ -209,19 +327,21 @@
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Hình chiếu của $A\\left(x_0; y_0; z_0\\right)$ lần lượt trên $ Ox, Oy, Oz $ là $\\left(x_0;0;0\\right), \\left(0;y_0;0\\right), \\left(0;0;z_0\\right)$, nên phương trình mặt phẳng là $\\frac{x}{x_0} + \\frac{y}{y_0} + \\frac{z}{z_0} = 1$."
+                "content": "Hình chiếu của $A\\left(x_0; y_0; z_0\\right)$ lần lượt trên $ Ox, Oy, Oz $ là $\\left(x_0;0;0\\right), \\left(0;y_0;0\\right), \\left(0;0;z_0\\right)$, nên phương trình mặt phẳng là $\\dfrac{x}{x_0} + \\dfrac{y}{y_0} + \\dfrac{z}{z_0} = 1$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Chiếu lên trục nào thì giữ đúng tọa độ trục đó và cho hai tọa độ còn lại bằng $0$, tránh nhầm sang quy tắc chiếu lên mặt phẳng tọa độ."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 2
     },
     {
         "id": 1251305,
         "family_id": 1251305,
         "is_master": true,
-        "variant_count": 3,
+        "variant_count": 2,
         "material_id": 12513,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -241,16 +361,16 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(1; -2; -5\\right)$ và $\\overrightarrow{AC} = \\left(-3; -3; -2\\right)$.</p><p>Vectơ pháp tuyến của mặt phẳng $\\left(ABC\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(-11; 17; -9\\right)$.</p><p>Chọn vectơ pháp tuyến $\\overrightarrow{n'} = \\left(11; -17; 9\\right)$.</p><p>Mặt phẳng $\\left(ABC\\right)$ đi qua $ A\\left(1; 3; 5\\right)$ có phương trình là:</p><p>$11\\left(x - 1\\right) - 17\\left(y - 3\\right) + 9\\left(z - 5\\right) = 0 \\Leftrightarrow 11x - 17y + 9z - 5 = 0$.</p>",
         "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|3DIEM|qua_3_diem__multiple_choice_TH",
-        "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-        "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
-        "family_label": "Viết PTMP đi qua 3 điểm không thẳng hàng",
+        "family_key": "14.3|3DIEM|qua_3_diem_pttq__multiple_choice_TH",
+        "family_title": "Viết PTTQ mặt phẳng đi qua 3 điểm",
+        "family_description": "Tính tích có hướng [AB, AC] làm VTPT và viết phương trình",
+        "family_label": "Viết PTTQ mặt phẳng đi qua 3 điểm",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
             "sourceQuestionNumber": 7,
-            "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
+            "family_title": "Viết PTTQ mặt phẳng đi qua 3 điểm",
+            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và viết phương trình",
             "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng"
         },
         "pedagogical_hints": [
@@ -269,13 +389,15 @@
         ],
         "cluster_key": "14.3|3DIEM|qua_3_diem",
         "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-        "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết."
+        "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
+        "cluster_order": 3,
+        "family_order": 1
     },
     {
-        "id": 1251306,
-        "family_id": 1251306,
+        "id": 125130502,
+        "family_id": 125130502,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12513,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -283,97 +405,167 @@
         "topic_id": 1403,
         "topic_code": "14.3",
         "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho $\\left(P\\right)$ qua điểm $ M\\left(2;4;8\\right)$ và cắt các tia $ Ox, Oy, Oz $ lần lượt tại $ A\\left(a;0;0\\right)$, $ B\\left(0;b;0\\right)$, $ C\\left(0;0;c\\right)$ sao cho $ OA=2OB=4OC $. Tính $ T=a+b+c$.",
-        "options": [],
-        "correct_option": "73,5",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $A, B, C $ nằm trên các tia $ Ox, Oy, Oz $ nên $ a>0, b>0, c>0$.</p><p>Ta có $OA = a, OB = b, OC = c$.</p><p>Theo giả thiết $OA = 2OB = 4OC \\Rightarrow a = 2b = 4c \\Rightarrow b = \\dfrac{a}{2}, c = \\dfrac{a}{4}$.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ theo đoạn chắn là: $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Thay $b, c $ theo $ a $ ta được: $\\dfrac{x}{a} + \\dfrac{2y}{a} + \\dfrac{4z}{a} = 1 \\Leftrightarrow x + 2y + 4z = a$.</p><p>Vì mặt phẳng $\\left(P\\right)$ đi qua điểm $ M\\left(2;4;8\\right)$ nên:</p><p>$2 + 2\\left(4\\right) + 4\\left(8\\right) = a \\Leftrightarrow 2 + 8 + 32 = a \\Leftrightarrow a = 42$.</p><p>Suy ra $b = \\dfrac{42}{2} = 21 $ và $ c = \\dfrac{42}{4} = 10{,}5$.</p><p>Vậy $T = a + b + c = 42 + 21 + 10{,}5 = 73{,}5$.</p>",
-        "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln__short_answer_VD",
-        "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-        "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-        "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
-            "sourceQuestionNumber": 1,
-            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Đặt phương trình đoạn chắn $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$ theo các đoạn chắn và chuyển điều kiện hình học thành phương trình theo ẩn."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Thể tích tứ diện vuông $OABC $ là $ V = \\frac{1}{6}\\left|abc\\right|$; khi cắt các trục tại $ A, B, C $ thỏa mãn tỉ lệ độ dài $ OA, OB, OC $, chú ý $ OA = \\left|a\\right|, OB = \\left|b\\right|, OC = \\left|c\\right|$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nếu đề nói cắt các **tia** $Ox, Oy, Oz $ thì $ a,b,c > 0 $; nếu nói cắt các **trục** tọa độ thì phải xét đủ dấu $\\pm $ và loại trường hợp dẫn đến $ a=0, b=0 $ hoặc $ c=0$."
-            }
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(0; 1; 2\\right)$, $ B\\left(2; -2; 1\\right)$, $ C\\left(-2; 1; 0\\right)$. Khi đó phương trình mặt phẳng $\\left(ABC\\right)$ có dạng $ ax + y - z + d = 0 $. Hãy xác định $ a $ và $ d$.",
+        "options": [
+            "A. $a = 6, d = -6$.",
+            "B. $a = 1, d = 1$.",
+            "C. $a = -1, d = -6$.",
+            "D. $a = -6, d = 6$."
         ],
-        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
-        "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-        "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn."
-    },
-    {
-        "id": 1251307,
-        "family_id": 1251307,
-        "is_master": true,
-        "variant_count": 1,
-        "material_id": 12513,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1403,
-        "topic_code": "14.3",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ M\\left(1; 1; 2\\right)$. Hỏi có bao nhiêu mặt phẳng $\\left(P\\right)$ đi qua $ M $ và cắt các trục $ x'Ox $, $ y'Oy $, $ z'Oz $ lần lượt tại các điểm $ A, B, C $ sao cho $ OA = OB = OC \\neq 0$?",
-        "options": [],
-        "correct_option": "3",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đặt $OA = OB = OC = a > 0 $. Khi đó tọa độ các giao điểm có dạng $ A\\left(\\pm a; 0; 0\\right), B\\left(0; \\pm a; 0\\right), C\\left(0; 0; \\pm a\\right)$.</p><p>Phương trình $\\left(P\\right)$ theo đoạn chắn có dạng $\\pm \\dfrac{x}{a} \\pm \\dfrac{y}{a} \\pm \\dfrac{z}{a} = 1 \\Leftrightarrow \\pm x \\pm y \\pm z = a$.</p><p>Thay $M\\left(1; 1; 2\\right)$ vào phương trình, điều kiện $ a > 0 $ cho các trường hợp thỏa mãn là $ 1 + 1 + 2 = 4 $, $ 1 - 1 + 2 = 2 $, $-1 + 1 + 2 = 2 $ (còn $-1 - 1 + 2 = 0 $ và các trường hợp $-2 $ đều cho $ a \\le 0$, loại).</p><p>Vậy có $3 $ mặt phẳng $\\left(P\\right)$ thỏa mãn bài toán.</p>",
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(2; -3; -1\\right)$ và $\\overrightarrow{AC} = \\left(-2; 0; -2\\right)$.</p><p>Suy ra $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(6; 6; -6\\right) = 6\\left(1; 1; -1\\right)$.</p><p>Phương trình $\\left(ABC\\right)$ qua $ A\\left(0; 1; 2\\right)$ là $ x + \\left(y - 1\\right) - \\left(z - 2\\right) = 0 \\Leftrightarrow x + y - z + 1 = 0 $. Suy ra $ a = 1, d = 1$.</p>",
         "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln__short_answer_VDC",
-        "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-        "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-        "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "family_key": "14.3|3DIEM|qua_3_diem_tim_he_so__multiple_choice_TH",
+        "family_title": "PTMP qua 3 điểm quy về tham số a, d",
+        "family_description": "Tính tích có hướng AB, AC rồi chuẩn hóa hệ số y, z",
+        "family_label": "PTMP qua 3 điểm quy về tham số a, d",
         "source_type": "pdf_curated",
         "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 39,
-            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 22,
+            "family_title": "PTMP qua 3 điểm quy về tham số a, d",
+            "family_description": "Tính tích có hướng AB, AC rồi chuẩn hóa hệ số y, z",
+            "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng"
         },
-        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
-        "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-        "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "cluster_key": "14.3|3DIEM|qua_3_diem",
+        "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
+        "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Đặt phương trình đoạn chắn $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$ theo các đoạn chắn và chuyển điều kiện hình học thành phương trình theo ẩn."
+                "content": "Tìm một vectơ pháp tuyến của mặt phẳng $(ABC)$ bằng tích có hướng $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Thể tích tứ diện vuông $OABC $ là $ V = \\frac{1}{6}\\left|abc\\right|$; khi cắt các trục tại $ A, B, C $ thỏa mãn tỉ lệ độ dài $ OA, OB, OC $, chú ý $ OA = \\left|a\\right|, OB = \\left|b\\right|, OC = \\left|c\\right|$."
+                "content": "Viết PTMP qua $A$, sau đó nhân hoặc chia cả hai vế sao cho hệ số của $y$ và $z$ khớp với dạng $ax+y-z+d=0$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nếu đề nói cắt các **tia** $Ox, Oy, Oz $ thì $ a,b,c > 0 $; nếu nói cắt các **trục** tọa độ thì phải xét đủ dấu $\\pm $ và loại trường hợp dẫn đến $ a=0, b=0 $ hoặc $ c=0$."
+                "content": "Thay lại tọa độ cả $B$ và $C$ để chắc chắn không sai dấu."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 2
+    },
+    {
+        "id": 125130101,
+        "family_id": 125130101,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian tọa độ $Oxyz $, cho hai điểm $ A\\left(1; 3; 0\\right)$ và $ B\\left(5; 1; -2\\right)$. Mặt phẳng trung trực của đoạn thẳng $ AB$ có phương trình là",
+        "options": [
+            "A. $2x - y - z + 5 = 0$.",
+            "B. $2x - y - z - 5 = 0$.",
+            "C. $x + y + 2z - 3 = 0$.",
+            "D. $3x + 2y - z - 14 = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trung điểm của $AB $ là $ I\\left(3; 2; -1\\right)$ và $\\overrightarrow{AB} = \\left(4; -2; -2\\right) = 2\\left(2; -1; -1\\right)$.</p><p>Mặt phẳng trung trực đi qua $I\\left(3; 2; -1\\right)$ và nhận $\\overrightarrow{n} = \\left(2; -1; -1\\right)$ làm VTPT có phương trình $ 2\\left(x - 3\\right) - \\left(y - 2\\right) - \\left(z + 1\\right) = 0 \\Leftrightarrow 2x - y - z - 5 = 0$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|TRUNGTRUC|trung_truc_pttq__multiple_choice_TH",
+        "family_title": "Viết PTTQ mặt phẳng trung trực đoạn thẳng",
+        "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+        "family_label": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 6,
+            "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+            "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+            "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng"
+        },
+        "cluster_key": "14.3|TRUNGTRUC|mat_phang_trung_truc",
+        "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+        "cluster_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng trung trực của đoạn $AB$ đi qua trung điểm $I$ của $AB$ và nhận $\\overrightarrow{AB}$ làm VTPT."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính $I = \\left(\\dfrac{x_A+x_B}{2}; \\dfrac{y_A+y_B}{2}; \\dfrac{z_A+z_B}{2}\\right)$ và rút gọn $\\overrightarrow{AB}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra lại dấu của $D$ sau khi khai triển."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 1
+    },
+    {
+        "id": 1251301,
+        "family_id": 1251301,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1; -3; 2\\right), B\\left(3; 5; -2\\right)$. Phương trình mặt phẳng trung trực của đoạn thẳng $ AB $ có dạng $ x + ay + bz + c = 0 $. Khi đó $ a + b + c$ bằng",
+        "options": [
+            "A. $-4$.",
+            "B. $-3$.",
+            "C. $2$.",
+            "D. $-2$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M $ là trung điểm của $ AB $, tọa độ của $ M $ là $ M\\left(\\dfrac{1 + 3}{2}; \\dfrac{-3 + 5}{2}; \\dfrac{2 - 2}{2}\\right) \\Rightarrow M\\left(2; 1; 0\\right)$.</p><p>Vectơ $\\overrightarrow{AB} = (3 - 1; 5 - \\left(-3\\right); -2 - 2) = \\left(2; 8; -4\\right)$.</p><p>Mặt phẳng trung trực của $AB $ đi qua $ M\\left(2; 1; 0\\right)$ và nhận vectơ $\\overrightarrow{n} = \\dfrac{1}{2}\\overrightarrow{AB} = \\left(1; 4; -2\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng trung trực của $AB$ là:</p><p>$1\\left(x - 2\\right) + 4\\left(y - 1\\right) - 2\\left(z - 0\\right) = 0 \\Leftrightarrow x + 4y - 2z - 6 = 0$.</p><p>Theo giả thiết phương trình có dạng $x + ay + bz + c = 0 $, suy ra $ a = 4, b = -2, c = -6$.</p><p>Vậy $a + b + c = 4 + \\left(-2\\right) + \\left(-6\\right) = -4$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|TRUNGTRUC|trung_truc_tim_he_so__multiple_choice_TH",
+        "family_title": "Mặt phẳng trung trực quy về tổng hệ số",
+        "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+        "family_label": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 34,
+            "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+            "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+            "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Tìm trung điểm $I $ của đoạn thẳng $ AB $ làm điểm đi qua và nhận vectơ $\\overrightarrow{AB}$ (có thể rút gọn cùng phương) làm VTPT."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "$I\\left(\\dfrac{x_A+x_B}{2}; \\dfrac{y_A+y_B}{2}; \\dfrac{z_A+z_B}{2}\\right)$ và $\\overrightarrow{n} = \\overrightarrow{AB} = \\left(x_B-x_A; y_B-y_A; z_B-z_A\\right)$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Không được lấy điểm $A $ hay $ B $ thay vào phương trình; phải kiểm tra bằng cách thay tọa độ trung điểm $ I$ vào kết quả."
+            }
+        ],
+        "cluster_key": "14.3|TRUNGTRUC|mat_phang_trung_truc",
+        "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+        "cluster_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+        "cluster_order": 4,
+        "family_order": 2
     },
     {
         "id": 1251308,
         "family_id": 1251308,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12513,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -393,16 +585,16 @@
         "correct_option": 2,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $A\\left(a; 0; 0\\right), B\\left(0; b; 0\\right), C\\left(0; 0; c\\right)$. Vì $ G\\left(1; 2; 3\\right)$ là trọng tâm $\\triangle ABC $ nên $\\dfrac{a}{3} = 1, \\dfrac{b}{3} = 2, \\dfrac{c}{3} = 3 \\Rightarrow a = 3, b = 6, c = 9$.</p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ là $\\dfrac{x}{3} + \\dfrac{y}{6} + \\dfrac{z}{9} = 1 \\Leftrightarrow 6x + 3y + 2z - 18 = 0$.</p>",
         "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tn__multiple_choice_TH",
-        "family_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-        "family_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn.",
-        "family_label": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
+        "family_key": "14.3|BAITOAN|trong_tam_tam_giac_abc__multiple_choice_TH",
+        "family_title": "PTMP đoạn chắn qua trọng tâm tam giác ABC",
+        "family_description": "Dùng công thức trọng tâm suy ra tọa độ 3 giao điểm trên 3 trục",
+        "family_label": "PTMP đoạn chắn qua trọng tâm",
         "source_type": "pdf_curated",
         "source_metadata": {
             "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
             "sourceQuestionNumber": 16,
-            "family_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-            "family_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn.",
+            "family_title": "PTMP đoạn chắn qua trọng tâm",
+            "family_description": "Dùng công thức trọng tâm suy ra tọa độ 3 giao điểm trên 3 trục",
             "cluster_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)"
         },
         "pedagogical_hints": [
@@ -412,7 +604,7 @@
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Trọng tâm tam giác $ABC $ là $ G\\left(\\frac{a}{3}; \\frac{b}{3}; \\frac{c}{3}\\right)$; trọng tâm tứ diện $ OABC $ là $ G\\left(\\frac{a}{4}; \\frac{b}{4}; \\frac{c}{4}\\right)$."
+                "content": "Trọng tâm tam giác $ABC $ là $ G\\left(\\dfrac{a}{3}; \\dfrac{b}{3}; \\dfrac{c}{3}\\right)$; trọng tâm tứ diện $ OABC $ là $ G\\left(\\dfrac{a}{4}; \\dfrac{b}{4}; \\dfrac{c}{4}\\right)$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
@@ -421,13 +613,71 @@
         ],
         "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tn",
         "cluster_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-        "cluster_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn."
+        "cluster_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn.",
+        "cluster_order": 5,
+        "family_order": 1
+    },
+    {
+        "id": 125130801,
+        "family_id": 125130801,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ G\\left(1; 4; 3\\right)$. Phương trình mặt phẳng $\\left(P\\right)$ cắt các trục tọa độ $ Ox, Oy, Oz $ lần lượt tại $ A, B, C $ sao cho $ G $ là trọng tâm tứ diện $ OABC$ là",
+        "options": [
+            "A. $\\dfrac{x}{3} + \\dfrac{y}{12} + \\dfrac{z}{9} = 1$.",
+            "B. $\\dfrac{x}{4} + \\dfrac{y}{16} + \\dfrac{z}{12} = 1$.",
+            "C. $3x + 12y + 9z - 78 = 0$.",
+            "D. $4x + 16y + 12z - 104 = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $A\\left(a; 0; 0\\right), B\\left(0; b; 0\\right), C\\left(0; 0; c\\right)$. Vì $ G\\left(1; 4; 3\\right)$ là trọng tâm tứ diện $ OABC $ nên $\\dfrac{0+a}{4} = 1, \\dfrac{0+b}{4} = 4, \\dfrac{0+c}{4} = 3 \\Rightarrow a = 4, b = 16, c = 12$.</p><p>Do đó phương trình $\\left(P\\right)$ theo đoạn chắn là $\\dfrac{x}{4} + \\dfrac{y}{16} + \\dfrac{z}{12} = 1$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|BAITOAN|trong_tam_tu_dien_oabc__multiple_choice_TH",
+        "family_title": "PTMP đoạn chắn qua trọng tâm tứ diện OABC",
+        "family_description": "Dùng công thức trọng tâm suy ra tọa độ 3 giao điểm trên 3 trục",
+        "family_label": "PTMP đoạn chắn qua trọng tâm",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 17,
+            "family_title": "PTMP đoạn chắn qua trọng tâm",
+            "family_description": "Dùng công thức trọng tâm suy ra tọa độ 3 giao điểm trên 3 trục",
+            "cluster_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)"
+        },
+        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tn",
+        "cluster_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
+        "cluster_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng công thức tọa độ trọng tâm tứ diện $OABC$: $x_G = \\dfrac{x_O+x_A+x_B+x_C}{4}$ (tương tự với $y_G, z_G$)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Vì $O(0;0;0)$ và $A, B, C$ nằm trên ba trục nên $a = 4x_G, b = 4y_G, c = 4z_G$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đừng nhầm hệ số $4$ của trọng tâm tứ diện với hệ số $3$ của trọng tâm tam giác!"
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 2
     },
     {
         "id": 1251309,
         "family_id": 1251309,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12513,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -464,8 +714,8 @@
         ],
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $\\overrightarrow{AB} = \\left(4 - 1; 1 - 0; 2 - 0\\right) = \\left(3; 1; 2\\right)$.</p><p>b) Đúng.</p><p>Mặt phẳng đi qua $A\\left(1; 0; 0\\right)$ và nhận $\\overrightarrow{AB} = \\left(3; 1; 2\\right)$ làm VTPT có phương trình $ 3\\left(x - 1\\right) + y + 2z = 0 \\Leftrightarrow 3x + y + 2z - 3 = 0$.</p><p>c) Đúng.</p><p>Trung điểm $I $ của $ AB $ có tọa độ $\\left(\\dfrac{1+4}{2}; \\dfrac{0+1}{2}; \\dfrac{0+2}{2}\\right) = \\left(\\dfrac{5}{2}; \\dfrac{1}{2}; 1\\right)$.</p><p>d) Sai.</p><p>Mặt phẳng trung trực của $AB $ đi qua $ I\\left(\\dfrac{5}{2}; \\dfrac{1}{2}; 1\\right)$ và nhận $\\overrightarrow{AB} = \\left(3; 1; 2\\right)$ làm VTPT nên có phương trình $ 3\\left(x - \\dfrac{5}{2}\\right) + \\left(y - \\dfrac{1}{2}\\right) + 2\\left(z - 1\\right) = 0 \\Leftrightarrow 3x + y + 2z - 10 = 0$.</p>",
         "skill_tag": "Dạng 14.3",
-        "family_key": "14.3|DS|dung_sai_qua_3_diem_trung_truc__true_false_TH",
-        "family_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
+        "family_key": "14.3|DS|dung_sai_trung_truc__true_false_TH",
+        "family_title": "Đúng/Sai: Mặt phẳng trung trực đoạn AB",
         "family_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
         "family_label": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
         "source_type": "pdf_curated",
@@ -492,257 +742,294 @@
         ],
         "cluster_key": "14.3|DS|dung_sai_qua_3_diem_trung_truc",
         "cluster_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
-        "cluster_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng."
+        "cluster_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
+        "cluster_order": 6,
+        "family_order": 1
+    },
+    {
+        "id": 125130901,
+        "family_id": 125130901,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "true_false",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 1; 4\\right)$, $ B\\left(2; 7; 9\\right)$, $ C\\left(0; 9; 13\\right)$.",
+        "options": [
+            {
+                "text": "a) $\\overrightarrow{AB} = \\left(1; 6; 5\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Mặt phẳng $\\left(ABC\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(1; -1; 1\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) $\\left(ABC\\right): x - y + z - 4 = 0$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) $O \\in \\left(ABC\\right)$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Với $A\\left(1; 1; 4\\right), B\\left(2; 7; 9\\right)$, ta có $\\overrightarrow{AB} = \\left(1; 6; 5\\right)$.</p><p>b) Đúng.</p><p>Ta có $\\overrightarrow{AC} = \\left(-1; 8; 9\\right)$ nên $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(14; -14; 14\\right) = 14\\left(1; -1; 1\\right)$, suy ra $\\overrightarrow{n} = \\left(1; -1; 1\\right)$ là một VTPT của $\\left(ABC\\right)$.</p><p>c) Đúng.</p><p>Mặt phẳng $\\left(ABC\\right)$ đi qua $ A\\left(1; 1; 4\\right)$ với VTPT $\\overrightarrow{n} = \\left(1; -1; 1\\right)$ có phương trình $\\left(x - 1\\right) - \\left(y - 1\\right) + \\left(z - 4\\right) = 0 \\Leftrightarrow x - y + z - 4 = 0$.</p><p>d) Sai.</p><p>Thay $O\\left(0; 0; 0\\right)$ vào phương trình $\\left(ABC\\right)$ được $-4 \\neq 0 $ nên $ O \\notin \\left(ABC\\right)$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|DS|dung_sai_qua_3_diem__true_false_TH",
+        "family_title": "Đúng/Sai: Mặt phẳng đi qua 3 điểm A, B, C",
+        "family_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
+        "family_label": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 29,
+            "family_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
+            "family_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
+            "cluster_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực"
+        },
+        "cluster_key": "14.3|DS|dung_sai_qua_3_diem_trung_truc",
+        "cluster_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
+        "cluster_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Kiểm tra tuần tự từng ý từ tính $\\overrightarrow{AB}$, tìm VTPT $(ABC)$, viết phương trình $(ABC)$ đến kiểm tra điểm $O$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Dùng $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$ làm VTPT của $(ABC)$ rồi thay tọa độ $A$ viết phương trình."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Điểm $O(0;0;0)$ thuộc mặt phẳng khi và chỉ khi hệ số tự do $D=0$."
+            }
+        ],
+        "cluster_order": 6,
+        "family_order": 2
+    },
+    {
+        "id": 1251306,
+        "family_id": 1251306,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho $\\left(P\\right)$ qua điểm $ M\\left(2;4;8\\right)$ và cắt các tia $ Ox, Oy, Oz $ lần lượt tại $ A\\left(a;0;0\\right)$, $ B\\left(0;b;0\\right)$, $ C\\left(0;0;c\\right)$ sao cho $ OA=2OB=4OC $. Tính $ T=a+b+c$.",
+        "options": [],
+        "correct_option": "73,5",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $A, B, C $ nằm trên các tia $ Ox, Oy, Oz $ nên $ a>0, b>0, c>0$.</p><p>Ta có $OA = a, OB = b, OC = c$.</p><p>Theo giả thiết $OA = 2OB = 4OC \\Rightarrow a = 2b = 4c \\Rightarrow b = \\dfrac{a}{2}, c = \\dfrac{a}{4}$.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ theo đoạn chắn là: $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Thay $b, c $ theo $ a $ ta được: $\\dfrac{x}{a} + \\dfrac{2y}{a} + \\dfrac{4z}{a} = 1 \\Leftrightarrow x + 2y + 4z = a$.</p><p>Vì mặt phẳng $\\left(P\\right)$ đi qua điểm $ M\\left(2;4;8\\right)$ nên:</p><p>$2 + 2\\left(4\\right) + 4\\left(8\\right) = a \\Leftrightarrow 2 + 8 + 32 = a \\Leftrightarrow a = 42$.</p><p>Suy ra $b = \\dfrac{42}{2} = 21 $ và $ c = \\dfrac{42}{4} = 10{,}5$.</p><p>Vậy $T = a + b + c = 42 + 21 + 10{,}5 = 73{,}5$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|BAITOAN|doan_chan_ti_le_tia__short_answer_VD",
+        "family_title": "Đoạn chắn qua M thỏa tỉ lệ trên các tia (TLN)",
+        "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đặt phương trình đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$ theo các đoạn chắn và chuyển điều kiện hình học thành phương trình theo ẩn."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thể tích tứ diện vuông $OABC $ là $ V = \\dfrac{1}{6}\\left|abc\\right|$; khi cắt các trục tại $ A, B, C $ thỏa mãn tỉ lệ độ dài $ OA, OB, OC $, chú ý $ OA = \\left|a\\right|, OB = \\left|b\\right|, OC = \\left|c\\right|$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nếu đề nói cắt các **tia** $Ox, Oy, Oz $ thì $ a,b,c > 0 $; nếu nói cắt các **trục** tọa độ thì phải xét đủ dấu $\\pm $ và loại trường hợp dẫn đến $ a=0, b=0 $ hoặc $ c=0$."
+            }
+        ],
+        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
+        "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "cluster_order": 7,
+        "family_order": 1
+    },
+    {
+        "id": 125130601,
+        "family_id": 125130601,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(1; 0; 0\\right)$, $ B\\left(0; 0; 2\\right)$ và cắt tia $ Oy $ tại điểm $ C $ sao cho thể tích khối chóp $ OABC $ bằng $ 2 $. Biết điểm $ S\\left(-1; 6; m\\right)$ thuộc mặt phẳng $\\left(P\\right)$, tìm giá trị của $ m$.",
+        "options": [],
+        "correct_option": "2",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $C $ nằm trên tia $ Oy $ nên $ C\\left(0; b; 0\\right)$ với $ b > 0$.</p><p>Ba cạnh $OA, OB, OC $ đôi một vuông góc nên $ V_{OABC} = \\dfrac{1}{6}OA\\cdot OB\\cdot OC = \\dfrac{1}{6}\\cdot 1\\cdot 2\\cdot b = \\dfrac{b}{3}$.</p><p>Theo giả thiết $\\dfrac{b}{3} = 2 \\Rightarrow b = 6 $, suy ra $ C\\left(0; 6; 0\\right)$.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ theo đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{6} + \\dfrac{z}{2} = 1$.</p><p>Vì $S\\left(-1; 6; m\\right) \\in \\left(P\\right)$ nên $\\dfrac{-1}{1} + \\dfrac{6}{6} + \\dfrac{m}{2} = 1 \\Leftrightarrow \\dfrac{m}{2} = 1 \\Leftrightarrow m = 2$.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|BAITOAN|doan_chan_the_tich_chop__short_answer_VD",
+        "family_title": "Đoạn chắn gắn thể tích khối chóp (TLN)",
+        "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 39,
+            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
+        },
+        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
+        "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng cắt tia $Oy$ tại $C(0;b;0)$ ($b > 0$) tạo với $A, B$ tứ diện vuông $OABC$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Dùng công thức thể tích $V_{OABC} = \\dfrac{1}{6}OA\\cdot OB\\cdot OC = 2$ để tìm $b$, rồi viết PTMP đoạn chắn."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Thay tọa độ $S(-1;6;m)$ vào phương trình $(P)$ vừa lập để giải ra $m$."
+            }
+        ],
+        "cluster_order": 7,
+        "family_order": 2
+    },
+    {
+        "id": 1251307,
+        "family_id": 1251307,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VDC",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ M\\left(1; 1; 2\\right)$. Hỏi có bao nhiêu mặt phẳng $\\left(P\\right)$ đi qua $ M $ và cắt các trục $ x'Ox $, $ y'Oy $, $ z'Oz $ lần lượt tại các điểm $ A, B, C $ sao cho $ OA = OB = OC \\neq 0$?",
+        "options": [],
+        "correct_option": "3",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đặt $OA = OB = OC = a > 0 $. Khi đó tọa độ các giao điểm có dạng $ A\\left(\\pm a; 0; 0\\right), B\\left(0; \\pm a; 0\\right), C\\left(0; 0; \\pm a\\right)$.</p><p>Phương trình $\\left(P\\right)$ theo đoạn chắn có dạng $\\pm \\dfrac{x}{a} \\pm \\dfrac{y}{a} \\pm \\dfrac{z}{a} = 1 \\Leftrightarrow \\pm x \\pm y \\pm z = a$.</p><p>Thay $M\\left(1; 1; 2\\right)$ vào phương trình, điều kiện $ a > 0 $ cho các trường hợp thỏa mãn là $ 1 + 1 + 2 = 4 $, $ 1 - 1 + 2 = 2 $, $-1 + 1 + 2 = 2 $ (còn $-1 - 1 + 2 = 0 $ và các trường hợp $-2 $ đều cho $ a \\le 0$, loại).</p><p>Vậy có $3 $ mặt phẳng $\\left(P\\right)$ thỏa mãn bài toán.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|BAITOAN|dem_mp_cat_3_truc_1__short_answer_VDC",
+        "family_title": "Đếm số mặt phẳng qua M(1;1;2) cắt 3 tia",
+        "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 39,
+            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
+        },
+        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
+        "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đặt phương trình đoạn chắn $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$ theo các đoạn chắn và chuyển điều kiện hình học thành phương trình theo ẩn."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thể tích tứ diện vuông $OABC $ là $ V = \\dfrac{1}{6}\\left|abc\\right|$; khi cắt các trục tại $ A, B, C $ thỏa mãn tỉ lệ độ dài $ OA, OB, OC $, chú ý $ OA = \\left|a\\right|, OB = \\left|b\\right|, OC = \\left|c\\right|$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nếu đề nói cắt các **tia** $Ox, Oy, Oz $ thì $ a,b,c > 0 $; nếu nói cắt các **trục** tọa độ thì phải xét đủ dấu $\\pm $ và loại trường hợp dẫn đến $ a=0, b=0 $ hoặc $ c=0$."
+            }
+        ],
+        "cluster_order": 7,
+        "family_order": 3
+    },
+    {
+        "id": 125130701,
+        "family_id": 125130701,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12513,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1403,
+        "topic_code": "14.3",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VDC",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ M\\left(3; -4; 5\\right)$. Hỏi có bao nhiêu mặt phẳng $\\left(P\\right)$ đi qua $ M $ và cắt các trục $ x'Ox $, $ y'Oy $, $ z'Oz $ lần lượt tại các điểm $ A, B, C $ sao cho $ 2OA = OB = OC \\neq 0$?",
+        "options": [],
+        "correct_option": "4",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đặt $OA = a > 0 $, suy ra $ OB = OC = 2a $. Khi đó tọa độ các giao điểm có dạng $ A\\left(\\pm a; 0; 0\\right), B\\left(0; \\pm 2a; 0\\right), C\\left(0; 0; \\pm 2a\\right)$.</p><p>Phương trình đoạn chắn của $\\left(P\\right)$ có dạng $\\pm \\dfrac{x}{a} \\pm \\dfrac{y}{2a} \\pm \\dfrac{z}{2a} = 1 \\Leftrightarrow \\pm 2x \\pm y \\pm z = 2a$.</p><p>Thay $M\\left(3; -4; 5\\right)$ ta được $\\pm 6 \\pm 4 \\pm 5 = 2a > 0 $. Liệt kê các tổ hợp dấu cho tổng dương gồm: $ 6 + 4 + 5 = 15 $, $ 6 + 4 - 5 = 5 $, $ 6 - 4 + 5 = 7 $ và $-6 + 4 + 5 = 3$.</p><p>Bốn giá trị $a > 0 $ phân biệt này tương ứng với $ 4 $ mặt phẳng $\\left(P\\right)$ thỏa mãn.</p>",
+        "skill_tag": "Dạng 14.3",
+        "family_key": "14.3|BAITOAN|dem_mp_cat_3_truc_2__short_answer_VDC",
+        "family_title": "Đếm số mặt phẳng qua M(3;-4;5) cắt 3 tia",
+        "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 40,
+            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
+        },
+        "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
+        "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
+        "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng cắt các trục tại $A(a;0;0), B(0;b;0), C(0;0;c)$ với $|a|=k>0, |b|=|c|=2k$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Xét các bộ dấu của $(a, b, c)$ khi thay điểm $M(3;-4;5)$ vào $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Mỗi giá trị $k > 0$ tìm được ứng với một mặt phẳng phân biệt thỏa mãn đề bài."
+            }
+        ],
+        "cluster_order": 7,
+        "family_order": 4
     }
 ];
 
     global.NHCH_DANG_13_3_VARIANTS = {
-    "1251301": [
-        {
-            "id": 125130101,
-            "family_id": 1251301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian tọa độ $Oxyz $, cho hai điểm $ A\\left(1; 3; 0\\right)$ và $ B\\left(5; 1; -2\\right)$. Mặt phẳng trung trực của đoạn thẳng $ AB$ có phương trình là",
-            "options": [
-                "A. $2x - y - z + 5 = 0$.",
-                "B. $2x - y - z - 5 = 0$.",
-                "C. $x + y + 2z - 3 = 0$.",
-                "D. $3x + 2y - z - 14 = 0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trung điểm của $AB $ là $ I\\left(3; 2; -1\\right)$ và $\\overrightarrow{AB} = \\left(4; -2; -2\\right) = 2\\left(2; -1; -1\\right)$.</p><p>Mặt phẳng trung trực đi qua $I\\left(3; 2; -1\\right)$ và nhận $\\overrightarrow{n} = \\left(2; -1; -1\\right)$ làm VTPT có phương trình $ 2\\left(x - 3\\right) - \\left(y - 2\\right) - \\left(z + 1\\right) = 0 \\Leftrightarrow 2x - y - z - 5 = 0$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|TRUNGTRUC|mat_phang_trung_truc__multiple_choice_TH",
-            "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
-            "family_label": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 6,
-                "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-                "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
-                "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng"
-            },
-            "cluster_key": "14.3|TRUNGTRUC|mat_phang_trung_truc",
-            "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "cluster_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT."
-        },
-        {
-            "id": 125130102,
-            "family_id": 1251301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng trung trực của đoạn thẳng $ AB $, biết $ A\\left(2; 1; 4\\right)$ và $ B\\left(-1; -3; -5\\right)$ là",
-            "options": [
-                "A. $3x + 4y + 9z + 7 = 0$.",
-                "B. $-3x - 4y - 9z + 7 = 0$.",
-                "C. $3x + 4y + 9z = 0$.",
-                "D. $-3x - 4y - 9z + 5 = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trung điểm của $AB $ là $ I\\left(\\dfrac{1}{2}; -1; -\\dfrac{1}{2}\\right)$ và $\\overrightarrow{AB} = \\left(-3; -4; -9\\right)$.</p><p>Mặt phẳng trung trực qua $I $ với VTPT $\\overrightarrow{n} = \\left(3; 4; 9\\right)$ có phương trình $ 3\\left(x - \\dfrac{1}{2}\\right) + 4\\left(y + 1\\right) + 9\\left(z + \\dfrac{1}{2}\\right) = 0 \\Leftrightarrow 3x + 4y + 9z + 7 = 0$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|TRUNGTRUC|mat_phang_trung_truc__multiple_choice_TH",
-            "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
-            "family_label": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 16,
-                "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-                "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
-                "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng"
-            },
-            "cluster_key": "14.3|TRUNGTRUC|mat_phang_trung_truc",
-            "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
-            "cluster_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT."
-        }
-    ],
-    "1251302": [
-        {
-            "id": 125130201,
-            "family_id": 1251302,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, phương trình mặt phẳng đi qua ba điểm $ A\\left(3;0;0\\right)$, $ B\\left(0;-1;0\\right)$ và $ C\\left(0;0;7\\right)$ là",
-            "options": [
-                "A. $\\dfrac{x}{3} - y + \\dfrac{z}{7} = 1$.",
-                "B. $\\dfrac{x}{3} - y + \\dfrac{z}{7} = 0$.",
-                "C. $3x - y + 7z = 1$.",
-                "D. $3x - y + 7z = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng theo đoạn chắn đi qua ba điểm $A\\left(a;0;0\\right)$, $ B\\left(0;b;0\\right)$ và $ C\\left(0;0;c\\right)$ với $ a,b,c \\ne 0 $ là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Do đó, phương trình mặt phẳng đi qua $A\\left(3;0;0\\right)$, $ B\\left(0;-1;0\\right)$ và $ C\\left(0;0;7\\right)$ là.</p><p>$\\dfrac{x}{3} + \\dfrac{y}{-1} + \\dfrac{z}{7} = 1 \\Leftrightarrow \\dfrac{x}{3} - y + \\dfrac{z}{7} = 1$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
-                "sourceQuestionNumber": 3,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-                "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
-            },
-            "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
-            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
-        },
-        {
-            "id": 125130202,
-            "family_id": 1251302,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua ba điểm $ A\\left(1; 0; 0\\right)$, $ B\\left(0; 2; 0\\right)$, $ C\\left(0; 0; -1\\right)$ là",
-            "options": [
-                "A. $2x + y + z - 2 = 0$.",
-                "B. $x - y - z + 1 = 0$.",
-                "C. $2x + y - 2z - 2 = 0$.",
-                "D. $x + y + z - 1 = 0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua ba điểm $A\\left(1; 0; 0\\right)$, $ B\\left(0; 2; 0\\right)$, $ C\\left(0; 0; -1\\right)$ có phương trình theo đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{-1} = 1$.</p><p>Quy đồng và rút gọn ta được $2x + y - 2z = 2 \\Leftrightarrow 2x + y - 2z - 2 = 0$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
-                "sourceQuestionNumber": 4,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-                "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
-            },
-            "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
-            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
-        },
-        {
-            "id": 125130203,
-            "family_id": 1251302,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ cắt các trục $ Ox $, $ Oy $, $ Oz $ lần lượt tại $ A\\left(14/3; 0; 0\\right)$; $ B\\left(0; 7; 0\\right)$; $ C\\left(0; 0; 14\\right)$. Viết phương trình mặt phẳng $\\left(P\\right)$.",
-            "options": [
-                "A. $2x + y + 3z + 9 = 0$.",
-                "B. $3x + 2y + z - 14 = 0$.",
-                "C. $2x + y + z - 9 = 0$.",
-                "D. $3x + 2y + z + 14 = 0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(P\\right)$ theo đoạn chắn là:</p><p>$\\dfrac{x}{\\frac{14}{3}} + \\dfrac{y}{7} + \\dfrac{z}{14} = 1$.</p><p>$\\Leftrightarrow \\dfrac{3x}{14} + \\dfrac{2y}{14} + \\dfrac{z}{14} = 1$.</p><p>$\\Leftrightarrow 3x + 2y + z = 14$.</p><p>$\\Leftrightarrow 3x + 2y + z - 14 = 0$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
-                "sourceQuestionNumber": 5,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-                "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
-            },
-            "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
-            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
-        },
-        {
-            "id": 125130204,
-            "family_id": 1251302,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng qua $ 3 $ điểm $ A\\left(-1;0;0\\right)$, $ B\\left(0;2;0\\right)$ và $ C\\left(0;0;3\\right)$ có phương trình là",
-            "options": [
-                "A. $\\dfrac{x}{-1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 0$.",
-                "B. $-x + 2y + 3z = 1$.",
-                "C. $\\dfrac{x}{-1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$.",
-                "D. $-x + 2y + 3z = 0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua ba điểm $A\\left(-1; 0; 0\\right)$, $ B\\left(0; 2; 0\\right)$ và $ C\\left(0; 0; 3\\right)$ nằm trên ba trục tọa độ là phương trình mặt phẳng theo đoạn chắn:</p><p>$\\dfrac{x}{-1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
-                "sourceQuestionNumber": 8,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-                "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
-            },
-            "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
-            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
-        },
+    "125110502": [
         {
             "id": 125130205,
-            "family_id": 1251302,
+            "family_id": 125110502,
             "is_master": false,
             "variant_count": 0,
             "material_id": 12513,
@@ -764,27 +1051,42 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{2} + \\dfrac{y}{3} + \\dfrac{z}{5} = 1 \\Leftrightarrow 15x + 10y + 6z - 30 = 0$.</p><p>Vậy mặt phẳng $\\left(ABC\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(15;10;6\\right)$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|vtpt_tu_doan_chan__multiple_choice_NB",
+            "family_title": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
+            "family_description": "Viết phương trình đoạn chắn rồi quy đồng đọc VTPT",
+            "family_label": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
                 "sourceQuestionNumber": 9,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
+                "family_description": "Viết phương trình đoạn chắn rồi quy đồng đọc VTPT",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Viết phương trình mặt phẳng theo đoạn chắn $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Quy đồng khử mẫu để đưa về dạng $Ax+By+Cz+D=0$ hoặc chọn vectơ cùng phương với $\\left(\\dfrac{1}{a};\\dfrac{1}{b};\\dfrac{1}{c}\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đừng lấy nhầm trực tiếp bộ $(a; b; c)$ làm vectơ pháp tuyến."
+                }
+            ],
+            "cluster_order": 1,
+            "family_order": 3
         },
         {
             "id": 125130206,
-            "family_id": 1251302,
+            "family_id": 125110502,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -804,27 +1106,157 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$.</p><p>$\\Leftrightarrow 6x + 3y + 2z - 6 = 0$.</p><p>Suy ra mặt phẳng $\\left(ABC\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(6;3;2\\right)$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|vtpt_tu_doan_chan__multiple_choice_NB",
+            "family_title": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
+            "family_description": "Viết phương trình đoạn chắn rồi quy đồng đọc VTPT",
+            "family_label": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
                 "sourceQuestionNumber": 10,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Tìm VTPT của mặt phẳng qua 3 điểm trên trục",
+                "family_description": "Viết phương trình đoạn chắn rồi quy đồng đọc VTPT",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "1251302": [
+        {
+            "id": 125130201,
+            "family_id": 1251302,
+            "is_master": false,
+            "material_id": 12513,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1403,
+            "topic_code": "14.3",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian tọa độ $Oxyz $, phương trình mặt phẳng đi qua ba điểm $ A\\left(3;0;0\\right)$, $ B\\left(0;-1;0\\right)$ và $ C\\left(0;0;7\\right)$ là",
+            "options": [
+                "A. $\\dfrac{x}{3} - y + \\dfrac{z}{7} = 1$.",
+                "B. $\\dfrac{x}{3} - y + \\dfrac{z}{7} = 0$.",
+                "C. $3x - y + 7z = 1$.",
+                "D. $3x - y + 7z = 0$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng theo đoạn chắn đi qua ba điểm $A\\left(a;0;0\\right)$, $ B\\left(0;b;0\\right)$ và $ C\\left(0;0;c\\right)$ với $ a,b,c \\ne 0 $ là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Do đó, phương trình mặt phẳng đi qua $A\\left(3;0;0\\right)$, $ B\\left(0;-1;0\\right)$ và $ C\\left(0;0;7\\right)$ là.</p><p>$\\dfrac{x}{3} + \\dfrac{y}{-1} + \\dfrac{z}{7} = 1 \\Leftrightarrow \\dfrac{x}{3} - y + \\dfrac{z}{7} = 1$.</p>",
+            "skill_tag": "Dạng 14.3",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
+                "sourceQuestionNumber": 3,
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+                "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
+            },
+            "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
+            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
+        },
+        {
+            "id": 125130204,
+            "family_id": 1251302,
+            "is_master": false,
+            "material_id": 12513,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1403,
+            "topic_code": "14.3",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, mặt phẳng qua $ 3 $ điểm $ A\\left(-1;0;0\\right)$, $ B\\left(0;2;0\\right)$ và $ C\\left(0;0;3\\right)$ có phương trình là",
+            "options": [
+                "A. $\\dfrac{x}{-1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 0$.",
+                "B. $-x + 2y + 3z = 1$.",
+                "C. $\\dfrac{x}{-1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$.",
+                "D. $-x + 2y + 3z = 0$."
+            ],
+            "correct_option": 2,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua ba điểm $A\\left(-1; 0; 0\\right)$, $ B\\left(0; 2; 0\\right)$ và $ C\\left(0; 0; 3\\right)$ nằm trên ba trục tọa độ là phương trình mặt phẳng theo đoạn chắn:</p><p>$\\dfrac{x}{-1} + \\dfrac{y}{2} + \\dfrac{z}{3} = 1$.</p>",
+            "skill_tag": "Dạng 14.3",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
+                "sourceQuestionNumber": 8,
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+                "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
+            },
+            "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
+            "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125130207,
             "family_id": 1251302,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -844,27 +1276,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua ba điểm $A\\left(1;0;0\\right)$, $ B\\left(0;-2;0\\right)$, $ C\\left(0;0;3\\right)$ theo phương trình mặt phẳng đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{-2} + \\dfrac{z}{3} = 1$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
                 "sourceQuestionNumber": 12,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125130208,
             "family_id": 1251302,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -884,27 +1332,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua ba điểm nằm trên ba trục tọa độ $A\\left(0;3;0\\right)$, $ B\\left(2;0;0\\right)$, $ C\\left(0;0;-2\\right)$ viết theo phương trình đoạn chắn là $\\dfrac{x}{2}+\\dfrac{y}{3}+\\dfrac{z}{-2}=1$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
                 "sourceQuestionNumber": 13,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125130209,
             "family_id": 1251302,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -924,27 +1388,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ 3 $ điểm $ E\\left(2;0;0\\right)$, $ F\\left(0;-3;0\\right)$ và $ K\\left(0;0;5\\right)$ có phương trình đoạn chắn là $\\dfrac{x}{2}+\\dfrac{y}{-3}+\\dfrac{z}{5}=1$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
                 "sourceQuestionNumber": 14,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125130210,
             "family_id": 1251302,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -964,27 +1444,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua ba điểm $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ với $ a, b, c \\neq 0 $ có phương trình theo đoạn chắn là $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1$.</p><p>Áp dụng công thức trên, mặt phẳng $\\left(ABC\\right)$ đi qua $ A\\left(4;0;0\\right), B\\left(0;-2;0\\right), C\\left(0;0;2\\right)$ có phương trình là.</p><p>$\\dfrac{x}{4}+\\dfrac{y}{-2}+\\dfrac{z}{2}=1$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
                 "sourceQuestionNumber": 15,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125130211,
             "family_id": 1251302,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1004,27 +1500,45 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ theo đoạn chắn là $\\dfrac{x}{8} + \\dfrac{y}{-2} + \\dfrac{z}{4} = 1 \\Leftrightarrow x - 4y + 2z - 8 = 0$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
+            "family_key": "14.3|DOANCHAN|dang_doan_chan__multiple_choice_NB",
+            "family_title": "Viết PTMP theo phương trình đoạn chắn",
+            "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
+            "family_label": "Viết PTMP theo phương trình đoạn chắn",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
                 "sourceQuestionNumber": 14,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "family_title": "Viết PTMP theo phương trình đoạn chắn",
+                "family_description": "Áp dụng trực tiếp công thức x/a + y/b + z/c = 1",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
-        },
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125130202": [
         {
-            "id": 125130212,
-            "family_id": 1251302,
+            "id": 125130203,
+            "family_id": 125130202,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1034,31 +1548,48 @@
             "chuyen_de_id": 14,
             "question_type": "multiple_choice",
             "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz$, mặt phẳng nào trong các mặt phẳng sau đây cắt cả ba trục tọa độ?",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ cắt các trục $ Ox $, $ Oy $, $ Oz $ lần lượt tại $ A\\left(14/3; 0; 0\\right)$; $ B\\left(0; 7; 0\\right)$; $ C\\left(0; 0; 14\\right)$. Viết phương trình mặt phẳng $\\left(P\\right)$.",
             "options": [
-                "A. $\\left(P\\right): 3x - 2y + 6z - 6 = 0$.",
-                "B. $\\left(Q\\right): x + 2 = 0$.",
-                "C. $\\left(R\\right): x + 2z - 2 = 0$.",
-                "D. $\\left(S\\right): y - 3z + 3 = 0$."
+                "A. $2x + y + 3z + 9 = 0$.",
+                "B. $3x + 2y + z - 14 = 0$.",
+                "C. $2x + y + z - 9 = 0$.",
+                "D. $3x + 2y + z + 14 = 0$."
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cắt cả ba trục tọa độ khi các hệ số $A, B, C $ đều khác $ 0$ (và khi đưa về dạng đoạn chắn, các mẫu đều xác định).</p><p>Ta thấy $\\left(P\\right): 3x - 2y + 6z - 6 = 0 $ cắt $ Ox, Oy, Oz $ lần lượt tại $ A\\left(2; 0; 0\\right), B\\left(0; -3; 0\\right), C\\left(0; 0; 1\\right)$, còn các mặt phẳng $\\left(Q\\right), \\left(R\\right), \\left(S\\right)$ đều khuyết ít nhất một ẩn nên song song hoặc chứa trục tương ứng.</p>",
+            "correct_option": 1,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(P\\right)$ theo đoạn chắn là:</p><p>$\\dfrac{x}{\\frac{14}{3}} + \\dfrac{y}{7} + \\dfrac{z}{14} = 1$.</p><p>$\\Leftrightarrow \\dfrac{3x}{14} + \\dfrac{2y}{14} + \\dfrac{z}{14} = 1$.</p><p>$\\Leftrightarrow 3x + 2y + z = 14$.</p><p>$\\Leftrightarrow 3x + 2y + z - 14 = 0$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DOANCHAN|phuong_trinh_doan_chan__multiple_choice_NB",
-            "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
-            "family_label": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "source_type": "pdf_curated",
+            "family_key": "14.3|DOANCHAN|doan_chan_ve_pttq__multiple_choice_NB",
+            "family_title": "PTMP qua 3 điểm trên trục đưa về PTTQ",
+            "family_description": "Viết phương trình đoạn chắn rồi quy đồng về Ax+By+Cz+D=0",
+            "family_label": "PTMP qua 3 điểm trên trục đưa về PTTQ",
+            "source_type": "docx",
             "source_metadata": {
-                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 43,
-                "family_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-                "family_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+                "fileName": "3. Viết phương trình mặt phẳng qua ba điểm hoặc dạng đoạn chắn (Giải).docx",
+                "sourceQuestionNumber": 5,
+                "family_title": "PTMP qua 3 điểm trên trục đưa về PTTQ",
+                "family_description": "Viết phương trình đoạn chắn rồi quy đồng về Ax+By+Cz+D=0",
                 "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn"
             },
             "cluster_key": "14.3|DOANCHAN|phuong_trinh_doan_chan",
             "cluster_title": "Viết phương trình mặt phẳng theo đoạn chắn",
-            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần."
+            "cluster_description": "Áp dụng dạng x/a + y/b + z/c = 1 với ba giao điểm trên các trục Ox, Oy, Oz và quy đồng khi cần.",
+            "cluster_order": 1,
+            "family_order": 2,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Xác định thứ tự các giao điểm trên trục $Ox, Oy, Oz$ rồi viết trực tiếp phương trình theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng cắt ba trục tại $A\\left(a;0;0\\right), B\\left(0;b;0\\right), C\\left(0;0;c\\right)$ ($ abc \\neq 0 $ ) có phương trình $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Cẩn thận đề bài tráo tên điểm $A, B $ giữa $ Ox $ và $ Oy $; ngoài ra vế phải của phương trình đoạn chắn luôn bằng $ 1 $ chứ không phải $ 0 $ hoặc $-1$."
+                }
+            ],
+            "variant_count": 0
         }
     ],
     "1251303": [
@@ -1066,7 +1597,6 @@
             "id": 125130301,
             "family_id": 1251303,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1087,7 +1617,7 @@
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hình chiếu vuông góc của $A\\left(4; -3; 2\\right)$ lên $ Ox, Oy, Oz $ lần lượt là $ M\\left(4; 0; 0\\right)$, $ N\\left(0; -3; 0\\right)$, $ P\\left(0; 0; 2\\right)$.</p><p>Phương trình $\\left(MNP\\right)$ theo đoạn chắn là $\\dfrac{x}{4} + \\dfrac{y}{-3} + \\dfrac{z}{2} = 1 \\Leftrightarrow 3x - 4y + 6z - 12 = 0$.</p>",
             "skill_tag": "Dạng 14.3",
             "family_key": "14.3|HINHCHIEU|hinh_chieu_3_truc__multiple_choice_NB",
-            "family_title": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
+            "family_title": "PTMP qua hình chiếu vuông góc của 1 điểm lên 3 trục",
             "family_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn.",
             "family_label": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
             "source_type": "pdf_curated",
@@ -1100,16 +1630,89 @@
             },
             "cluster_key": "14.3|HINHCHIEU|hinh_chieu_3_truc",
             "cluster_title": "PTMP qua hình chiếu vuông góc lên 3 trục tọa độ",
-            "cluster_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn."
+            "cluster_description": "Tìm tọa độ 3 hình chiếu lên các trục Ox, Oy, Oz rồi viết phương trình mặt phẳng theo đoạn chắn.",
+            "cluster_order": 2,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Tìm đúng tọa độ ba hình chiếu vuông góc lên các trục $Ox, Oy, Oz$, sau đó áp dụng phương trình mặt phẳng theo đoạn chắn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Hình chiếu của $A\\left(x_0; y_0; z_0\\right)$ lần lượt trên $ Ox, Oy, Oz $ là $\\left(x_0;0;0\\right), \\left(0;y_0;0\\right), \\left(0;0;z_0\\right)$, nên phương trình mặt phẳng là $\\dfrac{x}{x_0} + \\dfrac{y}{y_0} + \\dfrac{z}{z_0} = 1$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Chiếu lên trục nào thì giữ đúng tọa độ trục đó và cho hai tọa độ còn lại bằng $0$, tránh nhầm sang quy tắc chiếu lên mặt phẳng tọa độ."
+                }
+            ],
+            "variant_count": 0
         }
     ],
-    "1251304": [],
+    "125130101": [
+        {
+            "id": 125130102,
+            "family_id": 125130101,
+            "is_master": false,
+            "material_id": 12513,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1403,
+            "topic_code": "14.3",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "TH",
+            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng trung trực của đoạn thẳng $ AB $, biết $ A\\left(2; 1; 4\\right)$ và $ B\\left(-1; -3; -5\\right)$ là",
+            "options": [
+                "A. $3x + 4y + 9z + 7 = 0$.",
+                "B. $-3x - 4y - 9z + 7 = 0$.",
+                "C. $3x + 4y + 9z = 0$.",
+                "D. $-3x - 4y - 9z + 5 = 0$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trung điểm của $AB $ là $ I\\left(\\dfrac{1}{2}; -1; -\\dfrac{1}{2}\\right)$ và $\\overrightarrow{AB} = \\left(-3; -4; -9\\right)$.</p><p>Mặt phẳng trung trực qua $I $ với VTPT $\\overrightarrow{n} = \\left(3; 4; 9\\right)$ có phương trình $ 3\\left(x - \\dfrac{1}{2}\\right) + 4\\left(y + 1\\right) + 9\\left(z + \\dfrac{1}{2}\\right) = 0 \\Leftrightarrow 3x + 4y + 9z + 7 = 0$.</p>",
+            "skill_tag": "Dạng 14.3",
+            "family_key": "14.3|TRUNGTRUC|trung_truc_pttq__multiple_choice_TH",
+            "family_title": "Viết PTTQ mặt phẳng trung trực đoạn thẳng",
+            "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+            "family_label": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+            "source_type": "pdf_curated",
+            "source_metadata": {
+                "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+                "sourceQuestionNumber": 16,
+                "family_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+                "family_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+                "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng"
+            },
+            "cluster_key": "14.3|TRUNGTRUC|mat_phang_trung_truc",
+            "cluster_title": "Viết phương trình mặt phẳng trung trực đoạn thẳng",
+            "cluster_description": "Xác định trung điểm I của đoạn AB làm điểm đi qua và nhận vectơ AB (rút gọn) làm VTPT.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Tìm trung điểm $I $ của đoạn thẳng $ AB $ làm điểm đi qua và nhận vectơ $\\overrightarrow{AB}$ (có thể rút gọn cùng phương) làm VTPT."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "$I\\left(\\dfrac{x_A+x_B}{2}; \\dfrac{y_A+y_B}{2}; \\dfrac{z_A+z_B}{2}\\right)$ và $\\overrightarrow{n} = \\overrightarrow{AB} = \\left(x_B-x_A; y_B-y_A; z_B-z_A\\right)$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Không được lấy điểm $A $ hay $ B $ thay vào phương trình; phải kiểm tra bằng cách thay tọa độ trung điểm $ I$ vào kết quả."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
     "1251305": [
         {
             "id": 125130501,
             "family_id": 1251305,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1129,67 +1732,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(0; 4; 2\\right)$ và $\\overrightarrow{AC} = \\left(-3; 4; 3\\right)$.</p><p>Suy ra $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(4; -6; 12\\right) = 2\\left(2; -3; 6\\right)$.</p><p>Mặt phẳng $\\left(ABC\\right)$ qua $ C\\left(0; 2; 1\\right)$ nhận $\\overrightarrow{n} = \\left(2; -3; 6\\right)$ làm VTPT có phương trình $ 2x - 3\\left(y - 2\\right) + 6\\left(z - 1\\right) = 0 \\Leftrightarrow 2x - 3y + 6z = 0$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|3DIEM|qua_3_diem__multiple_choice_TH",
-            "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
-            "family_label": "Viết PTMP đi qua 3 điểm không thẳng hàng",
+            "family_key": "14.3|3DIEM|qua_3_diem_pttq__multiple_choice_TH",
+            "family_title": "Viết PTTQ mặt phẳng đi qua 3 điểm",
+            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và viết phương trình",
+            "family_label": "Viết PTTQ mặt phẳng đi qua 3 điểm",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
                 "sourceQuestionNumber": 21,
-                "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-                "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
+                "family_title": "Viết PTTQ mặt phẳng đi qua 3 điểm",
+                "family_description": "Tính tích có hướng [AB, AC] làm VTPT và viết phương trình",
                 "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng"
             },
             "cluster_key": "14.3|3DIEM|qua_3_diem",
             "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết."
-        },
-        {
-            "id": 125130502,
-            "family_id": 1251305,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(0; 1; 2\\right)$, $ B\\left(2; -2; 1\\right)$, $ C\\left(-2; 1; 0\\right)$. Khi đó phương trình mặt phẳng $\\left(ABC\\right)$ có dạng $ ax + y - z + d = 0 $. Hãy xác định $ a $ và $ d$.",
-            "options": [
-                "A. $a = 6, d = -6$.",
-                "B. $a = 1, d = 1$.",
-                "C. $a = -1, d = -6$.",
-                "D. $a = -6, d = 6$."
+            "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
+            "cluster_order": 3,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Tính hai vectơ từ ba điểm đã cho, lấy tích có hướng để tìm VTPT, rút gọn nếu cần rồi viết phương trình qua một trong ba điểm."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "VTPT là $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$; thay vào $ A\\left(x - x_A\\right) + B\\left(y - y_A\\right) + C\\left(z - z_A\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Thử tọa độ của cả ba điểm $A, B, C$ vào phương trình mặt phẳng cuối cùng để chắc chắn cả ba đều nghiệm đúng."
+                }
             ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(2; -3; -1\\right)$ và $\\overrightarrow{AC} = \\left(-2; 0; -2\\right)$.</p><p>Suy ra $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(6; 6; -6\\right) = 6\\left(1; 1; -1\\right)$.</p><p>Phương trình $\\left(ABC\\right)$ qua $ A\\left(0; 1; 2\\right)$ là $ x + \\left(y - 1\\right) - \\left(z - 2\\right) = 0 \\Leftrightarrow x + y - z + 1 = 0 $. Suy ra $ a = 1, d = 1$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|3DIEM|qua_3_diem__multiple_choice_TH",
-            "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
-            "family_label": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 22,
-                "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-                "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
-                "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng"
-            },
-            "cluster_key": "14.3|3DIEM|qua_3_diem",
-            "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết."
+            "variant_count": 0
         },
         {
             "id": 125130503,
             "family_id": 1251305,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12513,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1209,196 +1788,38 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(0; 1; -1\\right)$ và $\\overrightarrow{AC} = \\left(-1; 1; 0\\right)$.</p><p>VTPT của $\\left(\\alpha\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(1; 1; 1\\right)$.</p><p>Phương trình $\\left(\\alpha\\right)$ đi qua $ A\\left(1; 0; 2\\right)$ là $\\left(x - 1\\right) + y + \\left(z - 2\\right) = 0 \\Leftrightarrow x + y + z - 3 = 0$.</p>",
             "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|3DIEM|qua_3_diem__multiple_choice_TH",
-            "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
-            "family_label": "Viết PTMP đi qua 3 điểm không thẳng hàng",
+            "family_key": "14.3|3DIEM|qua_3_diem_pttq__multiple_choice_TH",
+            "family_title": "Viết PTTQ mặt phẳng đi qua 3 điểm",
+            "family_description": "Tính tích có hướng [AB, AC] làm VTPT và viết phương trình",
+            "family_label": "Viết PTTQ mặt phẳng đi qua 3 điểm",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
                 "sourceQuestionNumber": 1,
-                "family_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-                "family_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
+                "family_title": "Viết PTTQ mặt phẳng đi qua 3 điểm",
+                "family_description": "Tính tích có hướng [AB, AC] làm VTPT và viết phương trình",
                 "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng"
             },
             "cluster_key": "14.3|3DIEM|qua_3_diem",
             "cluster_title": "Viết PTMP đi qua 3 điểm không thẳng hàng",
-            "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết."
-        }
-    ],
-    "1251306": [
-        {
-            "id": 125130601,
-            "family_id": 1251306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "short_answer",
-            "difficulty": "VD",
-            "question_text": "Trong không gian $Oxyz $, mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(1; 0; 0\\right)$, $ B\\left(0; 0; 2\\right)$ và cắt tia $ Oy $ tại điểm $ C $ sao cho thể tích khối chóp $ OABC $ bằng $ 2 $. Biết điểm $ S\\left(-1; 6; m\\right)$ thuộc mặt phẳng $\\left(P\\right)$, tìm giá trị của $ m$.",
-            "options": [],
-            "correct_option": "2",
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $C $ nằm trên tia $ Oy $ nên $ C\\left(0; b; 0\\right)$ với $ b > 0$.</p><p>Ba cạnh $OA, OB, OC $ đôi một vuông góc nên $ V_{OABC} = \\dfrac{1}{6}OA\\cdot OB\\cdot OC = \\dfrac{1}{6}\\cdot 1\\cdot 2\\cdot b = \\dfrac{b}{3}$.</p><p>Theo giả thiết $\\dfrac{b}{3} = 2 \\Rightarrow b = 6 $, suy ra $ C\\left(0; 6; 0\\right)$.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ theo đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{6} + \\dfrac{z}{2} = 1$.</p><p>Vì $S\\left(-1; 6; m\\right) \\in \\left(P\\right)$ nên $\\dfrac{-1}{1} + \\dfrac{6}{6} + \\dfrac{m}{2} = 1 \\Leftrightarrow \\dfrac{m}{2} = 1 \\Leftrightarrow m = 2$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln__short_answer_VD",
-            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-            "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 39,
-                "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-                "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-                "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
-            },
-            "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
-            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn."
-        }
-    ],
-    "1251307": [
-        {
-            "id": 125130701,
-            "family_id": 1251307,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "short_answer",
-            "difficulty": "VDC",
-            "question_text": "Trong không gian $Oxyz $, cho điểm $ M\\left(3; -4; 5\\right)$. Hỏi có bao nhiêu mặt phẳng $\\left(P\\right)$ đi qua $ M $ và cắt các trục $ x'Ox $, $ y'Oy $, $ z'Oz $ lần lượt tại các điểm $ A, B, C $ sao cho $ 2OA = OB = OC \\neq 0$?",
-            "options": [],
-            "correct_option": "4",
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đặt $OA = a > 0 $, suy ra $ OB = OC = 2a $. Khi đó tọa độ các giao điểm có dạng $ A\\left(\\pm a; 0; 0\\right), B\\left(0; \\pm 2a; 0\\right), C\\left(0; 0; \\pm 2a\\right)$.</p><p>Phương trình đoạn chắn của $\\left(P\\right)$ có dạng $\\pm \\dfrac{x}{a} \\pm \\dfrac{y}{2a} \\pm \\dfrac{z}{2a} = 1 \\Leftrightarrow \\pm 2x \\pm y \\pm z = 2a$.</p><p>Thay $M\\left(3; -4; 5\\right)$ ta được $\\pm 6 \\pm 4 \\pm 5 = 2a > 0 $. Liệt kê các tổ hợp dấu cho tổng dương gồm: $ 6 + 4 + 5 = 15 $, $ 6 + 4 - 5 = 5 $, $ 6 - 4 + 5 = 7 $ và $-6 + 4 + 5 = 3$.</p><p>Bốn giá trị $a > 0 $ phân biệt này tương ứng với $ 4 $ mặt phẳng $\\left(P\\right)$ thỏa mãn.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln__short_answer_VDC",
-            "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-            "family_label": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 40,
-                "family_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-                "family_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn.",
-                "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng"
-            },
-            "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tln",
-            "cluster_title": "Đoạn chắn gắn thể tích, tỉ lệ tia hoặc số mặt phẳng",
-            "cluster_description": "Thiết lập x/a + y/b + z/c = 1 theo ẩn a, b, c rồi giải điều kiện thể tích OABC hoặc tỉ lệ đoạn chắn."
-        }
-    ],
-    "1251308": [
-        {
-            "id": 125130801,
-            "family_id": 1251308,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho điểm $ G\\left(1; 4; 3\\right)$. Phương trình mặt phẳng $\\left(P\\right)$ cắt các trục tọa độ $ Ox, Oy, Oz $ lần lượt tại $ A, B, C $ sao cho $ G $ là trọng tâm tứ diện $ OABC$ là",
-            "options": [
-                "A. $\\dfrac{x}{3} + \\dfrac{y}{12} + \\dfrac{z}{9} = 1$.",
-                "B. $\\dfrac{x}{4} + \\dfrac{y}{16} + \\dfrac{z}{12} = 1$.",
-                "C. $3x + 12y + 9z - 78 = 0$.",
-                "D. $4x + 16y + 12z - 104 = 0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $A\\left(a; 0; 0\\right), B\\left(0; b; 0\\right), C\\left(0; 0; c\\right)$. Vì $ G\\left(1; 4; 3\\right)$ là trọng tâm tứ diện $ OABC $ nên $\\dfrac{0+a}{4} = 1, \\dfrac{0+b}{4} = 4, \\dfrac{0+c}{4} = 3 \\Rightarrow a = 4, b = 16, c = 12$.</p><p>Do đó phương trình $\\left(P\\right)$ theo đoạn chắn là $\\dfrac{x}{4} + \\dfrac{y}{16} + \\dfrac{z}{12} = 1$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tn__multiple_choice_TH",
-            "family_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-            "family_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn.",
-            "family_label": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 17,
-                "family_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-                "family_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn.",
-                "cluster_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)"
-            },
-            "cluster_key": "14.3|BAITOAN|trong_tam_the_tich_tia_tn",
-            "cluster_title": "Đoạn chắn gắn trọng tâm tam giác, tứ diện (TN)",
-            "cluster_description": "Dùng công thức trọng tâm tam giác hoặc tứ diện để tìm ba giao điểm trên trục rồi lập PT đoạn chắn."
-        }
-    ],
-    "1251309": [
-        {
-            "id": 125130901,
-            "family_id": 1251309,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12513,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1403,
-            "topic_code": "14.3",
-            "chuyen_de_id": 14,
-            "question_type": "true_false",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 1; 4\\right)$, $ B\\left(2; 7; 9\\right)$, $ C\\left(0; 9; 13\\right)$.",
-            "options": [
+            "cluster_description": "Tính tích có hướng [AB, AC] làm VTPT và cho mặt phẳng đi qua một trong ba điểm đã biết.",
+            "cluster_order": 3,
+            "family_order": 1,
+            "pedagogical_hints": [
                 {
-                    "text": "a) $\\overrightarrow{AB} = \\left(1; 6; 5\\right)$.",
-                    "is_correct": true
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Tính hai vectơ từ ba điểm đã cho, lấy tích có hướng để tìm VTPT, rút gọn nếu cần rồi viết phương trình qua một trong ba điểm."
                 },
                 {
-                    "text": "b) Mặt phẳng $\\left(ABC\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = \\left(1; -1; 1\\right)$.",
-                    "is_correct": true
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "VTPT là $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right]$; thay vào $ A\\left(x - x_A\\right) + B\\left(y - y_A\\right) + C\\left(z - z_A\\right) = 0$."
                 },
                 {
-                    "text": "c) $\\left(ABC\\right): x - y + z - 4 = 0$.",
-                    "is_correct": true
-                },
-                {
-                    "text": "d) $O \\in \\left(ABC\\right)$.",
-                    "is_correct": false
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Thử tọa độ của cả ba điểm $A, B, C$ vào phương trình mặt phẳng cuối cùng để chắc chắn cả ba đều nghiệm đúng."
                 }
             ],
-            "correct_option": [
-                1,
-                1,
-                1,
-                0
-            ],
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Với $A\\left(1; 1; 4\\right), B\\left(2; 7; 9\\right)$, ta có $\\overrightarrow{AB} = \\left(1; 6; 5\\right)$.</p><p>b) Đúng.</p><p>Ta có $\\overrightarrow{AC} = \\left(-1; 8; 9\\right)$ nên $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(14; -14; 14\\right) = 14\\left(1; -1; 1\\right)$, suy ra $\\overrightarrow{n} = \\left(1; -1; 1\\right)$ là một VTPT của $\\left(ABC\\right)$.</p><p>c) Đúng.</p><p>Mặt phẳng $\\left(ABC\\right)$ đi qua $ A\\left(1; 1; 4\\right)$ với VTPT $\\overrightarrow{n} = \\left(1; -1; 1\\right)$ có phương trình $\\left(x - 1\\right) - \\left(y - 1\\right) + \\left(z - 4\\right) = 0 \\Leftrightarrow x - y + z - 4 = 0$.</p><p>d) Sai.</p><p>Thay $O\\left(0; 0; 0\\right)$ vào phương trình $\\left(ABC\\right)$ được $-4 \\neq 0 $ nên $ O \\notin \\left(ABC\\right)$.</p>",
-            "skill_tag": "Dạng 14.3",
-            "family_key": "14.3|DS|dung_sai_qua_3_diem_trung_truc__true_false_TH",
-            "family_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
-            "family_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
-            "family_label": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 29,
-                "family_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
-                "family_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng.",
-                "cluster_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực"
-            },
-            "cluster_key": "14.3|DS|dung_sai_qua_3_diem_trung_truc",
-            "cluster_title": "Đúng/Sai tổng hợp: Qua 3 điểm và mặt phẳng trung trực",
-            "cluster_description": "Kiểm tra từng bước từ tọa độ VTCP, trung điểm, VTPT đến phương trình tổng quát mặt phẳng."
+            "variant_count": 0
         }
     ]
 };

@@ -2,118 +2,10 @@
 (function(global) {
     global.NHCH_DANG_13_4_MASTERS = [
     {
-        "id": 1251401,
-        "family_id": 1251401,
-        "is_master": true,
-        "variant_count": 3,
-        "material_id": 12514,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1404,
-        "topic_code": "14.4",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, mặt phẳng qua $ A\\left(1;2;-1\\right)$ và vuông góc với các mặt phẳng $\\left(P\\right): 2x-y+3z-2=0 $; $\\left(Q\\right): x+y+z-1=0$ có phương trình là",
-        "options": [
-            "A. $x+y+2z-1=0$.",
-            "B. $4x-y+z-1=0$.",
-            "C. $4x-y-3z-5=0$.",
-            "D. $x-y+z+2=0$."
-        ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có VTPT $\\overrightarrow{n}_P = \\left(2;-1;3\\right)$.</p><p>Mặt phẳng $\\left(Q\\right)$ có VTPT $\\overrightarrow{n}_Q = \\left(1;1;1\\right)$.</p><p>Gọi mặt phẳng cần tìm là $\\left(\\alpha\\right)$, do $\\left(\\alpha\\right) \\perp \\left(P\\right)$ và $\\left(\\alpha\\right) \\perp \\left(Q\\right)$ nên $\\left(\\alpha\\right)$ có VTPT $\\overrightarrow{n} = \\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right] = \\left(-4;1;-1\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ đi qua $ A\\left(1;2;-1\\right)$ có phương trình là:</p><p>$-4\\left(x-1\\right) + 1\\left(y-2\\right) - 1\\left(z+1\\right) = 0 \\Leftrightarrow -4x+y-z+1=0 \\Leftrightarrow 4x-y+z-1=0$.</p>",
-        "skill_tag": "Dạng 14.4",
-        "family_key": "14.4|VG|vuong_goc_hai_mp_tn__multiple_choice_TH",
-        "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-        "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-        "family_label": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 2,
-            "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Một mặt phẳng vuông góc với cả $\\left(P\\right)$ và $\\left(Q\\right)$ thì VTPT của nó vuông góc với cả $\\overrightarrow{n}_P $ và $\\overrightarrow{n}_Q$, tức là nhận tích có hướng làm VTPT."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Xác định $\\overrightarrow{n}_P, \\overrightarrow{n}_Q $, tính $\\overrightarrow{n} = \\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right]$ rồi lập phương trình qua điểm đã cho."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Thử nhanh $\\overrightarrow{n}\\cdot\\overrightarrow{n}_P = 0 $ và $\\overrightarrow{n}\\cdot\\overrightarrow{n}_Q = 0$ trước khi khai triển phương trình."
-            }
-        ],
-        "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
-        "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-        "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho."
-    },
-    {
-        "id": 1251402,
-        "family_id": 1251402,
-        "is_master": true,
-        "variant_count": 2,
-        "material_id": 12514,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1404,
-        "topic_code": "14.4",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right): x - 3y + 2z - 5 = 0 $ và hai điểm $ A\\left(2; 4; 1\\right)$, $ B\\left(-1; 1; 3\\right)$. Mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A, B $ và vuông góc với mặt phẳng $\\left(P\\right)$. Một vectơ pháp tuyến của mặt phẳng $\\left(Q\\right)$ là",
-        "options": [
-            "A. $\\overrightarrow{n}_1 = \\left(1; -3; 2\\right)$.",
-            "B. $\\overrightarrow{n}_2 = \\left(-3; -3; 2\\right)$.",
-            "C. $\\overrightarrow{n}_3 = \\left(0; 8; 12\\right)$.",
-            "D. $\\overrightarrow{n}_4 = \\left(1; 3; 2\\right)$."
-        ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_P = \\left(1; -3; 2\\right)$.</p><p>Ta có $\\overrightarrow{AB} = \\left(-3; -3; 2\\right)$.</p><p>Vì mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A, B $ và vuông góc với mặt phẳng $\\left(P\\right)$ nên nhận $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(0; 8; 12\\right)$ làm một vectơ pháp tuyến.</p><p>Vậy một vectơ pháp tuyến của mặt phẳng $\\left(Q\\right)$ là $\\overrightarrow{n}_3 = \\left(0; 8; 12\\right)$.</p>",
-        "skill_tag": "Dạng 14.4",
-        "family_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tn__multiple_choice_TH",
-        "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-        "family_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
-        "family_label": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 29,
-            "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "family_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
-            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Mặt phẳng đi qua hai điểm $A, B $ và vuông góc với $\\left(P\\right)$ nhận $\\overrightarrow{AB}$ và $\\overrightarrow{n}_P$ làm cặp vectơ chỉ phương."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Tính $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$, rút gọn nếu có thừa số chung rồi viết phương trình qua điểm $ A $ (hoặc $ B$ )."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Thay tọa độ cả $A $ và $ B $ vào phương trình kết quả xem có cùng bằng $ 0 $ và tích vô hướng với $\\overrightarrow{n}_P $ có bằng $ 0$ hay không."
-            }
-        ],
-        "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tn",
-        "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-        "cluster_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập."
-    },
-    {
         "id": 1251403,
         "family_id": 1251403,
         "is_master": true,
-        "variant_count": 12,
+        "variant_count": 9,
         "material_id": 12514,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -133,16 +25,16 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $\\left(Q\\right) \\parallel \\left(P\\right)$ nên $\\left(Q\\right): x-2y+z+D=0 \\ \\left(D\\neq 1\\right)$.</p><p>Mặt phẳng $\\left(Q\\right)$ đi qua $ M\\left(2;-1;0\\right)$ nên $ 2-2\\left(-1\\right)+0+D=0 \\Leftrightarrow D=-4$.</p>",
         "skill_tag": "Dạng 14.4",
-        "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-        "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-        "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-        "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+        "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+        "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+        "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+        "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
             "sourceQuestionNumber": 1,
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
             "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
         },
         "pedagogical_hints": [
@@ -159,9 +51,561 @@
                 "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
             }
         ],
-        "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-        "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-        "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+        "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+        "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+        "cluster_order": 1,
+        "family_order": 1
+    },
+    {
+        "id": 125140308,
+        "family_id": 125140308,
+        "is_master": true,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình: $ 2x-y-4=0 $. Phương trình mặt phẳng $\\left(Q\\right)$ song song với $\\left(P\\right)$ và đi qua điểm $ M\\left(1;-1;3\\right)$ là",
+        "options": [
+            "A. $2x-y-3=0$.",
+            "B. $2x-y+3=0$.",
+            "C. $x-y+3z-1=0$.",
+            "D. $x-y-2=0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right)$ nên phương trình của $\\left(Q\\right)$ có dạng $ 2x-y+d=0 $ (với $ d \\neq -4$).</p><p>Do mặt phẳng $\\left(Q\\right)$ đi qua điểm $ M\\left(1;-1;3\\right)$ nên ta thay toạ độ của $ M $ vào phương trình $\\left(Q\\right)$, ta được:</p><p>$2 \\cdot 1 - \\left(-1\\right) + d = 0 \\Leftrightarrow 3 + d = 0 \\Leftrightarrow d = -3$.</p><p>$d \\neq -4 \\text{)}$.</p><p>Vậy phương trình mặt phẳng $\\left(Q\\right)$ là $ 2x-y-3=0$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|SS|song_song_mp_khuyet_z__multiple_choice_NB",
+        "family_title": "PTMP qua 1 điểm và song song mp khuyết z",
+        "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+        "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
+            "sourceQuestionNumber": 13,
+            "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
+        },
+        "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+        "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+        "cluster_order": 1,
+        "family_order": 2,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+            }
+        ],
+        "variant_count": 0
+    },
+    {
+        "id": 125140306,
+        "family_id": 125140306,
+        "is_master": true,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ đi qua $ M\\left(1;2;3\\right)$ và song song với mặt phẳng $\\left(Oxy\\right)$ có phương trình là",
+        "options": [
+            "A. $y=2$.",
+            "B. $x+2y-5=0$.",
+            "C. $z=3$.",
+            "D. $x=1$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ z=0$.</p><p>Vì mặt phẳng $\\left(P\\right)$ song song với mặt phẳng $\\left(Oxy\\right)$ nên phương trình của $\\left(P\\right)$ có dạng $ z=c $ với $ c \\neq 0$.</p><p>Vì mặt phẳng $\\left(P\\right)$ đi qua điểm $ M\\left(1;2;3\\right)$ nên thế tọa độ điểm $ M $ vào phương trình mặt phẳng $\\left(P\\right)$ ta được $ 3=c$ (nhận).</p><p>Vậy phương trình mặt phẳng $\\left(P\\right)$ là $ z=3$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|SS|song_song_oxy__multiple_choice_NB",
+        "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+        "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+        "family_label": "PTMP qua 1 điểm và song song (Oxy)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
+            "sourceQuestionNumber": 10,
+            "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
+        },
+        "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+        "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+        "variant_count": 0,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng song song với $(Oxy)$ có cùng VTPT $\\overrightarrow{k}=(0;0;1)$, nên có dạng $z + D = 0$ ($D \\neq 0$)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thay cao độ của điểm $M$ vào để xác định $z = z_M$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nhớ kiểm tra điều kiện song song (không trùng với $z=0$)."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 3
+    },
+    {
+        "id": 125140312,
+        "family_id": 125140312,
+        "is_master": true,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng song song với mặt phẳng $\\left(Oyz\\right)$ và đi qua điểm $ K\\left(4; -5; 7\\right)$ có phương trình là",
+        "options": [
+            "A. $7y + 5z = 0$.",
+            "B. $x - 4 = 0$.",
+            "C. $y + 5 = 0$.",
+            "D. $z - 7 = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oyz\\right)$ có một VTPT là $\\overrightarrow{i} = \\left(1; 0; 0\\right)$.</p><p>Mặt phẳng đi qua $K\\left(4; -5; 7\\right)$ và song song với $\\left(Oyz\\right)$ nhận $\\overrightarrow{i} = \\left(1; 0; 0\\right)$ làm VTPT nên có phương trình $ x - 4 = 0$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|SS|song_song_oyz__multiple_choice_NB",
+        "family_title": "PTMP qua 1 điểm và song song (Oyz)",
+        "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+        "family_label": "PTMP qua 1 điểm và song song (Oxy)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 7,
+            "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
+        },
+        "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+        "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+        "variant_count": 0,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng song song với $(Oyz)$ có cùng VTPT $\\overrightarrow{i}=(1;0;0)$, nên có dạng $x + D = 0$ ($D \\neq 0$)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thay hoành độ của điểm $K$ vào để xác định $x = x_K$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tránh nhầm phương trình của $(Oyz)$ là $x=0$ với $y=0$ hay $z=0$."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 4
+    },
+    {
+        "id": 1251405,
+        "family_id": 1251405,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho phương trình mặt phẳng $\\left(P\\right)$ qua $ A\\left(2; 1; -3\\right)$ và song song với mặt phẳng $\\left(Q\\right): x - y + 2z - 1 = 0 $ có dạng $ x - y + az + b = 0 $. Tính giá trị biểu thức $ S = a - b$.",
+        "options": [],
+        "correct_option": "-3",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $\\left(P\\right) \\parallel \\left(Q\\right)$ nên VTPT của $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; -1; 2\\right)$.</p><p>Phương trình $\\left(P\\right)$ qua $ A\\left(2; 1; -3\\right)$ là $ 1\\left(x - 2\\right) - \\left(y - 1\\right) + 2\\left(z + 3\\right) = 0 \\Leftrightarrow x - y + 2z + 5 = 0$.</p><p>Suy ra $a = 2, b = 5 $, vậy $ S = 2 - 5 = -3$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|SS|song_song_mp_tln__short_answer_TH",
+        "family_title": "Viết PTMP song song mặt phẳng cho trước (TLN)",
+        "family_description": "Tìm phương trình mặt phẳng song song qua điểm hoặc cách đều, đưa về dạng chuẩn để tính tổng hệ số.",
+        "family_label": "Viết PTMP song song mặt phẳng cho trước (TLN)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 36,
+            "family_title": "Viết PTMP song song mặt phẳng cho trước (TLN)",
+            "family_description": "Tìm phương trình mặt phẳng song song qua điểm hoặc cách đều, đưa về dạng chuẩn để tính tổng hệ số.",
+            "cluster_title": "Viết PTMP song song mặt phẳng cho trước (TLN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Viết phương trình mặt phẳng song song bằng cách giữ nguyên VTPT $\\left(A; B; C\\right)$, thế điểm đã cho để tìm $ D$ rồi đối chiếu đúng hệ số chuẩn theo đề bài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Đưa phương trình về dạng $Ax + By + Cz + D = 0 $ sao cho hệ số của $ x$ (hoặc hằng số tự do) khớp đúng hệ số đề yêu cầu."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nếu đề cho dạng $x - y + az + b = 0$, kiểm tra cả dấu trừ và đừng quên điều kiện song song."
+            }
+        ],
+        "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+        "cluster_description": "Tìm phương trình mặt phẳng song song qua điểm hoặc cách đều, đưa về dạng chuẩn để tính tổng hệ số.",
+        "cluster_order": 1,
+        "family_order": 5
+    },
+    {
+        "id": 1251401,
+        "family_id": 1251401,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng qua $ A\\left(1;2;-1\\right)$ và vuông góc với các mặt phẳng $\\left(P\\right): 2x-y+3z-2=0 $; $\\left(Q\\right): x+y+z-1=0$ có phương trình là",
+        "options": [
+            "A. $x+y+2z-1=0$.",
+            "B. $4x-y+z-1=0$.",
+            "C. $4x-y-3z-5=0$.",
+            "D. $x-y+z+2=0$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có VTPT $\\overrightarrow{n}_P = \\left(2;-1;3\\right)$.</p><p>Mặt phẳng $\\left(Q\\right)$ có VTPT $\\overrightarrow{n}_Q = \\left(1;1;1\\right)$.</p><p>Gọi mặt phẳng cần tìm là $\\left(\\alpha\\right)$, do $\\left(\\alpha\\right) \\perp \\left(P\\right)$ và $\\left(\\alpha\\right) \\perp \\left(Q\\right)$ nên $\\left(\\alpha\\right)$ có VTPT $\\overrightarrow{n} = \\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right] = \\left(-4;1;-1\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ đi qua $ A\\left(1;2;-1\\right)$ có phương trình là:</p><p>$-4\\left(x-1\\right) + 1\\left(y-2\\right) - 1\\left(z+1\\right) = 0 \\Leftrightarrow -4x+y-z+1=0 \\Leftrightarrow 4x-y+z-1=0$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|VG|qua_A_vuong_goc_2mp__multiple_choice_TH",
+        "family_title": "PTMP qua A và vuông góc 2 mặt phẳng",
+        "family_description": "Tính tích có hướng 2 VTPT và đi qua điểm A",
+        "family_label": "PTMP qua A và vuông góc 2 mặt phẳng",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 2,
+            "family_title": "PTMP qua A và vuông góc 2 mặt phẳng",
+            "family_description": "Tính tích có hướng 2 VTPT và đi qua điểm A",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Một mặt phẳng vuông góc với cả $\\left(P\\right)$ và $\\left(Q\\right)$ thì VTPT của nó vuông góc với cả $\\overrightarrow{n}_P $ và $\\overrightarrow{n}_Q$, tức là nhận tích có hướng làm VTPT."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Xác định $\\overrightarrow{n}_P, \\overrightarrow{n}_Q $, tính $\\overrightarrow{n} = \\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right]$ rồi lập phương trình qua điểm đã cho."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Thử nhanh $\\overrightarrow{n}\\cdot\\overrightarrow{n}_P = 0 $ và $\\overrightarrow{n}\\cdot\\overrightarrow{n}_Q = 0$ trước khi khai triển phương trình."
+            }
+        ],
+        "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
+        "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
+        "cluster_order": 2,
+        "family_order": 1
+    },
+    {
+        "id": 125140101,
+        "family_id": 125140101,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ và vuông góc với mặt phẳng $\\left(\\alpha\\right): 2x - 3y + 4z - 5 = 0$ có phương trình là",
+        "options": [
+            "A. $4y + 3z = 0$.",
+            "B. $4y - 3z = 0$.",
+            "C. $3x + 2y = 0$.",
+            "D. $3x + 4y - 1 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Ox $ có vectơ chỉ phương $\\overrightarrow{i} = \\left(1;0;0\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\alpha} = \\left(2;-3;4\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ và vuông góc với $\\left(\\alpha\\right)$ nên nhận vectơ $\\left[\\overrightarrow{i}, \\overrightarrow{n}_{\\alpha}\\right]$ làm vectơ pháp tuyến.</p><p>Ta có $\\left[\\overrightarrow{i}, \\overrightarrow{n}_{\\alpha}\\right] = \\left(0;-4;-3\\right) = -1\\left(0;4;3\\right)$.</p><p>Chọn $\\overrightarrow{n}_P = \\left(0;4;3\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ (do chứa trục $ Ox $) có phương trình là $ 0\\left(x-0\\right) + 4\\left(y-0\\right) + 3\\left(z-0\\right) = 0 \\Leftrightarrow 4y + 3z = 0$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|VG|chua_ox_vuong_goc_mp__multiple_choice_TH",
+        "family_title": "PTMP chứa trục Ox và vuông góc mặt phẳng",
+        "family_description": "Lấy tích có hướng của vectơ i và VTPT mặt phẳng đã cho",
+        "family_label": "PTMP chứa trục Ox và vuông góc mặt phẳng",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 9,
+            "family_title": "PTMP chứa trục Ox và vuông góc mặt phẳng",
+            "family_description": "Lấy tích có hướng của vectơ i và VTPT mặt phẳng đã cho",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
+        },
+        "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
+        "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng chứa trục $Ox$ nên đi qua gốc $O(0;0;0)$ và nhận $\\overrightarrow{i}=(1;0;0)$ làm một VTCP."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Vì mặt phẳng cũng vuông góc với $(\\alpha)$ nên nhận $\\overrightarrow{n}_{\\alpha}$ làm VTCP thứ hai; lấy $\\left[\\overrightarrow{i}, \\overrightarrow{n}_{\\alpha}\\right]$ làm VTPT."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Mặt phẳng chứa $Ox$ luôn khuyết ẩn $x$ và khuyết hệ số tự do $D$."
+            }
+        ],
+        "cluster_order": 2,
+        "family_order": 2
+    },
+    {
+        "id": 125140103,
+        "family_id": 125140103,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Cho hai mặt phẳng $\\left(\\alpha\\right): 3x - 2y + 2z + 7 = 0 $ và $\\left(\\beta\\right): 5x - 4y + 3z + 1 = 0 $. Phương trình mặt phẳng $\\left(P\\right)$ đi qua gốc tọa độ đồng thời vuông góc $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ là",
+        "options": [
+            "A. $x - y - 2z = 0$.",
+            "B. $2x + y - 2z = 0$.",
+            "C. $2x + y - 2z + 1 = 0$.",
+            "D. $2x - y + 2z = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ có các vectơ pháp tuyến lần lượt là $\\overrightarrow{n}_{\\alpha} = \\left(3; -2; 2\\right)$ và $\\overrightarrow{n}_{\\beta} = \\left(5; -4; 3\\right)$.</p><p>Vì mặt phẳng $\\left(P\\right)$ vuông góc với cả $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ nên nhận vectơ $\\overrightarrow{n}_P = \\left[\\overrightarrow{n}_{\\alpha}, \\overrightarrow{n}_{\\beta}\\right] = \\left(2; 1; -2\\right)$ làm một vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ nên có phương trình $ 2x + 1y - 2z = 0 \\Leftrightarrow 2x + y - 2z = 0$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|VG|qua_O_vuong_goc_2mp__multiple_choice_TH",
+        "family_title": "PTMP qua gốc O và vuông góc 2 mặt phẳng",
+        "family_description": "Tính tích có hướng 2 VTPT và đi qua O(0;0;0)",
+        "family_label": "PTMP qua gốc O và vuông góc 2 mặt phẳng",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 46,
+            "family_title": "PTMP qua gốc O và vuông góc 2 mặt phẳng",
+            "family_description": "Tính tích có hướng 2 VTPT và đi qua O(0;0;0)",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
+        },
+        "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
+        "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
+        "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng $(P)$ vuông góc với cả $(\\alpha)$ và $(\\beta)$ nên có VTPT $\\overrightarrow{n}_P = \\left[\\overrightarrow{n}_{\\alpha}, \\overrightarrow{n}_{\\beta}\\right]$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Viết phương trình mặt phẳng đi qua gốc tọa độ $O(0;0;0)$ với VTPT vừa tìm được."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Mặt phẳng đi qua $O$ luôn có hệ số tự do $D = 0$."
+            }
+        ],
+        "cluster_order": 2,
+        "family_order": 3
+    },
+    {
+        "id": 1251402,
+        "family_id": 1251402,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right): x - 3y + 2z - 5 = 0 $ và hai điểm $ A\\left(2; 4; 1\\right)$, $ B\\left(-1; 1; 3\\right)$. Mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A, B $ và vuông góc với mặt phẳng $\\left(P\\right)$. Một vectơ pháp tuyến của mặt phẳng $\\left(Q\\right)$ là",
+        "options": [
+            "A. $\\overrightarrow{n}_1 = \\left(1; -3; 2\\right)$.",
+            "B. $\\overrightarrow{n}_2 = \\left(-3; -3; 2\\right)$.",
+            "C. $\\overrightarrow{n}_3 = \\left(0; 8; 12\\right)$.",
+            "D. $\\overrightarrow{n}_4 = \\left(1; 3; 2\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_P = \\left(1; -3; 2\\right)$.</p><p>Ta có $\\overrightarrow{AB} = \\left(-3; -3; 2\\right)$.</p><p>Vì mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A, B $ và vuông góc với mặt phẳng $\\left(P\\right)$ nên nhận $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(0; 8; 12\\right)$ làm một vectơ pháp tuyến.</p><p>Vậy một vectơ pháp tuyến của mặt phẳng $\\left(Q\\right)$ là $\\overrightarrow{n}_3 = \\left(0; 8; 12\\right)$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|VG|qua_2_diem_vuong_goc_vtpt__multiple_choice_TH",
+        "family_title": "Tìm VTPT của mp qua 2 điểm và vuông góc mp",
+        "family_description": "Tính tích có hướng [AB, n_P]",
+        "family_label": "Tìm VTPT của mp qua 2 điểm và vuông góc mp",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 29,
+            "family_title": "Tìm VTPT của mp qua 2 điểm và vuông góc mp",
+            "family_description": "Tính tích có hướng [AB, n_P]",
+            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng đi qua hai điểm $A, B $ và vuông góc với $\\left(P\\right)$ nhận $\\overrightarrow{AB}$ và $\\overrightarrow{n}_P$ làm cặp vectơ chỉ phương."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$, rút gọn nếu có thừa số chung rồi viết phương trình qua điểm $ A $ (hoặc $ B$ )."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Thay tọa độ cả $A $ và $ B $ vào phương trình kết quả xem có cùng bằng $ 0 $ và tích vô hướng với $\\overrightarrow{n}_P $ có bằng $ 0$ hay không."
+            }
+        ],
+        "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp",
+        "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng",
+        "cluster_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
+        "cluster_order": 3,
+        "family_order": 1
+    },
+    {
+        "id": 125140201,
+        "family_id": 125140201,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(2; 4; 1\\right)$, $ B\\left(-1; 1; 3\\right)$ và mặt phẳng $\\left(P\\right): x - 3y + 2z - 5 = 0 $. Phương trình mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A, B $ và vuông góc với mặt phẳng $\\left(P\\right)$ là",
+        "options": [
+            "A. $2y + 3z - 11 = 0$.",
+            "B. $2x - 3y - 11 = 0$.",
+            "C. $x - 3y + 2z - 5 = 0$.",
+            "D. $3y + 2z - 11 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-3; -3; 2\\right)$ và VTPT của $\\left(P\\right)$ là $\\overrightarrow{n}_P = \\left(1; -3; 2\\right)$.</p><p>VTPT của $\\left(Q\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(0; 8; 12\\right) = 4\\left(0; 2; 3\\right)$.</p><p>Đi qua $A\\left(2; 4; 1\\right)$, suy ra $\\left(Q\\right): 2\\left(y - 4\\right) + 3\\left(z - 1\\right) = 0 \\Leftrightarrow 2y + 3z - 11 = 0$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|VG|qua_2_diem_vuong_goc_pttq__multiple_choice_TH",
+        "family_title": "Viết PTMP qua 2 điểm và vuông góc mp",
+        "family_description": "Tính tích có hướng [AB, n_P] rồi viết phương trình qua A",
+        "family_label": "Viết PTMP qua 2 điểm và vuông góc mp",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 19,
+            "family_title": "Viết PTMP qua 2 điểm và vuông góc mp",
+            "family_description": "Tính tích có hướng [AB, n_P] rồi viết phương trình qua A",
+            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)"
+        },
+        "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp",
+        "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng",
+        "cluster_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng $(Q)$ đi qua $A, B$ và vuông góc $(P)$ nên nhận $\\overrightarrow{AB}$ và $\\overrightarrow{n}_P$ làm cặp VTCP."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính tích có hướng $\\overrightarrow{n}_Q = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$, rồi viết phương trình qua $A$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Thay lại tọa độ điểm $B$ để kiểm tra kết quả."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 2
+    },
+    {
+        "id": 1251406,
+        "family_id": 1251406,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12514,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1404,
+        "topic_code": "14.4",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right): ax + by + cz - 27 = 0 $ đi qua hai điểm $ A\\left(3; 2; 1\\right)$, $ B\\left(-3; 5; 2\\right)$ và vuông góc với mặt phẳng $\\left(Q\\right): 3x + y + z + 4 = 0 $. Tính tổng $ S = a + b + c$.",
+        "options": [],
+        "correct_option": "-12",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-6; 3; 1\\right)$ và $\\overrightarrow{n}_Q = \\left(3; 1; 1\\right)$.</p><p>VTPT của $\\left(P\\right)$ cùng phương với $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_Q\\right] = \\left(2; 9; -15\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(3; 2; 1\\right)$ có phương trình $ 2\\left(x - 3\\right) + 9\\left(y - 2\\right) - 15\\left(z - 1\\right) = 0 \\Leftrightarrow 2x + 9y - 15z - 9 = 0$.</p><p>Nhân hai vế với $3 $ để đưa hệ số tự do về $-27 $, ta được $ 6x + 27y - 45z - 27 = 0 $, suy ra $ a = 6, b = 27, c = -45 $. Vậy $ S = a + b + c = -12$.</p>",
+        "skill_tag": "Dạng 14.4",
+        "family_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tln__short_answer_TH",
+        "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
+        "family_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
+        "family_label": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 38,
+            "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
+            "family_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
+            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Tính $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$ để lập phương trình rồi nhân cả phương trình với hệ số thích hợp sao cho hằng số tự do khớp đúng biểu thức đề bài."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Có thể giải hệ $3 $ ẩn từ điều kiện $ A, B $ thuộc mặt phẳng và $\\overrightarrow{n}\\cdot\\overrightarrow{n}_P = 0 $, hoặc viết PTMP qua $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$ rồi quy đồng hằng số tự do."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý dấu của hằng số tự do cho sẵn (ví dụ $-27 = 0 $ hay $+2 = 0 $ ) trước khi đọc các hệ số $ a, b, c$."
+            }
+        ],
+        "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp",
+        "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng",
+        "cluster_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
+        "cluster_order": 3,
+        "family_order": 3
     },
     {
         "id": 1251404,
@@ -215,11 +659,13 @@
         ],
         "cluster_key": "14.4|SS|doi_xung_qua_diem",
         "cluster_title": "Viết PTMP đối xứng với mặt phẳng qua điểm I",
-        "cluster_description": "Tìm ảnh đối xứng qua I của một điểm thuộc mặt phẳng ban đầu rồi viết PTMP song song qua ảnh đó."
+        "cluster_description": "Tìm ảnh đối xứng qua I của một điểm thuộc mặt phẳng ban đầu rồi viết PTMP song song qua ảnh đó.",
+        "cluster_order": 4,
+        "family_order": 1
     },
     {
-        "id": 1251405,
-        "family_id": 1251405,
+        "id": 1251407,
+        "family_id": 1251407,
         "is_master": true,
         "variant_count": 0,
         "material_id": 12514,
@@ -229,48 +675,61 @@
         "topic_id": 1404,
         "topic_code": "14.4",
         "chuyen_de_id": 14,
-        "question_type": "short_answer",
+        "question_type": "true_false",
         "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho phương trình mặt phẳng $\\left(P\\right)$ qua $ A\\left(2; 1; -3\\right)$ và song song với mặt phẳng $\\left(Q\\right): x - y + 2z - 1 = 0 $ có dạng $ x - y + az + b = 0 $. Tính giá trị biểu thức $ S = a - b$.",
-        "options": [],
-        "correct_option": "-3",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $\\left(P\\right) \\parallel \\left(Q\\right)$ nên VTPT của $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; -1; 2\\right)$.</p><p>Phương trình $\\left(P\\right)$ qua $ A\\left(2; 1; -3\\right)$ là $ 1\\left(x - 2\\right) - \\left(y - 1\\right) + 2\\left(z + 3\\right) = 0 \\Leftrightarrow x - y + 2z + 5 = 0$.</p><p>Suy ra $a = 2, b = 5 $, vậy $ S = 2 - 5 = -3$.</p>",
+        "question_text": "Trong không gian $Oxyz$, cho điểm $M(1;-2;3)$ và mặt phẳng $(P): 2x - y + 2z - 5 = 0$. Xét tính đúng, sai của các khẳng định sau:",
+        "options": [
+            {
+                "text": "a) Mặt phẳng $(P)$ có một vectơ pháp tuyến là $\\overrightarrow{n} = (2;-1;2)$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Điểm $M$ thuộc mặt phẳng $(P)$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Mặt phẳng $(Q)$ đi qua $M$ và song song với $(P)$ có phương trình là $2x - y + 2z - 10 = 0$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Mặt phẳng $(R)$ đi qua $O, M$ và vuông góc với $(P)$ có phương trình là $x - 4y - 3z = 0$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng. VTPT của $(P)$ là $\\overrightarrow{n}=(2;-1;2)$.</p><p>b) Sai. Thay $M(1;-2;3)$ vào $(P)$ được $2\\cdot 1 - (-2) + 2\\cdot 3 - 5 = 5 \\neq 0$.</p><p>c) Đúng. $(Q)$ song song $(P)$ qua $M(1;-2;3)$ có phương trình $2(x-1)-(y+2)+2(z-3)=0 \\Leftrightarrow 2x-y+2z-10=0$.</p><p>d) Đúng. $\\overrightarrow{OM}=(1;-2;3)$, $\\left[\\overrightarrow{OM},\\overrightarrow{n}\\right]=(-1;4;3)=-(1;-4;-3)$, qua $O$ nên $(R): x-4y-3z=0$.</p>",
         "skill_tag": "Dạng 14.4",
-        "family_key": "14.4|SS|song_song_mp_cho_truoc_tln__short_answer_TH",
-        "family_title": "Viết PTMP song song mặt phẳng cho trước (TLN)",
-        "family_description": "Tìm phương trình mặt phẳng song song qua điểm hoặc cách đều, đưa về dạng chuẩn để tính tổng hệ số.",
-        "family_label": "Viết PTMP song song mặt phẳng cho trước (TLN)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 36,
-            "family_title": "Viết PTMP song song mặt phẳng cho trước (TLN)",
-            "family_description": "Tìm phương trình mặt phẳng song song qua điểm hoặc cách đều, đưa về dạng chuẩn để tính tổng hệ số.",
-            "cluster_title": "Viết PTMP song song mặt phẳng cho trước (TLN)"
-        },
+        "cluster_key": "14.4|DS|dung_sai_song_song_vuong_goc",
+        "cluster_title": "Đúng/Sai tổng hợp: Mặt phẳng song song và vuông góc",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, điểm thuộc, viết PTMP song song và vuông góc",
+        "family_key": "14.4|DS|dung_sai_ss_vg__q01",
+        "family_title": "Đúng/Sai: Song song và vuông góc mặt phẳng",
+        "family_description": "Vận dụng điều kiện song song, vuông góc và tích có hướng viết PTMP",
+        "family_label": "Đúng/Sai tổng hợp: Song song và vuông góc mp",
+        "source_type": "sgk_kntt",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Viết phương trình mặt phẳng song song bằng cách giữ nguyên VTPT $\\left(A; B; C\\right)$, thế điểm đã cho để tìm $ D$ rồi đối chiếu đúng hệ số chuẩn theo đề bài."
+                "content": "Đọc VTPT của $(P)$, kiểm tra điểm $M$, rồi dùng tính chất song song giữ nguyên VTPT và vuông góc dùng tích có hướng."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Đưa phương trình về dạng $Ax + By + Cz + D = 0 $ sao cho hệ số của $ x$ (hoặc hằng số tự do) khớp đúng hệ số đề yêu cầu."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nếu đề cho dạng $x - y + az + b = 0$, kiểm tra cả dấu trừ và đừng quên điều kiện song song."
+                "content": "Mặt phẳng qua $O, M$ vuông góc $(P)$ có VTPT là $\\left[\\overrightarrow{OM}, \\overrightarrow{n}_P\\right]$."
             }
         ],
-        "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tln",
-        "cluster_title": "Viết PTMP song song mặt phẳng cho trước (TLN)",
-        "cluster_description": "Tìm phương trình mặt phẳng song song qua điểm hoặc cách đều, đưa về dạng chuẩn để tính tổng hệ số."
+        "cluster_order": 5,
+        "family_order": 1
     },
     {
-        "id": 1251406,
-        "family_id": 1251406,
+        "id": 1251408,
+        "family_id": 1251408,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12514,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -278,256 +737,68 @@
         "topic_id": 1404,
         "topic_code": "14.4",
         "chuyen_de_id": 14,
-        "question_type": "short_answer",
+        "question_type": "true_false",
         "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right): ax + by + cz - 27 = 0 $ đi qua hai điểm $ A\\left(3; 2; 1\\right)$, $ B\\left(-3; 5; 2\\right)$ và vuông góc với mặt phẳng $\\left(Q\\right): 3x + y + z + 4 = 0 $. Tính tổng $ S = a + b + c$.",
-        "options": [],
-        "correct_option": "-12",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-6; 3; 1\\right)$ và $\\overrightarrow{n}_Q = \\left(3; 1; 1\\right)$.</p><p>VTPT của $\\left(P\\right)$ cùng phương với $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_Q\\right] = \\left(2; 9; -15\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(3; 2; 1\\right)$ có phương trình $ 2\\left(x - 3\\right) + 9\\left(y - 2\\right) - 15\\left(z - 1\\right) = 0 \\Leftrightarrow 2x + 9y - 15z - 9 = 0$.</p><p>Nhân hai vế với $3 $ để đưa hệ số tự do về $-27 $, ta được $ 6x + 27y - 45z - 27 = 0 $, suy ra $ a = 6, b = 27, c = -45 $. Vậy $ S = a + b + c = -12$.</p>",
+        "question_text": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): x + 2y - z + 1 = 0$, $(Q): 2x - y + z - 3 = 0$ và điểm $A(1;0;-2)$. Xét tính đúng, sai của các khẳng định sau:",
+        "options": [
+            {
+                "text": "a) Hai mặt phẳng $(P)$ và $(Q)$ song song với nhau.",
+                "is_correct": false
+            },
+            {
+                "text": "b) Tích có hướng $\\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right] = (1;-3;-5)$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Mặt phẳng $(\\alpha)$ đi qua $A$ và vuông góc với cả $(P)$ và $(Q)$ có phương trình là $x - 3y - 5z - 11 = 0$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Mặt phẳng $(\\beta)$ đi qua $A$ và song song với $(Oxy)$ có phương trình là $z - 2 = 0$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            0,
+            1,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai. $\\overrightarrow{n}_P=(1;2;-1)$ và $\\overrightarrow{n}_Q=(2;-1;1)$ không cùng phương nên $(P)$ và $(Q)$ cắt nhau.</p><p>b) Đúng. $\\left[\\overrightarrow{n}_P,\\overrightarrow{n}_Q\\right]=(2\\cdot 1-(-1)(-1); (-1)\\cdot 2-1\\cdot 1; 1\\cdot(-1)-2\\cdot 2)=(1;-3;-5)$.</p><p>c) Đúng. $(\\alpha)$ qua $A(1;0;-2)$ nhận $(1;-3;-5)$ làm VTPT: $(x-1)-3y-5(z+2)=0 \\Leftrightarrow x-3y-5z-11=0$.</p><p>d) Sai. $(\\beta)$ qua $A(1;0;-2)$ song song $(Oxy)$ có phương trình $z = -2 \\Leftrightarrow z + 2 = 0$.</p>",
         "skill_tag": "Dạng 14.4",
-        "family_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tln__short_answer_TH",
-        "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
-        "family_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
-        "family_label": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 38,
-            "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
-            "family_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
-            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)"
-        },
+        "cluster_key": "14.4|DS|dung_sai_song_song_vuong_goc",
+        "cluster_title": "Đúng/Sai tổng hợp: Mặt phẳng song song và vuông góc",
+        "cluster_description": "Kiểm tra tổng hợp VTPT, điểm thuộc, viết PTMP song song và vuông góc",
+        "family_key": "14.4|DS|dung_sai_ss_vg__q02",
+        "family_title": "Đúng/Sai: Vuông góc 2 mặt phẳng",
+        "family_description": "Phân biệt hai mặt phẳng cắt nhau, tính tích có hướng viết PTMP vuông góc 2 mp",
+        "family_label": "Đúng/Sai tổng hợp: Vuông góc 2 mặt phẳng",
+        "source_type": "sgk_kntt",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Tính $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$ để lập phương trình rồi nhân cả phương trình với hệ số thích hợp sao cho hằng số tự do khớp đúng biểu thức đề bài."
+                "content": "Kiểm tra độc lập từng mệnh đề về vị trí tương đối, tích có hướng và viết phương trình mặt phẳng."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Có thể giải hệ $3 $ ẩn từ điều kiện $ A, B $ thuộc mặt phẳng và $\\overrightarrow{n}\\cdot\\overrightarrow{n}_P = 0 $, hoặc viết PTMP qua $\\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right]$ rồi quy đồng hằng số tự do."
+                "content": "Hai mặt phẳng cắt nhau khi hai VTPT không cùng phương; mặt phẳng vuông góc cả $(P)$ và $(Q)$ nhận $\\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right]$ làm VTPT."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý dấu của hằng số tự do cho sẵn (ví dụ $-27 = 0 $ hay $+2 = 0 $ ) trước khi đọc các hệ số $ a, b, c$."
+                "content": "Ở ý d), nhớ $(Oxy)$ có phương trình $z=0$ nên mặt phẳng song song $(Oxy)$ qua $A(x_A;y_A;z_A)$ là $z = z_A$."
             }
         ],
-        "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tln",
-        "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
-        "cluster_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c."
+        "cluster_order": 5,
+        "family_order": 2
     }
 ];
 
     global.NHCH_DANG_13_4_VARIANTS = {
-    "1251401": [
-        {
-            "id": 125140101,
-            "family_id": 1251401,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ và vuông góc với mặt phẳng $\\left(\\alpha\\right): 2x - 3y + 4z - 5 = 0$ có phương trình là",
-            "options": [
-                "A. $4y + 3z = 0$.",
-                "B. $4y - 3z = 0$.",
-                "C. $3x + 2y = 0$.",
-                "D. $3x + 4y - 1 = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Ox $ có vectơ chỉ phương $\\overrightarrow{i} = \\left(1;0;0\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\alpha} = \\left(2;-3;4\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ và vuông góc với $\\left(\\alpha\\right)$ nên nhận vectơ $\\left[\\overrightarrow{i}, \\overrightarrow{n}_{\\alpha}\\right]$ làm vectơ pháp tuyến.</p><p>Ta có $\\left[\\overrightarrow{i}, \\overrightarrow{n}_{\\alpha}\\right] = \\left(0;-4;-3\\right) = -1\\left(0;4;3\\right)$.</p><p>Chọn $\\overrightarrow{n}_P = \\left(0;4;3\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ (do chứa trục $ Ox $) có phương trình là $ 0\\left(x-0\\right) + 4\\left(y-0\\right) + 3\\left(z-0\\right) = 0 \\Leftrightarrow 4y + 3z = 0$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|VG|vuong_goc_hai_mp_tn__multiple_choice_TH",
-            "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-            "family_label": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 9,
-                "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-                "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
-            },
-            "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho."
-        },
-        {
-            "id": 125140102,
-            "family_id": 1251401,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, phương trình của mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(2;1;-3\\right)$, đồng thời vuông góc với hai mặt phẳng $\\left(Q\\right): x+y+3z=0 $, $\\left(R\\right): 2x-y+z=0$ là",
-            "options": [
-                "A. $4x+5y-3z-4=0$.",
-                "B. $4x+5y-3z-22=0$.",
-                "C. $4x-5y-3z-12=0$.",
-                "D. $4x-5y-3z-8=0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ và $\\left(R\\right)$ có vectơ pháp tuyến lần lượt là $\\overrightarrow{n}_Q = \\left(1;1;3\\right)$ và $\\overrightarrow{n}_R = \\left(2;-1;1\\right)$.</p><p>Vì mặt phẳng $\\left(P\\right)$ vuông góc với hai mặt phẳng $\\left(Q\\right)$ và $\\left(R\\right)$ nên $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left[\\overrightarrow{n}_Q, \\overrightarrow{n}_R\\right] = (1\\cdot 1 - 3\\cdot\\left(-1\\right); 3\\cdot 2 - 1\\cdot 1; 1\\cdot\\left(-1\\right) - 1\\cdot 2) = \\left(4;5;-3\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(2;1;-3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}_P = \\left(4;5;-3\\right)$ có phương trình là.</p><p>$4\\left(x - 2\\right) + 5\\left(y - 1\\right) - 3\\left(z + 3\\right) = 0 \\Leftrightarrow 4x + 5y - 3z - 22 = 0$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|VG|vuong_goc_hai_mp_tn__multiple_choice_TH",
-            "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-            "family_label": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 24,
-                "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-                "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
-            },
-            "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho."
-        },
-        {
-            "id": 125140103,
-            "family_id": 1251401,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Cho hai mặt phẳng $\\left(\\alpha\\right): 3x - 2y + 2z + 7 = 0 $ và $\\left(\\beta\\right): 5x - 4y + 3z + 1 = 0 $. Phương trình mặt phẳng $\\left(P\\right)$ đi qua gốc tọa độ đồng thời vuông góc $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ là",
-            "options": [
-                "A. $x - y - 2z = 0$.",
-                "B. $2x + y - 2z = 0$.",
-                "C. $2x + y - 2z + 1 = 0$.",
-                "D. $2x - y + 2z = 0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ có các vectơ pháp tuyến lần lượt là $\\overrightarrow{n}_{\\alpha} = \\left(3; -2; 2\\right)$ và $\\overrightarrow{n}_{\\beta} = \\left(5; -4; 3\\right)$.</p><p>Vì mặt phẳng $\\left(P\\right)$ vuông góc với cả $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ nên nhận vectơ $\\overrightarrow{n}_P = \\left[\\overrightarrow{n}_{\\alpha}, \\overrightarrow{n}_{\\beta}\\right] = \\left(2; 1; -2\\right)$ làm một vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua gốc tọa độ $ O\\left(0;0;0\\right)$ nên có phương trình $ 2x + 1y - 2z = 0 \\Leftrightarrow 2x + y - 2z = 0$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|VG|vuong_goc_hai_mp_tn__multiple_choice_TH",
-            "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-            "family_label": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 46,
-                "family_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-                "family_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
-            },
-            "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
-            "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho."
-        }
-    ],
-    "1251402": [
-        {
-            "id": 125140201,
-            "family_id": 1251402,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(2; 4; 1\\right)$, $ B\\left(-1; 1; 3\\right)$ và mặt phẳng $\\left(P\\right): x - 3y + 2z - 5 = 0 $. Phương trình mặt phẳng $\\left(Q\\right)$ đi qua hai điểm $ A, B $ và vuông góc với mặt phẳng $\\left(P\\right)$ là",
-            "options": [
-                "A. $2y + 3z - 11 = 0$.",
-                "B. $2x - 3y - 11 = 0$.",
-                "C. $x - 3y + 2z - 5 = 0$.",
-                "D. $3y + 2z - 11 = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-3; -3; 2\\right)$ và VTPT của $\\left(P\\right)$ là $\\overrightarrow{n}_P = \\left(1; -3; 2\\right)$.</p><p>VTPT của $\\left(Q\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(0; 8; 12\\right) = 4\\left(0; 2; 3\\right)$.</p><p>Đi qua $A\\left(2; 4; 1\\right)$, suy ra $\\left(Q\\right): 2\\left(y - 4\\right) + 3\\left(z - 1\\right) = 0 \\Leftrightarrow 2y + 3z - 11 = 0$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tn__multiple_choice_TH",
-            "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "family_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
-            "family_label": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 19,
-                "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-                "family_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
-                "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)"
-            },
-            "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tn",
-            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "cluster_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập."
-        },
-        {
-            "id": 125140202,
-            "family_id": 1251402,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho hai điểm $ A\\left(2; 0; -1\\right)$, $ B\\left(1; -1; 3\\right)$ và mặt phẳng $\\left(P\\right): 3x + 2y - z + 5 = 0 $. Mặt phẳng $\\left(\\alpha\\right)$ đi qua $ A, B $ và vuông góc với $\\left(P\\right)$ có phương trình là",
-            "options": [
-                "A. $\\left(\\alpha\\right): -7x + 11y + z - 3 = 0$.",
-                "B. $\\left(\\alpha\\right): 7x - 11y - z - 1 = 0$.",
-                "C. $\\left(\\alpha\\right): -7x + 11y + z + 15 = 0$.",
-                "D. $\\left(\\alpha\\right): 7x - 11y + z - 1 = 0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-1; -1; 4\\right)$ và VTPT của $\\left(P\\right)$ là $\\overrightarrow{n}_P = \\left(3; 2; -1\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ qua $ A\\left(2; 0; -1\\right)$ nhận $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(-7; 11; 1\\right)$ làm VTPT nên có phương trình $-7x + 11y + z + 15 = 0$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tn__multiple_choice_TH",
-            "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "family_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
-            "family_label": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 12,
-                "family_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-                "family_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
-                "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)"
-            },
-            "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tn",
-            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)",
-            "cluster_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập."
-        }
-    ],
     "1251403": [
         {
             "id": 125140301,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -547,27 +818,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua $M $ và song song với $\\left(P\\right)$ nên nhận vectơ pháp tuyến của $\\left(P\\right)$ là $\\overrightarrow{n} = \\left(1; 3; -4\\right)$ làm vectơ pháp tuyến.</p><p>Phương trình mặt phẳng cần tìm là $1\\left(x - 1\\right) + 3\\left(y - 2\\right) - 4\\left(z - 3\\right) = 0 \\Leftrightarrow x + 3y - 4z + 5 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 3,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125140302,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -587,27 +874,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right)$ nên $\\left(Q\\right)$ có dạng $ x + 2y + z + D = 0 $ (với $ D \\neq 0$ ).</p><p>Vì $M\\left(1; 2; -1\\right) \\in \\left(Q\\right)$ nên $ 1 + 2\\cdot 2 + \\left(-1\\right) + D = 0 \\Leftrightarrow D = -4$ (thỏa mãn).</p><p>Vậy phương trình mặt phẳng $\\left(Q\\right)$ là $ x + 2y + z - 4 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 4,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125140303,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -627,27 +930,43 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right): x-2y+5z-8=0 $ nên phương trình mặt phẳng $\\left(Q\\right)$ có dạng $ x-2y+5z+D=0 $ (với $ D \\neq -8$).</p><p>Do mặt phẳng $\\left(Q\\right)$ đi qua điểm $ A\\left(-1;2;3\\right)$ nên thế tọa độ $ A $ vào phương trình $\\left(Q\\right)$, ta được:</p><p>$\\left(-1\\right) - 2\\left(2\\right) + 5\\left(3\\right) + D = 0 \\Leftrightarrow 10 + D = 0 \\Leftrightarrow D = -10$ (thỏa mãn điều kiện).</p><p>Vậy phương trình mặt phẳng $\\left(Q\\right)$ là $ x-2y+5z-10=0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 5,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125140304,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -667,27 +986,43 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng song song với $\\left(P\\right)$ nên có phương trình dạng $ 2x-2y+z+D=0 $ với $ D \\neq 3$.</p><p>Mặt phẳng này đi qua $M\\left(2;-3;1\\right)$ nên ta có: $ 2\\left(2\\right) - 2\\left(-3\\right) + 1 + D = 0 \\Leftrightarrow 4 + 6 + 1 + D = 0 \\Leftrightarrow 11 + D = 0 \\Leftrightarrow D = -11$ (thỏa mãn).</p><p>Vậy phương trình mặt phẳng cần tìm là $2x-2y+z-11=0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 6,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125140305,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -707,67 +1042,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ song song với $\\left(P\\right)$ nên phương trình có dạng $ 2x - y + z + D = 0 $ ($ D \\neq -4$).</p><p>Vì $\\left(Q\\right)$ đi qua $ A\\left(1;-1;3\\right)$ nên $ 2\\left(1\\right) - \\left(-1\\right) + 3 + D = 0 \\Leftrightarrow D = -6$ (thỏa mãn).</p><p>Vậy phương trình mặt phẳng $\\left(Q\\right)$ là $ 2x - y + z - 6 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 9,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
-        },
-        {
-            "id": 125140306,
-            "family_id": 1251403,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ đi qua $ M\\left(1;2;3\\right)$ và song song với mặt phẳng $\\left(Oxy\\right)$ có phương trình là",
-            "options": [
-                "A. $y=2$.",
-                "B. $x+2y-5=0$.",
-                "C. $z=3$.",
-                "D. $x=1$."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
             ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oxy\\right)$ có phương trình là $ z=0$.</p><p>Vì mặt phẳng $\\left(P\\right)$ song song với mặt phẳng $\\left(Oxy\\right)$ nên phương trình của $\\left(P\\right)$ có dạng $ z=c $ với $ c \\neq 0$.</p><p>Vì mặt phẳng $\\left(P\\right)$ đi qua điểm $ M\\left(1;2;3\\right)$ nên thế tọa độ điểm $ M $ vào phương trình mặt phẳng $\\left(P\\right)$ ta được $ 3=c$ (nhận).</p><p>Vậy phương trình mặt phẳng $\\left(P\\right)$ là $ z=3$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
-                "sourceQuestionNumber": 10,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
-            },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "variant_count": 0
         },
         {
             "id": 125140307,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -787,67 +1098,43 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right): 2x - y + 3z + 5 = 0 $ nên phương trình của $\\left(Q\\right)$ có dạng $ 2x - y + 3z + d = 0 $ với $ d \\ne 5$.</p><p>Do mặt phẳng $\\left(Q\\right)$ đi qua điểm $ A\\left(0; -3; 2\\right)$ nên ta có:</p><p>$2 \\cdot 0 - \\left(-3\\right) + 3 \\cdot 2 + d = 0 \\Leftrightarrow 9 + d = 0 \\Leftrightarrow d = -9$.</p><p>Vậy phương trình mặt phẳng cần tìm là $2x - y + 3z - 9 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 12,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
-        },
-        {
-            "id": 125140308,
-            "family_id": 1251403,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12514,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1404,
-            "topic_code": "14.4",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(P\\right)$ có phương trình: $ 2x-y-4=0 $. Phương trình mặt phẳng $\\left(Q\\right)$ song song với $\\left(P\\right)$ và đi qua điểm $ M\\left(1;-1;3\\right)$ là",
-            "options": [
-                "A. $2x-y-3=0$.",
-                "B. $2x-y+3=0$.",
-                "C. $x-y+3z-1=0$.",
-                "D. $x-y-2=0$."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì mặt phẳng $\\left(Q\\right)$ song song với mặt phẳng $\\left(P\\right)$ nên phương trình của $\\left(Q\\right)$ có dạng $ 2x-y+d=0 $ (với $ d \\neq -4$).</p><p>Do mặt phẳng $\\left(Q\\right)$ đi qua điểm $ M\\left(1;-1;3\\right)$ nên ta thay toạ độ của $ M $ vào phương trình $\\left(Q\\right)$, ta được:</p><p>$2 \\cdot 1 - \\left(-1\\right) + d = 0 \\Leftrightarrow 3 + d = 0 \\Leftrightarrow d = -3$.</p><p>$d \\neq -4 \\text{)}$.</p><p>Vậy phương trình mặt phẳng $\\left(Q\\right)$ là $ 2x-y-3=0$.</p>",
-            "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
-                "sourceQuestionNumber": 13,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
-            },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "variant_count": 0
         },
         {
             "id": 125140309,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -867,27 +1154,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ song song với mặt phẳng $ x-y+z+2=0 $ nên phương trình mặt phẳng $\\left(P\\right)$ có dạng $ x-y+z+D=0 $ (với $ D \\neq 2$).</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;1;1\\right)$ nên $ 1-1+1+D=0 \\Leftrightarrow D=-1$ (thỏa mãn).</p><p>Vậy phương trình mặt phẳng cần tìm là $x-y+z-1=0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 15,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125140310,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -897,7 +1200,7 @@
             "chuyen_de_id": 14,
             "question_type": "multiple_choice",
             "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ Oxyz, mặt phẳng đi qua điểm $A\\left(1; 2; -3\\right)$ và song song với mặt phẳng $\\left(P\\right): x - 2y + z - 4 = 0$ có phương trình là",
+            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz$, mặt phẳng đi qua điểm $A\\left(1; 2; -3\\right)$ và song song với mặt phẳng $\\left(P\\right): x - 2y + z - 4 = 0$ có phương trình là",
             "options": [
                 "A. $x - 2y + z + 6 = 0$.",
                 "B. $x + 2y - 3z + 6 = 0$.",
@@ -907,27 +1210,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cần tìm song song với mặt phẳng $\\left(P\\right): x - 2y + z - 4 = 0 $ nên có phương trình dạng $\\left(Q\\right): x - 2y + z + D = 0 $ với $ D \\neq -4$.</p><p>Vì $A\\left(1; 2; -3\\right) \\in \\left(Q\\right)$ nên $ 1 - 2\\cdot 2 + \\left(-3\\right) + D = 0 \\Leftrightarrow D - 6 = 0 \\Leftrightarrow D = 6$ (thỏa mãn).</p><p>Vậy phương trình mặt phẳng cần tìm là $x - 2y + z + 6 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 16,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125140311,
             "family_id": 1251403,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -947,27 +1266,45 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cần tìm song song với mặt phẳng $\\left(P\\right): 3x - 2y + z + 1 = 0 $ nên có dạng $\\left(Q\\right): 3x - 2y + z + D = 0 $ với $ D \\neq 1$.</p><p>Mặt phẳng $\\left(Q\\right)$ đi qua điểm $ M\\left(2;-1;4\\right)$ nên ta có:</p><p>$3\\cdot 2 - 2\\cdot \\left(-1\\right) + 4 + D = 0 \\Leftrightarrow 12 + D = 0 \\Leftrightarrow D = -12$.</p><p></p><p>Vậy phương trình mặt phẳng cần tìm là $3x - 2y + z - 12 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|SS|song_song_mp_tong_quat__multiple_choice_NB",
+            "family_title": "PTMP qua 1 điểm và song song mp tổng quát",
+            "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
+            "family_label": "PTMP qua 1 điểm và song song mp tổng quát",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "4. Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước (Giải).docx",
                 "sourceQuestionNumber": 19,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+                "family_title": "PTMP qua 1 điểm và song song (Oxy)",
+                "family_description": "Nhận VTPT của (Oxy) và thay tọa độ điểm đi qua",
                 "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
-        },
+            "cluster_key": "14.4|SS|song_song_mp_cho_truoc",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng",
+            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "1251401": [
         {
-            "id": 125140312,
-            "family_id": 1251403,
+            "id": 125140102,
+            "family_id": 1251401,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -976,42 +1313,114 @@
             "topic_code": "14.4",
             "chuyen_de_id": 14,
             "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng song song với mặt phẳng $\\left(Oyz\\right)$ và đi qua điểm $ K\\left(4; -5; 7\\right)$ có phương trình là",
+            "difficulty": "TH",
+            "question_text": "Trong không gian $Oxyz $, phương trình của mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(2;1;-3\\right)$, đồng thời vuông góc với hai mặt phẳng $\\left(Q\\right): x+y+3z=0 $, $\\left(R\\right): 2x-y+z=0$ là",
             "options": [
-                "A. $7y + 5z = 0$.",
-                "B. $x - 4 = 0$.",
-                "C. $y + 5 = 0$.",
-                "D. $z - 7 = 0$."
+                "A. $4x+5y-3z-4=0$.",
+                "B. $4x+5y-3z-22=0$.",
+                "C. $4x-5y-3z-12=0$.",
+                "D. $4x-5y-3z-8=0$."
             ],
             "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Oyz\\right)$ có một VTPT là $\\overrightarrow{i} = \\left(1; 0; 0\\right)$.</p><p>Mặt phẳng đi qua $K\\left(4; -5; 7\\right)$ và song song với $\\left(Oyz\\right)$ nhận $\\overrightarrow{i} = \\left(1; 0; 0\\right)$ làm VTPT nên có phương trình $ x - 4 = 0$.</p>",
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(Q\\right)$ và $\\left(R\\right)$ có vectơ pháp tuyến lần lượt là $\\overrightarrow{n}_Q = \\left(1;1;3\\right)$ và $\\overrightarrow{n}_R = \\left(2;-1;1\\right)$.</p><p>Vì mặt phẳng $\\left(P\\right)$ vuông góc với hai mặt phẳng $\\left(Q\\right)$ và $\\left(R\\right)$ nên $\\left(P\\right)$ có một vectơ pháp tuyến là $\\overrightarrow{n}_P = \\left[\\overrightarrow{n}_Q, \\overrightarrow{n}_R\\right] = (1\\cdot 1 - 3\\cdot\\left(-1\\right); 3\\cdot 2 - 1\\cdot 1; 1\\cdot\\left(-1\\right) - 1\\cdot 2) = \\left(4;5;-3\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(2;1;-3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}_P = \\left(4;5;-3\\right)$ có phương trình là.</p><p>$4\\left(x - 2\\right) + 5\\left(y - 1\\right) - 3\\left(z + 3\\right) = 0 \\Leftrightarrow 4x + 5y - 3z - 22 = 0$.</p>",
             "skill_tag": "Dạng 14.4",
-            "family_key": "14.4|SS|song_song_mp_cho_truoc_tn__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-            "family_label": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
+            "family_key": "14.4|VG|qua_A_vuong_goc_2mp__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc 2 mặt phẳng",
+            "family_description": "Tính tích có hướng 2 VTPT và đi qua điểm A",
+            "family_label": "PTMP qua A và vuông góc 2 mặt phẳng",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 24,
+                "family_title": "PTMP qua A và vuông góc 2 mặt phẳng",
+                "family_description": "Tính tích có hướng 2 VTPT và đi qua điểm A",
+                "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng"
+            },
+            "cluster_key": "14.4|VG|vuong_goc_hai_mp_tn",
+            "cluster_title": "Viết PTMP đi qua 1 điểm và vuông góc 2 mặt phẳng",
+            "cluster_description": "Tính tích có hướng của hai VTPT từ hai mặt phẳng vuông góc rồi viết phương trình qua điểm đã cho.",
+            "cluster_order": 2,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Một mặt phẳng vuông góc với cả $\\left(P\\right)$ và $\\left(Q\\right)$ thì VTPT của nó vuông góc với cả $\\overrightarrow{n}_P $ và $\\overrightarrow{n}_Q$, tức là nhận tích có hướng làm VTPT."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Xác định $\\overrightarrow{n}_P, \\overrightarrow{n}_Q $, tính $\\overrightarrow{n} = \\left[\\overrightarrow{n}_P, \\overrightarrow{n}_Q\\right]$ rồi lập phương trình qua điểm đã cho."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Thử nhanh $\\overrightarrow{n}\\cdot\\overrightarrow{n}_P = 0 $ và $\\overrightarrow{n}\\cdot\\overrightarrow{n}_Q = 0$ trước khi khai triển phương trình."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125140201": [
+        {
+            "id": 125140202,
+            "family_id": 125140201,
+            "is_master": false,
+            "material_id": 12514,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1404,
+            "topic_code": "14.4",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "TH",
+            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho hai điểm $ A\\left(2; 0; -1\\right)$, $ B\\left(1; -1; 3\\right)$ và mặt phẳng $\\left(P\\right): 3x + 2y - z + 5 = 0 $. Mặt phẳng $\\left(\\alpha\\right)$ đi qua $ A, B $ và vuông góc với $\\left(P\\right)$ có phương trình là",
+            "options": [
+                "A. $\\left(\\alpha\\right): -7x + 11y + z - 3 = 0$.",
+                "B. $\\left(\\alpha\\right): 7x - 11y - z - 1 = 0$.",
+                "C. $\\left(\\alpha\\right): -7x + 11y + z + 15 = 0$.",
+                "D. $\\left(\\alpha\\right): 7x - 11y + z - 1 = 0$."
+            ],
+            "correct_option": 2,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-1; -1; 4\\right)$ và VTPT của $\\left(P\\right)$ là $\\overrightarrow{n}_P = \\left(3; 2; -1\\right)$.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ qua $ A\\left(2; 0; -1\\right)$ nhận $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{n}_P\\right] = \\left(-7; 11; 1\\right)$ làm VTPT nên có phương trình $-7x + 11y + z + 15 = 0$.</p>",
+            "skill_tag": "Dạng 14.4",
+            "family_key": "14.4|VG|qua_2_diem_vuong_goc_pttq__multiple_choice_TH",
+            "family_title": "Viết PTMP qua 2 điểm và vuông góc mp",
+            "family_description": "Tính tích có hướng [AB, n_P] rồi viết phương trình qua A",
+            "family_label": "Viết PTMP qua 2 điểm và vuông góc mp",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 7,
-                "family_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-                "family_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)"
+                "sourceQuestionNumber": 12,
+                "family_title": "Viết PTMP qua 2 điểm và vuông góc mp",
+                "family_description": "Tính tích có hướng [AB, n_P] rồi viết phương trình qua A",
+                "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TN)"
             },
-            "cluster_key": "14.4|SS|song_song_mp_cho_truoc_tn",
-            "cluster_title": "Viết PTMP đi qua 1 điểm và song song mặt phẳng (TN)",
-            "cluster_description": "Lấy chung VTPT của mặt phẳng song song với điểm đi qua, lưu ý điều kiện hệ số tự do khác nhau."
+            "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp",
+            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng",
+            "cluster_description": "Tính tích có hướng của vectơ AB và VTPT mặt phẳng vuông góc để tìm VTPT của mặt phẳng cần lập.",
+            "cluster_order": 3,
+            "family_order": 2,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         }
     ],
-    "1251404": [],
-    "1251405": [],
     "1251406": [
         {
             "id": 125140601,
             "family_id": 1251406,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12514,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1038,9 +1447,26 @@
                 "family_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
                 "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)"
             },
-            "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp_tln",
-            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng (TLN)",
-            "cluster_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c."
+            "cluster_key": "14.4|VG|qua_2_diem_vuong_goc_mp",
+            "cluster_title": "Viết PTMP qua 2 điểm và vuông góc mặt phẳng",
+            "cluster_description": "Dùng tích có hướng [AB, n_P] hoặc hệ điều kiện vuông góc và thuộc mặt phẳng để tính hệ số a, b, c.",
+            "cluster_order": 3,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Hai mặt phẳng song song có cùng VTPT (hoặc cùng phương). Lấy nguyên bộ hệ số $x, y, z $ của mặt phẳng đã cho và tìm hằng số tự do $ D$ từ điểm đi qua."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Mặt phẳng $\\left(Q\\right) \\parallel \\left(P\\right): Ax + By + Cz + D_0 = 0 $ có dạng $ Ax + By + Cz + D = 0 $ với $ D \\neq D_0 $; thay tọa độ điểm đi qua để tìm $ D$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Kiểm tra điều kiện $D \\neq D_0$ để tránh trường hợp hai mặt phẳng trùng nhau, và thử lại tọa độ điểm vào phương trình vừa tìm."
+                }
+            ],
+            "variant_count": 0
         }
     ]
 };

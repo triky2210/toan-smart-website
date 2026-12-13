@@ -305,21 +305,28 @@
             background: #F0FDF4;
         }
 
-        /* Target Destination Action Bar */
+        /* Target Destination Action Bar - Compact 1-Row */
         .commit-sticky-bar {
             position: sticky;
-            bottom: 20px;
-            background: #FFFFFF;
+            bottom: 10px;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
             border: 1.5px solid var(--border-color);
-            border-radius: 16px;
-            padding: 16px 24px;
+            border-radius: 12px;
+            padding: 8px 14px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
             z-index: 100;
-            flex-wrap: wrap;
-            gap: 14px;
+            flex-wrap: nowrap;
+            gap: 10px;
+        }
+        @media (max-width: 768px) {
+            .commit-sticky-bar {
+                flex-wrap: wrap;
+                padding: 8px 10px;
+            }
         }
 
         /* Modal Edit */
@@ -620,7 +627,12 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
                         <i class="fa-solid fa-circle-notch fa-spin" style="color: var(--primary-color);"></i> 
                         <span id="trackerTitle">Trợ lý AI đang điều phối quy trình...</span>
                     </div>
-                    <span id="trackerPercent" style="font-weight: 800; color: var(--primary-color); font-size: 1rem;">15%</span>
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <button type="button" id="btnStopProcess" onclick="stopUniversalFileProcess()" style="display: none; padding: 5px 12px; border-radius: 8px; background: #FEF2F2; color: #DC2626; border: 1px solid #FCA5A5; font-size: 0.8rem; font-weight: 700; cursor: pointer; align-items: center; gap: 5px;">
+                            <i class="fa-solid fa-stop"></i> Dừng
+                        </button>
+                        <span id="trackerPercent" style="font-weight: 800; color: var(--primary-color); font-size: 1rem;">15%</span>
+                    </div>
                 </div>
                 <!-- Thanh tiến trình % động -->
                 <div style="width: 100%; height: 6px; background: #E2E8F0; border-radius: 99px; overflow: hidden; margin-bottom: 14px;">
@@ -670,36 +682,52 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
             </div>
         </div>
 
-        <!-- 3. STICKY TARGET DESTINATION & COMMIT ACTION BAR -->
+        <!-- 3. STICKY TARGET DESTINATION & COMMIT ACTION BAR (COMPACT 1-ROW) -->
         <div class="commit-sticky-bar" id="commitStickyBar" style="display: none;">
-            <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
-                <div style="display: flex; align-items: center; gap: 6px; font-weight: 700; color: var(--text-dark); font-size: 0.95rem;">
-                    <i class="fa-solid fa-folder-tree" style="color: var(--primary-color);"></i> Đích nạp vào:
-                </div>
-                <select id="targetCourse" style="padding: 9px 14px; border: 1.5px solid var(--border-color); border-radius: 10px; font-family: inherit; font-size: 0.88rem;" onchange="onTargetCourseChange()">
+            <div style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; flex-wrap: nowrap;">
+                <span style="display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: var(--text-dark); font-size: 0.84rem; white-space: nowrap;">
+                    <i class="fa-solid fa-folder-tree" style="color: var(--primary-color);"></i> Đích:
+                </span>
+                <select id="targetCourse" style="padding: 6px 10px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 0.82rem; max-width: 150px; background: #FFFFFF;" onchange="onTargetCourseChange(); updateCommitTargetSummary();">
                     <option value="">-- Chọn Khóa học --</option>
                 </select>
-                <select id="targetChapter" style="padding: 9px 14px; border: 1.5px solid var(--border-color); border-radius: 10px; font-family: inherit; font-size: 0.88rem;" onchange="onTargetChapterChange()">
-                    <option value="">-- Tất cả chương --</option>
-                </select>
-                <select id="targetLesson" style="padding: 9px 14px; border: 1.5px solid var(--border-color); border-radius: 10px; font-family: inherit; font-size: 0.88rem;">
-                    <option value="">-- Tất cả bài học --</option>
-                </select>
-                <select id="targetChuyenDe" style="padding: 9px 14px; border: 1.5px solid #A5B4FC; border-radius: 10px; font-family: inherit; font-size: 0.88rem; color: #4338CA; font-weight: 600;" onchange="onTargetChuyenDeChange()">
-                    <option value="">-- Chuyên đề (1-19) --</option>
-                </select>
-                <select id="targetTopic" style="padding: 9px 14px; border: 1.5px solid #6EE7B7; border-radius: 10px; font-family: inherit; font-size: 0.88rem; color: #065F46; font-weight: 600;">
-                    <option value="">-- Nhận diện dạng toán tự động (AI) --</option>
-                </select>
+                <button type="button" id="btnToggleCommitDrawer" onclick="toggleCommitTargetDrawer()" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1.5px solid #C7D2FE; border-radius: 8px; background: #EEF2FF; color: #4338CA; font-size: 0.8rem; font-weight: 700; cursor: pointer; max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="Chọn Chương, Bài học, Chuyên đề, Dạng toán">
+                    <span id="commitTargetSummary" style="overflow: hidden; text-overflow: ellipsis;">Tự động AI</span>
+                    <i class="fa-solid fa-chevron-up" id="commitDrawerChevron" style="font-size: 0.7rem; flex-shrink: 0;"></i>
+                </button>
             </div>
 
-            <div style="display: flex; gap: 10px; align-items: center;">
-                <button type="button" class="btn btn-secondary" onclick="clearStaging()" style="padding: 10px 18px; border-radius: 10px; font-weight: 600; border: 1px solid var(--border-color); background: #FFFFFF; cursor: pointer; color: var(--danger-color);">
+            <div style="display: flex; gap: 8px; align-items: center; flex-shrink: 0;">
+                <button type="button" class="btn btn-secondary" onclick="clearStaging()" style="padding: 7px 12px; border-radius: 8px; font-weight: 600; font-size: 0.82rem; border: 1px solid var(--border-color); background: #FFFFFF; cursor: pointer; color: var(--danger-color); white-space: nowrap;">
                     <i class="fa-solid fa-trash-can"></i> Xóa tất cả
                 </button>
-                <button type="button" class="btn btn-primary" onclick="commitStagingToQuestionBank()" style="padding: 10px 24px; border-radius: 10px; font-weight: 800; background: var(--success-color); color: #FFFFFF; border: none; cursor: pointer; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);">
-                    <i class="fa-solid fa-cloud-arrow-up"></i> Nạp Toàn Bộ Vào Ngân Hàng (<span id="commitCount">0</span> câu)
+                <button type="button" class="btn btn-primary" onclick="commitStagingToQuestionBank()" style="padding: 7px 16px; border-radius: 8px; font-weight: 800; font-size: 0.84rem; background: var(--success-color); color: #FFFFFF; border: none; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(16, 185, 129, 0.28); white-space: nowrap;">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> Nạp Ngân Hàng (<span id="commitCount">0</span>)
                 </button>
+            </div>
+
+            <!-- Ngăn nổi chọn đích chi tiết (mặc định ẩn để tiết kiệm diện tích) -->
+            <div id="commitTargetDrawer" style="display: none; position: absolute; left: 0; bottom: calc(100% + 8px); width: min(680px, 94vw); background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 12px; padding: 12px 14px; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16); z-index: 120;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <span style="font-size: 0.82rem; font-weight: 800; color: #1E293B; display: inline-flex; align-items: center; gap: 6px;">
+                        <i class="fa-solid fa-sliders" style="color: #4F46E5;"></i> Chọn đích nạp chi tiết
+                    </span>
+                    <button type="button" onclick="toggleCommitTargetDrawer(false)" style="border: none; background: #F1F5F9; color: #475569; width: 24px; height: 24px; border-radius: 6px; cursor: pointer; font-weight: 700;">×</button>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;">
+                    <select id="targetChapter" style="width: 100%; padding: 7px 10px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 0.82rem;" onchange="onTargetChapterChange(); updateCommitTargetSummary();">
+                        <option value="">-- Tất cả chương --</option>
+                    </select>
+                    <select id="targetLesson" style="width: 100%; padding: 7px 10px; border: 1.5px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 0.82rem;" onchange="updateCommitTargetSummary();">
+                        <option value="">-- Tất cả bài học --</option>
+                    </select>
+                    <select id="targetChuyenDe" style="width: 100%; padding: 7px 10px; border: 1.5px solid #A5B4FC; border-radius: 8px; font-family: inherit; font-size: 0.82rem; color: #4338CA; font-weight: 600;" onchange="onTargetChuyenDeChange(); updateCommitTargetSummary();">
+                        <option value="">-- Chuyên đề (1-19) --</option>
+                    </select>
+                    <select id="targetTopic" style="width: 100%; padding: 7px 10px; border: 1.5px solid #6EE7B7; border-radius: 8px; font-family: inherit; font-size: 0.82rem; color: #065F46; font-weight: 600;" onchange="updateCommitTargetSummary();">
+                        <option value="">-- Nhận diện dạng toán tự động (AI) --</option>
+                    </select>
+                </div>
             </div>
         </div>
     </div>
@@ -726,8 +754,11 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
                     <button type="button" onclick="applyDirectCrop()" style="padding: 8px 16px; border-radius: 8px; background: #10B981; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);">
                         <i class="fa-solid fa-check"></i> Lưu ảnh đã Crop
                     </button>
-                    <button type="button" onclick="applyDirectCropAndConvertTikz()" id="btnCropAndTikz" style="padding: 8px 16px; border-radius: 8px; background: #6366F1; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i> Lưu & AI ➔ TikZ (Vector)
+                    <button type="button" onclick="applyDirectCropAndConvertTikz()" id="btnCropAndTikz" style="padding: 8px 14px; border-radius: 8px; background: #6366F1; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.82rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Lưu & AI ➔ TikZ
+                    </button>
+                    <button type="button" onclick="applyDirectCropAndConvertSvg()" id="btnCropAndSvg" style="padding: 8px 14px; border-radius: 8px; background: #0D9488; color: #FFFFFF; border: none; font-weight: 800; font-size: 0.82rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(13, 148, 136, 0.35);">
+                        <i class="fa-solid fa-vector-square"></i> Lưu & AI ➔ Vector SVG
                     </button>
                     <button type="button" onclick="closeImageCropperModal()" style="border: none; background: #334155; color: #E2E8F0; width: 32px; height: 32px; border-radius: 8px; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center;" title="Đóng">
                         <i class="fa-solid fa-xmark"></i>
@@ -778,7 +809,7 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
     <!-- App Configuration & Engine -->
     <script src="js/config.js"></script>
     <script src="js/local-secrets.js"></script>
-    <script src="js/gemini-key-manager.js?v=1.1"></script>
+    <script src="js/gemini-key-manager.js?v=1.3"></script>
     <script src="js/image-cropper.js?v=3.6"></script>
     <script src="js/docx-math-parser.js?v=4.2"></script>
     <script src="js/nhch-dang-1-1-data.js?v=6.0"></script>
@@ -798,18 +829,19 @@ Dựa vào bảng biến thiên ta thấy..." style="width: 100%; height: 160px;
     <script src="js/nhch-dang-13-6-data.js?v=6.1"></script>
     <script src="js/nhch-dang-13-7-data.js?v=6.1"></script>
     <script src="js/nhch-dang-13-8-data.js?v=6.1"></script>
+    <script src="js/nhch12-cd15-data.js?v=1.0"></script>
     <script src="js/nhch11-cd15-data.js?v=1.7"></script>
     <script src="js/nhch11-cd16-data.js?v=1.3"></script>
     <script src="js/nhch11-cd17-data.js?v=1.2"></script>
     <script src="js/question-bank-seed.js?v=5.5"></script>
-    <script src="js/tikz-renderer.js?v=4.18"></script>
+    <script src="js/tikz-renderer.js?v=4.20"></script>
     <script src="js/tikz-canvas-studio.js?v=4.6"></script>
     <script src="js/tikz-studio-modal.js?v=4.15"></script>
     <script src="js/pedagogical-hints.js?v=1.1"></script>
-    <script src="js/question-editor-modal.js?v=4.19"></script>
+    <script src="js/question-editor-modal.js?v=4.20"></script>
     <script src="js/math-topics-data.js?v=2.0"></script>
     <script src="js/question-family-engine.js?v=4.9"></script>
-    <script src="js/ai-ingestion-agent.js?v=4.14"></script>
-    <script src="js/import-studio.js?v=4.12"></script>
+    <script src="js/ai-ingestion-agent.js?v=4.18"></script>
+    <script src="js/import-studio.js?v=4.16"></script>
 </body>
 </html>

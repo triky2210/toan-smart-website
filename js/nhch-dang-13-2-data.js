@@ -2,10 +2,66 @@
 (function(global) {
     global.NHCH_DANG_13_2_MASTERS = [
     {
+        "id": 125120107,
+        "family_id": 125120107,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng đi qua điểm $ I\\left(x_0;y_0;z_0\\right)$ và nhận $\\overrightarrow{n}=\\left(a;b;c\\right)$ làm vectơ pháp tuyến có phương trình là",
+        "options": [
+            "A. $c\\left(x-x_0\\right) + b\\left(y-y_0\\right) + a\\left(z-z_0\\right) = 0$.",
+            "B. $b\\left(x-x_0\\right) + a\\left(y-y_0\\right) + c\\left(z-z_0\\right) = 0$.",
+            "C. $a\\left(x-x_0\\right) + b\\left(y-y_0\\right) + c\\left(z-z_0\\right) = 0$.",
+            "D. $c\\left(x-x_0\\right) + a\\left(y-y_0\\right) + b\\left(z-z_0\\right) = 0$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua điểm $I\\left(x_0;y_0;z_0\\right)$ và nhận vectơ $\\overrightarrow{n}=\\left(a;b;c\\right)$ làm vectơ pháp tuyến là $ a\\left(x-x_0\\right) + b\\left(y-y_0\\right) + c\\left(z-z_0\\right) = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|VTPT|cong_thuc_tong_quat__multiple_choice_NB",
+        "family_title": "Công thức tổng quát PTMP qua điểm và VTPT",
+        "family_description": "Nhận diện công thức a(x-x0)+b(y-y0)+c(z-z0)=0",
+        "family_label": "Công thức tổng quát PTMP qua điểm và VTPT",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 22,
+            "family_title": "Công thức tổng quát PTMP qua điểm và VTPT",
+            "family_description": "Nhận diện công thức a(x-x0)+b(y-y0)+c(z-z0)=0",
+            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
+        },
+        "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
+        "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+        "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Nhớ lại công thức chuẩn viết phương trình mặt phẳng qua điểm $I(x_0;y_0;z_0)$ có VTPT $\\overrightarrow{n}=(a;b;c)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Công thức đúng có dạng $a(x-x_0)+b(y-y_0)+c(z-z_0)=0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý đúng thứ tự ghép $a$ với $(x-x_0)$, $b$ với $(y-y_0)$, $c$ với $(z-z_0)$."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 1
+    },
+    {
         "id": 1251201,
         "family_id": 1251201,
         "is_master": true,
-        "variant_count": 21,
+        "variant_count": 0,
         "material_id": 12512,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -25,16 +81,16 @@
         "correct_option": 1,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua điểm $M\\left(1;3;-2\\right)$ và nhận $\\overrightarrow{n}=\\left(2;-1;3\\right)$ làm vectơ pháp tuyến có phương trình là.</p><p>$2\\left(x-1\\right) - 1\\left(y-3\\right) + 3\\left(z+2\\right) = 0$.</p>",
         "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-        "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-        "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-        "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+        "family_key": "14.2|VTPT|chua_khai_trien__multiple_choice_NB",
+        "family_title": "Viết PTMP dạng chưa khai triển",
+        "family_description": "Thay trực tiếp tọa độ điểm và VTPT vào A(x-x0)+B(y-y0)+C(z-z0)=0",
+        "family_label": "Viết PTMP dạng chưa khai triển",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
             "sourceQuestionNumber": 1,
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "family_title": "Viết PTMP dạng chưa khai triển",
+            "family_description": "Thay trực tiếp tọa độ điểm và VTPT vào A(x-x0)+B(y-y0)+C(z-z0)=0",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
         },
         "pedagogical_hints": [
@@ -53,13 +109,295 @@
         ],
         "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
         "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-        "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+        "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+        "cluster_order": 1,
+        "family_order": 2
+    },
+    {
+        "id": 125120101,
+        "family_id": 125120101,
+        "is_master": true,
+        "variant_count": 15,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, phương trình tổng quát của mặt phẳng đi qua điểm $ I\\left(-1;2;3\\right)$ và có một vectơ pháp tuyến $\\overrightarrow{n} = \\left(2;1;-2\\right)$ là",
+        "options": [
+            "A. $2x - y + 2z - 6 = 0$.",
+            "B. $2x - 3y + 6z + 6 = 0$.",
+            "C. $2x + 2y - 6z - 6 = 0$.",
+            "D. $2x + y - 2z + 6 = 0$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cần tìm đi qua điểm $I\\left(-1;2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(2;1;-2\\right)$ nên có phương trình là.</p><p>$2\\left(x+1\\right) + 1\\left(y-2\\right) - 2\\left(z-3\\right) = 0 \\Leftrightarrow 2x + 2 + y - 2 - 2z + 6 = 0 \\Leftrightarrow 2x + y - 2z + 6 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+        "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+        "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+        "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 3,
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
+        },
+        "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
+        "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+        "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Áp dụng công thức phương trình mặt phẳng đi qua $M(x_0;y_0;z_0)$ với VTPT $\\overrightarrow{n}=(A;B;C)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thay vào $A(x-x_0)+B(y-y_0)+C(z-z_0)=0$ rồi khai triển, rút gọn về dạng tổng quát."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Thay lại tọa độ điểm $M$ vào phương trình kết quả để kiểm tra nhanh."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 3
+    },
+    {
+        "id": 125120108,
+        "family_id": 125120108,
+        "is_master": true,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng đi qua $ M\\left(1;-2;3\\right)$ và nhận $\\overrightarrow{n} = \\left(-1;0;3\\right)$ làm một vectơ pháp tuyến có phương trình tổng quát là",
+        "options": [
+            "A. $-x + 3z - 8 = 0$.",
+            "B. $-x + 3z - 10 = 0$.",
+            "C. $x - 3z - 8 = 0$.",
+            "D. $-x + 3y - 8 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua $M\\left(1;-2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(-1;0;3\\right)$ có phương trình là:</p><p>$-1\\left(x - 1\\right) + 0\\left(y + 2\\right) + 3\\left(z - 3\\right) = 0 \\Leftrightarrow -x + 1 + 3z - 9 = 0 \\Leftrightarrow -x + 3z - 8 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|VTPT|vtpt_khuyet_y__multiple_choice_NB",
+        "family_title": "Viết PTMP qua 1 điểm biết VTPT khuyết y",
+        "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+        "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 27,
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
+        },
+        "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
+        "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+        "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+        "cluster_order": 1,
+        "family_order": 4,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+            }
+        ],
+        "variant_count": 1
+    },
+    {
+        "id": 125120121,
+        "family_id": 125120121,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua $ A\\left(1; -1; 2\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(4; 2; -6\\right)$ là",
+        "options": [
+            "A. $4x + 2y - 6z + 5 = 0$.",
+            "B. $2x + y - 3z + 5 = 0$.",
+            "C. $2x + y - 3z + 2 = 0$.",
+            "D. $2x + y - 3z - 5 = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Rút gọn VTPT $\\overrightarrow{n}' = \\dfrac{1}{2}\\overrightarrow{n} = \\left(2; 1; -3\\right)$.</p><p>Phương trình mặt phẳng là $2\\left(x - 1\\right) + 1\\left(y + 1\\right) - 3\\left(z - 2\\right) = 0 \\Leftrightarrow 2x + y - 3z + 5 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|VTPT|rut_gon_vtpt__multiple_choice_NB",
+        "family_title": "Viết PTMP qua 1 điểm và rút gọn VTPT",
+        "family_description": "Chia VTPT cho ước chung trước khi thay công thức",
+        "family_label": "Viết PTMP qua 1 điểm và rút gọn VTPT",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 17,
+            "family_title": "Viết PTMP qua 1 điểm và rút gọn VTPT",
+            "family_description": "Chia VTPT cho ước chung trước khi thay công thức",
+            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
+        },
+        "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
+        "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+        "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Rút gọn vectơ pháp tuyến $\\overrightarrow{n}$ bằng cách chia cho ước chung lớn nhất trước khi viết phương trình."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thay điểm $A$ và VTPT đã rút gọn vào $A'(x-x_0)+B'(y-y_0)+C'(z-z_0)=0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Việc rút gọn VTPT giúp tránh nhầm lẫn với các phương án gây nhiễu chưa rút gọn."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 5
+    },
+    {
+        "id": 125120203,
+        "family_id": 125120203,
+        "is_master": true,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua gốc tọa độ và có một vectơ pháp tuyến $\\overrightarrow{n} = \\left(2; -1; 3\\right)$ là",
+        "options": [
+            "A. $2x - y + 3z = 0$.",
+            "B. $2x - y - 3z = 0$.",
+            "C. $2x - y + 3z + 2 = 0$.",
+            "D. $-2x - y + 3z = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(2; -1; 3\\right)$ có phương trình là [ 2(x - 0) - 1(y - 0) + 3(z - 0) = 0 \\Leftrightarrow 2x - y + 3z = 0. ].</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|O|qua_O_du_3_an__multiple_choice_NB",
+        "family_title": "Viết PTMP qua gốc O (VTPT đủ 3 ẩn)",
+        "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 41,
+            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
+        },
+        "cluster_key": "14.2|O|qua_goc_toa_do",
+        "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+        "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "cluster_order": 2,
+        "family_order": 1,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Vì mặt phẳng đi qua gốc tọa độ $O\\left(0; 0; 0\\right)$ nên hệ số tự do $ D $ bắt buộc bằng $ 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Phương trình mặt phẳng qua $O $ nhận $\\overrightarrow{n} = \\left(A; B; C\\right)$ làm VTPT là $ Ax + By + Cz = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Loại ngay các phương án còn hằng số tự do khác $0 $, và kiểm tra cẩn thận vị trí ẩn khi có thành phần của $\\overrightarrow{n}$ bằng $ 0$."
+            }
+        ],
+        "variant_count": 1
+    },
+    {
+        "id": 125120201,
+        "family_id": 125120201,
+        "is_master": true,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng đi qua gốc tọa độ và nhận $\\overrightarrow{n} = \\left(0; -2; 3\\right)$ là một vectơ pháp tuyến có phương trình tổng quát là",
+        "options": [
+            "A. $-2x + 3y = 0$.",
+            "B. $-2y + 3z = 0$.",
+            "C. $2y + 3z = 0$.",
+            "D. $-2x + 3z = 0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và nhận $\\overrightarrow{n} = \\left(0; -2; 3\\right)$ làm vectơ pháp tuyến có phương trình tổng quát là:</p><p>$0\\left(x - 0\\right) - 2\\left(y - 0\\right) + 3\\left(z - 0\\right) = 0 \\Leftrightarrow -2y + 3z = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|O|qua_O_khuyet_x__multiple_choice_NB",
+        "family_title": "Viết PTMP qua gốc O (VTPT khuyết x)",
+        "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 14,
+            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
+        },
+        "cluster_key": "14.2|O|qua_goc_toa_do",
+        "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+        "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "cluster_order": 2,
+        "family_order": 2,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Vì mặt phẳng đi qua gốc tọa độ $O\\left(0; 0; 0\\right)$ nên hệ số tự do $ D $ bắt buộc bằng $ 0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Phương trình mặt phẳng qua $O $ nhận $\\overrightarrow{n} = \\left(A; B; C\\right)$ làm VTPT là $ Ax + By + Cz = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Loại ngay các phương án còn hằng số tự do khác $0 $, và kiểm tra cẩn thận vị trí ẩn khi có thành phần của $\\overrightarrow{n}$ bằng $ 0$."
+            }
+        ],
+        "variant_count": 0
     },
     {
         "id": 1251202,
         "family_id": 1251202,
         "is_master": true,
-        "variant_count": 4,
+        "variant_count": 0,
         "material_id": 12512,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -79,8 +417,8 @@
         "correct_option": 1,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(-1; 0; 3\\right)$ có phương trình là $-1\\left(x - 0\\right) + 0\\left(y - 0\\right) + 3\\left(z - 0\\right) = 0 \\Leftrightarrow -x + 3z = 0$.</p>",
         "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|O|qua_goc_toa_do__multiple_choice_NB",
-        "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+        "family_key": "14.2|O|qua_O_khuyet_y__multiple_choice_NB",
+        "family_title": "Viết PTMP qua gốc O (VTPT khuyết y)",
         "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
         "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
         "source_type": "docx",
@@ -107,13 +445,14 @@
         ],
         "cluster_key": "14.2|O|qua_goc_toa_do",
         "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-        "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT."
+        "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "cluster_order": 2,
+        "family_order": 3
     },
     {
-        "id": 1251203,
-        "family_id": 1251203,
+        "id": 125120202,
+        "family_id": 125120202,
         "is_master": true,
-        "variant_count": 8,
         "material_id": 12512,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -122,52 +461,111 @@
         "topic_code": "14.2",
         "chuyen_de_id": 14,
         "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(0;0;1\\right)$ và $ B\\left(2;1;3\\right)$. Mặt phẳng đi qua $ A $ và vuông góc với $ AB$ có phương trình là",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng đi qua gốc tọa độ và nhận $\\overrightarrow{n} = \\left(-4; 3; 0\\right)$ làm một vectơ pháp tuyến có phương trình tổng quát là",
         "options": [
-            "A. $2x+y+4z-4=0$.",
-            "B. $2x+y+2z-11=0$.",
-            "C. $2x+y+2z-2=0$.",
-            "D. $2x+y+4z-17=0$."
+            "A. $4x - 3z = 0$.",
+            "B. $-4x + 3y = 0$.",
+            "C. $-4y + 3z = 0$.",
+            "D. $-4x + 3z = 0$."
         ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(2;1;2\\right)$.</p><p>Mặt phẳng đi qua $A\\left(0;0;1\\right)$ và vuông góc với $ AB $ nên nhận $\\overrightarrow{AB} = \\left(2;1;2\\right)$ làm vectơ pháp tuyến.</p><p>Phương trình mặt phẳng đó là: $2\\left(x-0\\right) + 1\\left(y-0\\right) + 2\\left(z-1\\right) = 0 \\Leftrightarrow 2x + y + 2z - 2 = 0$.</p>",
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(-4; 3; 0\\right)$ nên có phương trình là $-4\\left(x-0\\right) + 3\\left(y-0\\right) + 0\\left(z-0\\right) = 0 \\Leftrightarrow -4x + 3y = 0$.</p>",
         "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-        "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-        "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-        "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+        "family_key": "14.2|O|qua_O_khuyet_z__multiple_choice_NB",
+        "family_title": "Viết PTMP qua gốc O (VTPT khuyết z)",
+        "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 6,
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
+            "sourceQuestionNumber": 25,
+            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
         },
+        "cluster_key": "14.2|O|qua_goc_toa_do",
+        "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+        "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+        "cluster_order": 2,
+        "family_order": 4,
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Lấy vectơ nối hai điểm của đoạn thẳng vuông góc làm VTPT (có thể rút gọn cùng phương), sau đó viết phương trình qua điểm đã cho."
+                "content": "Vì mặt phẳng đi qua gốc tọa độ $O\\left(0; 0; 0\\right)$ nên hệ số tự do $ D $ bắt buộc bằng $ 0$."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Tính $\\overrightarrow{AB} = \\left(x_B - x_A; y_B - y_A; z_B - z_A\\right)$ rồi áp dụng $ A\\left(x - x_M\\right) + B\\left(y - y_M\\right) + C\\left(z - z_M\\right) = 0$."
+                "content": "Phương trình mặt phẳng qua $O $ nhận $\\overrightarrow{n} = \\left(A; B; C\\right)$ làm VTPT là $ Ax + By + Cz = 0$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra xem mặt phẳng đi qua điểm nào để thay đúng tọa độ điểm đi qua và không nhầm với công thức mặt phẳng trung trực."
+                "content": "Loại ngay các phương án còn hằng số tự do khác $0 $, và kiểm tra cẩn thận vị trí ẩn khi có thành phần của $\\overrightarrow{n}$ bằng $ 0$."
             }
         ],
-        "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-        "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-        "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
+        "variant_count": 0
+    },
+    {
+        "id": 125120401,
+        "family_id": 125120401,
+        "is_master": true,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;2;3\\right)$ và vuông góc với trục hoành có phương trình là",
+        "options": [
+            "A. $2y + 3z = 0$.",
+            "B. $x + 1 = 0$.",
+            "C. $x - 1 = 0$.",
+            "D. $3y - 2z = 0$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục hoành $Ox $ có vectơ chỉ phương là $\\overrightarrow{i} = \\left(1;0;0\\right)$.</p><p>Vì mặt phẳng $\\left(P\\right)$ vuông góc với trục hoành nên $\\left(P\\right)$ nhận $\\overrightarrow{i} = \\left(1;0;0\\right)$ làm một vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;2;3\\right)$ nên có phương trình là:</p><p>$1\\left(x - 1\\right) + 0\\left(y - 2\\right) + 0\\left(z - 3\\right) = 0 \\Leftrightarrow x - 1 = 0$.</p><p>Vậy phương trình mặt phẳng $\\left(P\\right)$ là $ x - 1 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|TRUC|vuong_goc_ox__multiple_choice_NB",
+        "family_title": "PTMP qua 1 điểm và vuông góc trục Ox",
+        "family_description": "Mặt phẳng vuông góc OX nhận vectơ đơn vị trục đó làm VTPT",
+        "family_label": "PTMP qua 1 điểm và vuông góc trục OX",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 37,
+            "family_title": "PTMP qua 1 điểm và vuông góc trục OX",
+            "family_description": "Mặt phẳng vuông góc OX nhận vectơ đơn vị trục đó làm VTPT",
+            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
+        },
+        "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
+        "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
+        "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục.",
+        "cluster_order": 3,
+        "family_order": 1,
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng vectơ đơn vị của trục: vuông góc trục thì đó là VTPT; chứa hoặc song song trục thì đó là một VTCP để kết hợp với vectơ nối điểm."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với trục $Ox, Oy, Oz $ dùng $\\overrightarrow{i}=\\left(1;0;0\\right)$, $\\overrightarrow{j}=\\left(0;1;0\\right)$, $\\overrightarrow{k}=\\left(0;0;1\\right)$. Mặt phẳng chứa trục đi qua gốc $ O\\left(0;0;0\\right)$ và có $\\overrightarrow{n} \\perp \\overrightarrow{u}_{\\text{trục}}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
+            }
+        ],
+        "variant_count": 0
     },
     {
         "id": 1251204,
         "family_id": 1251204,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12512,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -187,16 +585,16 @@
         "correct_option": 1,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng vuông góc với trục $Oz $ nên nhận vectơ đơn vị của trục $ Oz $ là $\\overrightarrow{k}=\\left(0;0;1\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng đi qua $M\\left(1;2;-4\\right)$ và có vectơ pháp tuyến $\\overrightarrow{k}=\\left(0;0;1\\right)$ là:</p><p>$0\\left(x-1\\right)+0\\left(y-2\\right)+1\\left(z+4\\right)=0 \\Leftrightarrow z+4=0 \\Leftrightarrow z=-4$.</p>",
         "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__vuong_goc_truc_NB",
-        "family_title": "Viết PTMP vuông góc trục tọa độ (NB)",
-        "family_description": "Lập phương trình mặt phẳng đi qua điểm và vuông góc một trục tọa độ.",
-        "family_label": "Viết PTMP vuông góc trục tọa độ (NB)",
+        "family_key": "14.2|TRUC|vuong_goc_oz__multiple_choice_NB",
+        "family_title": "PTMP qua 1 điểm và vuông góc trục Oz",
+        "family_description": "Mặt phẳng vuông góc OX nhận vectơ đơn vị trục đó làm VTPT",
+        "family_label": "PTMP qua 1 điểm và vuông góc trục OX",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
             "sourceQuestionNumber": 18,
-            "family_title": "Viết PTMP vuông góc trục tọa độ (NB)",
-            "family_description": "Lập phương trình mặt phẳng đi qua điểm và vuông góc một trục tọa độ.",
+            "family_title": "PTMP qua 1 điểm và vuông góc trục OX",
+            "family_description": "Mặt phẳng vuông góc OX nhận vectơ đơn vị trục đó làm VTPT",
             "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
         },
         "pedagogical_hints": [
@@ -213,117 +611,11 @@
                 "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
             }
         ],
-        "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
-        "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
-        "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục."
-    },
-    {
-        "id": 1251205,
-        "family_id": 1251205,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12512,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1402,
-        "topic_code": "14.2",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng chứa trục $ Oz $ và đi qua điểm $ I\\left(1; 2; 3\\right)$ có phương trình là",
-        "options": [
-            "A. $2x - y = 0$.",
-            "B. $z - 3 = 0$.",
-            "C. $x - 1 = 0$.",
-            "D. $y - 2 = 0$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Oz $ đi qua $ O\\left(0; 0; 0\\right)$ và có một vectơ chỉ phương $\\overrightarrow{k} = \\left(0; 0; 1\\right)$, đồng thời có thêm VTCP $\\overrightarrow{OI} = \\left(1; 2; 3\\right)$.</p><p>Suy ra một VTPT là $\\overrightarrow{n} = \\left[\\overrightarrow{k}, \\overrightarrow{OI}\\right] = \\left(-2; 1; 0\\right) = -\\left(2; -1; 0\\right)$.</p><p>Mặt phẳng đi qua $O\\left(0; 0; 0\\right)$ có phương trình $ 2x - y = 0$.</p>",
-        "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__chua_truc_TH",
-        "family_title": "Viết PTMP chứa trục tọa độ (TH)",
-        "family_description": "Lập phương trình mặt phẳng đi qua 1 điểm và chứa một trục tọa độ.",
-        "family_label": "Viết PTMP chứa trục tọa độ (TH)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 9,
-            "family_title": "Viết PTMP chứa trục tọa độ (TH)",
-            "family_description": "Lập phương trình mặt phẳng đi qua 1 điểm và chứa một trục tọa độ.",
-            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
-        },
         "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
         "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
         "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng vectơ đơn vị của trục: vuông góc trục thì đó là VTPT; chứa hoặc song song trục thì đó là một VTCP để kết hợp với vectơ nối điểm."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với trục $Ox, Oy, Oz $ dùng $\\overrightarrow{i}=\\left(1;0;0\\right)$, $\\overrightarrow{j}=\\left(0;1;0\\right)$, $\\overrightarrow{k}=\\left(0;0;1\\right)$. Mặt phẳng chứa trục đi qua gốc $ O\\left(0;0;0\\right)$ và có $\\overrightarrow{n} \\perp \\overrightarrow{u}_{\\text{trục}}$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
-            }
-        ]
-    },
-    {
-        "id": 1251206,
-        "family_id": 1251206,
-        "is_master": true,
-        "variant_count": 1,
-        "material_id": 12512,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1402,
-        "topic_code": "14.2",
-        "chuyen_de_id": 14,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho hai điểm $ M\\left(1; -1; 5\\right)$ và $ N\\left(0; 0; 1\\right)$. Mặt phẳng $\\left(\\alpha\\right)$ chứa $ M, N $ và song song với trục $ Oy$ có phương trình là",
-        "options": [
-            "A. $4x - z + 1 = 0$.",
-            "B. $x - 4z + 2 = 0$.",
-            "C. $2x + z - 3 = 0$.",
-            "D. $x + 4z - 1 = 0$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Oy $ có một VTCP là $\\overrightarrow{j} = \\left(0; 1; 0\\right)$ và ta có $\\overrightarrow{MN} = \\left(-1; 1; -4\\right)$.</p><p>VTPT của mặt phẳng $\\left(\\alpha\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{MN}, \\overrightarrow{j}\\right] = \\left(4; 0; -1\\right)$.</p><p>Mặt phẳng đi qua $N\\left(0; 0; 1\\right)$ có phương trình $ 4x - \\left(z - 1\\right) = 0 \\Leftrightarrow 4x - z + 1 = 0$.</p>",
-        "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__song_song_truc_TH",
-        "family_title": "Viết PTMP song song trục tọa độ (TH)",
-        "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
-        "family_label": "Viết PTMP song song trục tọa độ (TH)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 10,
-            "family_title": "Viết PTMP song song trục tọa độ (TH)",
-            "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
-            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
-        },
-        "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
-        "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
-        "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng vectơ đơn vị của trục: vuông góc trục thì đó là VTPT; chứa hoặc song song trục thì đó là một VTCP để kết hợp với vectơ nối điểm."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với trục $Ox, Oy, Oz $ dùng $\\overrightarrow{i}=\\left(1;0;0\\right)$, $\\overrightarrow{j}=\\left(0;1;0\\right)$, $\\overrightarrow{k}=\\left(0;0;1\\right)$. Mặt phẳng chứa trục đi qua gốc $ O\\left(0;0;0\\right)$ và có $\\overrightarrow{n} \\perp \\overrightarrow{u}_{\\text{trục}}$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
-            }
-        ]
+        "cluster_order": 3,
+        "family_order": 2
     },
     {
         "id": 1251207,
@@ -349,8 +641,8 @@
         "correct_option": 3,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Ox $ có VTCP $\\overrightarrow{i} = \\left(1; 0; 0\\right)$ và $\\left(\\alpha\\right)$ có VTPT $\\overrightarrow{n} = \\left(0; 2; 1\\right)$.</p><p>Ta có $\\overrightarrow{i}\\cdot\\overrightarrow{n} = 0 $ và điểm $ O\\left(0; 0; 0\\right) \\in \\left(\\alpha\\right)$. Suy ra mặt phẳng $\\left(\\alpha\\right)$ chứa trục $ Ox$.</p>",
         "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__vuong_goc_truc_TH",
-        "family_title": "Viết PTMP vuông góc trục tọa độ (TH)",
+        "family_key": "14.2|TRUC|nhan_dien_chua_ox__multiple_choice_TH",
+        "family_title": "Nhận diện mặt phẳng chứa trục Ox",
         "family_description": "Lập phương trình mặt phẳng đi qua điểm và vuông góc một trục tọa độ.",
         "family_label": "Viết PTMP vuông góc trục tọa độ (TH)",
         "source_type": "pdf_curated",
@@ -377,7 +669,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 3
     },
     {
         "id": 1251208,
@@ -392,8 +686,8 @@
         "topic_code": "14.2",
         "chuyen_de_id": 14,
         "question_type": "multiple_choice",
-        "difficulty": "VD",
-        "question_text": "Trong không gian tọa độ $Oxyz $, nếu mặt phẳng $\\left(P\\right): ax + by + cz + d = 0 $ chứa trục $ Oz$ thì.",
+        "difficulty": "TH",
+        "question_text": "Trong không gian tọa độ $Oxyz $, nếu mặt phẳng $\\left(P\\right): ax + by + cz + d = 0 $ chứa trục $Oz$ thì.",
         "options": [
             "A. $a^2 + b^2 = 0$.",
             "B. $b^2 + c^2 = 0$.",
@@ -403,8 +697,8 @@
         "correct_option": 2,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $\\left(P\\right)$ chứa trục $ Oz $ nên mọi điểm thuộc $ Oz $ đều thuộc $\\left(P\\right)$, chẳng hạn $ O\\left(0; 0; 0\\right) \\in \\left(P\\right)$ và $ M\\left(0; 0; 1\\right) \\in \\left(P\\right)$.</p><p>Thay vào phương trình $\\left(P\\right)$ ta được $\\begin{cases} d = 0 \\\\ c + d = 0 \\end{cases} \\Leftrightarrow c = d = 0 \\Leftrightarrow c^2 + d^2 = 0$.</p>",
         "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__chua_truc_VD",
-        "family_title": "Viết PTMP chứa trục tọa độ (VD)",
+        "family_key": "14.2|TRUC|dieu_kien_chua_oz__multiple_choice_TH",
+        "family_title": "Điều kiện mặt phẳng chứa trục Oz",
         "family_description": "Lập phương trình mặt phẳng đi qua 1 điểm và chứa một trục tọa độ.",
         "family_label": "Viết PTMP chứa trục tọa độ (VD)",
         "source_type": "pdf_curated",
@@ -431,7 +725,340 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 4
+    },
+    {
+        "id": 1251205,
+        "family_id": 1251205,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng chứa trục $ Oz $ và đi qua điểm $ I\\left(1; 2; 3\\right)$ có phương trình là",
+        "options": [
+            "A. $2x - y = 0$.",
+            "B. $z - 3 = 0$.",
+            "C. $x - 1 = 0$.",
+            "D. $y - 2 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Oz $ đi qua $ O\\left(0; 0; 0\\right)$ và có một vectơ chỉ phương $\\overrightarrow{k} = \\left(0; 0; 1\\right)$, đồng thời có thêm VTCP $\\overrightarrow{OI} = \\left(1; 2; 3\\right)$.</p><p>Suy ra một VTPT là $\\overrightarrow{n} = \\left[\\overrightarrow{k}, \\overrightarrow{OI}\\right] = \\left(-2; 1; 0\\right) = -\\left(2; -1; 0\\right)$.</p><p>Mặt phẳng đi qua $O\\left(0; 0; 0\\right)$ có phương trình $ 2x - y = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|TRUC|viet_pt_chua_oz__multiple_choice_TH",
+        "family_title": "Viết PTMP chứa trục Oz qua 1 điểm",
+        "family_description": "Lập phương trình mặt phẳng đi qua 1 điểm và chứa một trục tọa độ.",
+        "family_label": "Viết PTMP chứa trục tọa độ (TH)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 9,
+            "family_title": "Viết PTMP chứa trục tọa độ (TH)",
+            "family_description": "Lập phương trình mặt phẳng đi qua 1 điểm và chứa một trục tọa độ.",
+            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
+        },
+        "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
+        "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
+        "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng vectơ đơn vị của trục: vuông góc trục thì đó là VTPT; chứa hoặc song song trục thì đó là một VTCP để kết hợp với vectơ nối điểm."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với trục $Ox, Oy, Oz $ dùng $\\overrightarrow{i}=\\left(1;0;0\\right)$, $\\overrightarrow{j}=\\left(0;1;0\\right)$, $\\overrightarrow{k}=\\left(0;0;1\\right)$. Mặt phẳng chứa trục đi qua gốc $ O\\left(0;0;0\\right)$ và có $\\overrightarrow{n} \\perp \\overrightarrow{u}_{\\text{trục}}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 5
+    },
+    {
+        "id": 125120601,
+        "family_id": 125120601,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng nào trong các mặt phẳng sau song song với trục $ Oz$?",
+        "options": [
+            "A. $z = 0$.",
+            "B. $x + y = 0$.",
+            "C. $z = 1$.",
+            "D. $x + 11y + 1 = 0$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng song song với trục $Oz $ phải khuyết ẩn $ z $ và không đi qua gốc tọa độ $ O\\left(0; 0; 0\\right)$.</p><p>Mặt phẳng $x + y = 0 $ chứa trục $ Oz $ (đi qua $ O $), còn $ x + 11y + 1 = 0 $ khuyết $ z $ và có $ 1 \\neq 0 $ nên song song với trục $ Oz$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|TRUC|nhan_dien_song_song_oz__multiple_choice_TH",
+        "family_title": "Nhận diện mặt phẳng song song trục Oz",
+        "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
+        "family_label": "Viết PTMP song song trục tọa độ (TH)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 40,
+            "family_title": "Viết PTMP song song trục tọa độ (TH)",
+            "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
+            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
+        },
+        "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
+        "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
+        "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Xác định điều kiện của phương trình mặt phẳng song song với trục $Oz$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Mặt phẳng song song với trục $Oz$ có VTPT vuông góc với $\\overrightarrow{k}=(0;0;1)$, nên phương trình khuyết ẩn $z$ và hệ số tự do $D \\neq 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nếu $D = 0$ thì mặt phẳng sẽ chứa trục $Oz$ chứ không song song."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 6
+    },
+    {
+        "id": 1251206,
+        "family_id": 1251206,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho hai điểm $ M\\left(1; -1; 5\\right)$ và $ N\\left(0; 0; 1\\right)$. Mặt phẳng $\\left(\\alpha\\right)$ chứa $ M, N $ và song song với trục $ Oy$ có phương trình là",
+        "options": [
+            "A. $4x - z + 1 = 0$.",
+            "B. $x - 4z + 2 = 0$.",
+            "C. $2x + z - 3 = 0$.",
+            "D. $x + 4z - 1 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục $Oy $ có một VTCP là $\\overrightarrow{j} = \\left(0; 1; 0\\right)$ và ta có $\\overrightarrow{MN} = \\left(-1; 1; -4\\right)$.</p><p>VTPT của mặt phẳng $\\left(\\alpha\\right)$ là $\\overrightarrow{n} = \\left[\\overrightarrow{MN}, \\overrightarrow{j}\\right] = \\left(4; 0; -1\\right)$.</p><p>Mặt phẳng đi qua $N\\left(0; 0; 1\\right)$ có phương trình $ 4x - \\left(z - 1\\right) = 0 \\Leftrightarrow 4x - z + 1 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|TRUC|viet_pt_song_song_truc__multiple_choice_TH",
+        "family_title": "Viết PTMP qua 2 điểm và song song trục tọa độ",
+        "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
+        "family_label": "Viết PTMP song song trục tọa độ (TH)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 10,
+            "family_title": "Viết PTMP song song trục tọa độ (TH)",
+            "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
+            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
+        },
+        "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
+        "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
+        "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng vectơ đơn vị của trục: vuông góc trục thì đó là VTPT; chứa hoặc song song trục thì đó là một VTCP để kết hợp với vectơ nối điểm."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với trục $Ox, Oy, Oz $ dùng $\\overrightarrow{i}=\\left(1;0;0\\right)$, $\\overrightarrow{j}=\\left(0;1;0\\right)$, $\\overrightarrow{k}=\\left(0;0;1\\right)$. Mặt phẳng chứa trục đi qua gốc $ O\\left(0;0;0\\right)$ và có $\\overrightarrow{n} \\perp \\overrightarrow{u}_{\\text{trục}}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Phân biệt rõ \"chứa trục\" ($O \\in \\left(P\\right)$ nên $ D = 0 $ và hệ số biến trục bằng $ 0 $ ) với \"song song trục\" (khuyết biến trục nhưng $ O \\notin \\left(P\\right)$ nên $ D \\neq 0$ )."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 7
+    },
+    {
+        "id": 1251203,
+        "family_id": 1251203,
+        "is_master": true,
+        "variant_count": 6,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(0;0;1\\right)$ và $ B\\left(2;1;3\\right)$. Mặt phẳng đi qua $ A $ và vuông góc với $ AB$ có phương trình là",
+        "options": [
+            "A. $2x+y+4z-4=0$.",
+            "B. $2x+y+2z-11=0$.",
+            "C. $2x+y+2z-2=0$.",
+            "D. $2x+y+4z-17=0$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(2;1;2\\right)$.</p><p>Mặt phẳng đi qua $A\\left(0;0;1\\right)$ và vuông góc với $ AB $ nên nhận $\\overrightarrow{AB} = \\left(2;1;2\\right)$ làm vectơ pháp tuyến.</p><p>Phương trình mặt phẳng đó là: $2\\left(x-0\\right) + 1\\left(y-0\\right) + 2\\left(z-1\\right) = 0 \\Leftrightarrow 2x + y + 2z - 2 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+        "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+        "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+        "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 6,
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Lấy vectơ nối hai điểm của đoạn thẳng vuông góc làm VTPT (có thể rút gọn cùng phương), sau đó viết phương trình qua điểm đã cho."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính $\\overrightarrow{AB} = \\left(x_B - x_A; y_B - y_A; z_B - z_A\\right)$ rồi áp dụng $ A\\left(x - x_M\\right) + B\\left(y - y_M\\right) + C\\left(z - z_M\\right) = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra xem mặt phẳng đi qua điểm nào để thay đúng tọa độ điểm đi qua và không nhầm với công thức mặt phẳng trung trực."
+            }
+        ],
+        "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+        "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+        "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+        "cluster_order": 4,
+        "family_order": 1
+    },
+    {
+        "id": 125120304,
+        "family_id": 125120304,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 1; 1\\right)$, $ B\\left(0; 2; 1\\right)$ và $ C\\left(1; -1; 2\\right)$. Mặt phẳng đi qua $ A $ và vuông góc với $ BC$ có phương trình là",
+        "options": [
+            "A. $x - 3y + z + 1 = 0$.",
+            "B. $x + 3y + z - 1 = 0$.",
+            "C. $x - 3y + z - 1 = 0$.",
+            "D. $x + 3y - z + 1 = 0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{BC} = \\left(1; -3; 1\\right)$.</p><p>Mặt phẳng đi qua $A\\left(1; 1; 1\\right)$ và vuông góc với $ BC $ nhận $\\overrightarrow{BC} = \\left(1; -3; 1\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng đó là:</p><p>$1\\left(x - 1\\right) - 3\\left(y - 1\\right) + 1\\left(z - 1\\right) = 0 \\Leftrightarrow x - 3y + z + 1 = 0$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|DOAN|qua_A_vuong_goc_BC__multiple_choice_TH",
+        "family_title": "PTMP qua A và vuông góc đường thẳng BC",
+        "family_description": "Tính VTCP BC rồi dùng làm VTPT của mặt phẳng qua A",
+        "family_label": "PTMP qua A và vuông góc đường thẳng BC",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 16,
+            "family_title": "PTMP qua A và vuông góc đường thẳng BC",
+            "family_description": "Tính VTCP BC rồi dùng làm VTPT của mặt phẳng qua A",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
+        },
+        "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+        "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+        "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Mặt phẳng vuông góc với đường thẳng $BC$ nhận $\\overrightarrow{BC}$ làm một vectơ pháp tuyến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính $\\overrightarrow{BC} = (x_C-x_B; y_C-y_B; z_C-z_B)$, sau đó viết PTMP qua $A$ với VTPT $\\overrightarrow{BC}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Cẩn thận không lấy nhầm điểm đi qua là $B$ hoặc $C$ thay vì $A$."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 2
+    },
+    {
+        "id": 1251211,
+        "family_id": 1251211,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12512,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1402,
+        "topic_code": "14.2",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(2; -1; 1\\right)$, $ B\\left(1; 0; 4\\right)$, $ C\\left(0; -2; -1\\right)$. Mặt phẳng đi qua $ A $ và vuông góc với đường thẳng $ BC $ có phương trình dạng $ x + ay + bz + c = 0 $. Tính giá trị biểu thức $ S = a + b + c$.",
+        "options": [],
+        "correct_option": "2",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{BC} = \\left(-1; -2; -5\\right)$.</p><p>Mặt phẳng đi qua $A\\left(2; -1; 1\\right)$ và nhận $\\overrightarrow{BC}$ làm VTPT có phương trình $-\\left(x - 2\\right) - 2\\left(y + 1\\right) - 5\\left(z - 1\\right) = 0 \\Leftrightarrow x + 2y + 5z - 5 = 0$.</p><p>Suy ra $a = 2, b = 5, c = -5 $. Vậy $ S = 2 + 5 - 5 = 2$.</p>",
+        "skill_tag": "Dạng 14.2",
+        "family_key": "14.2|DOAN|vuong_goc_doan_thang_tln__short_answer_TH",
+        "family_title": "PTMP qua A và vuông góc đường thẳng BC (TLN)",
+        "family_description": "Lập phương trình qua điểm đã cho vuông góc đoạn BC, đưa về dạng chuẩn để tính tổng hệ số.",
+        "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 37,
+            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)",
+            "family_description": "Lập phương trình qua điểm đã cho vuông góc đoạn BC, đưa về dạng chuẩn để tính tổng hệ số.",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Tìm VTPT từ hai điểm trên đường thẳng vuông góc, viết phương trình qua điểm đã cho rồi đưa hệ số của $x $ về đúng chuẩn $ 1$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu VTPT $\\overrightarrow{n} = \\left(k; k_1; k_2\\right)$, rút gọn chia cho $ k $ (hoặc đổi dấu cả phương trình) để đưa về $ x + ay + bz + c = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đảm bảo hệ số của $x $ đúng bằng $+1 $ trước khi đọc $ a, b, c $ để tránh sai dấu khi cộng $ a + b + c$."
+            }
+        ],
+        "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+        "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+        "cluster_description": "Lập phương trình qua điểm đã cho vuông góc đoạn BC, đưa về dạng chuẩn để tính tổng hệ số.",
+        "cluster_order": 4,
+        "family_order": 3
     },
     {
         "id": 1251209,
@@ -485,7 +1112,9 @@
         ],
         "cluster_key": "14.2|CAPVTCP|chua_ab_song_song_cd",
         "cluster_title": "Viết PTMP chứa AB và song song CD",
-        "cluster_description": "Tính tích có hướng của cặp VTCP AB và CD để tìm VTPT của mặt phẳng cần lập."
+        "cluster_description": "Tính tích có hướng của cặp VTCP AB và CD để tìm VTPT của mặt phẳng cần lập.",
+        "cluster_order": 5,
+        "family_order": 1
     },
     {
         "id": 1251210,
@@ -556,106 +1185,18 @@
         ],
         "cluster_key": "14.2|DS|dung_sai_ptmp_co_ban",
         "cluster_title": "Đúng/Sai tổng hợp: Lập PTMP và điều kiện vuông góc",
-        "cluster_description": "Kiểm tra tọa độ vectơ, điều kiện vuông góc và viết PTMP qua điểm hoặc chứa đoạn song song."
-    },
-    {
-        "id": 1251211,
-        "family_id": 1251211,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12512,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1402,
-        "topic_code": "14.2",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(2; -1; 1\\right)$, $ B\\left(1; 0; 4\\right)$, $ C\\left(0; -2; -1\\right)$. Mặt phẳng đi qua $ A $ và vuông góc với đường thẳng $ BC $ có phương trình dạng $ x + ay + bz + c = 0 $. Tính giá trị biểu thức $ S = a + b + c$.",
-        "options": [],
-        "correct_option": "2",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{BC} = \\left(-1; -2; -5\\right)$.</p><p>Mặt phẳng đi qua $A\\left(2; -1; 1\\right)$ và nhận $\\overrightarrow{BC}$ làm VTPT có phương trình $-\\left(x - 2\\right) - 2\\left(y + 1\\right) - 5\\left(z - 1\\right) = 0 \\Leftrightarrow x + 2y + 5z - 5 = 0$.</p><p>Suy ra $a = 2, b = 5, c = -5 $. Vậy $ S = 2 + 5 - 5 = 2$.</p>",
-        "skill_tag": "Dạng 14.2",
-        "family_key": "14.2|DOAN|vuong_goc_doan_thang_tln__short_answer_TH",
-        "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)",
-        "family_description": "Lập phương trình qua điểm đã cho vuông góc đoạn BC, đưa về dạng chuẩn để tính tổng hệ số.",
-        "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 37,
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)",
-            "family_description": "Lập phương trình qua điểm đã cho vuông góc đoạn BC, đưa về dạng chuẩn để tính tổng hệ số.",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Tìm VTPT từ hai điểm trên đường thẳng vuông góc, viết phương trình qua điểm đã cho rồi đưa hệ số của $x $ về đúng chuẩn $ 1$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu VTPT $\\overrightarrow{n} = \\left(k; k_1; k_2\\right)$, rút gọn chia cho $ k $ (hoặc đổi dấu cả phương trình) để đưa về $ x + ay + bz + c = 0$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Đảm bảo hệ số của $x $ đúng bằng $+1 $ trước khi đọc $ a, b, c $ để tránh sai dấu khi cộng $ a + b + c$."
-            }
-        ],
-        "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tln",
-        "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TLN)",
-        "cluster_description": "Lập phương trình qua điểm đã cho vuông góc đoạn BC, đưa về dạng chuẩn để tính tổng hệ số."
+        "cluster_description": "Kiểm tra tọa độ vectơ, điều kiện vuông góc và viết PTMP qua điểm hoặc chứa đoạn song song.",
+        "cluster_order": 6,
+        "family_order": 1
     }
 ];
 
     global.NHCH_DANG_13_2_VARIANTS = {
-    "1251201": [
-        {
-            "id": 125120101,
-            "family_id": 1251201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, phương trình tổng quát của mặt phẳng đi qua điểm $ I\\left(-1;2;3\\right)$ và có một vectơ pháp tuyến $\\overrightarrow{n} = \\left(2;1;-2\\right)$ là",
-            "options": [
-                "A. $2x - y + 2z - 6 = 0$.",
-                "B. $2x - 3y + 6z + 6 = 0$.",
-                "C. $2x + 2y - 6z - 6 = 0$.",
-                "D. $2x + y - 2z + 6 = 0$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cần tìm đi qua điểm $I\\left(-1;2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(2;1;-2\\right)$ nên có phương trình là.</p><p>$2\\left(x+1\\right) + 1\\left(y-2\\right) - 2\\left(z-3\\right) = 0 \\Leftrightarrow 2x + 2 + y - 2 - 2z + 6 = 0 \\Leftrightarrow 2x + y - 2z + 6 = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 3,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
-            },
-            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
-            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        },
+    "125120101": [
         {
             "id": 125120102,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -675,27 +1216,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ có phương trình: $ 1\\left(x+1\\right) - 2\\left(y-2\\right) + 3\\left(z-4\\right) = 0 \\Leftrightarrow x-2y+3z-7=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 7,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120103,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -715,27 +1272,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng cần tìm là $2\\left(x-1\\right)+1\\left(y+2\\right)-1\\left(z-3\\right)=0$.</p><p>Hay $2x+y-z+3=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 11,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120104,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -755,67 +1328,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua điểm $A\\left(1;2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(2;-1;1\\right)$ có phương trình là $ 2\\left(x-1\\right) - 1\\left(y-2\\right) + 1\\left(z-3\\right) = 0$.</p><p>$\\Leftrightarrow 2x - 2 - y + 2 + z - 3 = 0$.</p><p>$\\Leftrightarrow 2x - y + z - 3 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 17,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        },
-        {
-            "id": 125120105,
-            "family_id": 1251201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(0;1;1\\right)$ và $ B\\left(1;2;3\\right)$. Phương trình mặt phẳng $\\left(P\\right)$ đi qua điểm $ A $ và có vectơ pháp tuyến $\\overrightarrow{AB}$ là",
-            "options": [
-                "A. $\\left(P\\right): x + y + 2z - 3 = 0$.",
-                "B. $\\left(P\\right): x + 3y + 4z - 7 = 0$.",
-                "C. $\\left(P\\right): x + 3y + 4z - 26 = 0$.",
-                "D. $\\left(P\\right): x + y + 2z - 9 = 0$."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(0;1;1\\right)$ và nhận $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$ làm vectơ pháp tuyến có phương trình là:</p><p>$1\\left(x - 0\\right) + 1\\left(y - 1\\right) + 2\\left(z - 1\\right) = 0 \\Leftrightarrow x + y + 2z - 3 = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 19,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
-            },
-            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
-            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "variant_count": 0
         },
         {
             "id": 125120106,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -835,107 +1384,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ I\\left(2;-1;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}\\left(2;-2;1\\right)$ có phương trình là:</p><p>$2\\left(x-2\\right) - 2\\left(y+1\\right) + 1\\left(z-3\\right) = 0 \\Leftrightarrow 2x - 4 - 2y - 2 + z - 3 = 0 \\Leftrightarrow 2x - 2y + z - 9 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 21,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        },
-        {
-            "id": 125120107,
-            "family_id": 1251201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng đi qua điểm $ I\\left(x_0;y_0;z_0\\right)$ và nhận $\\overrightarrow{n}=\\left(a;b;c\\right)$ làm vectơ pháp tuyến có phương trình.",
-            "options": [
-                "A. $c\\left(x-x_0\\right) + b\\left(y-y_0\\right) + a\\left(z-z_0\\right) = 0$.",
-                "B. $b\\left(x-x_0\\right) + a\\left(y-y_0\\right) + c\\left(z-z_0\\right) = 0$.",
-                "C. $a\\left(x-x_0\\right) + b\\left(y-y_0\\right) + c\\left(z-z_0\\right) = 0$.",
-                "D. $c\\left(x-x_0\\right) + a\\left(y-y_0\\right) + b\\left(z-z_0\\right) = 0$."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
             ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua điểm $I\\left(x_0;y_0;z_0\\right)$ và nhận vectơ $\\overrightarrow{n}=\\left(a;b;c\\right)$ làm vectơ pháp tuyến là $ a\\left(x-x_0\\right) + b\\left(y-y_0\\right) + c\\left(z-z_0\\right) = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 22,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
-            },
-            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
-            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        },
-        {
-            "id": 125120108,
-            "family_id": 1251201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng đi qua $ M\\left(1;-2;3\\right)$ và nhận $\\overrightarrow{n} = \\left(-1;0;3\\right)$ làm một vectơ pháp tuyến có phương trình tổng quát là",
-            "options": [
-                "A. $-x + 3z - 8 = 0$.",
-                "B. $-x + 3z - 10 = 0$.",
-                "C. $x - 3z - 8 = 0$.",
-                "D. $-x + 3y - 8 = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua $M\\left(1;-2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(-1;0;3\\right)$ có phương trình là:</p><p>$-1\\left(x - 1\\right) + 0\\left(y + 2\\right) + 3\\left(z - 3\\right) = 0 \\Leftrightarrow -x + 1 + 3z - 9 = 0 \\Leftrightarrow -x + 3z - 8 = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 27,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
-            },
-            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
-            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "variant_count": 0
         },
         {
             "id": 125120109,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -955,27 +1440,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua điểm $M\\left(1;2;-3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(1;-2;3\\right)$ có phương trình là $ 1\\left(x-1\\right) - 2\\left(y-2\\right) + 3\\left(z+3\\right) = 0 \\Leftrightarrow x - 2y + 3z + 12 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 28,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120110,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -995,27 +1496,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ M\\left(1; 2; -1\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}\\left(2; -3; 1\\right)$ nên có phương trình là:</p><p>$2\\left(x-1\\right) - 3\\left(y-2\\right) + 1\\left(z+1\\right) = 0 \\Leftrightarrow 2x - 3y + z - 2 + 6 + 1 = 0 \\Leftrightarrow 2x - 3y + z + 5 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 31,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120111,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1035,27 +1552,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua $A\\left(4;1;2\\right)$ và nhận $\\overrightarrow{n} = \\left(2;3;1\\right)$ làm vectơ pháp tuyến là:</p><p>$2\\left(x-4\\right) + 3\\left(y-1\\right) + 1\\left(z-2\\right) = 0 \\Leftrightarrow 2x+3y+z-13=0$.</p><p>Vậy phương trình mặt phẳng cần tìm là $2x+3y+z-13=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 36,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120112,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1075,27 +1608,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(2;-2;3\\right)$ có phương trình là:</p><p>$2\\left(x-1\\right)-2\\left(y-2\\right)+3\\left(z-3\\right)=0 \\Leftrightarrow 2x-2y+3z-7=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 39,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120113,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1115,27 +1664,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ đi qua điểm $ A\\left(2; 3; -1\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(2; -1; 3\\right)$ có dạng.</p><p>$2\\left(x - 2\\right) - 1\\left(y - 3\\right) + 3\\left(z + 1\\right) = 0 \\Leftrightarrow 2x - y + 3z + 2 = 0$.</p><p>Vậy phương trình mặt phẳng $\\left(\\alpha\\right)$ là $ 2x - y + 3z + 2 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 40,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120114,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1155,27 +1720,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua điểm $A\\left(1;-1;2\\right)$ và nhận vectơ pháp tuyến $\\overrightarrow{n} = \\left(2;2;1\\right)$ là:</p><p>$2\\left(x - 1\\right) + 2\\left(y + 1\\right) + 1\\left(z - 2\\right) = 0 \\Leftrightarrow 2x + 2y + z - 2 = 0$.</p><p>Vậy phương trình mặt phẳng cần tìm là $2x + 2y + z - 2 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 43,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120115,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1195,27 +1776,43 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(0;-1;4\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(2;2;-1\\right)$ là:</p><p>$2\\left(x-0\\right) + 2\\left(y+1\\right) - 1\\left(z-4\\right) = 0 \\Leftrightarrow 2x + 2y - z + 6 = 0$.</p><p>Vậy phương trình của mặt phẳng $\\left(P\\right)$ là $ 2x+2y-z+6=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 44,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120116,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1235,27 +1832,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua $A\\left(-1;1;-2\\right)$ và nhận $\\overrightarrow{n} = \\left(1;-2;3\\right)$ làm vectơ pháp tuyến là:</p><p>$1\\left(x+1\\right) - 2\\left(y-1\\right) + 3\\left(z+2\\right) = 0$.</p><p>$\\Leftrightarrow x + 1 - 2y + 2 + 3z + 6 = 0$.</p><p>$\\Leftrightarrow x - 2y + 3z + 9 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 45,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120117,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1275,27 +1888,43 @@
             "correct_option": 2,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;0;-2\\right)$ và nhận $\\overrightarrow{n}=\\left(1;-1;2\\right)$ làm vectơ pháp tuyến có phương trình là:</p><p>$1\\left(x-1\\right) - 1\\left(y-0\\right) + 2\\left(z+2\\right) = 0 \\Leftrightarrow x - y + 2z - 1 + 4 = 0 \\Leftrightarrow x - y + 2z + 3 = 0$.</p><p>Vậy phương trình mặt phẳng $\\left(P\\right)$ là $ x - y + 2z + 3 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 50,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120118,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1315,67 +1944,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng đi qua điểm $M $ và có vectơ pháp tuyến $\\overrightarrow{n}$ là:</p><p>$2\\left(x-1\\right) - 1\\left(y-3\\right) + 1\\left(z+5\\right) = 0 \\Leftrightarrow 2x - y + z + 6 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 2 (Giải).docx",
                 "sourceQuestionNumber": 1,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        },
-        {
-            "id": 125120119,
-            "family_id": 1251201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua điểm $ M\\left(1;-2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(2;0;1\\right)$ là",
-            "options": [
-                "A. $2x+z-5=0$.",
-                "B. $2x+y=0$.",
-                "C. $x-2y+3z-5=0$.",
-                "D. $2y+z+1=0$."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua điểm $M\\left(1;-2;3\\right)$ và nhận $\\overrightarrow{n}=\\left(2;0;1\\right)$ làm vectơ pháp tuyến có phương trình là:</p><p>$2\\left(x-1\\right) + 0\\left(y+2\\right) + 1\\left(z-3\\right) = 0 \\Leftrightarrow 2x + z - 5 = 0$.</p><p>Vậy phương trình mặt phẳng cần tìm là $2x+z-5=0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 2,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
-            },
-            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
-            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
+            "variant_count": 0
         },
         {
             "id": 125120120,
-            "family_id": 1251201,
+            "family_id": 125120101,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1395,223 +2000,38 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ là $ 2\\left(x - 2\\right) + 3\\left(y + 1\\right) - 1\\left(z - 3\\right) = 0 \\Leftrightarrow 2x + 3y - z + 2 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "family_key": "14.2|VTPT|da_khai_trien__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
                 "sourceQuestionNumber": 12,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
                 "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
             },
             "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
             "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        },
-        {
-            "id": 125120121,
-            "family_id": 1251201,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua $ A\\left(1; -1; 2\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(4; 2; -6\\right)$ là",
-            "options": [
-                "A. $4x + 2y - 6z + 5 = 0$.",
-                "B. $2x + y - 3z + 5 = 0$.",
-                "C. $2x + y - 3z + 2 = 0$.",
-                "D. $2x + y - 3z - 5 = 0$."
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 3,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
             ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Rút gọn VTPT $\\overrightarrow{n}' = \\dfrac{1}{2}\\overrightarrow{n} = \\left(2; 1; -3\\right)$.</p><p>Phương trình mặt phẳng là $2\\left(x - 1\\right) + 1\\left(y + 1\\right) - 3\\left(z - 2\\right) = 0 \\Leftrightarrow 2x + y - 3z + 5 = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|VTPT|qua_diem_biet_vtpt__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-            "family_label": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-                "sourceQuestionNumber": 17,
-                "family_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-                "family_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
-                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
-            },
-            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
-            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
-            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0."
-        }
-    ],
-    "1251202": [
-        {
-            "id": 125120201,
-            "family_id": 1251202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng đi qua gốc tọa độ và nhận $\\overrightarrow{n} = \\left(0; -2; 3\\right)$ là một vectơ pháp tuyến có phương trình tổng quát là",
-            "options": [
-                "A. $-2x + 3y = 0$.",
-                "B. $-2y + 3z = 0$.",
-                "C. $2y + 3z = 0$.",
-                "D. $-2x + 3z = 0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và nhận $\\overrightarrow{n} = \\left(0; -2; 3\\right)$ làm vectơ pháp tuyến có phương trình tổng quát là:</p><p>$0\\left(x - 0\\right) - 2\\left(y - 0\\right) + 3\\left(z - 0\\right) = 0 \\Leftrightarrow -2y + 3z = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|O|qua_goc_toa_do__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-            "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 14,
-                "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-                "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-                "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
-            },
-            "cluster_key": "14.2|O|qua_goc_toa_do",
-            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT."
-        },
-        {
-            "id": 125120202,
-            "family_id": 1251202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ tọa độ $Oxyz $, mặt phẳng đi qua gốc tọa độ và nhận $\\overrightarrow{n} = \\left(-4; 3; 0\\right)$ làm một vectơ pháp tuyến có phương trình tổng quát là",
-            "options": [
-                "A. $4x - 3z = 0$.",
-                "B. $-4x + 3y = 0$.",
-                "C. $-4y + 3z = 0$.",
-                "D. $-4x + 3z = 0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(-4; 3; 0\\right)$ nên có phương trình là $-4\\left(x-0\\right) + 3\\left(y-0\\right) + 0\\left(z-0\\right) = 0 \\Leftrightarrow -4x + 3y = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|O|qua_goc_toa_do__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-            "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 25,
-                "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-                "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-                "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
-            },
-            "cluster_key": "14.2|O|qua_goc_toa_do",
-            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT."
-        },
-        {
-            "id": 125120203,
-            "family_id": 1251202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua gốc tọa độ và có một vectơ pháp tuyến $\\overrightarrow{n} = \\left(2; -1; 3\\right)$ là",
-            "options": [
-                "A. $2x - y + 3z = 0$.",
-                "B. $2x - y - 3z = 0$.",
-                "C. $2x - y + 3z + 2 = 0$.",
-                "D. $-2x - y + 3z = 0$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(2; -1; 3\\right)$ có phương trình là [ 2(x - 0) - 1(y - 0) + 3(z - 0) = 0 \\Leftrightarrow 2x - y + 3z = 0. ].</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|O|qua_goc_toa_do__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-            "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 41,
-                "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-                "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-                "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
-            },
-            "cluster_key": "14.2|O|qua_goc_toa_do",
-            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT."
-        },
-        {
-            "id": 125120204,
-            "family_id": 1251202,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, phương trình của mặt phẳng đi qua gốc tọa độ $ O\\left(0;0;0\\right)$, có một vectơ pháp tuyến $\\overrightarrow{n}\\left(2;0;1\\right)$ là",
-            "options": [
-                "A. $x+2y=0$.",
-                "B. $2x+z=0$.",
-                "C. $x+2z=0$.",
-                "D. $2x+y=0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}\\left(2;0;1\\right)$ có phương trình là $ 2\\left(x-0\\right) + 0\\left(y-0\\right) + 1\\left(z-0\\right) = 0 \\Leftrightarrow 2x + z = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|O|qua_goc_toa_do__multiple_choice_NB",
-            "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-            "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 47,
-                "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-                "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
-                "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
-            },
-            "cluster_key": "14.2|O|qua_goc_toa_do",
-            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
-            "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT."
+            "variant_count": 0
         }
     ],
     "1251203": [
@@ -1619,7 +2039,6 @@
             "id": 125120301,
             "family_id": 1251203,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1639,27 +2058,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cần tìm vuông góc với đường thẳng $AB $ nên nhận vectơ $\\overrightarrow{AB} = \\left(1; 1; -1\\right)$ làm một vectơ pháp tuyến.</p><p>Mặt phẳng đi qua điểm $A\\left(1;2;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n} = \\left(1; 1; -1\\right)$ có phương trình là.</p><p>$1\\left(x-1\\right) + 1\\left(y-2\\right) - 1\\left(z-0\\right) = 0 \\Leftrightarrow x+y-z-3=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 10,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+                "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+                "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
                 "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120302,
             "family_id": 1251203,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1679,27 +2114,43 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{MN} = (5-0; 0-\\left(-1\\right); -2-0) = \\left(5; 1; -2\\right)$.</p><p>Mặt phẳng cần tìm đi qua điểm $M\\left(0;-1;0\\right)$ và nhận $\\overrightarrow{MN} = \\left(5; 1; -2\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng đó là: $5\\left(x-0\\right) + 1\\left(y+1\\right) - 2\\left(z-0\\right) = 0 \\Leftrightarrow 5x+y-2z+1=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 12,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+                "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+                "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
                 "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120303,
             "family_id": 1251203,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1719,107 +2170,43 @@
             "correct_option": 1,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng cần tìm đi qua điểm $A\\left(1;2;3\\right)$ và vuông góc với đường thẳng $ AB $ nên nhận vectơ $\\overrightarrow{AB} = \\left(1;-3;-2\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình của mặt phẳng đó là:</p><p>$1\\left(x - 1\\right) - 3\\left(y - 2\\right) - 2\\left(z - 3\\right) = 0 \\Leftrightarrow x - 3y - 2z + 11 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 15,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+                "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+                "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
                 "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
-        },
-        {
-            "id": 125120304,
-            "family_id": 1251203,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 1; 1\\right)$, $ B\\left(0; 2; 1\\right)$ và $ C\\left(1; -1; 2\\right)$. Mặt phẳng đi qua $ A $ và vuông góc với $ BC$ có phương trình là",
-            "options": [
-                "A. $x - 3y + z + 1 = 0$.",
-                "B. $x + 3y + z - 1 = 0$.",
-                "C. $x - 3y + z - 1 = 0$.",
-                "D. $x + 3y - z + 1 = 0$."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{BC} = \\left(1; -3; 1\\right)$.</p><p>Mặt phẳng đi qua $A\\left(1; 1; 1\\right)$ và vuông góc với $ BC $ nhận $\\overrightarrow{BC} = \\left(1; -3; 1\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng đó là:</p><p>$1\\left(x - 1\\right) - 3\\left(y - 1\\right) + 1\\left(z - 1\\right) = 0 \\Leftrightarrow x - 3y + z + 1 = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 16,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-                "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
-            },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
-        },
-        {
-            "id": 125120305,
-            "family_id": 1251203,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1;4;0\\right)$, $ B\\left(-1;2;2\\right)$, $ C\\left(2;-1;3\\right)$. Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A $ và vuông góc với đường thẳng $ BC$ có phương trình tổng quát là",
-            "options": [
-                "A. $x+y+5z+5=0$.",
-                "B. $3x-3y+z-9=0$.",
-                "C. $x+y+5z-5=0$.",
-                "D. $3x-3y+z+9=0$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ vuông góc với đường thẳng $ BC $ nên nhận vectơ $\\overrightarrow{BC}=\\left(3;-3;1\\right)$ làm vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;4;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(3;-3;1\\right)$ có phương trình là.</p><p>$3\\left(x-1\\right)-3\\left(y-4\\right)+1\\left(z-0\\right)=0 \\Leftrightarrow 3x-3y+z+9=0$.</p><p>Vậy phương trình tổng quát của mặt phẳng $\\left(P\\right)$ là $ 3x-3y+z+9=0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 30,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-                "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
-            },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
+            "variant_count": 0
         },
         {
             "id": 125120306,
             "family_id": 1251203,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1839,27 +2226,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-4; 6; 2\\right) = -2\\left(2; -3; -1\\right)$.</p><p>Mặt phẳng $\\left(P\\right)$ vuông góc với đường thẳng $ AB $ nên nhận vectơ $\\overrightarrow{n} = \\left(2; -3; -1\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(5;-4;2\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}$ là:</p><p>$2\\left(x-5\\right) - 3\\left(y+4\\right) - 1\\left(z-2\\right) = 0 \\Leftrightarrow 2x - 3y - z - 20 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 33,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+                "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+                "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
                 "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120307,
             "family_id": 1251203,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1879,27 +2282,43 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ vuông góc với đường thẳng $ AB $ nên nhận $\\overrightarrow{AB} = \\left(1; 1; 2\\right)$ làm một vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(0;1;1\\right)$ có phương trình là:</p><p>$1\\left(x-0\\right) + 1\\left(y-1\\right) + 2\\left(z-1\\right) = 0 \\Leftrightarrow x + y + 2z - 3 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
                 "sourceQuestionNumber": 35,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+                "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+                "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
                 "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125120308,
             "family_id": 1251203,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1919,72 +2338,45 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(3; -1; -1\\right)$ là một vectơ pháp tuyến của mặt phẳng cần tìm.</p><p>Phương trình mặt phẳng đi qua $A\\left(-1; 2; 1\\right)$ là $ 3\\left(x + 1\\right) - \\left(y - 2\\right) - \\left(z - 1\\right) = 0 \\Leftrightarrow 3x - y - z + 6 = 0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|DOAN|vuong_goc_doan_thang_tn__multiple_choice_TH",
-            "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
-            "family_label": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_AB__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+            "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đoạn thẳng AB",
             "source_type": "pdf_curated",
             "source_metadata": {
                 "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
                 "sourceQuestionNumber": 15,
-                "family_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-                "family_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+                "family_title": "PTMP qua A và vuông góc đoạn thẳng AB",
+                "family_description": "Tính vectơ AB rồi dùng làm VTPT của mặt phẳng qua A",
                 "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang_tn",
-            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)",
-            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho."
-        }
-    ],
-    "1251204": [
-        {
-            "id": 125120401,
-            "family_id": 1251204,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12512,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1402,
-            "topic_code": "14.2",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;2;3\\right)$ và vuông góc với trục hoành có phương trình là",
-            "options": [
-                "A. $2y + 3z = 0$.",
-                "B. $x + 1 = 0$.",
-                "C. $x - 1 = 0$.",
-                "D. $3y - 2z = 0$."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
             ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục hoành $Ox $ có vectơ chỉ phương là $\\overrightarrow{i} = \\left(1;0;0\\right)$.</p><p>Vì mặt phẳng $\\left(P\\right)$ vuông góc với trục hoành nên $\\left(P\\right)$ nhận $\\overrightarrow{i} = \\left(1;0;0\\right)$ làm một vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;2;3\\right)$ nên có phương trình là:</p><p>$1\\left(x - 1\\right) + 0\\left(y - 2\\right) + 0\\left(z - 3\\right) = 0 \\Leftrightarrow x - 1 = 0$.</p><p>Vậy phương trình mặt phẳng $\\left(P\\right)$ là $ x - 1 = 0$.</p>",
-            "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__vuong_goc_truc_NB",
-            "family_title": "Viết PTMP vuông góc trục tọa độ (NB)",
-            "family_description": "Lập phương trình mặt phẳng đi qua điểm và vuông góc một trục tọa độ.",
-            "family_label": "Viết PTMP vuông góc trục tọa độ (NB)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 37,
-                "family_title": "Viết PTMP vuông góc trục tọa độ (NB)",
-                "family_description": "Lập phương trình mặt phẳng đi qua điểm và vuông góc một trục tọa độ.",
-                "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
-            },
-            "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
-            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
-            "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục."
+            "variant_count": 0
         }
     ],
-    "1251205": [],
-    "1251206": [
+    "125120304": [
         {
-            "id": 125120601,
-            "family_id": 1251206,
+            "id": 125120305,
+            "family_id": 125120304,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -1994,41 +2386,55 @@
             "chuyen_de_id": 14,
             "question_type": "multiple_choice",
             "difficulty": "TH",
-            "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng nào trong các mặt phẳng sau song song với trục $ Oz$?",
+            "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1;4;0\\right)$, $ B\\left(-1;2;2\\right)$, $ C\\left(2;-1;3\\right)$. Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A $ và vuông góc với đường thẳng $ BC$ có phương trình tổng quát là",
             "options": [
-                "A. $z = 0$.",
-                "B. $x + y = 0$.",
-                "C. $z = 1$.",
-                "D. $x + 11y + 1 = 0$."
+                "A. $x+y+5z+5=0$.",
+                "B. $3x-3y+z-9=0$.",
+                "C. $x+y+5z-5=0$.",
+                "D. $3x-3y+z+9=0$."
             ],
             "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng song song với trục $Oz $ phải khuyết ẩn $ z $ và không đi qua gốc tọa độ $ O\\left(0; 0; 0\\right)$.</p><p>Mặt phẳng $x + y = 0 $ chứa trục $ Oz $ (đi qua $ O $), còn $ x + 11y + 1 = 0 $ khuyết $ z $ và có $ 1 \\neq 0 $ nên song song với trục $ Oz$.</p>",
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ vuông góc với đường thẳng $ BC $ nên nhận vectơ $\\overrightarrow{BC}=\\left(3;-3;1\\right)$ làm vectơ pháp tuyến.</p><p>Mặt phẳng $\\left(P\\right)$ đi qua điểm $ A\\left(1;4;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(3;-3;1\\right)$ có phương trình là.</p><p>$3\\left(x-1\\right)-3\\left(y-4\\right)+1\\left(z-0\\right)=0 \\Leftrightarrow 3x-3y+z+9=0$.</p><p>Vậy phương trình tổng quát của mặt phẳng $\\left(P\\right)$ là $ 3x-3y+z+9=0$.</p>",
             "skill_tag": "Dạng 14.2",
-            "family_key": "14.2|TRUC|vuong_goc_chua_song_song_truc__song_song_truc_TH",
-            "family_title": "Viết PTMP song song trục tọa độ (TH)",
-            "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
-            "family_label": "Viết PTMP song song trục tọa độ (TH)",
-            "source_type": "pdf_curated",
+            "family_key": "14.2|DOAN|qua_A_vuong_goc_BC__multiple_choice_TH",
+            "family_title": "PTMP qua A và vuông góc đường thẳng BC",
+            "family_description": "Tính VTCP BC rồi dùng làm VTPT của mặt phẳng qua A",
+            "family_label": "PTMP qua A và vuông góc đường thẳng BC",
+            "source_type": "docx",
             "source_metadata": {
-                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 40,
-                "family_title": "Viết PTMP song song trục tọa độ (TH)",
-                "family_description": "Lập phương trình mặt phẳng đi qua điểm và song song một trục tọa độ.",
-                "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ"
+                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 30,
+                "family_title": "PTMP qua A và vuông góc đường thẳng BC",
+                "family_description": "Tính VTCP BC rồi dùng làm VTPT của mặt phẳng qua A",
+                "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC (TN)"
             },
-            "cluster_key": "14.2|TRUC|vuong_goc_chua_song_song_truc",
-            "cluster_title": "PTMP vuông góc, chứa hoặc song song trục tọa độ",
-            "cluster_description": "Dùng vectơ đơn vị i, j, k làm VTPT khi vuông góc trục hoặc kết hợp tích có hướng khi chứa / song song trục."
+            "cluster_key": "14.2|DOAN|vuong_goc_doan_thang",
+            "cluster_title": "PTMP qua 1 điểm và vuông góc đoạn AB, BC",
+            "cluster_description": "Xác định VTPT là vectơ nối hai điểm AB (hoặc BC) rồi lập phương trình đi qua điểm đã cho.",
+            "cluster_order": 4,
+            "family_order": 2,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
         }
     ],
-    "1251207": [],
-    "1251208": [],
     "1251209": [
         {
             "id": 125120901,
             "family_id": 1251209,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12512,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -2062,10 +2468,141 @@
             },
             "cluster_key": "14.2|CAPVTCP|chua_ab_song_song_cd",
             "cluster_title": "Viết PTMP chứa AB và song song CD",
-            "cluster_description": "Tính tích có hướng của cặp VTCP AB và CD để tìm VTPT của mặt phẳng cần lập."
+            "cluster_description": "Tính tích có hướng của cặp VTCP AB và CD để tìm VTPT của mặt phẳng cần lập.",
+            "cluster_order": 5,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Lập cặp VTCP $\\overrightarrow{AB}$ và $\\overrightarrow{CD}$, tính tích có hướng để tìm VTPT rồi cho mặt phẳng đi qua điểm $ A $ (hoặc $ B$)."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "VTPT $\\overrightarrow{n} = \\left[\\overrightarrow{AB}, \\overrightarrow{CD}\\right]$; kiểm tra tích vô hướng của $\\overrightarrow{n}$ với cả $\\overrightarrow{AB}$ và $\\overrightarrow{CD}$ phải bằng $ 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Thay tọa độ cả hai điểm $A $ và $ B$ vào phương trình tìm được; nếu cả hai đều thỏa mãn thì hệ số tự do chính xác."
+                }
+            ],
+            "variant_count": 0
         }
     ],
-    "1251210": [],
-    "1251211": []
+    "125120108": [
+        {
+            "id": 125120119,
+            "family_id": 125120108,
+            "is_master": false,
+            "material_id": 12512,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1402,
+            "topic_code": "14.2",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian $Oxyz $, phương trình mặt phẳng đi qua điểm $ M\\left(1;-2;3\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}=\\left(2;0;1\\right)$ là",
+            "options": [
+                "A. $2x+z-5=0$.",
+                "B. $2x+y=0$.",
+                "C. $x-2y+3z-5=0$.",
+                "D. $2y+z+1=0$."
+            ],
+            "correct_option": 0,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua điểm $M\\left(1;-2;3\\right)$ và nhận $\\overrightarrow{n}=\\left(2;0;1\\right)$ làm vectơ pháp tuyến có phương trình là:</p><p>$2\\left(x-1\\right) + 0\\left(y+2\\right) + 1\\left(z-3\\right) = 0 \\Leftrightarrow 2x + z - 5 = 0$.</p><p>Vậy phương trình mặt phẳng cần tìm là $2x+z-5=0$.</p>",
+            "skill_tag": "Dạng 14.2",
+            "family_key": "14.2|VTPT|vtpt_khuyet_y__multiple_choice_NB",
+            "family_title": "Viết PTMP qua 1 điểm biết VTPT khuyết y",
+            "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+            "family_label": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 2 (Giải).docx",
+                "sourceQuestionNumber": 2,
+                "family_title": "Viết PTMP qua 1 điểm biết VTPT (khai triển)",
+                "family_description": "Thay công thức và rút gọn về dạng Ax+By+Cz+D=0",
+                "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến"
+            },
+            "cluster_key": "14.2|VTPT|qua_diem_biet_vtpt",
+            "cluster_title": "Viết PTMP đi qua 1 điểm biết vectơ pháp tuyến",
+            "cluster_description": "Áp dụng công thức A(x - x0) + B(y - y0) + C(z - z0) = 0, rút gọn VTPT hoặc xử lý hệ số bằng 0.",
+            "cluster_order": 1,
+            "family_order": 4,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Thay tọa độ điểm đi qua $M\\left(x_0; y_0; z_0\\right)$ và VTPT $\\overrightarrow{n} = \\left(A; B; C\\right)$ vào dạng chuẩn rồi khai triển và rút gọn."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình tổng quát: $A\\left(x - x_0\\right) + B\\left(y - y_0\\right) + C\\left(z - z_0\\right) = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Luôn rút gọn cả phương trình nếu VTPT có ước chung lớn hơn $1 $, và thay ngược lại điểm $ M$ vào phương trình vừa tìm để kiểm chứng."
+                }
+            ],
+            "variant_count": 0
+        }
+    ],
+    "125120203": [
+        {
+            "id": 125120204,
+            "family_id": 125120203,
+            "is_master": false,
+            "material_id": 12512,
+            "course_id": 1200,
+            "chapter_id": 1205,
+            "lesson_id": 1251,
+            "topic_id": 1402,
+            "topic_code": "14.2",
+            "chuyen_de_id": 14,
+            "question_type": "multiple_choice",
+            "difficulty": "NB",
+            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, phương trình của mặt phẳng đi qua gốc tọa độ $ O\\left(0;0;0\\right)$, có một vectơ pháp tuyến $\\overrightarrow{n}\\left(2;0;1\\right)$ là",
+            "options": [
+                "A. $x+2y=0$.",
+                "B. $2x+z=0$.",
+                "C. $x+2z=0$.",
+                "D. $2x+y=0$."
+            ],
+            "correct_option": 1,
+            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng đi qua gốc tọa độ $O\\left(0;0;0\\right)$ và có vectơ pháp tuyến $\\overrightarrow{n}\\left(2;0;1\\right)$ có phương trình là $ 2\\left(x-0\\right) + 0\\left(y-0\\right) + 1\\left(z-0\\right) = 0 \\Leftrightarrow 2x + z = 0$.</p>",
+            "skill_tag": "Dạng 14.2",
+            "family_key": "14.2|O|qua_O_du_3_an__multiple_choice_NB",
+            "family_title": "Viết PTMP qua gốc O (VTPT đủ 3 ẩn)",
+            "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+            "family_label": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+            "source_type": "docx",
+            "source_metadata": {
+                "fileName": "2. Viết phương trình mặt phẳng qua điểm và biết véc tơ pháp tuyến_Phần 1 (Giải).docx",
+                "sourceQuestionNumber": 47,
+                "family_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+                "family_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+                "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)"
+            },
+            "cluster_key": "14.2|O|qua_goc_toa_do",
+            "cluster_title": "Viết PTMP đi qua gốc tọa độ O(0; 0; 0)",
+            "cluster_description": "Lập phương trình mặt phẳng dạng Ax + By + Cz = 0 (hệ số tự do D = 0) khi đi qua O và biết VTPT.",
+            "cluster_order": 2,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Vì mặt phẳng đi qua gốc tọa độ $O\\left(0; 0; 0\\right)$ nên hệ số tự do $ D $ bắt buộc bằng $ 0$."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "Phương trình mặt phẳng qua $O $ nhận $\\overrightarrow{n} = \\left(A; B; C\\right)$ làm VTPT là $ Ax + By + Cz = 0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Loại ngay các phương án còn hằng số tự do khác $0 $, và kiểm tra cẩn thận vị trí ẩn khi có thành phần của $\\overrightarrow{n}$ bằng $ 0$."
+                }
+            ],
+            "variant_count": 0
+        }
+    ]
 };
 })(typeof window !== 'undefined' ? window : this);

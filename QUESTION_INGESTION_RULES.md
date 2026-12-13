@@ -32,10 +32,16 @@ Hệ thống hỗ trợ song song nhiều khối lớp không đụng ID:
 2. **Dạng toán (`material_id` / `topic_id`)**: Tách riêng Dạng NB–TH và Dạng VD–VDC (VD: `15.1..15.5` NB–TH, `15.6..15.7` VD–VDC).
 3. **Chùm câu hỏi (`cluster_key`, `cluster_title`, `cluster_description`)**: Nhóm các bài toán cùng kỹ thuật/mô hình giải trong một Dạng.
 4. **Question Family (`family_id`, `family_key`, `is_master`, `variant_count`)**: Nhóm các câu **đẳng cấu thay số**.
+5. **Mạch sư phạm tăng dần (BẮT BUỘC)**: Trong mỗi Dạng, các Chùm xếp tăng dần theo `(min_rank, avg_rank, max_rank)`; trong mỗi Chùm, các Family xếp tăng dần `NB → TH → VD → VDC` (`TN → Đ/S → TLN`) bằng `scripts/sort_pedagogical_order.py`.
 
-### 2.2. Luật gom Question Family nghiêm ngặt
-- Chỉ gom chung 1 Family khi các câu **đẳng cấu thay số** (cùng khuôn bài, chỉ thay hệ số hoặc biểu thức tương đương) **VÀ** trùng đồng thời cả 4 khóa:
+### 2.2. Luật gom Question Family nghiêm ngặt (Siêu mịn)
+- Chỉ gom chung 1 Family khi các câu **đẳng cấu tuyệt đối cùng khuôn hình thái** (chỉ thay số) **VÀ** trùng đồng thời cả 4 khóa:
   `material_id` + `cluster_key` + `question_type` + `difficulty`
+- **Tách Family siêu mịn bên trong cùng Chùm:**
+  - Tách riêng từng ẩn khuyết (`khuyết x` ≠ `khuyết y` ≠ `khuyết z` ≠ `đoạn chắn/phân số`).
+  - Tách riêng từng trục/mặt phẳng tọa độ (`Ox` ≠ `Oy` ≠ `Oz`; `Oxy` ≠ `Oxz` ≠ `Oyz`).
+  - Tách riêng chiều hỏi (`khẳng định` ≠ `phủ định "không"` ≠ `hỏi ngược chiều`).
+  - Tách riêng dạng công thức (`chưa khai triển` ≠ `đã khai triển` ≠ `công thức tổng quát` ≠ `cần rút gọn/nhân tỉ lệ`) và cấu trúc điểm (`AB` từ 2 điểm ≠ `BC` từ 3 điểm).
 - **Các câu phải đứng độc lập (`variant_count: 0`, `is_master: true`):**
   - Câu Trắc nghiệm Đúng/Sai (`true_false`).
   - Câu VD/VDC đặc thù, bài toán thực tế có ngữ cảnh riêng, câu có hình vẽ/đồ thị riêng biệt.

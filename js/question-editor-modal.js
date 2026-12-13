@@ -595,18 +595,21 @@
 
         // 5. Nếu có legacyDiagram nhưng chưa có figure nào inline -> ghép theo [[HINH]] hoặc nối cuối
         if (legacyDiagram && protectedFigures.length === 0) {
-            const hasTkz = Boolean(legacyDiagram.tikz_code && legacyDiagram.tikz_code.trim());
-            const hasSvg = Boolean(legacyDiagram.svg_code && legacyDiagram.svg_code.trim());
+            const rawTkz = (legacyDiagram.tikz_code || '').trim();
+            const isSvgInTkz = /^\s*<svg\b/i.test(rawTkz) || rawTkz.includes('xmlns="http://www.w3.org/2000/svg"');
+            const hasTkz = Boolean(rawTkz && !isSvgInTkz);
+            const effectiveSvg = (legacyDiagram.svg_code && legacyDiagram.svg_code.trim()) || (isSvgInTkz ? rawTkz : '');
+            const hasSvg = Boolean(effectiveSvg);
             const hasImg = Boolean(legacyDiagram.fallback_image_url && legacyDiagram.fallback_image_url.trim());
             if (hasTkz || hasSvg || hasImg) {
                 const pref = legacyDiagram.preferred_diagram_view;
                 let figOpts;
                 if (hasTkz && (pref !== 'image' || !hasImg)) {
-                    figOpts = { kind: 'tikz', tikz: legacyDiagram.tikz_code.trim(), src: legacyDiagram.fallback_image_url || '' };
+                    figOpts = { kind: 'tikz', tikz: rawTkz, src: legacyDiagram.fallback_image_url || '' };
                 } else if (hasSvg && (pref !== 'image' || !hasImg)) {
-                    figOpts = { kind: 'svg', svg: legacyDiagram.svg_code.trim(), src: legacyDiagram.fallback_image_url || '' };
+                    figOpts = { kind: 'svg', svg: effectiveSvg, src: legacyDiagram.fallback_image_url || '' };
                 } else {
-                    figOpts = { kind: 'image', src: legacyDiagram.fallback_image_url.trim(), tikz: legacyDiagram.tikz_code || '' };
+                    figOpts = { kind: 'image', src: legacyDiagram.fallback_image_url.trim(), tikz: hasTkz ? rawTkz : '' };
                 }
                 const fig = createMediaFigureElement(figOpts);
                 if (/\[\[\s*HINH\s*\]\]/i.test(html)) {

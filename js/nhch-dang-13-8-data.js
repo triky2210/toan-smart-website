@@ -2,6 +2,414 @@
 (function(global) {
     global.NHCH_DANG_13_8_MASTERS = [
     {
+        "id": 1251832,
+        "family_id": 1251832,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tính giá trị của $ 4S^2 $, với $ S $ là diện tích tam giác $ OAB$.",
+        "options": [],
+        "correct_option": "29",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{OA} = (1;2;-1)$, $\\overrightarrow{OB} = (0;-2;3) \\Rightarrow [\\overrightarrow{OA}, \\overrightarrow{OB}] = (4;-3;-2)$.</p><p>$S = \\dfrac{1}{2}|[\\overrightarrow{OA}, \\overrightarrow{OB}]| = \\dfrac{\\sqrt{29}}{2} \\Rightarrow 4S^2 = 29$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TICHCH|1251832",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;-1)$ và...",
+        "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+        "family_label": "$, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tín...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TTT-P1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 91,
+            "family_title": "$, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tín...",
+            "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+            "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Sử dụng tích có hướng $[\\vec{u}, \\vec{v}]$ để tính diện tích tam giác/hình bình hành, chiều cao và thể tích khối tứ diện trong không gian $ Oxyz$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "$S_{\\triangle ABC} = \\dfrac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$ và $ V_{ABCD} = \\dfrac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}|$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nhớ hệ số $\\dfrac{1}{2}$ cho diện tích tam giác và $\\dfrac{1}{6}$ cùng dấu giá trị tuyệt đối cho thể tích tứ diện."
+            }
+        ],
+        "cluster_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl",
+        "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích",
+        "cluster_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+        "cluster_order": 1,
+        "family_order": 32
+    },
+    {
+        "id": 1251833,
+        "family_id": 1251833,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2;1;3)$ và $ D(0;1;1)$. Tính thể tích khối tứ diện $ ABCD$.",
+        "options": [],
+        "correct_option": "4",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$\\overrightarrow{AB} = (1;2;3)$, $\\overrightarrow{AC} = (-3;3;3)$, $\\overrightarrow{AD} = (-1;3;1)$.</p><p>$[\\overrightarrow{AB}, \\overrightarrow{AC}] = (-3;-12;9)$.</p><p>$V_{ABCD} = \\dfrac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}| = \\dfrac{1}{6}|3 - 36 + 9| = 4$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TICHCH|1251833",
+        "family_title": "Trong không gian $Oxyz $, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$...",
+        "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+        "family_label": "$, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TTT-P1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 92,
+            "family_title": "$, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2...",
+            "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+            "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích"
+        },
+        "cluster_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl",
+        "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích",
+        "cluster_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Sử dụng tích có hướng $[\\vec{u}, \\vec{v}]$ để tính diện tích tam giác/hình bình hành, chiều cao và thể tích khối tứ diện trong không gian $ Oxyz$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "$S_{\\triangle ABC} = \\dfrac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$ và $ V_{ABCD} = \\dfrac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}|$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nhớ hệ số $\\dfrac{1}{2}$ cho diện tích tam giác và $\\dfrac{1}{6}$ cùng dấu giá trị tuyệt đối cho thể tích tứ diện."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 33
+    },
+    {
+        "id": 1251834,
+        "family_id": 1251834,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0;4;0)$, $ D(0;0;3)$. Tìm giá trị $ m > 0 $ để thể tích khối tứ diện $ ABCD $ bằng $ 8$.",
+        "options": [],
+        "correct_option": "6",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$\\overrightarrow{BC} = (-2;4;0)$, $\\overrightarrow{BD} = (-2;0;3)$, $\\overrightarrow{BA} = (1;-2;m)$.</p><p>$[\\overrightarrow{BC}, \\overrightarrow{BD}] = (12;6;8)$.</p><p>$V_{ABCD} = \\dfrac{1}{6}|12\\cdot 1 + 6(-2) + 8m| = \\dfrac{|8m|}{6} = 8 \\xrightarrow{m>0} m = 6$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TICHCH|1251834",
+        "family_title": "Trong không gian $Oxyz $, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$...",
+        "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+        "family_label": "$, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TTT-P1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 93,
+            "family_title": "$, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0...",
+            "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+            "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích"
+        },
+        "cluster_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl",
+        "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích",
+        "cluster_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Sử dụng tích có hướng $[\\vec{u}, \\vec{v}]$ để tính diện tích tam giác/hình bình hành, chiều cao và thể tích khối tứ diện trong không gian $ Oxyz$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "$S_{\\triangle ABC} = \\dfrac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$ và $ V_{ABCD} = \\dfrac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}|$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nhớ hệ số $\\dfrac{1}{2}$ cho diện tích tam giác và $\\dfrac{1}{6}$ cùng dấu giá trị tuyệt đối cho thể tích tứ diện."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 34
+    },
+    {
+        "id": 1251805,
+        "family_id": 1251805,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left(3; 4; 0\\right), C\\left(2; -1; 0\\right)$ và mặt phẳng $\\left(P\\right): 3x + 3y - 2z - 29 = 0 $. Gọi $ M\\left(a; b; c\\right)$ là điểm thuộc $\\left(P\\right)$ sao cho biểu thức $ T = MA^2 + MB^2 + 3MC^2 $ đạt giá trị nhỏ nhất. Tính tổng $ a + b + c$.",
+        "options": [],
+        "correct_option": "8",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tìm điểm $I $ thỏa mãn $\\overrightarrow{IA} + \\overrightarrow{IB} + 3\\overrightarrow{IC} = \\overrightarrow{0}$, ta được $ I\\left(\\dfrac{1+3+3\\cdot 2}{5}; \\dfrac{4+4+3\\left(-1\\right)}{5}; \\dfrac{5+0+0}{5}\\right) = \\left(2; 1; 1\\right)$.</p><p>Khi đó $T = MA^2 + MB^2 + 3MC^2 = 5MI^2 + IA^2 + IB^2 + 3IC^2 $ đạt giá trị nhỏ nhất khi $ M $ là hình chiếu vuông góc của $ I $ lên mặt phẳng $\\left(P\\right)$.</p><p>Vì $\\overrightarrow{IM} = t\\overrightarrow{n}_P = \\left(3t; 3t; -2t\\right)$ nên $ M\\left(2+3t; 1+3t; 1-2t\\right) \\in \\left(P\\right)$.</p><p>Thay vào phương trình $\\left(P\\right)$: $ 3\\left(2+3t\\right) + 3\\left(1+3t\\right) - 2\\left(1-2t\\right) - 29 = 0 \\Leftrightarrow 22t = 22 \\Leftrightarrow t = 1$.</p><p>Suy ra $M\\left(5; 4; -1\\right)$, vậy $ a + b + c = 5 + 4 - 1 = 8$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251805",
+        "family_title": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 4; 5\\right)$...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 3,
+            "family_title": "$, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_diem_thuoc_mp",
+        "cluster_title": "Cực trị tổng khoảng cách & tổng bình phương điểm thuộc mp",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 5
+    },
+    {
+        "id": 1251812,
+        "family_id": 1251812,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tung độ $ y_A = 3 + a $ và thuộc mặt phẳng $\\left(P\\right): x - 2y + z - 2 = 0 $. Biết khoảng cách nhỏ nhất từ điểm $ B\\left(0; 1; 2\\right)$ đến $ A $ là $ k $, giá trị $ 9k^2$ bằng bao nhiêu?",
+        "options": [],
+        "correct_option": "24",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $A\\left(2+a; 3+a; z_A\\right) \\in \\left(P\\right)$ nên $\\left(2 + a\\right) - 2\\left(3 + a\\right) + z_A - 2 = 0 \\Leftrightarrow z_A = a + 6$.</p><p>Ta có $BA^2 = \\left(a + 2\\right)^2 + \\left(a + 2\\right)^2 + \\left(a + 4\\right)^2 = 3a^2 + 16a + 24 = 3\\left(a + \\dfrac{8}{3}\\right)^2 + \\dfrac{8}{3} \\ge \\dfrac{8}{3}$.</p><p>Do đó $k^2 = \\dfrac{8}{3}$, suy ra $ 9k^2 = 9\\cdot\\dfrac{8}{3} = 24$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251812",
+        "family_title": "Trong không gian $Oxyz $, cho điểm $ A $ có hoành độ...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tu...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 43,
+            "family_title": "$, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tu...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_diem_thuoc_mp",
+        "cluster_title": "Cực trị tổng khoảng cách & tổng bình phương điểm thuộc mp",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 12
+    },
+    {
+        "id": 1251813,
+        "family_id": 1251813,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọi $ M(a;b;c)$ là điểm thuộc mặt phẳng $(Oxy)$ sao cho biểu thức $ T = MA^2 + 2MB^2 $ đạt giá trị nhỏ nhất. Tính $ a + b + c$.",
+        "options": [],
+        "correct_option": "6",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $G $ thỏa mãn $\\overrightarrow{GA} + 2\\overrightarrow{GB} = \\vec{0} \\Rightarrow G(2;4;-3)$.</p><p>Ta có $MA^2 + 2MB^2 = 3MG^2 + GA^2 + 2GB^2 $ đạt GTNN khi $ M $ là hình chiếu của $ G $ lên $(Oxy)$.</p><p>Suy ra $M(2;4;0) \\Rightarrow a + b + c = 2 + 4 + 0 = 6$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251813",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A(-2;2;-3)$ và...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọ...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 21,
+            "family_title": "$, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọ...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_diem_thuoc_mp",
+        "cluster_title": "Cực trị tổng khoảng cách & tổng bình phương điểm thuộc mp",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 13
+    },
+    {
+        "id": 1251814,
+        "family_id": 1251814,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và điểm $ A(2;4;-1)$. Trên mặt phẳng $(P)$ lấy điểm $ M $, gọi $ B $ là điểm sao cho $\\overrightarrow{AB} = 3\\overrightarrow{AM}$. Tính khoảng cách từ điểm $ B $ đến mặt phẳng $(P)$.",
+        "options": [],
+        "correct_option": "6",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $d(A, (P)) = \\dfrac{|3\\cdot 2 + 4\\cdot 4 - 12(-1) + 5|}{\\sqrt{3^2+4^2+(-12)^2}} = \\dfrac{39}{13} = 3$.</p><p>Vì $M \\in (P)$ và $\\overrightarrow{AB} = 3\\overrightarrow{AM}$ nên $\\overrightarrow{MB} = 2\\overrightarrow{AM}$, suy ra $ d(B, (P)) = 2d(A, (P)) = 6$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251814",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 44,
+            "family_title": "$, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_diem_thuoc_mp",
+        "cluster_title": "Cực trị tổng khoảng cách & tổng bình phương điểm thuộc mp",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 5,
+        "family_order": 14
+    },
+    {
+        "id": 1251804,
+        "family_id": 1251804,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VDC",
+        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3;-2;1\\right)$ và mặt phẳng $\\left(P\\right): x+y+5z+1=0 $. Biết $ M $ là điểm thuộc mặt phẳng $\\left(P\\right)$ sao cho $ MA+MB $ đạt giá trị nhỏ nhất, tính độ dài đoạn $ OM$ (không làm tròn các bước trung gian, chỉ làm tròn kết quả cuối cùng tới hàng phần trăm).",
+        "options": [],
+        "correct_option": "3,48",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay $A\\left(6; 0; 4\\right)$ và $ B\\left(-3; -2; 1\\right)$ vào vế trái của $\\left(P\\right): x + y + 5z + 1 = 0 $ được $ 27 > 0 $ và $ 1 > 0 $, nên $ A, B $ nằm cùng phía đối với $\\left(P\\right)$.</p><p>Gọi $H $ là hình chiếu của $ B $ lên $\\left(P\\right)$. Do $\\overrightarrow{BH} = t\\overrightarrow{n}_P = \\left(t; t; 5t\\right)$ nên $ H\\left(-3+t; -2+t; 1+5t\\right) \\in \\left(P\\right) \\Rightarrow 27t + 1 = 0 \\Leftrightarrow t = -\\dfrac{1}{27}$.</p><p>Điểm $B'$ đối xứng với $ B $ qua $\\left(P\\right)$ ứng với $ 2t = -\\dfrac{2}{27}$, suy ra $ B'\\left(-\\dfrac{83}{27}; -\\dfrac{56}{27}; \\dfrac{17}{27}\\right)$.</p><p>Khi đó $MA + MB = MA + MB' \\ge AB'$, đạt nhỏ nhất khi $ A, M, B'$ thẳng hàng, tức $\\overrightarrow{AM} = k\\overrightarrow{AB'}$ với $\\overrightarrow{AB'} = -\\dfrac{7}{27}\\left(35; 8; 13\\right)$.</p><p>Viết $M\\left(6 + 35s; 8s; 4 + 13s\\right) \\in \\left(P\\right) \\Rightarrow 108s + 27 = 0 \\Leftrightarrow s = -\\dfrac{1}{4}$, suy ra $ M\\left(-\\dfrac{11}{4}; -2; \\dfrac{3}{4}\\right)$.</p><p>Vậy $OM = \\sqrt{\\left(-\\dfrac{11}{4}\\right)^2 + \\left(-2\\right)^2 + \\left(\\dfrac{3}{4}\\right)^2} = \\dfrac{\\sqrt{194}}{4} \\approx 3{,}48$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251804",
+        "family_title": "Trong không gian với hệ trục tọa độ $Oxyz $, cho hai điểm...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 2,
+            "family_title": "$, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_key": "14.8|TOIUU|cuc_tri_diem_thuoc_mp",
+        "cluster_title": "Cực trị tổng khoảng cách & tổng bình phương điểm thuộc mp",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "cluster_order": 5,
+        "family_order": 4
+    },
+    {
         "id": 1251801,
         "family_id": 1251801,
         "is_master": true,
@@ -25,8 +433,8 @@
         "correct_option": 3,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì tam giác $ABC $ đều nên $ AB^2 = AC^2 = BC^2$.</p><p>Ta có $AB^2 = 6^2 + y^2 = 36 + y^2 $, $ AC^2 = 6^2 + z^2 = 36 + z^2 $ và $ BC^2 = y^2 + z^2$.</p><p>Suy ra $\\left\\{\\begin{array}{l}36 + y^2 = 36 + z^2\\\\36 + y^2 = y^2 + z^2\\end{array}\\right.$$\\Leftrightarrow \\left\\{\\begin{array}{l}y^2 = z^2\\\\z^2 = 36\\end{array}\\right.$.</p><p>Vì tam giác $ABC $ đều nên tâm đường tròn nội tiếp $ I $ cũng là trọng tâm của tam giác $ ABC$.</p><p>Tọa độ trọng tâm $I $ là $ I\\left(\\dfrac{6+0+0}{3}; \\dfrac{0+y+0}{3}; \\dfrac{0+0+z}{3}\\right) = \\left(2; \\dfrac{y}{3}; \\dfrac{z}{3}\\right)$.</p><p>Khoảng cách $OI $ là $ OI = \\sqrt{2^2 + \\left(\\dfrac{y}{3}\\right)^2 + \\left(\\dfrac{z}{3}\\right)^2} = \\sqrt{4 + \\dfrac{y^2}{9} + \\dfrac{z^2}{9}}$.</p><p>Thay $y^2 = 36 $ và $ z^2 = 36 $ vào, ta được $ OI = \\sqrt{4 + \\dfrac{36}{9} + \\dfrac{36}{9}} = \\sqrt{4 + 4 + 4} = \\sqrt{12} = 2\\sqrt{3}$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|doan_chan_truc_tam_csc_tn__q01",
-        "family_title": "Trong không gian tọa độ $Oxyz $ cho tam giác $ AB...",
+        "family_key": "14.8|DOANCHAN|1251801",
+        "family_title": "Trong không gian tọa độ $Oxyz $ cho tam giác $ ABC $ đều với...",
         "family_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
         "family_label": "Trong không gian tọa độ $Oxyz $ cho tam giác $ AB...",
         "source_type": "docx",
@@ -51,9 +459,11 @@
                 "content": "Thay tọa độ $H $ vào phương trình tìm được và kiểm tra các hệ số $ a, b, c $ đều dương/khác $ 0$."
             }
         ],
-        "cluster_key": "14.8|TS|doan_chan_truc_tam_csc_tn",
-        "cluster_title": "PTMP đoạn chắn qua trực tâm hoặc điều kiện đặc biệt",
-        "cluster_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục."
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
+        "cluster_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
+        "cluster_order": 2,
+        "family_order": 1
     },
     {
         "id": 1251802,
@@ -79,8 +489,8 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $A, B, C $ lần lượt thuộc $ Ox, Oy, Oz $ nên các cạnh $ OA, OB, OC $ đôi một vuông góc; hơn nữa $ H $ là trực tâm $\\triangle ABC $ nên $ OH \\perp \\left(ABC\\right)$.</p><p>Do đó mặt phẳng $\\left(\\alpha\\right)$ đi qua $ H\\left(2; 1; 1\\right)$ và nhận $\\overrightarrow{OH} = \\left(2; 1; 1\\right)$ làm một VTPT.</p><p>Phương trình $\\left(\\alpha\\right)$ là $ 2\\left(x - 2\\right) + \\left(y - 1\\right) + \\left(z - 1\\right) = 0 \\Leftrightarrow 2x + y + z - 6 = 0$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|doan_chan_truc_tam_csc_tn__q02",
-        "family_title": "$, cho điểm $ H\\left(2; 1; 1\\right)$. Mặt phẳng $...",
+        "family_key": "14.8|DOANCHAN|1251802",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho điểm...",
         "family_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
         "family_label": "$, cho điểm $ H\\left(2; 1; 1\\right)$. Mặt phẳng $...",
         "source_type": "pdf_curated",
@@ -91,8 +501,8 @@
             "family_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
             "cluster_title": "PTMP đoạn chắn qua trực tâm hoặc điều kiện đặc biệt"
         },
-        "cluster_key": "14.8|TS|doan_chan_truc_tam_csc_tn",
-        "cluster_title": "PTMP đoạn chắn qua trực tâm hoặc điều kiện đặc biệt",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
         "pedagogical_hints": [
             {
@@ -107,7 +517,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Thay tọa độ $H $ vào phương trình tìm được và kiểm tra các hệ số $ a, b, c $ đều dương/khác $ 0$."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 2
     },
     {
         "id": 1251803,
@@ -125,16 +537,16 @@
         "difficulty": "VD",
         "question_text": "Trong không gian $Oxyz $, có bao nhiêu mặt phẳng đi qua điểm $ M(1;6;4)$ và cắt các trục tọa độ $ Ox, Oy, Oz $ lần lượt tại các điểm $ A, B, C $ (khác $ O $) sao cho $ OA = OB = OC$?",
         "options": [
-            "$2$.",
-            "$4$.",
-            "$1$.",
-            "$3$."
+            "A. $2$.",
+            "B. $4$.",
+            "C. $1$.",
+            "D. $3$."
         ],
         "correct_option": 1,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $A(a;0;0), B(0;b;0), C(0;0;c)$ với $ abc \\neq 0 $ và $|a| = |b| = |c| = k > 0$.</p><p>Phương trình mặt phẳng là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Thay $M(1;6;4)$ ta xét $ 4 $ bộ dấu $(\\pm 1; \\pm 1; \\pm 1)$ độc lập nhau, lần lượt cho $ k = 11, 3, -1, 9 $ (đều khác $ 0$).</p><p>Vậy có đúng $4$ mặt phẳng thỏa mãn.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|doan_chan_truc_tam_csc_tn__q03",
-        "family_title": "$, có bao nhiêu mặt phẳng đi qua điểm $ M(1;6;4)$...",
+        "family_key": "14.8|DOANCHAN|1251803",
+        "family_title": "Trong không gian $Oxyz $, có bao nhiêu mặt phẳng đi qua điểm...",
         "family_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
         "family_label": "$, có bao nhiêu mặt phẳng đi qua điểm $ M(1;6;4)$...",
         "source_type": "pdf_curated",
@@ -145,8 +557,8 @@
             "family_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
             "cluster_title": "PTMP đoạn chắn qua trực tâm hoặc điều kiện đặc biệt"
         },
-        "cluster_key": "14.8|TS|doan_chan_truc_tam_csc_tn",
-        "cluster_title": "PTMP đoạn chắn qua trực tâm hoặc điều kiện đặc biệt",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Dùng điều kiện trực tâm H (OH vuông góc mặt phẳng) hoặc tính chất hình học tìm giao điểm trên ba trục.",
         "pedagogical_hints": [
             {
@@ -161,794 +573,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Thay tọa độ $H $ vào phương trình tìm được và kiểm tra các hệ số $ a, b, c $ đều dương/khác $ 0$."
             }
-        ]
-    },
-    {
-        "id": 1251804,
-        "family_id": 1251804,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3;-2;1\\right)$ và mặt phẳng $\\left(P\\right): x+y+5z+1=0 $. Biết $ M $ là điểm thuộc mặt phẳng $\\left(P\\right)$ sao cho $ MA+MB $ đạt giá trị nhỏ nhất, tính độ dài đoạn $ OM$ (không làm tròn các bước trung gian, chỉ làm tròn kết quả cuối cùng tới hàng phần trăm).",
-        "options": [],
-        "correct_option": "3,48",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Thay $A\\left(6; 0; 4\\right)$ và $ B\\left(-3; -2; 1\\right)$ vào vế trái của $\\left(P\\right): x + y + 5z + 1 = 0 $ được $ 27 > 0 $ và $ 1 > 0 $, nên $ A, B $ nằm cùng phía đối với $\\left(P\\right)$.</p><p>Gọi $H $ là hình chiếu của $ B $ lên $\\left(P\\right)$. Do $\\overrightarrow{BH} = t\\overrightarrow{n}_P = \\left(t; t; 5t\\right)$ nên $ H\\left(-3+t; -2+t; 1+5t\\right) \\in \\left(P\\right) \\Rightarrow 27t + 1 = 0 \\Leftrightarrow t = -\\dfrac{1}{27}$.</p><p>Điểm $B'$ đối xứng với $ B $ qua $\\left(P\\right)$ ứng với $ 2t = -\\dfrac{2}{27}$, suy ra $ B'\\left(-\\dfrac{83}{27}; -\\dfrac{56}{27}; \\dfrac{17}{27}\\right)$.</p><p>Khi đó $MA + MB = MA + MB' \\ge AB'$, đạt nhỏ nhất khi $ A, M, B'$ thẳng hàng, tức $\\overrightarrow{AM} = k\\overrightarrow{AB'}$ với $\\overrightarrow{AB'} = -\\dfrac{7}{27}\\left(35; 8; 13\\right)$.</p><p>Viết $M\\left(6 + 35s; 8s; 4 + 13s\\right) \\in \\left(P\\right) \\Rightarrow 108s + 27 = 0 \\Leftrightarrow s = -\\dfrac{1}{4}$, suy ra $ M\\left(-\\dfrac{11}{4}; -2; \\dfrac{3}{4}\\right)$.</p><p>Vậy $OM = \\sqrt{\\left(-\\dfrac{11}{4}\\right)^2 + \\left(-2\\right)^2 + \\left(\\dfrac{3}{4}\\right)^2} = \\dfrac{\\sqrt{194}}{4} \\approx 3{,}48$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q01",
-        "family_title": "$, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 2,
-            "family_title": "$, cho hai điểm $ A\\left(6;0;4\\right), B\\left(-3...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
         ],
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max."
-    },
-    {
-        "id": 1251805,
-        "family_id": 1251805,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left(3; 4; 0\\right), C\\left(2; -1; 0\\right)$ và mặt phẳng $\\left(P\\right): 3x + 3y - 2z - 29 = 0 $. Gọi $ M\\left(a; b; c\\right)$ là điểm thuộc $\\left(P\\right)$ sao cho biểu thức $ T = MA^2 + MB^2 + 3MC^2 $ đạt giá trị nhỏ nhất. Tính tổng $ a + b + c$.",
-        "options": [],
-        "correct_option": "8",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tìm điểm $I $ thỏa mãn $\\overrightarrow{IA} + \\overrightarrow{IB} + 3\\overrightarrow{IC} = \\overrightarrow{0}$, ta được $ I\\left(\\dfrac{1+3+3\\cdot 2}{5}; \\dfrac{4+4+3\\left(-1\\right)}{5}; \\dfrac{5+0+0}{5}\\right) = \\left(2; 1; 1\\right)$.</p><p>Khi đó $T = MA^2 + MB^2 + 3MC^2 = 5MI^2 + IA^2 + IB^2 + 3IC^2 $ đạt giá trị nhỏ nhất khi $ M $ là hình chiếu vuông góc của $ I $ lên mặt phẳng $\\left(P\\right)$.</p><p>Vì $\\overrightarrow{IM} = t\\overrightarrow{n}_P = \\left(3t; 3t; -2t\\right)$ nên $ M\\left(2+3t; 1+3t; 1-2t\\right) \\in \\left(P\\right)$.</p><p>Thay vào phương trình $\\left(P\\right)$: $ 3\\left(2+3t\\right) + 3\\left(1+3t\\right) - 2\\left(1-2t\\right) - 29 = 0 \\Leftrightarrow 22t = 22 \\Leftrightarrow t = 1$.</p><p>Suy ra $M\\left(5; 4; -1\\right)$, vậy $ a + b + c = 5 + 4 - 1 = 8$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q02",
-        "family_title": "$, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 3,
-            "family_title": "$, cho ba điểm $ A\\left(1; 4; 5\\right)$, $ B\\left...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251806,
-        "family_id": 1251806,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(-1;-4;4\\right)$, $ B\\left(-1;-2;4\\right)$ và $ C\\left(0;-4;4\\right)$. Mặt phẳng $\\left(P\\right)$ có dạng $ ax + 2025y + cz + d = 0 $ đi qua điểm $ A $ sao cho hai điểm $ B $, $ C $ nằm về cùng một phía. Đặt $ h_1 = d(B, \\left(P\\right))$ là khoảng cách từ điểm $ B $ đến mặt phẳng $\\left(P\\right)$ và $ h_2 = d(C, \\left(P\\right))$ là khoảng cách từ điểm $ C $ đến mặt phẳng $\\left(P\\right)$. Khi biểu thức $ 2025h_1 + 2026h_2 $ đạt giá trị lớn nhất, giá trị của biểu thức $ T = -9a + 10c + d$ bằng bao nhiêu?\n[[HINH]]",
-        "options": [],
-        "correct_option": "-4",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ A\\left(-1;-4;4\\right)$ nên: $-a - 4 \\cdot 2025 + 4c + d = 0 \\Rightarrow d = a - 4c + 8100$.</p><p>Khoảng cách từ $B\\left(-1;-2;4\\right)$ và $ C\\left(0;-4;4\\right)$ đến $\\left(P\\right)$ lần lượt là:</p><p>$h_1 = \\dfrac{|-a - 2 \\cdot 2025 + 4c + d|}{\\sqrt{a^2 + 2025^2 + c^2}} = \\dfrac{4050}{\\sqrt{a^2 + 2025^2 + c^2}}$.</p><p>$h_2 = \\dfrac{|0 - 4 \\cdot 2025 + 4c + d|}{\\sqrt{a^2 + 2025^2 + c^2}} = \\dfrac{|a|}{\\sqrt{a^2 + 2025^2 + c^2}}$.</p><p>Vì hai điểm $B, C $ nằm cùng phía so với $\\left(P\\right)$ nên giá trị thay tọa độ của chúng vào vế trái phương trình $\\left(P\\right)$ phải cùng dấu.</p><p>Tại $B $ có giá trị là $ 4050 > 0 $, do đó tại $ C $ giá trị là $ a > 0$.</p><p>Suy ra $h_2 = \\dfrac{a}{\\sqrt{a^2 + 2025^2 + c^2}}$.</p><p>Ta cần tìm giá trị lớn nhất của biểu thức $E = 2025h_1 + 2026h_2 = \\dfrac{2025 \\cdot 4050 + 2026a}{\\sqrt{a^2 + 2025^2 + c^2}}$.</p><p>Để $E $ đạt giá trị lớn nhất thì mẫu số phải nhỏ nhất $\\Rightarrow c = 0$. Khi đó:</p><p>$E = \\dfrac{2026 \\cdot a + 4050 \\cdot 2025}{\\sqrt{a^2 + 2025^2}}$.</p><p>Áp dụng bất đẳng thức Bunhiacopxki:$2026 \\cdot a + 4050 \\cdot 2025 \\le \\sqrt{2026^2 + 4050^2} \\cdot \\sqrt{a^2 + 2025^2}$.</p><p>Suy ra $E \\le \\sqrt{2026^2 + 4050^2}$.</p><p>Dấu \" =\" xảy ra $\\Leftrightarrow \\dfrac{a}{2026} = \\dfrac{2025}{4050} = \\dfrac{1}{2} \\Rightarrow a = 1013$.</p><p>Với $a = 1013 $ và $ c = 0 $, ta có $ d = 1013 - 0 + 8100 = 9113$.</p><p>Vậy giá trị của biểu thức $T = -9a + 10c + d = -9\\left(1013\\right) + 0 + 9113 = -9117 + 9113 = -4$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q03",
-        "family_title": "$, cho ba điểm $ A\\left(-1;-4;4\\right)$, $ B\\left...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho ba điểm $ A\\left(-1;-4;4\\right)$, $ B\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 4,
-            "family_title": "$, cho ba điểm $ A\\left(-1;-4;4\\right)$, $ B\\left...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "tikz_code": "\\begin{tikzpicture}\n\\coordinate (P1) at (-2.6, -1.2);\n\\coordinate (P2) at (2.4, -1.2);\n\\coordinate (P3) at (4.1, 0.9);\n\\coordinate (P4) at (-0.9, 0.9);\n\\coordinate (H1) at (-0.9, -0.65);\n\\coordinate (H2) at (1.55, 0.05);\n\\coordinate (A) at (0.05, -0.2);\n\\coordinate (B) at (-0.9, 1.75);\n\\coordinate (C) at (1.55, 2.45);\n\\fill[blue!8, fill opacity=0.55] (P1) -- (P2) -- (P3) -- (P4) -- cycle;\n\\draw[thick] (P1) -- (P2) -- (P3) -- (P4) -- cycle;\n\\draw[dashed, thick] (B) -- (H1) (C) -- (H2);\n\\draw[dashed] (B) -- (A) -- (C);\n\\draw (-0.9, -0.43) -- (-0.68, -0.43) -- (-0.68, -0.65);\n\\draw (1.55, 0.27) -- (1.77, 0.27) -- (1.77, 0.05);\n\\fill (A) circle (1.5pt) (B) circle (1.5pt) (C) circle (1.5pt) (H1) circle (1.5pt) (H2) circle (1.5pt);\n\\node[below left] at (P1) {(P)};\n\\node[below] at (A) {$A$};\n\\node[above] at (B) {$B$};\n\\node[above] at (C) {$C$};\n\\node[below] at (H1) {$H_1$};\n\\node[below] at (H2) {$H_2$};\n\\node[left] at (-0.9, 0.55) {$h_1$};\n\\node[right] at (1.55, 1.25) {$h_2$};\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "fallback_image_url": "assets/images/nhch/cd-13/ref-13-f7-q4.webp",
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251807,
-        "family_id": 1251807,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(P\\right)$ là mặt phẳng đi qua $ M $ và cách gốc tọa độ một khoảng lớn nhất. Biết mặt phẳng $\\left(P\\right)$ cắt $ Ox $, $ Oy $, $ Oz $ lần lượt tại ba điểm $ A $, $ B $, $ C $. Thể tích tứ diện $ OABC$ bằng bao nhiêu?",
-        "options": [],
-        "correct_option": "450",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ M $ và cách gốc tọa độ $ O $ một khoảng lớn nhất khi và chỉ khi $\\left(P\\right)$ vuông góc với đường thẳng $ OM $ tại $ M$.</p><p>Khi đó, mặt phẳng $\\left(P\\right)$ nhận vectơ $\\overrightarrow{OM} = \\left(1; -2; -5\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ là:</p><p>$1\\left(x - 1\\right) - 2\\left(y + 2\\right) - 5\\left(z + 5\\right) = 0 \\Leftrightarrow x - 2y - 5z - 30 = 0$.</p><p>Tọa độ giao điểm của $\\left(P\\right)$ với các trục tọa độ $ Ox, Oy, Oz$ lần lượt là:</p><p>• Cho $y = 0, z = 0 \\Rightarrow x = 30 \\Rightarrow A\\left(30; 0; 0\\right) \\Rightarrow OA = 30$.</p><p>• Cho $x = 0, z = 0 \\Rightarrow -2y = 30 \\Rightarrow y = -15 \\Rightarrow B\\left(0; -15; 0\\right) \\Rightarrow OB = 15$.</p><p>• Cho $x = 0, y = 0 \\Rightarrow -5z = 30 \\Rightarrow z = -6 \\Rightarrow C\\left(0; 0; -6\\right) \\Rightarrow OC = 6$.</p><p>Tứ diện $OABC $ có $ OA, OB, OC $ đôi một vuông góc tại $ O$ nên thể tích của nó là:</p><p>$V = \\dfrac{1}{6} OA \\cdot OB \\cdot OC = \\dfrac{1}{6} \\cdot 30 \\cdot 15 \\cdot 6 = 450$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q04",
-        "family_title": "$, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 5,
-            "family_title": "$, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251808,
-        "family_id": 1251808,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(-2;1;5\\right)$, $ B\\left(4;3;1\\right)$, $ C\\left(2;-5;1\\right)$. Gọi $\\left(\\alpha\\right)$ là mặt phẳng chứa trục $ Oy $ sao cho $ A $, $ B $, $ C $ nằm về cùng phía đối với mặt phẳng $\\left(\\alpha\\right)$ và $ d_1 $, $ d_2 $, $ d_3 $ lần lượt là khoảng cách từ $ A $, $ B $, $ C $ đến $\\left(\\alpha\\right)$. Giá trị lớn nhất của biểu thức $ T = d_1 + 2d_2 + 3d_3 $ bằng $ a\\sqrt{b}$ (với $ a \\in \\mathbb{N}^*$, $ b $ là số nguyên tố). Tính $ S = 98a + 99b$.",
-        "options": [],
-        "correct_option": "6235",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ chứa trục $ Oy $ nên có vectơ pháp tuyến $\\overrightarrow{n}_\\alpha \\perp \\overrightarrow{j}\\left(0;1;0\\right) \\Rightarrow \\overrightarrow{n}_\\alpha = \\left(a';0;b'\\right)$.</p><p>Nếu chọn $\\overrightarrow{n}_\\alpha $ là vectơ pháp tuyến đơn vị của $\\left(\\alpha\\right)$ thì $|\\overrightarrow{n}_\\alpha| = 1 \\Leftrightarrow \\left(a'\\right)^2 + \\left(b'\\right)^2 = 1$.</p><p>Đặt $a' = \\cos \\varphi $ và $ b' = \\sin \\varphi $, suy ra $\\overrightarrow{n}_\\alpha = \\left(\\cos \\varphi; 0; \\sin \\varphi\\right)$.</p><p>Phương trình mặt phẳng $\\left(\\alpha\\right)$ là $ x\\cos \\varphi + z\\sin \\varphi = 0$.</p><p>Vì $A $, $ B $, $ C $ nằm về cùng phía đối với mặt phẳng $\\left(\\alpha\\right)$ nên khi thay tọa độ của chúng vào vế trái phương trình $\\left(\\alpha\\right)$ ta được các giá trị cùng dấu.</p><p>Do đó $T = |-2\\cos \\varphi + 5\\sin \\varphi| + 2|4\\cos \\varphi + \\sin \\varphi| + 3|2\\cos \\varphi + \\sin \\varphi|$.</p><p>Không mất tính tổng quát, giả sử các biểu thức bên trong dấu giá trị tuyệt đối đều dương (tức là $5\\sin \\varphi - 2\\cos \\varphi > 0 $, $ 4\\cos \\varphi + \\sin \\varphi > 0 $, $ 2\\cos \\varphi + \\sin \\varphi > 0$).</p><p>Khi đó, biểu thức $T$ trở thành.</p><p>$T = \\left(-2\\cos \\varphi + 5\\sin \\varphi\\right) + 2\\left(4\\cos \\varphi + \\sin \\varphi\\right) + 3\\left(2\\cos \\varphi + \\sin \\varphi\\right)$.</p><p>$= 12\\cos \\varphi + 10\\sin \\varphi$.</p><p>Áp dụng bất đẳng thức Bunhiacopxki, ta có.</p><p>$T = 12\\cos \\varphi + 10\\sin \\varphi \\leqslant \\sqrt{\\left(12^2 + 10^2\\right)\\left(\\cos^2 \\varphi + \\sin^2 \\varphi\\right)} \\leqslant \\sqrt{244} = 2\\sqrt{61}$.</p><p>Dấu bằng xảy ra khi $\\dfrac{\\cos \\varphi}{12} = \\dfrac{\\sin \\varphi}{10} \\Leftrightarrow \\cot \\varphi = 1{,}2$.</p><p>Từ giả thiết lớn nhất của biểu thức $T $ bằng $ a\\sqrt{b}$, ta có $ a=2 $ và $ b=61$.</p><p>Vậy $S = 98a + 99b = 98 \\cdot 2 + 99 \\cdot 61 = 6235$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q05",
-        "family_title": "$, cho ba điểm $ A\\left(-2;1;5\\right)$, $ B\\left(...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho ba điểm $ A\\left(-2;1;5\\right)$, $ B\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 9,
-            "family_title": "$, cho ba điểm $ A\\left(-2;1;5\\right)$, $ B\\left(...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251809,
-        "family_id": 1251809,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\left(0; n; 0\\right)$, $ P\\left(0; 0; p\\right)$ với $ m, n, p $ là các số thực dương thỏa mãn $ m^2 + n^2 + p^2 = 3 $. Tìm giá trị lớn nhất của khoảng cách từ $ O $ đến mặt phẳng $\\left(MNP\\right)$ (làm tròn kết quả đến hàng phần trăm).",
-        "options": [],
-        "correct_option": "0,58",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình $\\left(MNP\\right)$ theo đoạn chắn là $\\dfrac{x}{m} + \\dfrac{y}{n} + \\dfrac{z}{p} = 1 $, suy ra $ d\\left(O, \\left(MNP\\right)\\right) = \\dfrac{1}{\\sqrt{\\frac{1}{m^2} + \\frac{1}{n^2} + \\frac{1}{p^2}}}$.</p><p>Áp dụng bất đẳng thức Cauchy-Schwarz: $\\left(m^2 + n^2 + p^2\\right)\\left(\\dfrac{1}{m^2} + \\dfrac{1}{n^2} + \\dfrac{1}{p^2}\\right) \\ge \\left(1 + 1 + 1\\right)^2 = 9 \\Rightarrow \\dfrac{1}{m^2} + \\dfrac{1}{n^2} + \\dfrac{1}{p^2} \\ge \\dfrac{9}{3} = 3$.</p><p>Suy ra $d\\left(O, \\left(MNP\\right)\\right) \\le \\dfrac{1}{\\sqrt{3}} \\approx 0{,}58 $ (dấu bằng đạt khi $ m = n = p = 1$ ).</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q06",
-        "family_title": "$, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\lef...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\lef...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 44,
-            "family_title": "$, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\lef...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251810,
-        "family_id": 1251810,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng $\\left(P\\right): \\left(m - 1\\right)x + y + mz - 1 = 0 $, với $ m $ là tham số. Tìm $ m $ để khoảng cách từ điểm $ A $ đến mặt phẳng $\\left(P\\right)$ lớn nhất.",
-        "options": [],
-        "correct_option": "5",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Khoảng cách từ $A\\left(1; 1; 2\\right)$ đến $\\left(P\\right)$ là $ d\\left(A, \\left(P\\right)\\right) = \\dfrac{\\left|m - 1 + 1 + 2m - 1\\right|}{\\sqrt{\\left(m - 1\\right)^2 + 1 + m^2}} = \\dfrac{\\left|3m - 1\\right|}{\\sqrt{2\\left(m^2 - m + 1\\right)}}$.</p><p>Xét hàm $f\\left(m\\right) = \\dfrac{\\left(3m - 1\\right)^2}{2\\left(m^2 - m + 1\\right)}$ trên $\\mathbb{R}$, có đạo hàm $ f'\\left(m\\right) = \\dfrac{\\left(5 - m\\right)\\left(3m - 1\\right)}{2\\left(m^2 - m + 1\\right)^2}$.</p><p>Lập bảng biến thiên thấy $f\\left(m\\right)$ đạt giá trị lớn nhất bằng $\\dfrac{14}{3}$ tại $ m = 5 $, nên khoảng cách đạt lớn nhất khi $ m = 5$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q07",
-        "family_title": "$, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 45,
-            "family_title": "$, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251811,
-        "family_id": 1251811,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left(0; b; 0\\right)$, $ C\\left(0; 0; c\\right)$ với $ a, b, c $ là các số thực khác $ 0 $ thỏa mãn $\\dfrac{2}{a} - \\dfrac{2}{b} + \\dfrac{1}{c} = 1 $. Tìm giá trị lớn nhất của khoảng cách từ gốc tọa độ $ O $ đến mặt phẳng $\\left(ABC\\right)$.",
-        "options": [],
-        "correct_option": "3",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Vì $\\dfrac{2}{a} + \\dfrac{-2}{b} + \\dfrac{1}{c} = 1 $ nên mặt phẳng $\\left(ABC\\right)$ luôn đi qua điểm cố định $ I\\left(2; -2; 1\\right)$.</p><p>Khi đó $d\\left(O, \\left(ABC\\right)\\right) \\le OI = \\sqrt{2^2 + \\left(-2\\right)^2 + 1^2} = 3 $, dấu bằng xảy ra khi $\\left(ABC\\right) \\perp OI $ tại $ I$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q08",
-        "family_title": "$, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 42,
-            "family_title": "$, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251812,
-        "family_id": 1251812,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tung độ $ y_A = 3 + a $ và thuộc mặt phẳng $\\left(P\\right): x - 2y + z - 2 = 0 $. Biết khoảng cách nhỏ nhất từ điểm $ B\\left(0; 1; 2\\right)$ đến $ A $ là $ k $, giá trị $ 9k^2$ bằng bao nhiêu?",
-        "options": [],
-        "correct_option": "24",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì $A\\left(2+a; 3+a; z_A\\right) \\in \\left(P\\right)$ nên $\\left(2 + a\\right) - 2\\left(3 + a\\right) + z_A - 2 = 0 \\Leftrightarrow z_A = a + 6$.</p><p>Ta có $BA^2 = \\left(a + 2\\right)^2 + \\left(a + 2\\right)^2 + \\left(a + 4\\right)^2 = 3a^2 + 16a + 24 = 3\\left(a + \\dfrac{8}{3}\\right)^2 + \\dfrac{8}{3} \\ge \\dfrac{8}{3}$.</p><p>Do đó $k^2 = \\dfrac{8}{3}$, suy ra $ 9k^2 = 9\\cdot\\dfrac{8}{3} = 24$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q09",
-        "family_title": "$, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tu...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tu...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 43,
-            "family_title": "$, cho điểm $ A $ có hoành độ $ x_A = 2 + a $, tu...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251813,
-        "family_id": 1251813,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọi $ M(a;b;c)$ là điểm thuộc mặt phẳng $(Oxy)$ sao cho biểu thức $ T = MA^2 + 2MB^2 $ đạt giá trị nhỏ nhất. Tính $ a + b + c$.",
-        "options": [],
-        "correct_option": "6",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $G $ thỏa mãn $\\overrightarrow{GA} + 2\\overrightarrow{GB} = \\vec{0} \\Rightarrow G(2;4;-3)$.</p><p>Ta có $MA^2 + 2MB^2 = 3MG^2 + GA^2 + 2GB^2 $ đạt GTNN khi $ M $ là hình chiếu của $ G $ lên $(Oxy)$.</p><p>Suy ra $M(2;4;0) \\Rightarrow a + b + c = 2 + 4 + 0 = 6$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q10",
-        "family_title": "$, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọ...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọ...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "TE1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 21,
-            "family_title": "$, cho hai điểm $ A(-2;2;-3)$ và $ B(4;5;-3)$. Gọ...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251814,
-        "family_id": 1251814,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và điểm $ A(2;4;-1)$. Trên mặt phẳng $(P)$ lấy điểm $ M $, gọi $ B $ là điểm sao cho $\\overrightarrow{AB} = 3\\overrightarrow{AM}$. Tính khoảng cách từ điểm $ B $ đến mặt phẳng $(P)$.",
-        "options": [],
-        "correct_option": "6",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $d(A, (P)) = \\dfrac{|3\\cdot 2 + 4\\cdot 4 - 12(-1) + 5|}{\\sqrt{3^2+4^2+(-12)^2}} = \\dfrac{39}{13} = 3$.</p><p>Vì $M \\in (P)$ và $\\overrightarrow{AB} = 3\\overrightarrow{AM}$ nên $\\overrightarrow{MB} = 2\\overrightarrow{AM}$, suy ra $ d(B, (P)) = 2d(A, (P)) = 6$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q11",
-        "family_title": "$, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 44,
-            "family_title": "$, cho mặt phẳng $(P): 3x + 4y - 12z + 5 = 0 $ và...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251815,
-        "family_id": 1251815,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua $ M(1;2;3)$ và cắt các trục $ Ox, Oy, Oz $ lần lượt tại $ A, B, C $ khác $ O $ sao cho biểu thức $\\dfrac{1}{OA^2} + \\dfrac{1}{OB^2} + \\dfrac{1}{OC^2}$ đạt giá trị nhỏ nhất. Tính tỉ số $\\dfrac{d}{b}$.",
-        "options": [],
-        "correct_option": "-7",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $H $ là hình chiếu của $ O $ lên $(P)$. Ta có $\\dfrac{1}{OA^2}+\\dfrac{1}{OB^2}+\\dfrac{1}{OC^2} = \\dfrac{1}{OH^2} \\ge \\dfrac{1}{OM^2}$.</p><p>Dấu bằng xảy ra khi $H \\equiv M $, tức $(P)$ qua $ M(1;2;3)$ nhận $\\overrightarrow{OM}=(1;2;3)$ làm VTPT: $ x + 2y + 3z - 14 = 0$.</p><p>Suy ra $\\dfrac{d}{b} = \\dfrac{-14}{2} = -7$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q12",
-        "family_title": "$, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 45,
-            "family_title": "$, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251816,
-        "family_id": 1251816,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VDC",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt phẳng $(P): ax + by + cz + 46 = 0 $. Biết rằng khoảng cách từ $ A, B $ đến mặt phẳng $(P)$ lần lượt bằng $ 6 $ và $ 3 $. Tính giá trị của biểu thức $ T = a + b + c$.",
-        "options": [],
-        "correct_option": "-6",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $AB = \\sqrt{2^2 + 2^2 + (-1)^2} = 3 = |d(A,(P)) - d(B,(P))|$.</p><p>Suy ra $AB \\perp (P)$, $ A, B $ nằm cùng phía đối với $(P)$ và $(a;b;c) = k\\overrightarrow{AB} = (2k; 2k; -k)$.</p><p>Từ $d(A,(P)) = 2d(B,(P))$ suy ra $ 5k + 46 = 2(14k + 46) \\Rightarrow k = -2 \\Rightarrow (a;b;c) = (-4;-4;2) \\Rightarrow T = -6$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_tong_hop_tln__q13",
-        "family_title": "$, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt p...",
-        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "family_label": "$, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt p...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 47,
-            "family_title": "$, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt p...",
-            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
-        },
-        "cluster_key": "14.8|TOIUU|cuc_tri_tong_hop_tln",
-        "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn",
-        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
-            }
-        ]
-    },
-    {
-        "id": 1251817,
-        "family_id": 1251817,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho bốn điểm $ A\\left(1;-2;0\\right)$, $ B\\left(0;-1;1\\right)$, $ C\\left(2;1;-1\\right)$ và $ D\\left(3;1;4\\right)$. Hỏi có tất cả bao nhiêu mặt phẳng cách đều bốn điểm đó?",
-        "options": [],
-        "correct_option": "7",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{AB} = \\left(-1;1;1\\right)$, $\\overrightarrow{AC} = \\left(1;3;-1\\right)$ và $\\overrightarrow{AD} = \\left(2;3;4\\right)$.</p><p>Tích có hướng của hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ là:</p><p>$\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] = \\left(-4;0;-4\\right)$.</p><p>Ta thấy $\\left[\\overrightarrow{AB}, \\overrightarrow{AC}\\right] \\cdot \\overrightarrow{AD} = -4 \\cdot 2 + 0 \\cdot 3 - 4 \\cdot 4 = -24 \\neq 0$.</p><p>Do đó, bốn điểm $A, B, C, D $ không đồng phẳng và tạo thành một tứ diện $ ABCD$.</p><p>Một mặt phẳng cách đều bốn đỉnh của một tứ diện thì có hai trường hợp xảy ra:</p><p>Trường hợp 1: Mặt phẳng phân chia bốn đỉnh thành hai nhóm, một nhóm gồm $1 $ đỉnh và nhóm kia gồm $ 3$ đỉnh.</p><p>Số mặt phẳng như vậy bằng số cách chọn $1 $ đỉnh từ $ 4 $ đỉnh, tức là $\\mathrm{C}_4^1 = 4$ mặt phẳng (các mặt phẳng này song song với các mặt của tứ diện).</p><p>Trường hợp 2: Mặt phẳng phân chia bốn đỉnh thành hai nhóm, mỗi nhóm gồm $2$ đỉnh.</p><p>Số mặt phẳng như vậy bằng một nửa số cách chọn $2 $ đỉnh từ $ 4 $ đỉnh, tức là $\\dfrac{1}{2} \\mathrm{C}_4^2 = 3$ mặt phẳng (các mặt phẳng này song song với các cặp cạnh đối diện của tứ diện).</p><p>Vậy tổng số mặt phẳng cách đều bốn điểm đã cho là $4 + 3 = 7$ mặt phẳng.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q01",
-        "family_title": "$, cho bốn điểm $ A\\left(1;-2;0\\right)$, $ B\\left...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "$, cho bốn điểm $ A\\left(1;-2;0\\right)$, $ B\\left...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 6,
-            "family_title": "$, cho bốn điểm $ A\\left(1;-2;0\\right)$, $ B\\left...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ],
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng."
-    },
-    {
-        "id": 1251818,
-        "family_id": 1251818,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ trục toạ độ $Oxyz $ cho điểm $ M\\left(a; b; c\\right)$ cách đều bốn điểm $ A\\left(0; 4; 0\\right)$, $ B\\left(-1; 0; -3\\right)$, $ C\\left(3; 3; 0\\right)$, $ D\\left(2; 1; 0\\right)$. Có $ T = 5a + 50b + 500c$. Tính giá trị T/1000. Làm tròn đến hàng phần chục.",
-        "options": [],
-        "correct_option": "-1,3",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M\\left(a; b; c\\right)$ cách đều $ A\\left(0; 4; 0\\right)$, $ B\\left(-1; 0; -3\\right)$, $ C\\left(3; 3; 0\\right)$, $ D\\left(2; 1; 0\\right)$, ta giải hệ $ MA^2 = MC^2 $, $ MA^2 = MD^2 $, $ MA^2 = MB^2$:</p><p>$\\begin{cases} a^2 + \\left(b-4\\right)^2 + c^2 = \\left(a-3\\right)^2 + \\left(b-3\\right)^2 + c^2 \\\\ a^2 + \\left(b-4\\right)^2 + c^2 = \\left(a-2\\right)^2 + \\left(b-1\\right)^2 + c^2 \\\\ a^2 + \\left(b-4\\right)^2 + c^2 = \\left(a+1\\right)^2 + b^2 + \\left(c+3\\right)^2 \\end{cases} \\Leftrightarrow \\begin{cases} 3a - b = 1 \\\\ 4a - 6b = -11 \\\\ 2a + 8b + 6c = 6 \\end{cases}$.</p><p>Giải hệ thu được $a = \\dfrac{17}{14}$, $ b = \\dfrac{37}{14}$, $ c = -\\dfrac{41}{14}$.</p><p>Tính $T = 5a + 50b + 500c = -\\dfrac{18565}{14}$, suy ra $\\dfrac{T}{1000} \\approx -1{,}3$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q02",
-        "family_title": "Trong không gian với hệ trục toạ độ $Oxyz $ cho đ...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "Trong không gian với hệ trục toạ độ $Oxyz $ cho đ...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 7,
-            "family_title": "Trong không gian với hệ trục toạ độ $Oxyz $ cho đ...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ]
-    },
-    {
-        "id": 1251819,
-        "family_id": 1251819,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(5;-4;-1\\right)$ và mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ sao cho $\\mathrm{d}\\left(B,\\left(P\\right)\\right) = 2\\mathrm{d}\\left(A,\\left(P\\right)\\right)$. Biết rằng, mặt phẳng $\\left(P\\right)$ có dạng $ ax + 7y + cz + d = 0 $ với $ c \\neq 0 $. Tính giá trị của biểu thức $ M = 25\\left(a+c+d\\right)$.",
-        "options": [],
-        "correct_option": "-200",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ nên phương trình của $\\left(P\\right)$ không chứa $ x$ và không có hệ số tự do.</p><p>Do đó, từ dạng $ax + 7y + cz + d = 0 $, ta suy ra $ a = 0 $ và $ d = 0$.</p><p>Mặt phẳng $\\left(P\\right)$ có phương trình là $ 7y + cz = 0$.</p><p>Khoảng cách từ điểm $A\\left(1;2;3\\right)$ đến mặt phẳng $\\left(P\\right)$ là.</p><p>$\\mathrm{d}\\left(A,\\left(P\\right)\\right) = \\dfrac{|7 \\cdot 2 + c \\cdot 3|}{\\sqrt{7^2 + c^2}} = \\dfrac{|14 + 3c|}{\\sqrt{49 + c^2}}$.</p><p>Khoảng cách từ điểm $B\\left(5;-4;-1\\right)$ đến mặt phẳng $\\left(P\\right)$ là.</p><p>$\\mathrm{d}\\left(B,\\left(P\\right)\\right) = \\dfrac{|7 \\cdot \\left(-4\\right) + c \\cdot \\left(-1\\right)|}{\\sqrt{7^2 + c^2}} = \\dfrac{|-28 - c|}{\\sqrt{49 + c^2}}$.</p><p>Theo giả thiết, ta có $\\mathrm{d}\\left(B,\\left(P\\right)\\right) = 2\\mathrm{d}\\left(A,\\left(P\\right)\\right)$.</p><p>Suy ra.</p><p>$\\dfrac{|-28 - c|}{\\sqrt{49 + c^2}} = 2\\dfrac{|14 + 3c|}{\\sqrt{49 + c^2}} \\Leftrightarrow |-28 - c| = |28 + 6c|$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}-28 - c = 28 + 6c\\\\-28 - c = -28 - 6c\\end{array} \\end{aligned}\\right$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}7c = -56\\\\5c = 0\\end{array} \\end{aligned}\\right$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}c = -8\\\\c = 0\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Vì $c \\neq 0 $ nên nhận $ c = -8$.</p><p>Khi đó, ta có $a = 0 $, $ c = -8 $, $ d = 0$.</p><p>Giá trị của biểu thức cần tìm là $M = 25\\left(a + c + d\\right) = 25\\left(0 - 8 + 0\\right) = -200$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q03",
-        "family_title": "$, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "$, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 8,
-            "family_title": "$, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ]
+        "cluster_order": 2,
+        "family_order": 3
     },
     {
         "id": 1251820,
@@ -969,8 +596,8 @@
         "correct_option": "1",
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{1} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 \\Leftrightarrow x + \\dfrac{1}{b}y + \\dfrac{1}{c}z - 1 = 0$.</p><p>Do $\\left(ABC\\right) \\perp \\left(P\\right): y - z + 1 = 0 $ nên $ 1\\cdot 0 + \\dfrac{1}{b}\\cdot 1 + \\dfrac{1}{c}\\left(-1\\right) = 0 \\Leftrightarrow b = c $ ($ b, c > 0$ ).</p><p>Theo giả thiết $d\\left(O, \\left(ABC\\right)\\right) = \\dfrac{1}{\\sqrt{1 + \\frac{1}{b^2} + \\frac{1}{c^2}}} = \\dfrac{1}{3} \\Leftrightarrow 1 + \\dfrac{2}{b^2} = 9 \\Leftrightarrow b^2 = \\dfrac{1}{4} \\Rightarrow b = c = \\dfrac{1}{2}$.</p><p>Vậy $b + c = \\dfrac{1}{2} + \\dfrac{1}{2} = 1$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q04",
-        "family_title": "$, cho các điểm $ A\\left(1;0;0\\right)$, $ B\\left(...",
+        "family_key": "14.8|DOANCHAN|1251820",
+        "family_title": "Trong không gian $Oxyz $, cho các điểm $ A\\left(1;0;0\\right)$...",
         "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "family_label": "$, cho các điểm $ A\\left(1;0;0\\right)$, $ B\\left(...",
         "source_type": "docx",
@@ -981,8 +608,8 @@
             "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
             "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
         },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "pedagogical_hints": [
             {
@@ -997,56 +624,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
             }
-        ]
-    },
-    {
-        "id": 1251821,
-        "family_id": 1251821,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(4;6;6\\right)$, $ C\\left(5;6;2\\right)$, $ D\\left(7;2;14\\right)$ và điểm $ M\\left(a;b;c\\right)$ thỏa mãn $ MA=3 $, $ MB=6 $, $ MC=5 $, $ MD=13 $. Khoảng cách từ điểm $ M $ đến điểm $ O$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
-        "options": [],
-        "correct_option": "3,46",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ $MA = 3 $, $ MB = 6 $, $ MC = 5 $, $ MD = 13 $, đặt $ M\\left(a; b; c\\right)$ ta có:</p><p>$\\left(1\\right)\\; \\left(a-4\\right)^2 + \\left(b-1\\right)^2 + c^2 = 9 $, $\\left(2\\right)\\; \\left(a-4\\right)^2 + \\left(b-6\\right)^2 + \\left(c-6\\right)^2 = 36$,.</p><p>$\\left(3\\right)\\; \\left(a-5\\right)^2 + \\left(b-6\\right)^2 + \\left(c-2\\right)^2 = 25 $, $\\left(4\\right)\\; \\left(a-7\\right)^2 + \\left(b-2\\right)^2 + \\left(c-14\\right)^2 = 169$.</p><p>Trừ vế theo vế từng cặp $\\left(2\\right)-\\left(1\\right)$, $\\left(3\\right)-\\left(2\\right)$ và $\\left(4\\right)-\\left(1\\right)$ thu được hệ tuyến tính: $ 5b + 6c = 22 $, $ a - 4c = -6 $, $ 3a + b + 14c = 36$.</p><p>Giải hệ được $a = 2, b = 2, c = 2 $, suy ra $ OM = \\sqrt{2^2 + 2^2 + 2^2} = 2\\sqrt{3} \\approx 3{,}46$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q05",
-        "family_title": "$, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "$, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-            "sourceQuestionNumber": 12,
-            "family_title": "$, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 20
     },
     {
         "id": 1251822,
@@ -1067,8 +647,8 @@
         "correct_option": "1,86",
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đặt $OA = a > 0 $, khi đó $ b = a + 2 $ và $ c = a + 4 $. Phương trình $\\left(ABC\\right): \\dfrac{x}{a} + \\dfrac{y}{a+2} + \\dfrac{z}{a+4} = 1$.</p><p>Vì $M\\left(2; -2; 3\\right) \\in \\left(ABC\\right)$ nên $\\dfrac{2}{a} - \\dfrac{2}{a+2} + \\dfrac{3}{a+4} = 1 \\Leftrightarrow \\left(a-2\\right)\\left(a^2+5a+8\\right) = 0 \\Leftrightarrow a = 2 $ (do $ a > 0$ ).</p><p>Suy ra $b = 4, c = 6 $ và $\\left(ABC\\right): 6x + 3y + 2z - 12 = 0$.</p><p>Vậy $d\\left(K, \\left(ABC\\right)\\right) = \\dfrac{|6\\cdot 2 + 3\\cdot 5 + 2\\left(-1\\right) - 12|}{\\sqrt{6^2 + 3^2 + 2^2}} = \\dfrac{13}{7} \\approx 1{,}86$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q06",
-        "family_title": "$, cho ba điểm $ A\\left(a;0;0\\right), B\\left(0;b...",
+        "family_key": "14.8|DOANCHAN|1251822",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho ba điểm...",
         "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "family_label": "$, cho ba điểm $ A\\left(a;0;0\\right), B\\left(0;b...",
         "source_type": "docx",
@@ -1079,8 +659,8 @@
             "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
             "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
         },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "pedagogical_hints": [
             {
@@ -1095,56 +675,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
             }
-        ]
-    },
-    {
-        "id": 1251823,
-        "family_id": 1251823,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, tập hợp các điểm $ M\\left(a; b; c\\right)$ thỏa mãn $\\left|a\\right| + \\left|b\\right| + \\left|c\\right| \\le 6 $ là khối đa diện $\\left(H\\right)$. Thể tích của khối đa diện $\\left(H\\right)$ bằng bao nhiêu?",
-        "options": [],
-        "correct_option": "288",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập hợp $\\left|x\\right| + \\left|y\\right| + \\left|z\\right| \\le 6 $ gồm $ 8 $ góc phần tám đối xứng nhau qua ba mặt phẳng tọa độ; ở mỗi góc phần tám (chẳng hạn $ x, y, z \\ge 0 $ ) tạo thành một tứ diện vuông giới hạn bởi $ x + y + z = 6$.</p><p>Thể tích phần khối ở góc phần tám thứ nhất là $V_1 = \\dfrac{1}{6}\\cdot 6\\cdot 6\\cdot 6 = 36$.</p><p>Vậy tổng thể tích khối bát diện đều $\\left(H\\right)$ là $ V = 8V_1 = 8\\cdot 36 = 288$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q07",
-        "family_title": "$, tập hợp các điểm $ M\\left(a; b; c\\right)$ thỏa...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "$, tập hợp các điểm $ M\\left(a; b; c\\right)$ thỏa...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 41,
-            "family_title": "$, tập hợp các điểm $ M\\left(a; b; c\\right)$ thỏa...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 22
     },
     {
         "id": 1251824,
@@ -1165,8 +698,8 @@
         "correct_option": "-1,25",
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi đoạn chắn trên $Ox, Oy, Oz $ là $ m, m, 2m $ ($ m > 0 $), phương trình $(\\alpha): \\dfrac{x}{m} + \\dfrac{y}{m} + \\dfrac{z}{2m} = 1$.</p><p>Thay $M(1;-3;8)$ được $\\dfrac{1 - 3 + 4}{m} = 1 \\Rightarrow m = 2$.</p><p>Khi đó $(\\alpha): 2x + 2y + z - 4 = 0 \\Rightarrow S = \\dfrac{2+2+1}{-4} = -1{,}25$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q08",
-        "family_title": "$, cho mặt phẳng $(\\alpha)$ đi qua $ M(1;-3;8)$ v...",
+        "family_key": "14.8|DOANCHAN|1251824",
+        "family_title": "Trong không gian $Oxyz $, cho mặt phẳng $(\\alpha)$ đi qua...",
         "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "family_label": "$, cho mặt phẳng $(\\alpha)$ đi qua $ M(1;-3;8)$ v...",
         "source_type": "pdf_curated",
@@ -1177,8 +710,8 @@
             "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
             "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
         },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "pedagogical_hints": [
             {
@@ -1193,7 +726,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 24
     },
     {
         "id": 1251825,
@@ -1214,8 +749,8 @@
         "correct_option": "2",
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $B(b;0;0), C(0;c;0)$ ($ bc \\neq 0 $). Mặt phẳng $(ABC): \\dfrac{x}{b} + \\dfrac{y}{c} + \\dfrac{z}{4} = 1$.</p><p>Do $M \\in (ABC)$ nên $\\dfrac{2}{b} + \\dfrac{1}{c} = \\dfrac{1}{4}$, kết hợp $ S_{\\triangle OBC} = \\dfrac{1}{2}|bc| = 1 \\Leftrightarrow |bc| = 2$.</p><p>Với $bc = 2 $: $ 2b^2 - b + 8 = 0 $ (vô nghiệm). Với $ bc = -2 $: $ 2b^2 + b - 8 = 0 $ có $ 2 $ nghiệm $ b \\neq 0 $. Vậy có $ 2$ mặt phẳng.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q09",
-        "family_title": "$, có bao nhiêu mặt phẳng đi qua hai điểm $ M(2;1...",
+        "family_key": "14.8|DOANCHAN|1251825",
+        "family_title": "Trong không gian $Oxyz $, có bao nhiêu mặt phẳng đi qua hai điểm...",
         "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "family_label": "$, có bao nhiêu mặt phẳng đi qua hai điểm $ M(2;1...",
         "source_type": "pdf_curated",
@@ -1226,8 +761,8 @@
             "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
             "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
         },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "pedagogical_hints": [
             {
@@ -1242,105 +777,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
             }
-        ]
-    },
-    {
-        "id": 1251826,
-        "family_id": 1251826,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ M(1;1;2)$. Hỏi có bao nhiêu mặt phẳng $(P)$ đi qua $ M $ và cắt các trục $ Ox, Oy, Oz $ lần lượt tại các điểm $ A, B, C $ sao cho $ OA = OB = OC \\neq 0$?",
-        "options": [],
-        "correct_option": "3",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $A(a;0;0), B(0;b;0), C(0;0;c)$ với $|a| = |b| = |c| = k > 0$.</p><p>Xét $4 $ bộ dấu $(\\pm 1; \\pm 1; \\pm 1)$ khi thay $ M(1;1;2)$ vào $\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1 $: bộ $(+,+,-)$ cho $ 1+1-2=0 $ (loại), còn lại $ 3 $ bộ cho $ k = 4, 2, 2$ thỏa mãn.</p><p>Vậy có $3$ mặt phẳng.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q10",
-        "family_title": "$, cho điểm $ M(1;1;2)$. Hỏi có bao nhiêu mặt phẳ...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "$, cho điểm $ M(1;1;2)$. Hỏi có bao nhiêu mặt phẳ...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 39,
-            "family_title": "$, cho điểm $ M(1;1;2)$. Hỏi có bao nhiêu mặt phẳ...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ]
-    },
-    {
-        "id": 1251827,
-        "family_id": 1251827,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho điểm $ M(3;-4;5)$. Hỏi có bao nhiêu mặt phẳng $(P)$ đi qua $ M $ và cắt các trục $ Ox, Oy, Oz $ lần lượt tại các điểm $ A, B, C $ sao cho $ 2OA = OB = OC \\neq 0$?",
-        "options": [],
-        "correct_option": "4",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đặt $|a| = k > 0 $, $|b| = |c| = 2k $. Phương trình $(P): \\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Thay $M(3;-4;5)$ với $ 4 $ bộ dấu độc lập cho $\\pm 6 \\mp 4 \\pm 5 \\in \\{7, -3, 15, -5\\}$, cả $ 4 $ giá trị đều khác $ 0$.</p><p>Vậy có $4$ mặt phẳng thỏa mãn.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q11",
-        "family_title": "$, cho điểm $ M(3;-4;5)$. Hỏi có bao nhiêu mặt ph...",
-        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "family_label": "$, cho điểm $ M(3;-4;5)$. Hỏi có bao nhiêu mặt ph...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 40,
-            "family_title": "$, cho điểm $ M(3;-4;5)$. Hỏi có bao nhiêu mặt ph...",
-            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
-        },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
-        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
-            }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 25
     },
     {
         "id": 1251828,
@@ -1361,8 +800,8 @@
         "correct_option": "-9",
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Do đi qua $A(1;1;1)$ và $ B(0;-2;2)$ nên $ c = 3b + 1 $ và $ d = -4b - 2$.</p><p>Mặt phẳng cắt $Ox, Oy $ tại hai điểm khác $ O $ cách đều $ O $ khi và chỉ khi $|b| = 1 \\Rightarrow b_1 = 1, b_2 = -1$.</p><p>Tương ứng $c_1 = 4, c_2 = -2 \\Rightarrow T = 1(-1) + 4(-2) = -9$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q12",
-        "family_title": "Biết rằng trong không gian $Oxyz $, có hai mặt ph...",
+        "family_key": "14.8|DOANCHAN|1251828",
+        "family_title": "Biết rằng trong không gian $Oxyz $, có hai mặt phẳng $(P)$ và...",
         "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "family_label": "Biết rằng trong không gian $Oxyz $, có hai mặt ph...",
         "source_type": "pdf_curated",
@@ -1373,8 +812,8 @@
             "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
             "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
         },
-        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
-        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_key": "14.8|DOANCHAN|doan_chan_nang_cao",
+        "cluster_title": "Mặt phẳng đoạn chắn nâng cao: trực tâm, tỉ lệ & diện tích",
         "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
         "pedagogical_hints": [
             {
@@ -1389,7 +828,9 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 28
     },
     {
         "id": 1251829,
@@ -1415,8 +856,8 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $H $ là hình chiếu vuông góc của $ A\\left(1; -2; 3\\right)$ lên trục $ Oy $, suy ra $ H\\left(0; -2; 0\\right)$.</p><p>Với mọi mặt phẳng $\\left(P\\right)$ chứa trục $ Oy $, ta có $ d\\left(A, \\left(P\\right)\\right) \\le AH $. Khoảng cách lớn nhất bằng $ AH $ đạt được khi $\\left(P\\right) \\perp AH$.</p><p>Vậy mặt phẳng $\\left(P\\right)$ nhận $\\overrightarrow{HA} = \\left(1; 0; 3\\right)$ làm một VTPT.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_khoang_cach_tn__q01",
-        "family_title": "$, cho điểm $ A\\left(1; -2; 3\\right)$. Gọi $\\left...",
+        "family_key": "14.8|TOIUU|1251829",
+        "family_title": "Trong không gian với hệ tọa độ $Oxyz $, cho điểm...",
         "family_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
         "family_label": "$, cho điểm $ A\\left(1; -2; 3\\right)$. Gọi $\\left...",
         "source_type": "pdf_curated",
@@ -1441,9 +882,11 @@
                 "content": "Xác định đúng hình chiếu vuông góc lên trục tọa độ trước khi tính vectơ pháp tuyến."
             }
         ],
-        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_tn",
-        "cluster_title": "Tìm mặt phẳng đạt cực trị khoảng cách (TN)",
-        "cluster_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất."
+        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_mp_quay",
+        "cluster_title": "Cực trị khoảng cách từ điểm đến mặt phẳng quay",
+        "cluster_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
+        "cluster_order": 3,
+        "family_order": 29
     },
     {
         "id": 1251830,
@@ -1461,16 +904,16 @@
         "difficulty": "VD",
         "question_text": "Trong không gian $Oxyz $, cho điểm $ A(3;2;3)$. Viết phương trình mặt phẳng $(P)$ đi qua $ A $ sao cho khoảng cách từ gốc tọa độ $ O $ đến $(P)$ đạt giá trị lớn nhất.",
         "options": [
-            "$x + y + 2z - 12 = 0$.",
-            "$2x + y + 3z - 19 = 0$.",
-            "$3x + 2y + 3z - 22 = 0$.",
-            "$3x - 2y + 3z - 14 = 0$."
+            "A. $x + y + 2z - 12 = 0$.",
+            "B. $2x + y + 3z - 19 = 0$.",
+            "C. $3x + 2y + 3z - 22 = 0$.",
+            "D. $3x - 2y + 3z - 14 = 0$."
         ],
         "correct_option": 2,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Với mọi mặt phẳng $(P)$ đi qua $ A $, ta luôn có $ d(O, (P)) \\le OA$.</p><p>Dấu bằng xảy ra khi và chỉ khi $OA \\perp (P)$, tức $(P)$ nhận $\\overrightarrow{OA} = (3;2;3)$ làm vectơ pháp tuyến.</p><p>Phương trình $(P): 3(x-3) + 2(y-2) + 3(z-3) = 0 \\Leftrightarrow 3x + 2y + 3z - 22 = 0$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_khoang_cach_tn__q02",
-        "family_title": "$, cho điểm $ A(3;2;3)$. Viết phương trình mặt ph...",
+        "family_key": "14.8|TOIUU|1251830",
+        "family_title": "Trong không gian $Oxyz $, cho điểm $ A(3;2;3)$. Viết phương trìn...",
         "family_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
         "family_label": "$, cho điểm $ A(3;2;3)$. Viết phương trình mặt ph...",
         "source_type": "pdf_curated",
@@ -1481,8 +924,8 @@
             "family_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
             "cluster_title": "Tìm mặt phẳng đạt cực trị khoảng cách (TN)"
         },
-        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_tn",
-        "cluster_title": "Tìm mặt phẳng đạt cực trị khoảng cách (TN)",
+        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_mp_quay",
+        "cluster_title": "Cực trị khoảng cách từ điểm đến mặt phẳng quay",
         "cluster_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
         "pedagogical_hints": [
             {
@@ -1497,7 +940,315 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Xác định đúng hình chiếu vuông góc lên trục tọa độ trước khi tính vectơ pháp tuyến."
             }
-        ]
+        ],
+        "cluster_order": 3,
+        "family_order": 30
+    },
+    {
+        "id": 1251807,
+        "family_id": 1251807,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(P\\right)$ là mặt phẳng đi qua $ M $ và cách gốc tọa độ một khoảng lớn nhất. Biết mặt phẳng $\\left(P\\right)$ cắt $ Ox $, $ Oy $, $ Oz $ lần lượt tại ba điểm $ A $, $ B $, $ C $. Thể tích tứ diện $ OABC$ bằng bao nhiêu?",
+        "options": [],
+        "correct_option": "450",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ đi qua $ M $ và cách gốc tọa độ $ O $ một khoảng lớn nhất khi và chỉ khi $\\left(P\\right)$ vuông góc với đường thẳng $ OM $ tại $ M$.</p><p>Khi đó, mặt phẳng $\\left(P\\right)$ nhận vectơ $\\overrightarrow{OM} = \\left(1; -2; -5\\right)$ làm một vectơ pháp tuyến.</p><p>Phương trình mặt phẳng $\\left(P\\right)$ là:</p><p>$1\\left(x - 1\\right) - 2\\left(y + 2\\right) - 5\\left(z + 5\\right) = 0 \\Leftrightarrow x - 2y - 5z - 30 = 0$.</p><p>Tọa độ giao điểm của $\\left(P\\right)$ với các trục tọa độ $ Ox, Oy, Oz$ lần lượt là:</p><p>• Cho $y = 0, z = 0 \\Rightarrow x = 30 \\Rightarrow A\\left(30; 0; 0\\right) \\Rightarrow OA = 30$.</p><p>• Cho $x = 0, z = 0 \\Rightarrow -2y = 30 \\Rightarrow y = -15 \\Rightarrow B\\left(0; -15; 0\\right) \\Rightarrow OB = 15$.</p><p>• Cho $x = 0, y = 0 \\Rightarrow -5z = 30 \\Rightarrow z = -6 \\Rightarrow C\\left(0; 0; -6\\right) \\Rightarrow OC = 6$.</p><p>Tứ diện $OABC $ có $ OA, OB, OC $ đôi một vuông góc tại $ O$ nên thể tích của nó là:</p><p>$V = \\dfrac{1}{6} OA \\cdot OB \\cdot OC = \\dfrac{1}{6} \\cdot 30 \\cdot 15 \\cdot 6 = 450$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251807",
+        "family_title": "Trong không gian $Oxyz $, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 5,
+            "family_title": "$, cho điểm $ M\\left(1;-2;-5\\right)$. Gọi $\\left(...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_mp_quay",
+        "cluster_title": "Cực trị khoảng cách từ điểm đến mặt phẳng quay",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 7
+    },
+    {
+        "id": 1251819,
+        "family_id": 1251819,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(5;-4;-1\\right)$ và mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ sao cho $\\mathrm{d}\\left(B,\\left(P\\right)\\right) = 2\\mathrm{d}\\left(A,\\left(P\\right)\\right)$. Biết rằng, mặt phẳng $\\left(P\\right)$ có dạng $ ax + 7y + cz + d = 0 $ với $ c \\neq 0 $. Tính giá trị của biểu thức $ M = 25\\left(a+c+d\\right)$.",
+        "options": [],
+        "correct_option": "-200",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Vì mặt phẳng $\\left(P\\right)$ chứa trục $ Ox $ nên phương trình của $\\left(P\\right)$ không chứa $ x$ và không có hệ số tự do.</p><p>Do đó, từ dạng $ax + 7y + cz + d = 0 $, ta suy ra $ a = 0 $ và $ d = 0$.</p><p>Mặt phẳng $\\left(P\\right)$ có phương trình là $ 7y + cz = 0$.</p><p>Khoảng cách từ điểm $A\\left(1;2;3\\right)$ đến mặt phẳng $\\left(P\\right)$ là.</p><p>$\\mathrm{d}\\left(A,\\left(P\\right)\\right) = \\dfrac{|7 \\cdot 2 + c \\cdot 3|}{\\sqrt{7^2 + c^2}} = \\dfrac{|14 + 3c|}{\\sqrt{49 + c^2}}$.</p><p>Khoảng cách từ điểm $B\\left(5;-4;-1\\right)$ đến mặt phẳng $\\left(P\\right)$ là.</p><p>$\\mathrm{d}\\left(B,\\left(P\\right)\\right) = \\dfrac{|7 \\cdot \\left(-4\\right) + c \\cdot \\left(-1\\right)|}{\\sqrt{7^2 + c^2}} = \\dfrac{|-28 - c|}{\\sqrt{49 + c^2}}$.</p><p>Theo giả thiết, ta có $\\mathrm{d}\\left(B,\\left(P\\right)\\right) = 2\\mathrm{d}\\left(A,\\left(P\\right)\\right)$.</p><p>Suy ra.</p><p>$\\dfrac{|-28 - c|}{\\sqrt{49 + c^2}} = 2\\dfrac{|14 + 3c|}{\\sqrt{49 + c^2}} \\Leftrightarrow |-28 - c| = |28 + 6c|$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}-28 - c = 28 + 6c\\\\-28 - c = -28 - 6c\\end{array} \\end{aligned}\\right$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}7c = -56\\\\5c = 0\\end{array} \\end{aligned}\\right$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}c = -8\\\\c = 0\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Vì $c \\neq 0 $ nên nhận $ c = -8$.</p><p>Khi đó, ta có $a = 0 $, $ c = -8 $, $ d = 0$.</p><p>Giá trị của biểu thức cần tìm là $M = 25\\left(a + c + d\\right) = 25\\left(0 - 8 + 0\\right) = -200$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251819",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A\\left(1;2;3\\right)$...",
+        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+        "family_label": "$, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 8,
+            "family_title": "$, cho hai điểm $ A\\left(1;2;3\\right)$, $ B\\left(...",
+            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_mp_quay",
+        "cluster_title": "Cực trị khoảng cách từ điểm đến mặt phẳng quay",
+        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 19
+    },
+    {
+        "id": 1251810,
+        "family_id": 1251810,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VDC",
+        "question_text": "Trong không gian $Oxyz $, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng $\\left(P\\right): \\left(m - 1\\right)x + y + mz - 1 = 0 $, với $ m $ là tham số. Tìm $ m $ để khoảng cách từ điểm $ A $ đến mặt phẳng $\\left(P\\right)$ lớn nhất.",
+        "options": [],
+        "correct_option": "5",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Khoảng cách từ $A\\left(1; 1; 2\\right)$ đến $\\left(P\\right)$ là $ d\\left(A, \\left(P\\right)\\right) = \\dfrac{\\left|m - 1 + 1 + 2m - 1\\right|}{\\sqrt{\\left(m - 1\\right)^2 + 1 + m^2}} = \\dfrac{\\left|3m - 1\\right|}{\\sqrt{2\\left(m^2 - m + 1\\right)}}$.</p><p>Xét hàm $f\\left(m\\right) = \\dfrac{\\left(3m - 1\\right)^2}{2\\left(m^2 - m + 1\\right)}$ trên $\\mathbb{R}$, có đạo hàm $ f'\\left(m\\right) = \\dfrac{\\left(5 - m\\right)\\left(3m - 1\\right)}{2\\left(m^2 - m + 1\\right)^2}$.</p><p>Lập bảng biến thiên thấy $f\\left(m\\right)$ đạt giá trị lớn nhất bằng $\\dfrac{14}{3}$ tại $ m = 5 $, nên khoảng cách đạt lớn nhất khi $ m = 5$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251810",
+        "family_title": "Trong không gian $Oxyz $, cho điểm $ A\\left(1; 1; 2\\right)$ và m...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 45,
+            "family_title": "$, cho điểm $ A\\left(1; 1; 2\\right)$ và mặt phẳng...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_mp_quay",
+        "cluster_title": "Cực trị khoảng cách từ điểm đến mặt phẳng quay",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 10
+    },
+    {
+        "id": 1251816,
+        "family_id": 1251816,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VDC",
+        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt phẳng $(P): ax + by + cz + 46 = 0 $. Biết rằng khoảng cách từ $ A, B $ đến mặt phẳng $(P)$ lần lượt bằng $ 6 $ và $ 3 $. Tính giá trị của biểu thức $ T = a + b + c$.",
+        "options": [],
+        "correct_option": "-6",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $AB = \\sqrt{2^2 + 2^2 + (-1)^2} = 3 = |d(A,(P)) - d(B,(P))|$.</p><p>Suy ra $AB \\perp (P)$, $ A, B $ nằm cùng phía đối với $(P)$ và $(a;b;c) = k\\overrightarrow{AB} = (2k; 2k; -k)$.</p><p>Từ $d(A,(P)) = 2d(B,(P))$ suy ra $ 5k + 46 = 2(14k + 46) \\Rightarrow k = -2 \\Rightarrow (a;b;c) = (-4;-4;2) \\Rightarrow T = -6$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251816",
+        "family_title": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt p...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 47,
+            "family_title": "$, cho hai điểm $ A(1;2;1)$, $ B(3;4;0)$ và mặt p...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_mp_quay",
+        "cluster_title": "Cực trị khoảng cách từ điểm đến mặt phẳng quay",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 3,
+        "family_order": 16
+    },
+    {
+        "id": 1251809,
+        "family_id": 1251809,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\left(0; n; 0\\right)$, $ P\\left(0; 0; p\\right)$ với $ m, n, p $ là các số thực dương thỏa mãn $ m^2 + n^2 + p^2 = 3 $. Tìm giá trị lớn nhất của khoảng cách từ $ O $ đến mặt phẳng $\\left(MNP\\right)$ (làm tròn kết quả đến hàng phần trăm).",
+        "options": [],
+        "correct_option": "0,58",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình $\\left(MNP\\right)$ theo đoạn chắn là $\\dfrac{x}{m} + \\dfrac{y}{n} + \\dfrac{z}{p} = 1 $, suy ra $ d\\left(O, \\left(MNP\\right)\\right) = \\dfrac{1}{\\sqrt{\\frac{1}{m^2} + \\frac{1}{n^2} + \\frac{1}{p^2}}}$.</p><p>Áp dụng bất đẳng thức Cauchy-Schwarz: $\\left(m^2 + n^2 + p^2\\right)\\left(\\dfrac{1}{m^2} + \\dfrac{1}{n^2} + \\dfrac{1}{p^2}\\right) \\ge \\left(1 + 1 + 1\\right)^2 = 9 \\Rightarrow \\dfrac{1}{m^2} + \\dfrac{1}{n^2} + \\dfrac{1}{p^2} \\ge \\dfrac{9}{3} = 3$.</p><p>Suy ra $d\\left(O, \\left(MNP\\right)\\right) \\le \\dfrac{1}{\\sqrt{3}} \\approx 0{,}58 $ (dấu bằng đạt khi $ m = n = p = 1$ ).</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251809",
+        "family_title": "Trong không gian $Oxyz $, cho các điểm $ M\\left(m; 0; 0\\right)$...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\lef...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 44,
+            "family_title": "$, cho các điểm $ M\\left(m; 0; 0\\right)$, $ N\\lef...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_doan_chan",
+        "cluster_title": "Cực trị mặt phẳng đoạn chắn",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 9
+    },
+    {
+        "id": 1251811,
+        "family_id": 1251811,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left(0; b; 0\\right)$, $ C\\left(0; 0; c\\right)$ với $ a, b, c $ là các số thực khác $ 0 $ thỏa mãn $\\dfrac{2}{a} - \\dfrac{2}{b} + \\dfrac{1}{c} = 1 $. Tìm giá trị lớn nhất của khoảng cách từ gốc tọa độ $ O $ đến mặt phẳng $\\left(ABC\\right)$.",
+        "options": [],
+        "correct_option": "3",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Phương trình mặt phẳng $\\left(ABC\\right)$ theo đoạn chắn là $\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1$.</p><p>Vì $\\dfrac{2}{a} + \\dfrac{-2}{b} + \\dfrac{1}{c} = 1 $ nên mặt phẳng $\\left(ABC\\right)$ luôn đi qua điểm cố định $ I\\left(2; -2; 1\\right)$.</p><p>Khi đó $d\\left(O, \\left(ABC\\right)\\right) \\le OI = \\sqrt{2^2 + \\left(-2\\right)^2 + 1^2} = 3 $, dấu bằng xảy ra khi $\\left(ABC\\right) \\perp OI $ tại $ I$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TOIUU|1251811",
+        "family_title": "Trong không gian $Oxyz $, cho ba điểm $ A\\left(a; 0; 0\\right)$...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left...",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 42,
+            "family_title": "$, cho ba điểm $ A\\left(a; 0; 0\\right)$, $ B\\left...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
+        },
+        "cluster_key": "14.8|TOIUU|cuc_tri_doan_chan",
+        "cluster_title": "Cực trị mặt phẳng đoạn chắn",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
+            }
+        ],
+        "cluster_order": 4,
+        "family_order": 11
     },
     {
         "id": 1251831,
@@ -1515,16 +1266,16 @@
         "difficulty": "VDC",
         "question_text": "Trong không gian $Oxyz $, cho các điểm $ A(a;0;0)$, $ B(0;b;0)$, $ C(0;0;c)$ ($ abc \\neq 0 $) thỏa mãn $\\dfrac{1}{a} + \\dfrac{1}{b} + \\dfrac{1}{c} = 2 $ và điểm $ I(0;1;0)$. Giá trị lớn nhất của khoảng cách từ $ I $ đến mặt phẳng $(ABC)$ bằng bao nhiêu?",
         "options": [
-            "$\\sqrt{3}$.",
-            "$\\dfrac{\\sqrt{3}}{2}$.",
-            "$\\dfrac{\\sqrt{2}}{2}$.",
-            "$\\sqrt{2}$."
+            "A. $\\sqrt{3}$.",
+            "B. $\\dfrac{\\sqrt{3}}{2}$.",
+            "C. $\\dfrac{\\sqrt{2}}{2}$.",
+            "D. $\\sqrt{2}$."
         ],
         "correct_option": 1,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $(ABC): \\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1 $. Do $\\dfrac{1}{2a} + \\dfrac{1}{2b} + \\dfrac{1}{2c} = 1 $ nên $(ABC)$ luôn đi qua điểm cố định $ K\\left(\\dfrac{1}{2}; \\dfrac{1}{2}; \\dfrac{1}{2}\\right)$.</p><p>Do đó $d(I, (ABC)) \\le IK = \\sqrt{\\left(\\dfrac{1}{2}\\right)^2 + \\left(-\\dfrac{1}{2}\\right)^2 + \\left(\\dfrac{1}{2}\\right)^2} = \\dfrac{\\sqrt{3}}{2}$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TOIUU|cuc_tri_khoang_cach_tn__q03",
-        "family_title": "$, cho các điểm $ A(a;0;0)$, $ B(0;b;0)$, $ C(0;0...",
+        "family_key": "14.8|TOIUU|1251831",
+        "family_title": "Trong không gian $Oxyz $, cho các điểm $ A(a;0;0)$, $ B(0;b;0)$...",
         "family_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
         "family_label": "$, cho các điểm $ A(a;0;0)$, $ B(0;b;0)$, $ C(0;0...",
         "source_type": "pdf_curated",
@@ -1535,8 +1286,8 @@
             "family_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
             "cluster_title": "Tìm mặt phẳng đạt cực trị khoảng cách (TN)"
         },
-        "cluster_key": "14.8|TOIUU|cuc_tri_khoang_cach_tn",
-        "cluster_title": "Tìm mặt phẳng đạt cực trị khoảng cách (TN)",
+        "cluster_key": "14.8|TOIUU|cuc_tri_doan_chan",
+        "cluster_title": "Cực trị mặt phẳng đoạn chắn",
         "cluster_description": "Dùng bất đẳng thức khoảng cách hoặc tính chất hình chiếu vuông góc để xác định VTPT đạt giá trị lớn nhất.",
         "pedagogical_hints": [
             {
@@ -1551,11 +1302,13 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Xác định đúng hình chiếu vuông góc lên trục tọa độ trước khi tính vectơ pháp tuyến."
             }
-        ]
+        ],
+        "cluster_order": 4,
+        "family_order": 31
     },
     {
-        "id": 1251832,
-        "family_id": 1251832,
+        "id": 1251815,
+        "family_id": 1251815,
         "is_master": true,
         "variant_count": 0,
         "material_id": 12518,
@@ -1566,176 +1319,45 @@
         "topic_code": "14.8",
         "chuyen_de_id": 14,
         "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tính giá trị của $ 4S^2 $, với $ S $ là diện tích tam giác $ OAB$.",
+        "difficulty": "VDC",
+        "question_text": "Trong không gian $Oxyz $, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua $ M(1;2;3)$ và cắt các trục $ Ox, Oy, Oz $ lần lượt tại $ A, B, C $ khác $ O $ sao cho biểu thức $\\dfrac{1}{OA^2} + \\dfrac{1}{OB^2} + \\dfrac{1}{OC^2}$ đạt giá trị nhỏ nhất. Tính tỉ số $\\dfrac{d}{b}$.",
         "options": [],
-        "correct_option": "29",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\overrightarrow{OA} = (1;2;-1)$, $\\overrightarrow{OB} = (0;-2;3) \\Rightarrow [\\overrightarrow{OA}, \\overrightarrow{OB}] = (4;-3;-2)$.</p><p>$S = \\dfrac{1}{2}|[\\overrightarrow{OA}, \\overrightarrow{OB}]| = \\dfrac{\\sqrt{29}}{2} \\Rightarrow 4S^2 = 29$.</p>",
+        "correct_option": "-7",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $H $ là hình chiếu của $ O $ lên $(P)$. Ta có $\\dfrac{1}{OA^2}+\\dfrac{1}{OB^2}+\\dfrac{1}{OC^2} = \\dfrac{1}{OH^2} \\ge \\dfrac{1}{OM^2}$.</p><p>Dấu bằng xảy ra khi $H \\equiv M $, tức $(P)$ qua $ M(1;2;3)$ nhận $\\overrightarrow{OM}=(1;2;3)$ làm VTPT: $ x + 2y + 3z - 14 = 0$.</p><p>Suy ra $\\dfrac{d}{b} = \\dfrac{-14}{2} = -7$.</p>",
         "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl__q01",
-        "family_title": "$, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tín...",
-        "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-        "family_label": "$, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tín...",
+        "family_key": "14.8|TOIUU|1251815",
+        "family_title": "Trong không gian $Oxyz $, mặt phẳng $(P): ax + by + cz + d = 0 $...",
+        "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+        "family_label": "$, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua...",
         "source_type": "pdf_curated",
         "source_metadata": {
-            "fileName": "TTT-P1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 91,
-            "family_title": "$, cho hai điểm $ A(1;2;-1)$ và $ B(0;-2;3)$. Tín...",
-            "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-            "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích"
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 45,
+            "family_title": "$, mặt phẳng $(P): ax + by + cz + d = 0 $ đi qua...",
+            "family_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
+            "cluster_title": "Cực trị tổng khoảng cách, tổng bình phương & đoạn chắn"
         },
+        "cluster_key": "14.8|TOIUU|cuc_tri_doan_chan",
+        "cluster_title": "Cực trị mặt phẳng đoạn chắn",
+        "cluster_description": "Vận dụng bất đẳng thức Cauchy-Schwarz, điểm đối xứng, tâm tỉ cự hoặc hình chiếu vuông góc tìm min/max.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Sử dụng tích có hướng $[\\vec{u}, \\vec{v}]$ để tính diện tích tam giác/hình bình hành, chiều cao và thể tích khối tứ diện trong không gian $ Oxyz$."
+                "content": "Quy về mô hình hình học quen thuộc: phản xạ điểm đối xứng qua mặt phẳng cho tổng $MA + MB $, tâm tỉ cự cho $ MA^2 + MB^2 + kMC^2$, hoặc bất đẳng thức Cauchy-Schwarz cho tổ hợp tuyến tính khoảng cách."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "$S_{\\triangle ABC} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$ và $ V_{ABCD} = \\frac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}|$."
+                "content": "Nếu dùng hình chiếu $M $ của $ I $ lên $\\left(P\\right)$, sử dụng $\\overrightarrow{IM} = t\\overrightarrow{n}_P $ thay vào $\\left(P\\right)$ để tìm $ M$ mà không cần phương trình đường thẳng."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nhớ hệ số $\\frac{1}{2}$ cho diện tích tam giác và $\\frac{1}{6}$ cùng dấu giá trị tuyệt đối cho thể tích tứ diện."
+                "content": "Kiểm tra điều kiện cùng phía/khác phía của hai hay ba điểm trước khi phá dấu giá trị tuyệt đối trong bài toán khoảng cách."
             }
         ],
-        "cluster_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl",
-        "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích",
-        "cluster_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện."
-    },
-    {
-        "id": 1251833,
-        "family_id": 1251833,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2;1;3)$ và $ D(0;1;1)$. Tính thể tích khối tứ diện $ ABCD$.",
-        "options": [],
-        "correct_option": "4",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$\\overrightarrow{AB} = (1;2;3)$, $\\overrightarrow{AC} = (-3;3;3)$, $\\overrightarrow{AD} = (-1;3;1)$.</p><p>$[\\overrightarrow{AB}, \\overrightarrow{AC}] = (-3;-12;9)$.</p><p>$V_{ABCD} = \\dfrac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}| = \\dfrac{1}{6}|3 - 36 + 9| = 4$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl__q02",
-        "family_title": "$, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2...",
-        "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-        "family_label": "$, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "TTT-P1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 92,
-            "family_title": "$, cho bốn điểm $ A(1;-2;0)$, $ B(2;0;3)$, $ C(-2...",
-            "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-            "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích"
-        },
-        "cluster_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl",
-        "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích",
-        "cluster_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Sử dụng tích có hướng $[\\vec{u}, \\vec{v}]$ để tính diện tích tam giác/hình bình hành, chiều cao và thể tích khối tứ diện trong không gian $ Oxyz$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "$S_{\\triangle ABC} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$ và $ V_{ABCD} = \\frac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}|$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nhớ hệ số $\\frac{1}{2}$ cho diện tích tam giác và $\\frac{1}{6}$ cùng dấu giá trị tuyệt đối cho thể tích tứ diện."
-            }
-        ]
-    },
-    {
-        "id": 1251834,
-        "family_id": 1251834,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12518,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1408,
-        "topic_code": "14.8",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "VD",
-        "question_text": "Trong không gian $Oxyz $, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0;4;0)$, $ D(0;0;3)$. Tìm giá trị $ m > 0 $ để thể tích khối tứ diện $ ABCD $ bằng $ 8$.",
-        "options": [],
-        "correct_option": "6",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>$\\overrightarrow{BC} = (-2;4;0)$, $\\overrightarrow{BD} = (-2;0;3)$, $\\overrightarrow{BA} = (1;-2;m)$.</p><p>$[\\overrightarrow{BC}, \\overrightarrow{BD}] = (12;6;8)$.</p><p>$V_{ABCD} = \\dfrac{1}{6}|12\\cdot 1 + 6(-2) + 8m| = \\dfrac{|8m|}{6} = 8 \\xrightarrow{m>0} m = 6$.</p>",
-        "skill_tag": "Dạng 14.8",
-        "family_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl__q03",
-        "family_title": "$, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0...",
-        "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-        "family_label": "$, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0...",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "TTT-P1-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 93,
-            "family_title": "$, cho bốn điểm $ A(3;-2;m)$, $ B(2;0;0)$, $ C(0...",
-            "family_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-            "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích"
-        },
-        "cluster_key": "14.8|TICHCH|ung_dung_tich_co_huong_dgnl",
-        "cluster_title": "Ứng dụng tích có hướng tính diện tích và thể tích",
-        "cluster_description": "Dùng tích có hướng và tích hỗn tạp để tính diện tích tam giác, chiều cao và thể tích tứ diện.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Sử dụng tích có hướng $[\\vec{u}, \\vec{v}]$ để tính diện tích tam giác/hình bình hành, chiều cao và thể tích khối tứ diện trong không gian $ Oxyz$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "$S_{\\triangle ABC} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]|$ và $ V_{ABCD} = \\frac{1}{6}|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}|$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nhớ hệ số $\\frac{1}{2}$ cho diện tích tam giác và $\\frac{1}{6}$ cùng dấu giá trị tuyệt đối cho thể tích tứ diện."
-            }
-        ]
+        "cluster_order": 4,
+        "family_order": 15
     }
 ];
 
-    global.NHCH_DANG_13_8_VARIANTS = {
-    "1251801": [],
-    "1251802": [],
-    "1251803": [],
-    "1251804": [],
-    "1251805": [],
-    "1251806": [],
-    "1251807": [],
-    "1251808": [],
-    "1251809": [],
-    "1251810": [],
-    "1251811": [],
-    "1251812": [],
-    "1251813": [],
-    "1251814": [],
-    "1251815": [],
-    "1251816": [],
-    "1251817": [],
-    "1251818": [],
-    "1251819": [],
-    "1251820": [],
-    "1251821": [],
-    "1251822": [],
-    "1251823": [],
-    "1251824": [],
-    "1251825": [],
-    "1251826": [],
-    "1251827": [],
-    "1251828": [],
-    "1251829": [],
-    "1251830": [],
-    "1251831": [],
-    "1251832": [],
-    "1251833": [],
-    "1251834": []
-};
+    global.NHCH_DANG_13_8_VARIANTS = {};
 })(typeof window !== 'undefined' ? window : this);

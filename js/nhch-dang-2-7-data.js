@@ -40,7 +40,7 @@
             0,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = 3x^2 - 12$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 12 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 2\\\\x = -2\\cdot \\end{array} \\end{aligned}\\right$.</p><p>a) Sai.</p><p>Tập nghiệm của phương trình $f'\\left(x\\right) = 0$ là $S = \\{-2; 2\\}$.</p><p>b) Đúng.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = 3x^2 - 12$.</p><p>c) Sai.</p><p>Ta có $f\\left(2\\right) = 2^3 - 12 \\cdot 2 + 5 = -11$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-3; 3\\right]$:</p><p>Ta có $f\\left(-3\\right) = 14$; $f\\left(-2\\right) = 21$; $f\\left(2\\right) = -11$; $f\\left(3\\right) = -4$.</p><p>Vậy $\\max\\limits_{\\left[-3; 3\\right]} f\\left(x\\right) = f\\left(-2\\right) = 21$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = 3x^2 - 12$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 12 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 2\\\\x = -2\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>a) Sai.</p><p>Tập nghiệm của phương trình $f'\\left(x\\right) = 0$ là $S = \\{-2; 2\\}$.</p><p>b) Đúng.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = 3x^2 - 12$.</p><p>c) Sai.</p><p>Ta có $f\\left(2\\right) = 2^3 - 12 \\cdot 2 + 5 = -11$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-3; 3\\right]$:</p><p>Ta có $f\\left(-3\\right) = 14$; $f\\left(-2\\right) = 21$; $f\\left(2\\right) = -11$; $f\\left(3\\right) = -4$.</p><p>Vậy $\\max\\limits_{\\left[-3; 3\\right]} f\\left(x\\right) = f\\left(-2\\right) = 21$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|da_thuc_bac3__q01",
         "family_title": "$f\\left(x\\right) = x^3 - 12x + 5$.",
@@ -111,7 +111,7 @@
             0,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có đạo hàm của hàm số là $f'\\left(x\\right) = 3x^2 - 27$.</p><p>b) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 27 = 0 \\Leftrightarrow x^2 = 9 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=3\\\\x=-3\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Do đó tập nghiệm của phương trình là $S = \\{-3; 3\\}$.</p><p>c) Sai.</p><p>Thay $x=3$ vào hàm số, ta được $f\\left(3\\right) = 3^3 - 27 \\cdot 3 + 10 = 27 - 81 + 10 = -44$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-4; 4\\right]$, ta có $f'\\left(x\\right) = 0 \\Leftrightarrow x = \\pm 3 \\in \\left[-4; 4\\right]$.</p><p>Tính các giá trị: $f\\left(-4\\right) = \\left(-4\\right)^3 - 27 \\cdot \\left(-4\\right) + 10 = 54$, $f\\left(-3\\right) = 64$, $f\\left(3\\right) = -44$, $f\\left(4\\right) = 4^3 - 27 \\cdot 4 + 10 = -34$.</p><p>Suy ra $\\max\\limits_{\\left[-4; 4\\right]} f\\left(x\\right) = f\\left(-3\\right) = 64$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có đạo hàm của hàm số là $f'\\left(x\\right) = 3x^2 - 27$.</p><p>b) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 27 = 0 \\Leftrightarrow x^2 = 9 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=3\\\\x=-3\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Do đó tập nghiệm của phương trình là $S = \\{-3; 3\\}$.</p><p>c) Sai.</p><p>Thay $x=3$ vào hàm số, ta được $f\\left(3\\right) = 3^3 - 27 \\cdot 3 + 10 = 27 - 81 + 10 = -44$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-4; 4\\right]$, ta có $f'\\left(x\\right) = 0 \\Leftrightarrow x = \\pm 3 \\in \\left[-4; 4\\right]$.</p><p>Tính các giá trị: $f\\left(-4\\right) = \\left(-4\\right)^3 - 27 \\cdot \\left(-4\\right) + 10 = 54$, $f\\left(-3\\right) = 64$, $f\\left(3\\right) = -44$, $f\\left(4\\right) = 4^3 - 27 \\cdot 4 + 10 = -34$.</p><p>Suy ra $\\max\\limits_{\\left[-4; 4\\right]} f\\left(x\\right) = f\\left(-3\\right) = 64$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|da_thuc_bac3__q02",
         "family_title": "$f\\left(x\\right) = x^3 - 27x + 10$.",
@@ -324,7 +324,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = 3x^2 - 6x$.</p><p>b) Sai.</p><p>Xét $f'\\left(x\\right) = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=0\\\\x=2\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Ta có $f''\\left(x\\right) = 6x - 6 \\Rightarrow f''\\left(2\\right) = 6 > 0$, do đó hàm số đạt cực tiểu tại $x=2$.</p><p>c) Đúng.</p><p>Tính các giá trị: $f\\left(-1\\right) = -2$, $f\\left(0\\right) = 2$, $f\\left(2\\right) = -2$, $f\\left(3\\right) = 2$.</p><p>Vậy $\\min\\limits_{x \\in \\left[-1;3\\right]} f\\left(x\\right) = -2$.</p><p>d) Sai.</p><p>Dựa vào các giá trị trên, ta có $\\max\\limits_{x \\in \\left[-1;3\\right]} f\\left(x\\right) = 2$, không phải là $3$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = 3x^2 - 6x$.</p><p>b) Sai.</p><p>Xét $f'\\left(x\\right) = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=0\\\\x=2\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Ta có $f''\\left(x\\right) = 6x - 6 \\Rightarrow f''\\left(2\\right) = 6 > 0$, do đó hàm số đạt cực tiểu tại $x=2$.</p><p>c) Đúng.</p><p>Tính các giá trị: $f\\left(-1\\right) = -2$, $f\\left(0\\right) = 2$, $f\\left(2\\right) = -2$, $f\\left(3\\right) = 2$.</p><p>Vậy $\\min\\limits_{x \\in \\left[-1;3\\right]} f\\left(x\\right) = -2$.</p><p>d) Sai.</p><p>Dựa vào các giá trị trên, ta có $\\max\\limits_{x \\in \\left[-1;3\\right]} f\\left(x\\right) = 2$, không phải là $3$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|da_thuc_bac3__q05",
         "family_title": "$f\\left(x\\right)=x^3-3x^2+2$ trên đoạn $\\left[-1...",
@@ -395,7 +395,7 @@
             1,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = \\left(x^3 - 3x + 1\\right)' = 3x^2 - 3$.</p><p>b) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -1\\cdot \\end{array} \\end{aligned}\\right.$ Cả hai nghiệm $x=1$ và $x=-1$ đều thuộc đoạn $\\left[-2; 1\\right]$. Do đó phương trình $f'\\left(x\\right)=0$ có $2$ nghiệm trên $\\left[-2; 1\\right]$.</p><p>c) Đúng.</p><p>Ta có $f\\left(1\\right) = 1^3 - 3\\cdot 1 + 1 = -1$ và $f\\left(-2\\right) = \\left(-2\\right)^3 - 3\\cdot \\left(-2\\right) + 1 = -8 + 6 + 1 = -1$.</p><p>d) Đúng.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-2; 1\\right]$.</p><p>Ta có $f\\left(-2\\right) = -1$; $f\\left(-1\\right) = \\left(-1\\right)^3 - 3\\left(-1\\right) + 1 = 3$; $f\\left(1\\right) = -1$.</p><p>Vậy $\\max\\limits_{x\\in \\left[-2; 1\\right]} f\\left(x\\right) = 3$ tại $x = -1$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = \\left(x^3 - 3x + 1\\right)' = 3x^2 - 3$.</p><p>b) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -1\\cdot \\end{array} \\end{aligned}\\right.$ Cả hai nghiệm $x=1$ và $x=-1$ đều thuộc đoạn $\\left[-2; 1\\right]$. Do đó phương trình $f'\\left(x\\right)=0$ có $2$ nghiệm trên $\\left[-2; 1\\right]$.</p><p>c) Đúng.</p><p>Ta có $f\\left(1\\right) = 1^3 - 3\\cdot 1 + 1 = -1$ và $f\\left(-2\\right) = \\left(-2\\right)^3 - 3\\cdot \\left(-2\\right) + 1 = -8 + 6 + 1 = -1$.</p><p>d) Đúng.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-2; 1\\right]$.</p><p>Ta có $f\\left(-2\\right) = -1$; $f\\left(-1\\right) = \\left(-1\\right)^3 - 3\\left(-1\\right) + 1 = 3$; $f\\left(1\\right) = -1$.</p><p>Vậy $\\max\\limits_{x\\in \\left[-2; 1\\right]} f\\left(x\\right) = 3$ tại $x = -1$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|da_thuc_bac3__q06",
         "family_title": "$y = f\\left(x\\right) = x^3 - 3x + 1$.",
@@ -466,7 +466,7 @@
             1,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = -3x^2 + 6x$.</p><p>b) Sai.</p><p>Phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow -3x^2 + 6x = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=0\\\\x=2\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Tập nghiệm của phương trình là $S=\\{0;2\\}$.</p><p>c) Đúng.</p><p>Ta có $f\\left(2\\right) = -\\left(2\\right)^3 + 3\\left(2\\right)^2 + 15 = 19$.</p><p>d) Đúng.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-1;1\\right]$, đạo hàm $f'\\left(x\\right)=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[-1;1\\right]\\\\x=2 \\notin \\left[-1;1\\right].\\end{array}\\right$.</p><p>Tính các giá trị: $f\\left(-1\\right) = -\\left(-1\\right)^3 + 3\\left(-1\\right)^2 + 15 = 19$, $f\\left(0\\right) = 15$, $f\\left(1\\right) = 17$.</p><p>Vậy $\\max\\limits_{\\left[-1;1\\right]} f\\left(x\\right) = f\\left(-1\\right) = 19$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = -3x^2 + 6x$.</p><p>b) Sai.</p><p>Phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow -3x^2 + 6x = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=0\\\\x=2\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Tập nghiệm của phương trình là $S=\\{0;2\\}$.</p><p>c) Đúng.</p><p>Ta có $f\\left(2\\right) = -\\left(2\\right)^3 + 3\\left(2\\right)^2 + 15 = 19$.</p><p>d) Đúng.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-1;1\\right]$, đạo hàm $f'\\left(x\\right)=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[-1;1\\right]\\\\x=2 \\notin \\left[-1;1\\right].\\end{array}\\right$.</p><p>Tính các giá trị: $f\\left(-1\\right) = -\\left(-1\\right)^3 + 3\\left(-1\\right)^2 + 15 = 19$, $f\\left(0\\right) = 15$, $f\\left(1\\right) = 17$.</p><p>Vậy $\\max\\limits_{\\left[-1;1\\right]} f\\left(x\\right) = f\\left(-1\\right) = 19$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|da_thuc_bac3__q07",
         "family_title": "$f\\left(x\\right)=-x^3+3x^2+15$.",
@@ -608,7 +608,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định: $D = \\mathbb{R} \\setminus \\{0\\}$.</p><p>Đạo hàm: $f'\\left(x\\right) = -\\dfrac{4}{x^2} + 1 = \\dfrac{x^2 - 4}{x^2}$.</p><p>a) Sai.</p><p>$f'\\left(-4\\right) = \\dfrac{\\left(-4\\right)^2 - 4}{\\left(-4\\right)^2} = \\dfrac{12}{16} = \\dfrac{3}{4}$.</p><p>b) Đúng.</p><p>$f'\\left(x\\right) = \\dfrac{x^2 - 4}{x^2}$ với $x \\neq 0$.</p><p>c) Đúng.</p><p>Xét $f\\left(x\\right)$ trên đoạn $\\left[1; 3\\right]$:</p><p>$f'\\left(x\\right) = 0 \\Rightarrow x^2 - 4 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 2 \\in \\left[1; 3\\right]\\\\x = -2 \\notin \\left[1; 3\\right]\\end{array}\\right.$.</p><p>$f\\left(1\\right) = 6$; $f\\left(2\\right) = 5$; $f\\left(3\\right) = \\dfrac{16}{3}$.</p><p>Vậy $M = \\max\\limits_{\\left[1; 3\\right]} f\\left(x\\right) = 6$, $m = \\min\\limits_{\\left[1; 3\\right]} f\\left(x\\right) = 5$.</p><p>Suy ra $M - m = 1$.</p><p>d) Sai.</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow \\dfrac{x^2 - 4}{x^2} = 0 \\Leftrightarrow x^2 - 4 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 2\\\\x = -2\\end{array} \\end{aligned}\\right.$.</p><p>Tổng các nghiệm bằng $2 + \\left(-2\\right) = 0$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định: $D = \\mathbb{R} \\setminus \\{0\\}$.</p><p>Đạo hàm: $f'\\left(x\\right) = -\\dfrac{4}{x^2} + 1 = \\dfrac{x^2 - 4}{x^2}$.</p><p>a) Sai.</p><p>$f'\\left(-4\\right) = \\dfrac{\\left(-4\\right)^2 - 4}{\\left(-4\\right)^2} = \\dfrac{12}{16} = \\dfrac{3}{4}$.</p><p>b) Đúng.</p><p>$f'\\left(x\\right) = \\dfrac{x^2 - 4}{x^2}$ với $x \\neq 0$.</p><p>c) Đúng.</p><p>Xét $f\\left(x\\right)$ trên đoạn $\\left[1; 3\\right]$:</p><p>$f'\\left(x\\right) = 0 \\Rightarrow x^2 - 4 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 2 \\in \\left[1; 3\\right]\\\\x = -2 \\notin \\left[1; 3\\right]\\end{array}\\right.$.</p><p>$f\\left(1\\right) = 6$; $f\\left(2\\right) = 5$; $f\\left(3\\right) = \\dfrac{16}{3}$.</p><p>Vậy $M = \\max\\limits_{\\left[1; 3\\right]} f\\left(x\\right) = 6$, $m = \\min\\limits_{\\left[1; 3\\right]} f\\left(x\\right) = 5$.</p><p>Suy ra $M - m = 1$.</p><p>d) Sai.</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow \\dfrac{x^2 - 4}{x^2} = 0 \\Leftrightarrow x^2 - 4 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 2\\\\x = -2\\end{array} \\end{aligned}\\right.$.</p><p>Tổng các nghiệm bằng $2 + \\left(-2\\right) = 0$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|phan_thuc__q01",
         "family_title": "$f\\left(x\\right) = \\dfrac{4}{x} + x + 1$ với $x \\...",
@@ -963,7 +963,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Điều kiện xác định: $x^3-3x+8 > 0$.</p><p>Đạo hàm của hàm số là $y' = \\dfrac{3x^2-3}{\\left(x^3-3x+8\\right)\\ln 10}$.</p><p>Phương trình $y' = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -1\\end{array} \\end{aligned}\\right.$.</p><p>Cả hai giá trị $x=1$ và $x=-1$ đều thỏa mãn điều kiện xác định.</p><p>Vậy phương trình $y'=0$ có hai nghiệm phân biệt.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $y' = \\dfrac{3x^2-3}{\\left(x^3-3x+8\\right)\\ln 10}$.</p><p>c) Đúng.</p><p>Thay $x=2$ vào hàm số, ta được $f\\left(2\\right) = \\log\\left(2^3 - 3 \\cdot 2 + 8\\right) = \\log 10 = 1$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[0;2\\right]$, ta có $y' = 0 \\Leftrightarrow x = 1$.</p><p>Tính các giá trị: $f\\left(0\\right) = \\log 8$, $f\\left(1\\right) = \\log 6$, $f\\left(2\\right) = 1$.</p><p>Do $\\log 6 < \\log 8 < 1$ nên giá trị lớn nhất của hàm số trên đoạn $\\left[0;2\\right]$ bằng $1$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Điều kiện xác định: $x^3-3x+8 > 0$.</p><p>Đạo hàm của hàm số là $y' = \\dfrac{3x^2-3}{\\left(x^3-3x+8\\right)\\ln 10}$.</p><p>Phương trình $y' = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -1\\end{array} \\end{aligned}\\right.$.</p><p>Cả hai giá trị $x=1$ và $x=-1$ đều thỏa mãn điều kiện xác định.</p><p>Vậy phương trình $y'=0$ có hai nghiệm phân biệt.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $y' = \\dfrac{3x^2-3}{\\left(x^3-3x+8\\right)\\ln 10}$.</p><p>c) Đúng.</p><p>Thay $x=2$ vào hàm số, ta được $f\\left(2\\right) = \\log\\left(2^3 - 3 \\cdot 2 + 8\\right) = \\log 10 = 1$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[0;2\\right]$, ta có $y' = 0 \\Leftrightarrow x = 1$.</p><p>Tính các giá trị: $f\\left(0\\right) = \\log 8$, $f\\left(1\\right) = \\log 6$, $f\\left(2\\right) = 1$.</p><p>Do $\\log 6 < \\log 8 < 1$ nên giá trị lớn nhất của hàm số trên đoạn $\\left[0;2\\right]$ bằng $1$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|logarit__q02",
         "family_title": "$y=f\\left(x\\right)=\\log\\left(x^3-3x+8\\right)$.",
@@ -1531,7 +1531,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\left(-2; +\\infty\\right)$.</p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = \\left( \\dfrac{1}{2}x^2 + x - 6\\ln\\left(x+2\\right) \\right)' = x + 1 - \\dfrac{6}{x+2}$.</p><p>b) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow x + 1 - \\dfrac{6}{x+2} = 0$.</p><p>Với $x \\in \\left[-1; 2\\right]$, ta có $x + 1 - \\dfrac{6}{x+2} = \\dfrac{x^2 + 3x + 2 - 6}{x+2} = \\dfrac{x^2 + 3x - 4}{x+2}$.</p><p>Do đó $f'\\left(x\\right) = 0 \\Leftrightarrow x^2 + 3x - 4 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -4\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Trên đoạn $\\left[-1; 2\\right]$, phương trình chỉ có một nghiệm duy nhất là $x = 1$.</p><p>c) Đúng.</p><p>Ta tính được $f\\left(-1\\right) = \\dfrac{1}{2}\\left(-1\\right)^2 + \\left(-1\\right) - 6\\ln\\left(-1+2\\right) = -\\dfrac{1}{2}$.</p><p>Và $f\\left(2\\right) = \\dfrac{1}{2}\\left(2\\right)^2 + 2 - 6\\ln\\left(2+2\\right) = 4 - 6\\ln 4 = 4 - 12\\ln 2$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-1; 2\\right]$.</p><p>Ta có $f\\left(-1\\right) = -0{,}5$; $f\\left(1\\right) = \\dfrac{3}{2} - 6\\ln 3 \\approx -5{,}09$; $f\\left(2\\right) = 4 - 12\\ln 2 \\approx -4{,}32$.</p><p>Do đó $\\min\\limits_{x \\in \\left[-1; 2\\right]} f\\left(x\\right) = f\\left(1\\right) = \\dfrac{3}{2} - 6\\ln 3$.</p><p>Vì $\\dfrac{3}{2} - 6\\ln 3 \\approx -5{,}09 < -5$ nên giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1; 2\\right]$ nhỏ hơn $-5$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\left(-2; +\\infty\\right)$.</p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = \\left( \\dfrac{1}{2}x^2 + x - 6\\ln\\left(x+2\\right) \\right)' = x + 1 - \\dfrac{6}{x+2}$.</p><p>b) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow x + 1 - \\dfrac{6}{x+2} = 0$.</p><p>Với $x \\in \\left[-1; 2\\right]$, ta có $x + 1 - \\dfrac{6}{x+2} = \\dfrac{x^2 + 3x + 2 - 6}{x+2} = \\dfrac{x^2 + 3x - 4}{x+2}$.</p><p>Do đó $f'\\left(x\\right) = 0 \\Leftrightarrow x^2 + 3x - 4 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -4\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Trên đoạn $\\left[-1; 2\\right]$, phương trình chỉ có một nghiệm duy nhất là $x = 1$.</p><p>c) Đúng.</p><p>Ta tính được $f\\left(-1\\right) = \\dfrac{1}{2}\\left(-1\\right)^2 + \\left(-1\\right) - 6\\ln\\left(-1+2\\right) = -\\dfrac{1}{2}$.</p><p>Và $f\\left(2\\right) = \\dfrac{1}{2}\\left(2\\right)^2 + 2 - 6\\ln\\left(2+2\\right) = 4 - 6\\ln 4 = 4 - 12\\ln 2$.</p><p>d) Sai.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[-1; 2\\right]$.</p><p>Ta có $f\\left(-1\\right) = -0{,}5$; $f\\left(1\\right) = \\dfrac{3}{2} - 6\\ln 3 \\approx -5{,}09$; $f\\left(2\\right) = 4 - 12\\ln 2 \\approx -4{,}32$.</p><p>Do đó $\\min\\limits_{x \\in \\left[-1; 2\\right]} f\\left(x\\right) = f\\left(1\\right) = \\dfrac{3}{2} - 6\\ln 3$.</p><p>Vì $\\dfrac{3}{2} - 6\\ln 3 \\approx -5{,}09 < -5$ nên giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1; 2\\right]$ nhỏ hơn $-5$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|logarit__q10",
         "family_title": "$f\\left(x\\right) = \\dfrac{1}{2}x^2 + x - 6\\ln\\lef...",
@@ -2061,361 +2061,6 @@
         ]
     },
     {
-        "id": 1212730,
-        "family_id": 1212730,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "TH",
-        "question_text": "Cho hàm số $y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\mathrm{e}^x$.",
-        "options": [
-            {
-                "text": "a) Giá trị nhỏ nhất và lớn nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[0; 2\\right]$ lần lượt là $7$ và $3\\mathrm{e}$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = \\left(2x - 5\\right)\\mathrm{e}^x$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Hàm số $y = f\\left(x\\right)$ nghịch biến trên khoảng $\\left(-\\infty; \\dfrac{5}{2}\\right)$ và đồng biến trên khoảng $\\left(\\dfrac{5}{2}; +\\infty\\right)$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) $f\\left(0\\right) = 7$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định: $D = \\mathbb{R}$.</p><p>Ta có $f'\\left(x\\right) = \\left(2x - 5\\right)\\mathrm{e}^x + \\left(x^2 - 5x + 7\\right)\\mathrm{e}^x = \\left(x^2 - 3x + 2\\right)\\mathrm{e}^x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow x^2 - 3x + 2 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = 2\\cdot \\end{array} \\end{aligned}\\right$.</p><p>a) Đúng.</p><p>Xét trên đoạn $\\left[0; 2\\right]$, ta có $f\\left(0\\right) = 7$, $f\\left(1\\right) = 3\\mathrm{e}$, $f\\left(2\\right) = \\mathrm{e}^2$.</p><p>Vì $7 < \\mathrm{e}^2 < 3\\mathrm{e}$ nên $\\min\\limits_{\\left[0; 2\\right]} f\\left(x\\right) = 7$ (tại $x=0$ ) và $\\max\\limits_{\\left[0; 2\\right]} f\\left(x\\right) = 3\\mathrm{e}$ (tại $x=1$ ).</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(x^2 - 3x + 2\\right)\\mathrm{e}^x$.</p><p>c) Sai.</p><p>Ta có $f'\\left(x\\right) > 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x > 2\\\\x < 1\\end{array} \\end{aligned}\\right.$ và $f'\\left(x\\right) < 0 \\Leftrightarrow 1 < x < 2$.</p><p>Suy ra hàm số đồng biến trên các khoảng $\\left(-\\infty; 1\\right)$ và $\\left(2; +\\infty\\right)$, nghịch biến trên khoảng $\\left(1; 2\\right)$.</p><p>d) Đúng.</p><p>Thay $x = 0$ vào hàm số ta được $f\\left(0\\right) = \\left(0^2 - 5 \\cdot 0 + 7\\right)\\mathrm{e}^0 = 7$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q01",
-        "family_title": "$y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\...",
-        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "family_label": "$y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 18,
-            "family_title": "$y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\...",
-            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
-            }
-        ],
-        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
-        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
-        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN."
-    },
-    {
-        "id": 1212731,
-        "family_id": 1212731,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e}^x$.",
-        "options": [
-            {
-                "text": "a) $f\\left(0\\right)=7$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Hàm số $y=f\\left(x\\right)$ nghịch biến trên khoảng $\\left(-\\infty;\\dfrac{5}{2}\\right)$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Đạo hàm của hàm số đã cho là $f'\\left(x\\right)=\\left(2x-5\\right)\\mathrm{e}^x$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Giá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[0;2\\right]$ bằng $7$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = \\left(2x-5\\right)\\mathrm{e}^x + \\left(x^2-5x+7\\right)\\mathrm{e}^x = \\left(x^2-3x+2\\right)\\mathrm{e}^x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow x^2-3x+2 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=1\\\\x=2\\end{array} \\end{aligned}\\right.$.</p><p>a) Đúng. Thay $x=0$ vào hàm số, ta được $f\\left(0\\right) = \\left(0^2-5\\cdot 0+7\\right)\\mathrm{e}^0 = 7$.</p><p>b) Sai. Ta có $f'\\left(x\\right) < 0 \\Leftrightarrow x^2-3x+2 < 0 \\Leftrightarrow 1 < x < 2$.</p><p>Vậy hàm số nghịch biến trên khoảng $\\left(1;2\\right)$.</p><p>c) Sai. Đạo hàm của hàm số là $f'\\left(x\\right)=\\left(x^2-3x+2\\right)\\mathrm{e}^x$.</p><p>d) Đúng. Xét hàm số trên đoạn $\\left[0;2\\right]$, ta có các giá trị:</p><p>$f\\left(0\\right) = 7$; $f\\left(1\\right) = \\left(1^2-5\\cdot 1+7\\right)\\mathrm{e}^1 = 3\\mathrm{e} \\approx 8{,}15$; $f\\left(2\\right) = \\left(2^2-5\\cdot 2+7\\right)\\mathrm{e}^2 = \\mathrm{e}^2 \\approx 7{,}39$.</p><p>Vậy $\\min\\limits_{\\left[0;2\\right]} f\\left(x\\right) = f\\left(0\\right) = 7$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q02",
-        "family_title": "$y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e...",
-        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "family_label": "$y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 23,
-            "family_title": "$y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e...",
-            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
-        },
-        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
-        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
-        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
-            }
-        ]
-    },
-    {
-        "id": 1212732,
-        "family_id": 1212732,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-        "options": [
-            {
-                "text": "a) Giá trị lớn nhất của hàm số đã cho trên $\\left[0;4\\right]$ bằng $\\dfrac{m}{\\mathrm{e}^n}$, ( $m,n$ nguyên) khi đó $3m + 4n$ bằng $39$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Phương trình $f'\\left(x\\right) = 0$ có đúng $1$ nghiệm thuộc đoạn $\\left[0;4\\right]$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Tập xác định của hàm số đã cho là $D = \\mathbb{R}$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Đạo hàm của hàm số $f\\left(x\\right)$ là $f'\\left(x\\right) = \\dfrac{2x^2 - 7x + 3}{\\mathrm{e}^x}$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            1,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có đạo hàm $f'\\left(x\\right) = \\dfrac{\\left(4x-3\\right)\\mathrm{e}^x - \\left(2x^2-3x\\right)\\mathrm{e}^x}{\\mathrm{e}^{2x}} = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^x}$.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow -2x^2 + 7x - 3 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{1}{2}\\\\x = 3\\end{array} \\end{aligned}\\right.$.</p><p>Tính các giá trị trên đoạn $\\left[0;4\\right]$ ta được $f\\left(0\\right) = 0$, $f\\left(\\dfrac{1}{2}\\right) = -\\dfrac{1}{\\sqrt{\\mathrm{e}}}$, $f\\left(3\\right) = \\dfrac{9}{\\mathrm{e}^3}$, $f\\left(4\\right) = \\dfrac{20}{\\mathrm{e}^4}$.</p><p>So sánh các giá trị ta được giá trị lớn nhất bằng $\\dfrac{9}{\\mathrm{e}^3}$, suy ra $m = 9$, $n = 3$.</p><p>Khi đó $3m + 4n = 3 \\cdot 9 + 4 \\cdot 3 = 39$.</p><p>b) Sai.</p><p>Phương trình $f'\\left(x\\right) = 0$ có hai nghiệm là $x = \\dfrac{1}{2}$ và $x = 3$, cả hai nghiệm này đều thuộc đoạn $\\left[0;4\\right]$.</p><p>c) Đúng.</p><p>Vì $\\mathrm{e}^x > 0$ với mọi $x \\in \\mathbb{R}$ nên tập xác định của hàm số đã cho là $D = \\mathbb{R}$.</p><p>d) Sai.</p><p>Đạo hàm đúng của hàm số phải là $f'\\left(x\\right) = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^x}$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q03",
-        "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
-            "sourceQuestionNumber": 21,
-            "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
-        },
-        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
-        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
-        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
-            }
-        ]
-    },
-    {
-        "id": 1212733,
-        "family_id": 1212733,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e}^{2x}$.",
-        "options": [
-            {
-                "text": "a) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = \\left(2x^2 + 2x - 4\\right)\\mathrm{e}^{2x}$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) $f'\\left(0\\right) = 4$ và $f\\left(\\ln 2\\right) = 2\\left(\\ln^2 2 - 2\\right)$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Phương trình $f'\\left(x\\right) = 0$ có nghiệm là $x = 1$ và $x = 2$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = \\left(x^2 - 2\\right)\\mathrm{e}^{2x}$ trên đoạn $\\left[-1;2\\right]$ bằng $-\\mathrm{e}^2$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có đạo hàm của hàm số là:</p><p>$f'\\left(x\\right) = \\left(x^2 - 2\\right)' \\mathrm{e}^{2x} + \\left(x^2 - 2\\right) \\left(\\mathrm{e}^{2x}\\right)' = 2x \\mathrm{e}^{2x} + 2\\left(x^2 - 2\\right) \\mathrm{e}^{2x} = \\left(2x^2 + 2x - 4\\right)\\mathrm{e}^{2x}$.</p><p>b) Sai.</p><p>Thay $x = 0$ và $x = \\ln 2$ vào các hàm số tương ứng, ta được:</p><p>$f'\\left(0\\right) = \\left(2 \\cdot 0^2 + 2 \\cdot 0 - 4\\right) \\mathrm{e}^0 = -4$.</p><p>$f\\left(\\ln 2\\right) = \\left(\\ln^2 2 - 2\\right) \\mathrm{e}^{2\\ln 2} = \\left(\\ln^2 2 - 2\\right) \\cdot \\mathrm{e}^{\\ln 4} = 4\\left(\\ln^2 2 - 2\\right)$.</p><p>c) Sai.</p><p>Xét phương trình đạo hàm:</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow \\left(2x^2 + 2x - 4\\right)\\mathrm{e}^{2x} = 0 \\Leftrightarrow 2x^2 + 2x - 4 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -2\\cdot \\end{array} \\end{aligned}\\right$.</p><p>d) Đúng.</p><p>Xét trên đoạn $\\left[-1;2\\right]$, đạo hàm $f'\\left(x\\right) = 0$ có một nghiệm $x = 1 \\in \\left[-1;2\\right]$.</p><p>Ta tính các giá trị tại các điểm đầu mút và điểm tới hạn:</p><p>$f\\left(-1\\right) = \\left(\\left(-1\\right)^2 - 2\\right) \\mathrm{e}^{-2} = -\\dfrac{1}{\\mathrm{e}^2}$.</p><p>$f\\left(1\\right) = \\left(1^2 - 2\\right) \\mathrm{e}^2 = -\\mathrm{e}^2$.</p><p>$f\\left(2\\right) = \\left(2^2 - 2\\right) \\mathrm{e}^4 = 2\\mathrm{e}^4$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;2\\right]$ là $-\\mathrm{e}^2$ tại $x = 1$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q04",
-        "family_title": "$f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e...",
-        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e...",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
-            "sourceQuestionNumber": 22,
-            "family_title": "$f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e...",
-            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
-        },
-        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
-        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
-        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
-            }
-        ]
-    },
-    {
-        "id": 1212734,
-        "family_id": 1212734,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-        "options": [
-            {
-                "text": "a) Tập xác định của hàm số đã cho là $D = \\mathbb{R} \\setminus \\{0\\}$.",
-                "is_correct": false
-            },
-            {
-                "text": "b) $f'\\left(x\\right) = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^{2x}}$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Phương trình $f'\\left(x\\right) = 0$ có hai nghiệm phân biệt trong $\\left(0;4\\right)$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Giá trị lớn nhất của hàm số đã cho trong $\\left(0;4\\right)$ bằng $\\dfrac{9}{\\mathrm{e}^3}$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            0,
-            0,
-            1,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Hàm số có tập xác định $D = \\mathbb{R}$ vì $\\mathrm{e}^x > 0$ với mọi $x \\in \\mathbb{R}$.</p><p>b) Sai.</p><p>Ta có $f'\\left(x\\right) = \\dfrac{\\left(4x - 3\\right)\\mathrm{e}^x - \\left(2x^2 - 3x\\right)\\mathrm{e}^x}{\\left(\\mathrm{e}^x\\right)^2} = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^x}$.</p><p>c) Đúng.</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow -2x^2 + 7x - 3 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 3\\\\x = \\dfrac{1}{2}\\end{array} \\end{aligned}\\right.$.</p><p>Cả hai nghiệm này đều thuộc khoảng $\\left(0;4\\right)$.</p><p>d) Đúng.</p><p>Bảng biến thiên của hàm số trên $\\left(0;4\\right)$ cho thấy hàm số đạt giá trị lớn nhất tại $x = 3$.</p><p>Giá trị lớn nhất là $f\\left(3\\right) = \\dfrac{2 \\cdot 3^2 - 3 \\cdot 3}{\\mathrm{e}^3} = \\dfrac{9}{\\mathrm{e}^3}$. Tuy nhiên, trên khoảng $\\left(0;4\\right)$ giá trị này là giá trị cực đại và lớn nhất trên khoảng đó, nhưng đầu bài ghi \" bằng $\\dfrac{9}{\\mathrm{e}^3}$ \", phát biểu này đúng về mặt giá trị. Hãy kiểm tra lại lựa chọn d: Giá trị lớn nhất trên khoảng $\\left(0;4\\right)$ bằng $\\dfrac{9}{\\mathrm{e}^3}$ là đúng. Do đó lựa chọn d đúng.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q05",
-        "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
-            "sourceQuestionNumber": 26,
-            "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
-            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
-        },
-        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
-        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
-        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
-            }
-        ]
-    },
-    {
         "id": 1212735,
         "family_id": 1212735,
         "is_master": true,
@@ -2454,7 +2099,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $f\\left(1\\right) = 3^{1^3 - 3\\cdot 1 + 1} = 3^{-1} = \\dfrac{1}{3} \\neq 3$.</p><p>b) Sai.</p><p>Ta có $f'\\left(x\\right) = \\left(x^3-3x+1\\right)' \\cdot 3^{x^3-3x+1} \\cdot \\ln 3 = \\left(3x^2-3\\right) 3^{x^3-3x+1} \\ln 3$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=1\\\\x=-1\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Cả hai nghiệm này đều thuộc đoạn $\\left[-1;2\\right]$.</p><p>d) Sai.</p><p>Tính các giá trị của hàm số trên đoạn $\\left[-1;2\\right]$:</p><p>$f\\left(-1\\right) = 3^{\\left(-1\\right)^3-3\\left(-1\\right)+1} = 3^3 = 27$.</p><p>$f\\left(1\\right) = 3^{1^3-3\\left(1\\right)+1} = 3^{-1} = \\dfrac{1}{3}$.</p><p>$f\\left(2\\right) = 3^{2^3-3\\left(2\\right)+1} = 3^3 = 27$.</p><p>Do đó, $\\min\\limits_{\\left[-1;2\\right]} f\\left(x\\right) = f\\left(1\\right) = \\dfrac{1}{3} < 1$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $f\\left(1\\right) = 3^{1^3 - 3\\cdot 1 + 1} = 3^{-1} = \\dfrac{1}{3} \\neq 3$.</p><p>b) Sai.</p><p>Ta có $f'\\left(x\\right) = \\left(x^3-3x+1\\right)' \\cdot 3^{x^3-3x+1} \\cdot \\ln 3 = \\left(3x^2-3\\right) 3^{x^3-3x+1} \\ln 3$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=1\\\\x=-1\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Cả hai nghiệm này đều thuộc đoạn $\\left[-1;2\\right]$.</p><p>d) Sai.</p><p>Tính các giá trị của hàm số trên đoạn $\\left[-1;2\\right]$:</p><p>$f\\left(-1\\right) = 3^{\\left(-1\\right)^3-3\\left(-1\\right)+1} = 3^3 = 27$.</p><p>$f\\left(1\\right) = 3^{1^3-3\\left(1\\right)+1} = 3^{-1} = \\dfrac{1}{3}$.</p><p>$f\\left(2\\right) = 3^{2^3-3\\left(2\\right)+1} = 3^3 = 27$.</p><p>Do đó, $\\min\\limits_{\\left[-1;2\\right]} f\\left(x\\right) = f\\left(1\\right) = \\dfrac{1}{3} < 1$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|mu_ham_hop__q01",
         "family_title": "$f\\left(x\\right)=3^{x^3-3x+1}$.",
@@ -3164,7 +2809,7 @@
             0,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(0\\right) = 2\\sin 0 + 0 = 0$ và $f\\left(\\pi\\right) = 2\\sin \\pi + \\pi = \\pi$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(2\\sin x + x\\right)' = 2\\cos x + 1$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right)=0 \\Leftrightarrow 2\\cos x + 1 = 0 \\Leftrightarrow \\cos x = -\\dfrac{1}{2} \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=\\dfrac{2\\pi}{3}+k2\\pi\\\\x=-\\dfrac{2\\pi}{3}+k2\\pi\\end{array} \\end{aligned}\\right.\\ \\left(k\\in\\mathbb{Z}\\right)$.</p><p>Vì $x\\in\\left[0;3\\pi\\right]$ nên ta có các nghiệm $x \\in \\left\\{\\dfrac{2\\pi}{3}; \\dfrac{4\\pi}{3}; \\dfrac{8\\pi}{3}\\right\\}$.</p><p>Vậy phương trình $f'\\left(x\\right)=0$ có $3$ nghiệm trên đoạn $\\left[0;3\\pi\\right]$.</p><p>d) Đúng.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$, ta có $f'\\left(x\\right)=0 \\Leftrightarrow x=\\dfrac{2\\pi}{3}$.</p><p>Ta tính các giá trị $f\\left(0\\right)=0$, $f\\left(\\pi\\right)=\\pi$, $f\\left(\\dfrac{2\\pi}{3}\\right) = 2\\sin\\left(\\dfrac{2\\pi}{3}\\right) + \\dfrac{2\\pi}{3} = \\sqrt{3}+\\dfrac{2\\pi}{3}$.</p><p>Vì $\\sqrt{3}+\\dfrac{2\\pi}{3} > \\pi > 0$ nên giá trị lớn nhất của $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$ là $\\dfrac{2\\pi}{3}+\\sqrt{3}$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(0\\right) = 2\\sin 0 + 0 = 0$ và $f\\left(\\pi\\right) = 2\\sin \\pi + \\pi = \\pi$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(2\\sin x + x\\right)' = 2\\cos x + 1$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right)=0 \\Leftrightarrow 2\\cos x + 1 = 0 \\Leftrightarrow \\cos x = -\\dfrac{1}{2} \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=\\dfrac{2\\pi}{3}+k2\\pi\\\\x=-\\dfrac{2\\pi}{3}+k2\\pi\\end{array} \\end{aligned}\\right.\\ \\left(k\\in\\mathbb{Z}\\right)$.</p><p>Vì $x\\in\\left[0;3\\pi\\right]$ nên ta có các nghiệm $x \\in \\left\\{\\dfrac{2\\pi}{3}; \\dfrac{4\\pi}{3}; \\dfrac{8\\pi}{3}\\right\\}$.</p><p>Vậy phương trình $f'\\left(x\\right)=0$ có $3$ nghiệm trên đoạn $\\left[0;3\\pi\\right]$.</p><p>d) Đúng.</p><p>Xét hàm số $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$, ta có $f'\\left(x\\right)=0 \\Leftrightarrow x=\\dfrac{2\\pi}{3}$.</p><p>Ta tính các giá trị $f\\left(0\\right)=0$, $f\\left(\\pi\\right)=\\pi$, $f\\left(\\dfrac{2\\pi}{3}\\right) = 2\\sin\\left(\\dfrac{2\\pi}{3}\\right) + \\dfrac{2\\pi}{3} = \\sqrt{3}+\\dfrac{2\\pi}{3}$.</p><p>Vì $\\sqrt{3}+\\dfrac{2\\pi}{3} > \\pi > 0$ nên giá trị lớn nhất của $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$ là $\\dfrac{2\\pi}{3}+\\sqrt{3}$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|luong_giac_sin_x__q08",
         "family_title": "$f\\left(x\\right)=2\\sin x+x$.",
@@ -3694,77 +3339,6 @@
         "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN."
     },
     {
-        "id": 1212753,
-        "family_id": 1212753,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right)=2\\sin^2 x-x$.",
-        "options": [
-            {
-                "text": "a) Đạo hàm của hàm số đã cho là $f'\\left(x\\right)=2\\sin 2x-1$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Đồ thị hàm số đã cho nhận gốc tọa độ làm tâm đối xứng.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Phương trình $f'\\left(x\\right)=0$ có tập nghiệm là $S=\\left\\{\\dfrac{\\pi}{6}+k2\\pi;\\dfrac{5\\pi}{6}+k2\\pi, k\\in\\mathbb{Z}\\right\\}$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Hàm số $y=f\\left(x\\right)$ đạt giá trị lớn nhất trên đoạn $\\left[0;\\pi\\right]$ tại $x=\\dfrac{a}{b}\\pi$, biết $\\dfrac{a}{b}$ là phân số tối giản và $b>0$. Khi đó $b-2a=2$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            0,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = 2 \\cdot 2\\sin x \\cdot \\cos x - 1 = 2\\sin 2x - 1$.</p><p>b) Sai.</p><p>Tập xác định $D = \\mathbb{R}$.</p><p>Ta có $f\\left(-x\\right) = 2\\sin^2\\left(-x\\right) - \\left(-x\\right) = 2\\sin^2 x + x$.</p><p>Vì $f\\left(-x\\right) \\neq -f\\left(x\\right)$ nên hàm số không phải là hàm số lẻ, do đó đồ thị không nhận gốc tọa độ làm tâm đối xứng.</p><p>c) Sai.</p><p>Phương trình $f'\\left(x\\right)=0 \\Leftrightarrow 2\\sin 2x - 1 = 0 \\Leftrightarrow \\sin 2x = \\dfrac{1}{2}$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{6} + k2\\pi\\\\2x = \\dfrac{5\\pi}{6} + k2\\pi\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{12} + k\\pi\\\\x = \\dfrac{5\\pi}{12} + k\\pi\\end{array} \\end{aligned}\\right. \\, \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Vậy tập nghiệm của phương trình không phải là tập $S$ đã cho.</p><p>d) Đúng.</p><p>Xét trên đoạn $\\left[0;\\pi\\right]$, ta có $f'\\left(x\\right) = 0 \\Leftrightarrow x = \\dfrac{\\pi}{12}$ hoặc $x = \\dfrac{5\\pi}{12}$.</p><p>Ta có $f\\left(0\\right) = 0$; $f\\left(\\pi\\right) = -\\pi$.</p><p>$f\\left(\\dfrac{\\pi}{12}\\right) = 2\\sin^2\\left(\\dfrac{\\pi}{12}\\right) - \\dfrac{\\pi}{12} = 1 - \\cos\\left(\\dfrac{\\pi}{6}\\right) - \\dfrac{\\pi}{12} = 1 - \\dfrac{\\sqrt{3}}{2} - \\dfrac{\\pi}{12}$.</p><p>$f\\left(\\dfrac{5\\pi}{12}\\right) = 2\\sin^2\\left(\\dfrac{5\\pi}{12}\\right) - \\dfrac{5\\pi}{12} = 1 - \\cos\\left(\\dfrac{5\\pi}{6}\\right) - \\dfrac{5\\pi}{12} = 1 + \\dfrac{\\sqrt{3}}{2} - \\dfrac{5\\pi}{12}$.</p><p>So sánh các giá trị, ta thấy giá trị lớn nhất là $\\max\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\dfrac{5\\pi}{12}\\right)$.</p><p>Khi đó $\\dfrac{a}{b} = \\dfrac{5}{12}$, suy ra $a=5$, $b=12$.</p><p>Vậy $b - 2a = 12 - 2\\left(5\\right) = 2$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|luong_giac_goc_boi__q02",
-        "family_title": "$f\\left(x\\right)=2\\sin^2 x-x$.",
-        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right)=2\\sin^2 x-x$.",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 8,
-            "family_title": "$f\\left(x\\right)=2\\sin^2 x-x$.",
-            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
-        },
-        "cluster_key": "2.7|DS|luong_giac_goc_boi",
-        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
-        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
-            }
-        ]
-    },
-    {
         "id": 1212754,
         "family_id": 1212754,
         "is_master": true,
@@ -3836,77 +3410,6 @@
         ]
     },
     {
-        "id": 1212755,
-        "family_id": 1212755,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right) = \\sin 2x + 2x$.",
-        "options": [
-            {
-                "text": "a) $f\\left(0\\right)=0$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = 2\\cos 2x + 2$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Nghiệm của phương trình $f'\\left(x\\right) = 0$ trên đoạn $\\left[0;\\pi\\right]$ là $x=0$ và $x=\\pi$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Giá trị lớn nhất của $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$ là $\\pi$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(0\\right) = \\sin \\left(2\\cdot 0\\right) + 2\\cdot 0 = 0$.</p><p>b) Đúng.</p><p>Ta có $f'\\left(x\\right) = \\left(\\sin 2x + 2x\\right)' = 2\\cos 2x + 2$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 2\\cos 2x + 2 = 0 \\Leftrightarrow \\cos 2x = -1 \\Leftrightarrow 2x = \\pi + k2\\pi \\Leftrightarrow x = \\dfrac{\\pi}{2} + k\\pi$, $\\left(k\\in\\mathbb{Z}\\right)$.</p><p>Vì $x\\in \\left[0;\\pi\\right]$ nên ta có $0 \\le \\dfrac{\\pi}{2} + k\\pi \\le \\pi \\Leftrightarrow -\\dfrac{1}{2} \\le k \\le \\dfrac{1}{2}$.</p><p>Vì $k\\in\\mathbb{Z}$ nên $k=0$, suy ra $x = \\dfrac{\\pi}{2}$.</p><p>Vậy nghiệm của phương trình $f'\\left(x\\right)=0$ trên đoạn $\\left[0;\\pi\\right]$ là $x = \\dfrac{\\pi}{2}$.</p><p>d) Sai.</p><p>Ta có $f'\\left(x\\right) = 2\\cos 2x + 2 \\ge 0$ với mọi $x\\in \\mathbb{R}$.</p><p>Suy ra hàm số $f\\left(x\\right)$ đồng biến trên $\\mathbb{R}$, do đó hàm số $f\\left(x\\right)$ đồng biến trên đoạn $\\left[0;\\pi\\right]$.</p><p>Vậy giá trị lớn nhất của $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$ là $\\max\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\pi\\right) = \\sin\\left(2\\pi\\right) + 2\\pi = 2\\pi$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|luong_giac_goc_boi__q04",
-        "family_title": "$f\\left(x\\right) = \\sin 2x + 2x$.",
-        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right) = \\sin 2x + 2x$.",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 37,
-            "family_title": "$f\\left(x\\right) = \\sin 2x + 2x$.",
-            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
-        },
-        "cluster_key": "2.7|DS|luong_giac_goc_boi",
-        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
-        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
-            }
-        ]
-    },
-    {
         "id": 1212756,
         "family_id": 1212756,
         "is_master": true,
@@ -3945,7 +3448,7 @@
             0,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $f'\\left(x\\right) = 2025\\cdot \\left(\\sin 2x\\right)' - \\left(2025x\\right)' = 2025 \\cdot 2\\cos 2x - 2025 = 4050\\cos 2x - 2025$.</p><p>b) Đúng.</p><p>$f\\left(0\\right) = 2025\\sin 0 - 2025\\cdot 0 = 0$.</p><p>$f\\left(\\pi\\right) = 2025\\sin 2\\pi - 2025\\pi = -2025\\pi$.</p><p>c) Sai.</p><p>Đạo hàm $f'\\left(x\\right) = 4050\\cos 2x - 2025$.</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2} = \\cos \\dfrac{\\pi}{3} \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right. \\quad \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Trên đoạn $\\left[0;\\pi\\right]$, ta có các nghiệm: $x_1 = \\dfrac{\\pi}{6}$, $x_2 = \\dfrac{5\\pi}{6}$.</p><p>Ta tính các giá trị:</p><p>$f\\left(0\\right) = 0$.</p><p>$f\\left(\\dfrac{\\pi}{6}\\right) = 2025\\sin\\left(\\dfrac{\\pi}{3}\\right) - 2025\\cdot\\dfrac{\\pi}{6} = 2025\\cdot\\dfrac{\\sqrt{3}}{2} - \\dfrac{2025\\pi}{6}$.</p><p>$f\\left(\\dfrac{5\\pi}{6}\\right) = 2025\\sin\\left(\\dfrac{5\\pi}{3}\\right) - 2025\\cdot\\dfrac{5\\pi}{6} = -2025\\cdot\\dfrac{\\sqrt{3}}{2} - \\dfrac{10125\\pi}{6}$.</p><p>$f\\left(\\pi\\right) = -2025\\pi$.</p><p>So sánh các giá trị, ta thấy:</p><p>$\\max\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\dfrac{\\pi}{6}\\right) = \\dfrac{2025\\sqrt{3}}{2} - \\dfrac{2025\\pi}{6}$.</p><p>$\\min\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\pi\\right) = -2025\\pi$.</p><p>Tổng GTLN và GTNN là: $\\dfrac{2025\\sqrt{3}}{2} - \\dfrac{2025\\pi}{6} - 2025\\pi = 1012{,}5\\sqrt{3} - 2362{,}5\\pi \\neq 2025\\pi$.</p><p>d) Đúng.</p><p>Phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 4050\\cos 2x - 2025 = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2} \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right.$.</p><p>Các nghiệm trên $\\left[0;\\pi\\right]$ là $\\dfrac{\\pi}{6}$ và $\\dfrac{5\\pi}{6}$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $f'\\left(x\\right) = 2025\\cdot \\left(\\sin 2x\\right)' - \\left(2025x\\right)' = 2025 \\cdot 2\\cos 2x - 2025 = 4050\\cos 2x - 2025$.</p><p>b) Đúng.</p><p>$f\\left(0\\right) = 2025\\sin 0 - 2025\\cdot 0 = 0$.</p><p>$f\\left(\\pi\\right) = 2025\\sin 2\\pi - 2025\\pi = -2025\\pi$.</p><p>c) Sai.</p><p>Đạo hàm $f'\\left(x\\right) = 4050\\cos 2x - 2025$.</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2} = \\cos \\dfrac{\\pi}{3} \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right. \\quad \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Trên đoạn $\\left[0;\\pi\\right]$, ta có các nghiệm: $x_1 = \\dfrac{\\pi}{6}$, $x_2 = \\dfrac{5\\pi}{6}$.</p><p>Ta tính các giá trị:</p><p>$f\\left(0\\right) = 0$.</p><p>$f\\left(\\dfrac{\\pi}{6}\\right) = 2025\\sin\\left(\\dfrac{\\pi}{3}\\right) - 2025\\cdot\\dfrac{\\pi}{6} = 2025\\cdot\\dfrac{\\sqrt{3}}{2} - \\dfrac{2025\\pi}{6}$.</p><p>$f\\left(\\dfrac{5\\pi}{6}\\right) = 2025\\sin\\left(\\dfrac{5\\pi}{3}\\right) - 2025\\cdot\\dfrac{5\\pi}{6} = -2025\\cdot\\dfrac{\\sqrt{3}}{2} - \\dfrac{10125\\pi}{6}$.</p><p>$f\\left(\\pi\\right) = -2025\\pi$.</p><p>So sánh các giá trị, ta thấy:</p><p>$\\max\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\dfrac{\\pi}{6}\\right) = \\dfrac{2025\\sqrt{3}}{2} - \\dfrac{2025\\pi}{6}$.</p><p>$\\min\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\pi\\right) = -2025\\pi$.</p><p>Tổng GTLN và GTNN là: $\\dfrac{2025\\sqrt{3}}{2} - \\dfrac{2025\\pi}{6} - 2025\\pi = 1012{,}5\\sqrt{3} - 2362{,}5\\pi \\neq 2025\\pi$.</p><p>d) Đúng.</p><p>Phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 4050\\cos 2x - 2025 = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2} \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right.$.</p><p>Các nghiệm trên $\\left[0;\\pi\\right]$ là $\\dfrac{\\pi}{6}$ và $\\dfrac{5\\pi}{6}$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|luong_giac_goc_boi__q05",
         "family_title": "$f\\left(x\\right)=2025\\sin 2x-2025x$.",
@@ -4087,7 +3590,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $f\\left(\\dfrac{3\\pi}{2}\\right) = 2\\sin\\left(2\\cdot\\dfrac{3\\pi}{2}\\right) + 2\\cdot\\dfrac{3\\pi}{2} - 5 = 2\\sin\\left(3\\pi\\right) + 3\\pi - 5 = 3\\pi - 5$.</p><p>Lại có $f\\left(0\\right) = 2\\sin 0 + 0 - 5 = -5$.</p><p>Nên $f\\left(\\dfrac{3\\pi}{2}\\right) - f\\left(0\\right) = 3\\pi - 5 - \\left(-5\\right) = 3\\pi$.</p><p>b) Sai.</p><p>Ta có $f'\\left(x\\right) = 2\\cos 2x \\cdot 2 + 2 = 4\\cos 2x + 2$.</p><p>c) Đúng.</p><p>Ta có $f'\\left(x\\right) = 0 \\Leftrightarrow 4\\cos 2x + 2 = 0 \\Leftrightarrow \\cos 2x = -\\dfrac{1}{2} \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{2\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{2\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{3} + k\\pi\\\\x = -\\dfrac{\\pi}{3} + k\\pi\\end{array} \\end{aligned}\\right.\\ \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Vì $x \\in \\left[0;\\dfrac{3\\pi}{2}\\right]$ nên.</p><p>- Với $x = \\dfrac{\\pi}{3} + k\\pi$, ta được $0 \\le \\dfrac{\\pi}{3} + k\\pi \\le \\dfrac{3\\pi}{2} \\Rightarrow -\\dfrac{1}{3} \\le k \\le \\dfrac{7}{6} \\Rightarrow k \\in \\{0;1\\}$. Ta có $2$ nghiệm là $x = \\dfrac{\\pi}{3}$ và $x = \\dfrac{4\\pi}{3}$.</p><p>- Với $x = -\\dfrac{\\pi}{3} + k\\pi$, ta được $0 \\le -\\dfrac{\\pi}{3} + k\\pi \\le \\dfrac{3\\pi}{2} \\Rightarrow \\dfrac{1}{3} \\le k \\le \\dfrac{11}{6} \\Rightarrow k = 1$. Ta có $1$ nghiệm là $x = \\dfrac{2\\pi}{3}$.</p><p>Vậy phương trình có $3$ nghiệm phân biệt trên đoạn $\\left[0;\\dfrac{3\\pi}{2}\\right]$.</p><p>d) Sai.</p><p>Ta có các giá trị: $f\\left(0\\right) = -5$; $f\\left(\\dfrac{3\\pi}{2}\\right) = 3\\pi - 5$; $f\\left(\\dfrac{\\pi}{3}\\right) = \\sqrt{3} + \\dfrac{2\\pi}{3} - 5$; $f\\left(\\dfrac{2\\pi}{3}\\right) = -\\sqrt{3} + \\dfrac{4\\pi}{3} - 5$; $f\\left(\\dfrac{4\\pi}{3}\\right) = \\sqrt{3} + \\dfrac{8\\pi}{3} - 5$.</p><p>So sánh các giá trị trên, ta thấy $\\max\\limits_{\\left[0;\\dfrac{3\\pi}{2}\\right]} f\\left(x\\right) = f\\left(\\dfrac{4\\pi}{3}\\right) = \\sqrt{3} + \\dfrac{8\\pi}{3} - 5$. (Chỗ này có vẻ đề sai, do $3\\pi-5 > \\sqrt{3}+\\dfrac{8\\pi}{3}-5 \\Leftrightarrow \\pi/3 > \\sqrt{3} \\Leftrightarrow \\pi > 3\\sqrt{3}$ sai.</p><p>Do đó giá trị lớn nhất là $\\sqrt{3} + \\dfrac{8\\pi}{3} - 5$. Mệnh đề sai.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Ta có $f\\left(\\dfrac{3\\pi}{2}\\right) = 2\\sin\\left(2\\cdot\\dfrac{3\\pi}{2}\\right) + 2\\cdot\\dfrac{3\\pi}{2} - 5 = 2\\sin\\left(3\\pi\\right) + 3\\pi - 5 = 3\\pi - 5$.</p><p>Lại có $f\\left(0\\right) = 2\\sin 0 + 0 - 5 = -5$.</p><p>Nên $f\\left(\\dfrac{3\\pi}{2}\\right) - f\\left(0\\right) = 3\\pi - 5 - \\left(-5\\right) = 3\\pi$.</p><p>b) Sai.</p><p>Ta có $f'\\left(x\\right) = 2\\cos 2x \\cdot 2 + 2 = 4\\cos 2x + 2$.</p><p>c) Đúng.</p><p>Ta có $f'\\left(x\\right) = 0 \\Leftrightarrow 4\\cos 2x + 2 = 0 \\Leftrightarrow \\cos 2x = -\\dfrac{1}{2} \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{2\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{2\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{3} + k\\pi\\\\x = -\\dfrac{\\pi}{3} + k\\pi\\end{array} \\end{aligned}\\right.\\ \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Vì $x \\in \\left[0;\\dfrac{3\\pi}{2}\\right]$ nên.</p><p>- Với $x = \\dfrac{\\pi}{3} + k\\pi$, ta được $0 \\le \\dfrac{\\pi}{3} + k\\pi \\le \\dfrac{3\\pi}{2} \\Rightarrow -\\dfrac{1}{3} \\le k \\le \\dfrac{7}{6} \\Rightarrow k \\in \\{0;1\\}$. Ta có $2$ nghiệm là $x = \\dfrac{\\pi}{3}$ và $x = \\dfrac{4\\pi}{3}$.</p><p>- Với $x = -\\dfrac{\\pi}{3} + k\\pi$, ta được $0 \\le -\\dfrac{\\pi}{3} + k\\pi \\le \\dfrac{3\\pi}{2} \\Rightarrow \\dfrac{1}{3} \\le k \\le \\dfrac{11}{6} \\Rightarrow k = 1$. Ta có $1$ nghiệm là $x = \\dfrac{2\\pi}{3}$.</p><p>Vậy phương trình có $3$ nghiệm phân biệt trên đoạn $\\left[0;\\dfrac{3\\pi}{2}\\right]$.</p><p>d) Sai.</p><p>Ta có các giá trị: $f\\left(0\\right) = -5$; $f\\left(\\dfrac{3\\pi}{2}\\right) = 3\\pi - 5$; $f\\left(\\dfrac{\\pi}{3}\\right) = \\sqrt{3} + \\dfrac{2\\pi}{3} - 5$; $f\\left(\\dfrac{2\\pi}{3}\\right) = -\\sqrt{3} + \\dfrac{4\\pi}{3} - 5$; $f\\left(\\dfrac{4\\pi}{3}\\right) = \\sqrt{3} + \\dfrac{8\\pi}{3} - 5$.</p><p>So sánh các giá trị trên, ta thấy $\\max\\limits_{\\left[0;\\dfrac{3\\pi}{2}\\right]} f\\left(x\\right) = f\\left(\\dfrac{4\\pi}{3}\\right) = \\sqrt{3} + \\dfrac{8\\pi}{3} - 5$. (Chỗ này có vẻ đề sai, do $3\\pi-5 > \\sqrt{3}+\\dfrac{8\\pi}{3}-5 \\Leftrightarrow \\pi/3 > \\sqrt{3} \\Leftrightarrow \\pi > 3\\sqrt{3}$ sai.</p><p>Do đó giá trị lớn nhất là $\\sqrt{3} + \\dfrac{8\\pi}{3} - 5$. Mệnh đề sai.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|luong_giac_goc_boi__q07",
         "family_title": "$f\\left(x\\right) = 2\\sin 2x + 2x - 5$.",
@@ -4262,148 +3765,6 @@
         ]
     },
     {
-        "id": 1212761,
-        "family_id": 1212761,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right) = \\sin 2x - x$.",
-        "options": [
-            {
-                "text": "a) $f\\left(-\\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{2}$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = \\cos 2x - 1$.",
-                "is_correct": false
-            },
-            {
-                "text": "c) Nghiệm của phương trình $f'\\left(x\\right) = 0$ trên đoạn $\\left[0; \\dfrac{\\pi}{2}\\right]$ là $\\dfrac{\\pi}{6}$.",
-                "is_correct": true
-            },
-            {
-                "text": "d) Giá trị nhỏ nhất của $f\\left(x\\right)$ trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\dfrac{\\pi}{2}\\right]$ là $-\\dfrac{\\pi}{2}$.",
-                "is_correct": true
-            }
-        ],
-        "correct_option": [
-            1,
-            0,
-            1,
-            1
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(-\\dfrac{\\pi}{2}\\right) = \\sin\\left(-\\pi\\right) - \\left(-\\dfrac{\\pi}{2}\\right) = 0 + \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(\\sin 2x\\right)' - \\left(x\\right)' = 2\\cos 2x - 1$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 2\\cos 2x - 1 = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2} \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right.$ $\\left(k \\in \\mathbb{Z}\\right)$.</p><p>Trên đoạn $\\left[0; \\dfrac{\\pi}{2}\\right]$, phương trình có nghiệm duy nhất là $x = \\dfrac{\\pi}{6}$.</p><p>d) Đúng.</p><p>Xét trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\dfrac{\\pi}{2}\\right]$, phương trình $f'\\left(x\\right) = 0$ có các nghiệm là $x = \\pm \\dfrac{\\pi}{6}$.</p><p>Ta có $f\\left(-\\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{2}$; $f\\left(\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2}$; $f\\left(-\\dfrac{\\pi}{6}\\right) = -\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi}{6}$; $f\\left(\\dfrac{\\pi}{6}\\right) = \\dfrac{\\sqrt{3}}{2} - \\dfrac{\\pi}{6}$.</p><p>So sánh các giá trị, ta thấy $\\min\\limits_{\\left[-\\tfrac{\\pi}{2}; \\tfrac{\\pi}{2}\\right]} f\\left(x\\right) = f\\left(\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2}$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|luong_giac_goc_boi__q10",
-        "family_title": "$f\\left(x\\right) = \\sin 2x - x$.",
-        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right) = \\sin 2x - x$.",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
-            "sourceQuestionNumber": 4,
-            "family_title": "$f\\left(x\\right) = \\sin 2x - x$.",
-            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
-        },
-        "cluster_key": "2.7|DS|luong_giac_goc_boi",
-        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
-        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
-            }
-        ]
-    },
-    {
-        "id": 1212762,
-        "family_id": 1212762,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12127,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 207,
-        "topic_code": "2.7",
-        "chuyen_de_id": 2,
-        "question_type": "true_false",
-        "difficulty": "VD",
-        "question_text": "Cho hàm số $f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
-        "options": [
-            {
-                "text": "a) Hàm số đã cho liên tục trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$.",
-                "is_correct": true
-            },
-            {
-                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = 2\\cos 2x + \\sqrt{2}$.",
-                "is_correct": true
-            },
-            {
-                "text": "c) Trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$, phương trình $f'\\left(x\\right) = 0$ có đúng một nghiệm là $\\dfrac{3\\pi}{8}$.",
-                "is_correct": false
-            },
-            {
-                "text": "d) Giá trị nhỏ nhất của $f\\left(x\\right)$ trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$ là $\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi\\sqrt{2}}{3}$.",
-                "is_correct": false
-            }
-        ],
-        "correct_option": [
-            1,
-            1,
-            0,
-            0
-        ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x = \\sin 2x + \\sqrt{2}x$.</p><p>a) Đúng.</p><p>Hàm số $f\\left(x\\right) = \\sin 2x + \\sqrt{2}x$ là tổng của hàm lượng giác và hàm đa thức nên liên tục trên $\\mathbb{R}$.</p><p>Do đó, hàm số liên tục trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$.</p><p>b) Đúng.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(\\sin 2x\\right)' + \\left(\\sqrt{2}x\\right)' = 2\\cos 2x + \\sqrt{2}$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 2\\cos 2x + \\sqrt{2} = 0 \\Leftrightarrow \\cos 2x = -\\dfrac{\\sqrt{2}}{2}$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{3\\pi}{4} + k2\\pi\\\\2x = -\\dfrac{3\\pi}{4} + k2\\pi\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{3\\pi}{8} + k\\pi\\\\x = -\\dfrac{3\\pi}{8} + k\\pi\\end{array} \\end{aligned}\\right. \\ \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Với $x \\in \\left[\\dfrac{\\pi}{3}; \\pi\\right]$, ta nhận các nghiệm là $x = \\dfrac{3\\pi}{8}$ (ứng với $k=0$ ) và $x = \\dfrac{5\\pi}{8}$ (ứng với $k=1$ ).</p><p>Vậy trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$ phương trình có $2$ nghiệm.</p><p>d) Sai.</p><p>Ta tính các giá trị của hàm số tại các điểm đầu mút và điểm tới hạn thuộc đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$:</p><p>$f\\left(\\dfrac{\\pi}{3}\\right) = \\sin\\left(\\dfrac{2\\pi}{3}\\right) + \\dfrac{\\pi\\sqrt{2}}{3} = \\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi\\sqrt{2}}{3}$.</p><p>$f\\left(\\dfrac{3\\pi}{8}\\right) = \\sin\\left(\\dfrac{3\\pi}{4}\\right) + \\dfrac{3\\pi\\sqrt{2}}{8} = \\dfrac{\\sqrt{2}}{2} + \\dfrac{3\\pi\\sqrt{2}}{8}$.</p><p>$f\\left(\\dfrac{5\\pi}{8}\\right) = \\sin\\left(\\dfrac{5\\pi}{4}\\right) + \\dfrac{5\\pi\\sqrt{2}}{8} = -\\dfrac{\\sqrt{2}}{2} + \\dfrac{5\\pi\\sqrt{2}}{8}$.</p><p>$f\\left(\\pi\\right) = \\sin\\left(2\\pi\\right) + \\pi\\sqrt{2} = \\pi\\sqrt{2}$.</p><p>Bằng cách so sánh, ta thấy $\\min\\limits_{x \\in \\left[\\dfrac{\\pi}{3}; \\pi\\right]} f\\left(x\\right) = f\\left(\\dfrac{5\\pi}{8}\\right) = -\\dfrac{\\sqrt{2}}{2} + \\dfrac{5\\pi\\sqrt{2}}{8} \\neq \\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi\\sqrt{2}}{3}$.</p>",
-        "skill_tag": "Dạng 2.7",
-        "family_key": "2.7|DS|luong_giac_goc_boi__q11",
-        "family_title": "$f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
-        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "family_label": "$f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
-            "sourceQuestionNumber": 8,
-            "family_title": "$f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
-            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
-        },
-        "cluster_key": "2.7|DS|luong_giac_goc_boi",
-        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
-        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
-            }
-        ]
-    },
-    {
         "id": 1212763,
         "family_id": 1212763,
         "is_master": true,
@@ -4513,7 +3874,7 @@
             1,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(-\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2} - \\sin\\left(-\\pi\\right) = -\\dfrac{\\pi}{2}$ và $f\\left(\\pi\\right) = \\pi - \\sin\\left(2\\pi\\right) = \\pi$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = 1 - 2\\cos 2x$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 1 - 2\\cos 2x = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2}$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right. \\quad \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Các nghiệm thuộc đoạn $\\left[-\\dfrac{\\pi}{2}; \\pi\\right]$ là $x = -\\dfrac{\\pi}{6}$, $x = \\dfrac{\\pi}{6}$ và $x = \\dfrac{5\\pi}{6}$.</p><p>Vậy tập nghiệm là $T = \\left\\{-\\dfrac{\\pi}{6}; \\dfrac{\\pi}{6}; \\dfrac{5\\pi}{6}\\right\\}$.</p><p>d) Đúng.</p><p>Ta tính giá trị của hàm số tại các điểm biên và các điểm cực trị trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\pi\\right]$:</p><p>$f\\left(-\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2}$; $f\\left(\\pi\\right) = \\pi$.</p><p>$f\\left(-\\dfrac{\\pi}{6}\\right) = -\\dfrac{\\pi}{6} + \\dfrac{\\sqrt{3}}{2}$; $f\\left(\\dfrac{\\pi}{6}\\right) = \\dfrac{\\pi}{6} - \\dfrac{\\sqrt{3}}{2}$; $f\\left(\\dfrac{5\\pi}{6}\\right) = \\dfrac{5\\pi}{6} + \\dfrac{\\sqrt{3}}{2}$.</p><p>So sánh các giá trị, ta có giá trị nhỏ nhất là $-\\dfrac{\\pi}{2}$ (tại $x = -\\dfrac{\\pi}{2}$ ) và giá trị lớn nhất là $\\dfrac{5\\pi}{6} + \\dfrac{\\sqrt{3}}{2}$ (tại $x = \\dfrac{5\\pi}{6}$ ).</p><p>Tổng giá trị lớn nhất và nhỏ nhất là $\\left(\\dfrac{5\\pi}{6} + \\dfrac{\\sqrt{3}}{2}\\right) + \\left(-\\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{3} + \\dfrac{\\sqrt{3}}{2}$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(-\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2} - \\sin\\left(-\\pi\\right) = -\\dfrac{\\pi}{2}$ và $f\\left(\\pi\\right) = \\pi - \\sin\\left(2\\pi\\right) = \\pi$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = 1 - 2\\cos 2x$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 1 - 2\\cos 2x = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2}$.</p><p>$\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right. \\quad \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Các nghiệm thuộc đoạn $\\left[-\\dfrac{\\pi}{2}; \\pi\\right]$ là $x = -\\dfrac{\\pi}{6}$, $x = \\dfrac{\\pi}{6}$ và $x = \\dfrac{5\\pi}{6}$.</p><p>Vậy tập nghiệm là $T = \\left\\{-\\dfrac{\\pi}{6}; \\dfrac{\\pi}{6}; \\dfrac{5\\pi}{6}\\right\\}$.</p><p>d) Đúng.</p><p>Ta tính giá trị của hàm số tại các điểm biên và các điểm cực trị trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\pi\\right]$:</p><p>$f\\left(-\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2}$; $f\\left(\\pi\\right) = \\pi$.</p><p>$f\\left(-\\dfrac{\\pi}{6}\\right) = -\\dfrac{\\pi}{6} + \\dfrac{\\sqrt{3}}{2}$; $f\\left(\\dfrac{\\pi}{6}\\right) = \\dfrac{\\pi}{6} - \\dfrac{\\sqrt{3}}{2}$; $f\\left(\\dfrac{5\\pi}{6}\\right) = \\dfrac{5\\pi}{6} + \\dfrac{\\sqrt{3}}{2}$.</p><p>So sánh các giá trị, ta có giá trị nhỏ nhất là $-\\dfrac{\\pi}{2}$ (tại $x = -\\dfrac{\\pi}{2}$ ) và giá trị lớn nhất là $\\dfrac{5\\pi}{6} + \\dfrac{\\sqrt{3}}{2}$ (tại $x = \\dfrac{5\\pi}{6}$ ).</p><p>Tổng giá trị lớn nhất và nhỏ nhất là $\\left(\\dfrac{5\\pi}{6} + \\dfrac{\\sqrt{3}}{2}\\right) + \\left(-\\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{3} + \\dfrac{\\sqrt{3}}{2}$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|luong_giac_goc_boi__q13",
         "family_title": "$f\\left(x\\right) = x - \\sin 2x$.",
@@ -4542,6 +3903,645 @@
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
+            }
+        ]
+    },
+    {
+        "id": 1212753,
+        "family_id": 1212753,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right)=2\\sin^2 x-x$.",
+        "options": [
+            {
+                "text": "a) Đạo hàm của hàm số đã cho là $f'\\left(x\\right)=2\\sin 2x-1$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Đồ thị hàm số đã cho nhận gốc tọa độ làm tâm đối xứng.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Phương trình $f'\\left(x\\right)=0$ có tập nghiệm là $S=\\left\\{\\dfrac{\\pi}{6}+k2\\pi;\\dfrac{5\\pi}{6}+k2\\pi, k\\in\\mathbb{Z}\\right\\}$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Hàm số $y=f\\left(x\\right)$ đạt giá trị lớn nhất trên đoạn $\\left[0;\\pi\\right]$ tại $x=\\dfrac{a}{b}\\pi$, biết $\\dfrac{a}{b}$ là phân số tối giản và $b>0$. Khi đó $b-2a=2$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f'\\left(x\\right) = 2 \\cdot 2\\sin x \\cdot \\cos x - 1 = 2\\sin 2x - 1$.</p><p>b) Sai.</p><p>Tập xác định $D = \\mathbb{R}$.</p><p>Ta có $f\\left(-x\\right) = 2\\sin^2\\left(-x\\right) - \\left(-x\\right) = 2\\sin^2 x + x$.</p><p>Vì $f\\left(-x\\right) \\neq -f\\left(x\\right)$ nên hàm số không phải là hàm số lẻ, do đó đồ thị không nhận gốc tọa độ làm tâm đối xứng.</p><p>c) Sai.</p><p>Phương trình $f'\\left(x\\right)=0 \\Leftrightarrow 2\\sin 2x - 1 = 0 \\Leftrightarrow \\sin 2x = \\dfrac{1}{2}$.</p><p>$\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{6} + k2\\pi\\\\2x = \\dfrac{5\\pi}{6} + k2\\pi\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{12} + k\\pi\\\\x = \\dfrac{5\\pi}{12} + k\\pi\\end{array} \\end{aligned}\\right. \\, \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Vậy tập nghiệm của phương trình không phải là tập $S$ đã cho.</p><p>d) Đúng.</p><p>Xét trên đoạn $\\left[0;\\pi\\right]$, ta có $f'\\left(x\\right) = 0 \\Leftrightarrow x = \\dfrac{\\pi}{12}$ hoặc $x = \\dfrac{5\\pi}{12}$.</p><p>Ta có $f\\left(0\\right) = 0$; $f\\left(\\pi\\right) = -\\pi$.</p><p>$f\\left(\\dfrac{\\pi}{12}\\right) = 2\\sin^2\\left(\\dfrac{\\pi}{12}\\right) - \\dfrac{\\pi}{12} = 1 - \\cos\\left(\\dfrac{\\pi}{6}\\right) - \\dfrac{\\pi}{12} = 1 - \\dfrac{\\sqrt{3}}{2} - \\dfrac{\\pi}{12}$.</p><p>$f\\left(\\dfrac{5\\pi}{12}\\right) = 2\\sin^2\\left(\\dfrac{5\\pi}{12}\\right) - \\dfrac{5\\pi}{12} = 1 - \\cos\\left(\\dfrac{5\\pi}{6}\\right) - \\dfrac{5\\pi}{12} = 1 + \\dfrac{\\sqrt{3}}{2} - \\dfrac{5\\pi}{12}$.</p><p>So sánh các giá trị, ta thấy giá trị lớn nhất là $\\max\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\dfrac{5\\pi}{12}\\right)$.</p><p>Khi đó $\\dfrac{a}{b} = \\dfrac{5}{12}$, suy ra $a=5$, $b=12$.</p><p>Vậy $b - 2a = 12 - 2\\left(5\\right) = 2$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|luong_giac_goc_boi__q02",
+        "family_title": "$f\\left(x\\right)=2\\sin^2 x-x$.",
+        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right)=2\\sin^2 x-x$.",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 8,
+            "family_title": "$f\\left(x\\right)=2\\sin^2 x-x$.",
+            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
+        },
+        "cluster_key": "2.7|DS|luong_giac_goc_boi",
+        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
+        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
+            }
+        ]
+    },
+    {
+        "id": 1212755,
+        "family_id": 1212755,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right) = \\sin 2x + 2x$.",
+        "options": [
+            {
+                "text": "a) $f\\left(0\\right)=0$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = 2\\cos 2x + 2$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Nghiệm của phương trình $f'\\left(x\\right) = 0$ trên đoạn $\\left[0;\\pi\\right]$ là $x=0$ và $x=\\pi$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Giá trị lớn nhất của $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$ là $\\pi$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            0,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(0\\right) = \\sin \\left(2\\cdot 0\\right) + 2\\cdot 0 = 0$.</p><p>b) Đúng.</p><p>Ta có $f'\\left(x\\right) = \\left(\\sin 2x + 2x\\right)' = 2\\cos 2x + 2$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 2\\cos 2x + 2 = 0 \\Leftrightarrow \\cos 2x = -1 \\Leftrightarrow 2x = \\pi + k2\\pi \\Leftrightarrow x = \\dfrac{\\pi}{2} + k\\pi$, $\\left(k\\in\\mathbb{Z}\\right)$.</p><p>Vì $x\\in \\left[0;\\pi\\right]$ nên ta có $0 \\le \\dfrac{\\pi}{2} + k\\pi \\le \\pi \\Leftrightarrow -\\dfrac{1}{2} \\le k \\le \\dfrac{1}{2}$.</p><p>Vì $k\\in\\mathbb{Z}$ nên $k=0$, suy ra $x = \\dfrac{\\pi}{2}$.</p><p>Vậy nghiệm của phương trình $f'\\left(x\\right)=0$ trên đoạn $\\left[0;\\pi\\right]$ là $x = \\dfrac{\\pi}{2}$.</p><p>d) Sai.</p><p>Ta có $f'\\left(x\\right) = 2\\cos 2x + 2 \\ge 0$ với mọi $x\\in \\mathbb{R}$.</p><p>Suy ra hàm số $f\\left(x\\right)$ đồng biến trên $\\mathbb{R}$, do đó hàm số $f\\left(x\\right)$ đồng biến trên đoạn $\\left[0;\\pi\\right]$.</p><p>Vậy giá trị lớn nhất của $f\\left(x\\right)$ trên đoạn $\\left[0;\\pi\\right]$ là $\\max\\limits_{\\left[0;\\pi\\right]} f\\left(x\\right) = f\\left(\\pi\\right) = \\sin\\left(2\\pi\\right) + 2\\pi = 2\\pi$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|luong_giac_goc_boi__q04",
+        "family_title": "$f\\left(x\\right) = \\sin 2x + 2x$.",
+        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right) = \\sin 2x + 2x$.",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 37,
+            "family_title": "$f\\left(x\\right) = \\sin 2x + 2x$.",
+            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
+        },
+        "cluster_key": "2.7|DS|luong_giac_goc_boi",
+        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
+        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
+            }
+        ]
+    },
+    {
+        "id": 1212761,
+        "family_id": 1212761,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right) = \\sin 2x - x$.",
+        "options": [
+            {
+                "text": "a) $f\\left(-\\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{2}$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = \\cos 2x - 1$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Nghiệm của phương trình $f'\\left(x\\right) = 0$ trên đoạn $\\left[0; \\dfrac{\\pi}{2}\\right]$ là $\\dfrac{\\pi}{6}$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Giá trị nhỏ nhất của $f\\left(x\\right)$ trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\dfrac{\\pi}{2}\\right]$ là $-\\dfrac{\\pi}{2}$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(-\\dfrac{\\pi}{2}\\right) = \\sin\\left(-\\pi\\right) - \\left(-\\dfrac{\\pi}{2}\\right) = 0 + \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(\\sin 2x\\right)' - \\left(x\\right)' = 2\\cos 2x - 1$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 2\\cos 2x - 1 = 0 \\Leftrightarrow \\cos 2x = \\dfrac{1}{2} \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{\\pi}{3} + k2\\pi\\\\2x = -\\dfrac{\\pi}{3} + k2\\pi\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{\\pi}{6} + k\\pi\\\\x = -\\dfrac{\\pi}{6} + k\\pi\\end{array} \\end{aligned}\\right.$ $\\left(k \\in \\mathbb{Z}\\right)$.</p><p>Trên đoạn $\\left[0; \\dfrac{\\pi}{2}\\right]$, phương trình có nghiệm duy nhất là $x = \\dfrac{\\pi}{6}$.</p><p>d) Đúng.</p><p>Xét trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\dfrac{\\pi}{2}\\right]$, phương trình $f'\\left(x\\right) = 0$ có các nghiệm là $x = \\pm \\dfrac{\\pi}{6}$.</p><p>Ta có $f\\left(-\\dfrac{\\pi}{2}\\right) = \\dfrac{\\pi}{2}$; $f\\left(\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2}$; $f\\left(-\\dfrac{\\pi}{6}\\right) = -\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi}{6}$; $f\\left(\\dfrac{\\pi}{6}\\right) = \\dfrac{\\sqrt{3}}{2} - \\dfrac{\\pi}{6}$.</p><p>So sánh các giá trị, ta thấy $\\min\\limits_{\\left[-\\tfrac{\\pi}{2}; \\tfrac{\\pi}{2}\\right]} f\\left(x\\right) = f\\left(\\dfrac{\\pi}{2}\\right) = -\\dfrac{\\pi}{2}$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|luong_giac_goc_boi__q10",
+        "family_title": "$f\\left(x\\right) = \\sin 2x - x$.",
+        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right) = \\sin 2x - x$.",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 4,
+            "family_title": "$f\\left(x\\right) = \\sin 2x - x$.",
+            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
+        },
+        "cluster_key": "2.7|DS|luong_giac_goc_boi",
+        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
+        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
+            }
+        ]
+    },
+    {
+        "id": 1212762,
+        "family_id": 1212762,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
+        "options": [
+            {
+                "text": "a) Hàm số đã cho liên tục trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = 2\\cos 2x + \\sqrt{2}$.",
+                "is_correct": true
+            },
+            {
+                "text": "c) Trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$, phương trình $f'\\left(x\\right) = 0$ có đúng một nghiệm là $\\dfrac{3\\pi}{8}$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Giá trị nhỏ nhất của $f\\left(x\\right)$ trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$ là $\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi\\sqrt{2}}{3}$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            1,
+            0,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x = \\sin 2x + \\sqrt{2}x$.</p><p>a) Đúng.</p><p>Hàm số $f\\left(x\\right) = \\sin 2x + \\sqrt{2}x$ là tổng của hàm lượng giác và hàm đa thức nên liên tục trên $\\mathbb{R}$.</p><p>Do đó, hàm số liên tục trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$.</p><p>b) Đúng.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(\\sin 2x\\right)' + \\left(\\sqrt{2}x\\right)' = 2\\cos 2x + \\sqrt{2}$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow 2\\cos 2x + \\sqrt{2} = 0 \\Leftrightarrow \\cos 2x = -\\dfrac{\\sqrt{2}}{2}$.</p><p>$\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x = \\dfrac{3\\pi}{4} + k2\\pi\\\\2x = -\\dfrac{3\\pi}{4} + k2\\pi\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{3\\pi}{8} + k\\pi\\\\x = -\\dfrac{3\\pi}{8} + k\\pi\\end{array} \\end{aligned}\\right. \\ \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Với $x \\in \\left[\\dfrac{\\pi}{3}; \\pi\\right]$, ta nhận các nghiệm là $x = \\dfrac{3\\pi}{8}$ (ứng với $k=0$ ) và $x = \\dfrac{5\\pi}{8}$ (ứng với $k=1$ ).</p><p>Vậy trên đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$ phương trình có $2$ nghiệm.</p><p>d) Sai.</p><p>Ta tính các giá trị của hàm số tại các điểm đầu mút và điểm tới hạn thuộc đoạn $\\left[\\dfrac{\\pi}{3}; \\pi\\right]$:</p><p>$f\\left(\\dfrac{\\pi}{3}\\right) = \\sin\\left(\\dfrac{2\\pi}{3}\\right) + \\dfrac{\\pi\\sqrt{2}}{3} = \\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi\\sqrt{2}}{3}$.</p><p>$f\\left(\\dfrac{3\\pi}{8}\\right) = \\sin\\left(\\dfrac{3\\pi}{4}\\right) + \\dfrac{3\\pi\\sqrt{2}}{8} = \\dfrac{\\sqrt{2}}{2} + \\dfrac{3\\pi\\sqrt{2}}{8}$.</p><p>$f\\left(\\dfrac{5\\pi}{8}\\right) = \\sin\\left(\\dfrac{5\\pi}{4}\\right) + \\dfrac{5\\pi\\sqrt{2}}{8} = -\\dfrac{\\sqrt{2}}{2} + \\dfrac{5\\pi\\sqrt{2}}{8}$.</p><p>$f\\left(\\pi\\right) = \\sin\\left(2\\pi\\right) + \\pi\\sqrt{2} = \\pi\\sqrt{2}$.</p><p>Bằng cách so sánh, ta thấy $\\min\\limits_{x \\in \\left[\\dfrac{\\pi}{3}; \\pi\\right]} f\\left(x\\right) = f\\left(\\dfrac{5\\pi}{8}\\right) = -\\dfrac{\\sqrt{2}}{2} + \\dfrac{5\\pi\\sqrt{2}}{8} \\neq \\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi\\sqrt{2}}{3}$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|luong_giac_goc_boi__q11",
+        "family_title": "$f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
+        "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 8,
+            "family_title": "$f\\left(x\\right) = 2 \\sin x \\cos x + \\sqrt{2} x$.",
+            "family_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp"
+        },
+        "cluster_key": "2.7|DS|luong_giac_goc_boi",
+        "cluster_title": "Đúng/Sai tổng hợp: Hàm lượng giác góc bội / kết hợp",
+        "cluster_description": "Khảo sát hàm sin(kx), cos(kx) hoặc tổ hợp lượng giác: đạo hàm hàm hợp, nghiệm thuộc đoạn và GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Với góc bội $kx$ hoặc tổ hợp lượng giác, tính đạo hàm theo quy tắc hàm hợp, dùng công thức biến đổi (nhân đôi hoặc đặt ẩn phụ nếu cần) để giải $f'\\left(x\\right)=0$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Nhớ hệ số góc khi đạo hàm: $\\left(\\sin kx\\right)' = k\\cos kx$ và $\\left(\\cos kx\\right)' = -k\\sin kx$; đồng thời kiểm tra điều kiện xác định nếu hàm có $\\tan x$ hoặc mẫu thức lượng giác."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi chia hai vế họ nghiệm cho hệ số $k$, chu kì rút ngắn thành $\\dfrac{2\\pi}{k}$ nên có thể xuất hiện nhiều nghiệm hơn trong đoạn xét."
+            }
+        ]
+    },
+    {
+        "id": 1212730,
+        "family_id": 1212730,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "TH",
+        "question_text": "Cho hàm số $y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\mathrm{e}^x$.",
+        "options": [
+            {
+                "text": "a) Giá trị nhỏ nhất và lớn nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[0; 2\\right]$ lần lượt là $7$ và $3\\mathrm{e}$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = \\left(2x - 5\\right)\\mathrm{e}^x$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Hàm số $y = f\\left(x\\right)$ nghịch biến trên khoảng $\\left(-\\infty; \\dfrac{5}{2}\\right)$ và đồng biến trên khoảng $\\left(\\dfrac{5}{2}; +\\infty\\right)$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) $f\\left(0\\right) = 7$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định: $D = \\mathbb{R}$.</p><p>Ta có $f'\\left(x\\right) = \\left(2x - 5\\right)\\mathrm{e}^x + \\left(x^2 - 5x + 7\\right)\\mathrm{e}^x = \\left(x^2 - 3x + 2\\right)\\mathrm{e}^x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow x^2 - 3x + 2 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = 2\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>a) Đúng.</p><p>Xét trên đoạn $\\left[0; 2\\right]$, ta có $f\\left(0\\right) = 7$, $f\\left(1\\right) = 3\\mathrm{e}$, $f\\left(2\\right) = \\mathrm{e}^2$.</p><p>Vì $7 < \\mathrm{e}^2 < 3\\mathrm{e}$ nên $\\min\\limits_{\\left[0; 2\\right]} f\\left(x\\right) = 7$ (tại $x=0$ ) và $\\max\\limits_{\\left[0; 2\\right]} f\\left(x\\right) = 3\\mathrm{e}$ (tại $x=1$ ).</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(x^2 - 3x + 2\\right)\\mathrm{e}^x$.</p><p>c) Sai.</p><p>Ta có $f'\\left(x\\right) > 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x > 2\\\\x < 1\\end{array} \\end{aligned}\\right.$ và $f'\\left(x\\right) < 0 \\Leftrightarrow 1 < x < 2$.</p><p>Suy ra hàm số đồng biến trên các khoảng $\\left(-\\infty; 1\\right)$ và $\\left(2; +\\infty\\right)$, nghịch biến trên khoảng $\\left(1; 2\\right)$.</p><p>d) Đúng.</p><p>Thay $x = 0$ vào hàm số ta được $f\\left(0\\right) = \\left(0^2 - 5 \\cdot 0 + 7\\right)\\mathrm{e}^0 = 7$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q01",
+        "family_title": "$y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\...",
+        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "family_label": "$y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 18,
+            "family_title": "$y = f\\left(x\\right) = \\left(x^2 - 5x + 7\\right)\\...",
+            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
+            }
+        ],
+        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
+        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
+        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN."
+    },
+    {
+        "id": 1212731,
+        "family_id": 1212731,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e}^x$.",
+        "options": [
+            {
+                "text": "a) $f\\left(0\\right)=7$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Hàm số $y=f\\left(x\\right)$ nghịch biến trên khoảng $\\left(-\\infty;\\dfrac{5}{2}\\right)$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Đạo hàm của hàm số đã cho là $f'\\left(x\\right)=\\left(2x-5\\right)\\mathrm{e}^x$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Giá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[0;2\\right]$ bằng $7$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = \\left(2x-5\\right)\\mathrm{e}^x + \\left(x^2-5x+7\\right)\\mathrm{e}^x = \\left(x^2-3x+2\\right)\\mathrm{e}^x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow x^2-3x+2 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=1\\\\x=2\\end{array} \\end{aligned}\\right.$.</p><p>a) Đúng. Thay $x=0$ vào hàm số, ta được $f\\left(0\\right) = \\left(0^2-5\\cdot 0+7\\right)\\mathrm{e}^0 = 7$.</p><p>b) Sai. Ta có $f'\\left(x\\right) < 0 \\Leftrightarrow x^2-3x+2 < 0 \\Leftrightarrow 1 < x < 2$.</p><p>Vậy hàm số nghịch biến trên khoảng $\\left(1;2\\right)$.</p><p>c) Sai. Đạo hàm của hàm số là $f'\\left(x\\right)=\\left(x^2-3x+2\\right)\\mathrm{e}^x$.</p><p>d) Đúng. Xét hàm số trên đoạn $\\left[0;2\\right]$, ta có các giá trị:</p><p>$f\\left(0\\right) = 7$; $f\\left(1\\right) = \\left(1^2-5\\cdot 1+7\\right)\\mathrm{e}^1 = 3\\mathrm{e} \\approx 8{,}15$; $f\\left(2\\right) = \\left(2^2-5\\cdot 2+7\\right)\\mathrm{e}^2 = \\mathrm{e}^2 \\approx 7{,}39$.</p><p>Vậy $\\min\\limits_{\\left[0;2\\right]} f\\left(x\\right) = f\\left(0\\right) = 7$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q02",
+        "family_title": "$y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e...",
+        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "family_label": "$y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 23,
+            "family_title": "$y=f\\left(x\\right)=\\left(x^2-5x+7\\right)\\mathrm{e...",
+            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
+        },
+        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
+        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
+        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
+            }
+        ]
+    },
+    {
+        "id": 1212732,
+        "family_id": 1212732,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+        "options": [
+            {
+                "text": "a) Giá trị lớn nhất của hàm số đã cho trên $\\left[0;4\\right]$ bằng $\\dfrac{m}{\\mathrm{e}^n}$, ( $m,n$ nguyên) khi đó $3m + 4n$ bằng $39$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) Phương trình $f'\\left(x\\right) = 0$ có đúng $1$ nghiệm thuộc đoạn $\\left[0;4\\right]$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Tập xác định của hàm số đã cho là $D = \\mathbb{R}$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Đạo hàm của hàm số $f\\left(x\\right)$ là $f'\\left(x\\right) = \\dfrac{2x^2 - 7x + 3}{\\mathrm{e}^x}$.",
+                "is_correct": false
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            1,
+            0
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có đạo hàm $f'\\left(x\\right) = \\dfrac{\\left(4x-3\\right)\\mathrm{e}^x - \\left(2x^2-3x\\right)\\mathrm{e}^x}{\\mathrm{e}^{2x}} = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^x}$.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow -2x^2 + 7x - 3 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = \\dfrac{1}{2}\\\\x = 3\\end{array} \\end{aligned}\\right.$.</p><p>Tính các giá trị trên đoạn $\\left[0;4\\right]$ ta được $f\\left(0\\right) = 0$, $f\\left(\\dfrac{1}{2}\\right) = -\\dfrac{1}{\\sqrt{\\mathrm{e}}}$, $f\\left(3\\right) = \\dfrac{9}{\\mathrm{e}^3}$, $f\\left(4\\right) = \\dfrac{20}{\\mathrm{e}^4}$.</p><p>So sánh các giá trị ta được giá trị lớn nhất bằng $\\dfrac{9}{\\mathrm{e}^3}$, suy ra $m = 9$, $n = 3$.</p><p>Khi đó $3m + 4n = 3 \\cdot 9 + 4 \\cdot 3 = 39$.</p><p>b) Sai.</p><p>Phương trình $f'\\left(x\\right) = 0$ có hai nghiệm là $x = \\dfrac{1}{2}$ và $x = 3$, cả hai nghiệm này đều thuộc đoạn $\\left[0;4\\right]$.</p><p>c) Đúng.</p><p>Vì $\\mathrm{e}^x > 0$ với mọi $x \\in \\mathbb{R}$ nên tập xác định của hàm số đã cho là $D = \\mathbb{R}$.</p><p>d) Sai.</p><p>Đạo hàm đúng của hàm số phải là $f'\\left(x\\right) = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^x}$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q03",
+        "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 21,
+            "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
+        },
+        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
+        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
+        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
+            }
+        ]
+    },
+    {
+        "id": 1212733,
+        "family_id": 1212733,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e}^{2x}$.",
+        "options": [
+            {
+                "text": "a) Đạo hàm của hàm số đã cho là $f'\\left(x\\right) = \\left(2x^2 + 2x - 4\\right)\\mathrm{e}^{2x}$.",
+                "is_correct": true
+            },
+            {
+                "text": "b) $f'\\left(0\\right) = 4$ và $f\\left(\\ln 2\\right) = 2\\left(\\ln^2 2 - 2\\right)$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Phương trình $f'\\left(x\\right) = 0$ có nghiệm là $x = 1$ và $x = 2$.",
+                "is_correct": false
+            },
+            {
+                "text": "d) Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = \\left(x^2 - 2\\right)\\mathrm{e}^{2x}$ trên đoạn $\\left[-1;2\\right]$ bằng $-\\mathrm{e}^2$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            1,
+            0,
+            0,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có đạo hàm của hàm số là:</p><p>$f'\\left(x\\right) = \\left(x^2 - 2\\right)' \\mathrm{e}^{2x} + \\left(x^2 - 2\\right) \\left(\\mathrm{e}^{2x}\\right)' = 2x \\mathrm{e}^{2x} + 2\\left(x^2 - 2\\right) \\mathrm{e}^{2x} = \\left(2x^2 + 2x - 4\\right)\\mathrm{e}^{2x}$.</p><p>b) Sai.</p><p>Thay $x = 0$ và $x = \\ln 2$ vào các hàm số tương ứng, ta được:</p><p>$f'\\left(0\\right) = \\left(2 \\cdot 0^2 + 2 \\cdot 0 - 4\\right) \\mathrm{e}^0 = -4$.</p><p>$f\\left(\\ln 2\\right) = \\left(\\ln^2 2 - 2\\right) \\mathrm{e}^{2\\ln 2} = \\left(\\ln^2 2 - 2\\right) \\cdot \\mathrm{e}^{\\ln 4} = 4\\left(\\ln^2 2 - 2\\right)$.</p><p>c) Sai.</p><p>Xét phương trình đạo hàm:</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow \\left(2x^2 + 2x - 4\\right)\\mathrm{e}^{2x} = 0 \\Leftrightarrow 2x^2 + 2x - 4 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 1\\\\x = -2\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>d) Đúng.</p><p>Xét trên đoạn $\\left[-1;2\\right]$, đạo hàm $f'\\left(x\\right) = 0$ có một nghiệm $x = 1 \\in \\left[-1;2\\right]$.</p><p>Ta tính các giá trị tại các điểm đầu mút và điểm tới hạn:</p><p>$f\\left(-1\\right) = \\left(\\left(-1\\right)^2 - 2\\right) \\mathrm{e}^{-2} = -\\dfrac{1}{\\mathrm{e}^2}$.</p><p>$f\\left(1\\right) = \\left(1^2 - 2\\right) \\mathrm{e}^2 = -\\mathrm{e}^2$.</p><p>$f\\left(2\\right) = \\left(2^2 - 2\\right) \\mathrm{e}^4 = 2\\mathrm{e}^4$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;2\\right]$ là $-\\mathrm{e}^2$ tại $x = 1$.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q04",
+        "family_title": "$f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e...",
+        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 22,
+            "family_title": "$f\\left(x\\right) = \\left(x^2 - 2\\right) \\mathrm{e...",
+            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
+        },
+        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
+        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
+        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
+            }
+        ]
+    },
+    {
+        "id": 1212734,
+        "family_id": 1212734,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12127,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 207,
+        "topic_code": "2.7",
+        "chuyen_de_id": 2,
+        "question_type": "true_false",
+        "difficulty": "VD",
+        "question_text": "Cho hàm số $f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+        "options": [
+            {
+                "text": "a) Tập xác định của hàm số đã cho là $D = \\mathbb{R} \\setminus \\{0\\}$.",
+                "is_correct": false
+            },
+            {
+                "text": "b) $f'\\left(x\\right) = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^{2x}}$.",
+                "is_correct": false
+            },
+            {
+                "text": "c) Phương trình $f'\\left(x\\right) = 0$ có hai nghiệm phân biệt trong $\\left(0;4\\right)$.",
+                "is_correct": true
+            },
+            {
+                "text": "d) Giá trị lớn nhất của hàm số đã cho trong $\\left(0;4\\right)$ bằng $\\dfrac{9}{\\mathrm{e}^3}$.",
+                "is_correct": true
+            }
+        ],
+        "correct_option": [
+            0,
+            0,
+            1,
+            1
+        ],
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Sai.</p><p>Hàm số có tập xác định $D = \\mathbb{R}$ vì $\\mathrm{e}^x > 0$ với mọi $x \\in \\mathbb{R}$.</p><p>b) Sai.</p><p>Ta có $f'\\left(x\\right) = \\dfrac{\\left(4x - 3\\right)\\mathrm{e}^x - \\left(2x^2 - 3x\\right)\\mathrm{e}^x}{\\left(\\mathrm{e}^x\\right)^2} = \\dfrac{-2x^2 + 7x - 3}{\\mathrm{e}^x}$.</p><p>c) Đúng.</p><p>$f'\\left(x\\right) = 0 \\Leftrightarrow -2x^2 + 7x - 3 = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 3\\\\x = \\dfrac{1}{2}\\end{array} \\end{aligned}\\right.$.</p><p>Cả hai nghiệm này đều thuộc khoảng $\\left(0;4\\right)$.</p><p>d) Đúng.</p><p>Bảng biến thiên của hàm số trên $\\left(0;4\\right)$ cho thấy hàm số đạt giá trị lớn nhất tại $x = 3$.</p><p>Giá trị lớn nhất là $f\\left(3\\right) = \\dfrac{2 \\cdot 3^2 - 3 \\cdot 3}{\\mathrm{e}^3} = \\dfrac{9}{\\mathrm{e}^3}$. Tuy nhiên, trên khoảng $\\left(0;4\\right)$ giá trị này là giá trị cực đại và lớn nhất trên khoảng đó, nhưng đầu bài ghi \" bằng $\\dfrac{9}{\\mathrm{e}^3}$ \", phát biểu này đúng về mặt giá trị. Hãy kiểm tra lại lựa chọn d: Giá trị lớn nhất trên khoảng $\\left(0;4\\right)$ bằng $\\dfrac{9}{\\mathrm{e}^3}$ là đúng. Do đó lựa chọn d đúng.</p>",
+        "skill_tag": "Dạng 2.7",
+        "family_key": "2.7|DS|mu_tich_thuong_da_thuc__q05",
+        "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+        "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "family_label": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 2 (Giải).docx",
+            "sourceQuestionNumber": 26,
+            "family_title": "$f\\left(x\\right) = \\dfrac{2x^2 - 3x}{\\mathrm{e}^x}$.",
+            "family_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+            "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x"
+        },
+        "cluster_key": "2.7|DS|mu_tich_thuong_da_thuc",
+        "cluster_title": "Đúng/Sai tổng hợp: Tích/thương đa thức với e^x",
+        "cluster_description": "Áp dụng quy tắc đạo hàm tích hoặc thương chứa e^x, xét dấu f'(x) và tìm GTLN, GTNN.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng quy tắc đạo hàm của tích hoặc thương để rút gọn $f'\\left(x\\right)$ về dạng tích của nhân tử đa thức với $e^{kx}$, từ đó xét nghiệm và dấu của $f'\\left(x\\right)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với $P\\left(x\\right)e^x$, đặt $e^x$ làm nhân tử chung: $\\left(P\\left(x\\right)e^x\\right)' = \\left[P'\\left(x\\right) + P\\left(x\\right)\\right]e^x$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Vì $e^{kx} > 0$ với mọi $x \\in \\mathbb{R}$, dấu và nghiệm của $f'\\left(x\\right)$ chỉ phụ thuộc hoàn toàn vào phần đa thức còn lại."
             }
         ]
     },
@@ -4797,7 +4797,7 @@
             0,
             1
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Hàm số lượng giác và hàm số mũ đều xác định trên $\\mathbb{R}$, do đó tập xác định của hàm số là $D = \\mathbb{R}$.</p><p>b) Đúng.</p><p>Ta tính đạo hàm của hàm số.</p><p>$f'\\left(x\\right) = \\left(\\cos x\\right)' \\cdot \\mathrm{e}^{\\sin^2 x} + \\cos x \\cdot \\left(\\mathrm{e}^{\\sin^2 x}\\right)'$.</p><p>$= -\\sin x \\cdot \\mathrm{e}^{\\sin^2 x} + \\cos x \\cdot \\left(2 \\sin x \\cos x \\cdot \\mathrm{e}^{\\sin^2 x}\\right)$.</p><p>$= \\mathrm{e}^{\\sin^2 x} \\left(-\\sin x + 2 \\sin x \\cos^2 x\\right)$.</p><p>$= \\sin x \\cdot \\mathrm{e}^{\\sin^2 x} \\left(2 \\cos^2 x - 1\\right)$.</p><p>$= \\sin x \\cos 2x \\cdot \\mathrm{e}^{\\sin^2 x}$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0$, do $\\mathrm{e}^{\\sin^2 x} > 0$ với mọi $x$ nên ta có.</p><p>$\\left\\left[\\begin{aligned} \\begin{array}{l}\\sin x = 0\\\\\\cos 2x = 0\\end{array} \\end{aligned}\\right$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = k\\pi\\\\2x = \\dfrac{\\pi}{2} + k\\pi\\end{array} \\end{aligned}\\right$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = k\\pi\\\\x = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}\\end{array} \\end{aligned}\\right. \\quad \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, phương trình có các nghiệm là $x = 0$, $x = \\pi$, $x = \\dfrac{\\pi}{4}$ và $x = \\dfrac{3\\pi}{4}$.</p><p>Vậy phương trình có $4$ nghiệm phân biệt trên đoạn $\\left[0; \\pi\\right]$.</p><p>d) Đúng.</p><p>Ta tính các giá trị của hàm số tại các điểm tới hạn và hai đầu mút.</p><p>$f\\left(0\\right) = \\cos 0 \\cdot \\mathrm{e}^0 = 1$.</p><p>$f\\left(\\pi\\right) = \\cos \\pi \\cdot \\mathrm{e}^0 = -1$.</p><p>$f\\left(\\dfrac{\\pi}{4}\\right) = \\cos \\dfrac{\\pi}{4} \\cdot \\mathrm{e}^{\\sin^2 \\dfrac{\\pi}{4}} = \\dfrac{\\sqrt{2}}{2} \\mathrm{e}^{\\dfrac{1}{2}} = \\dfrac{\\sqrt{2\\mathrm{e}}}{2}$.</p><p>$f\\left(\\dfrac{3\\pi}{4}\\right) = \\cos \\dfrac{3\\pi}{4} \\cdot \\mathrm{e}^{\\sin^2 \\dfrac{3\\pi}{4}} = -\\dfrac{\\sqrt{2}}{2} \\mathrm{e}^{\\dfrac{1}{2}} = -\\dfrac{\\sqrt{2\\mathrm{e}}}{2}$.</p><p>Vì $\\dfrac{\\sqrt{2\\mathrm{e}}}{2} > 1$ nên giá trị lớn nhất là $M = \\dfrac{\\sqrt{2\\mathrm{e}}}{2}$ và giá trị nhỏ nhất là $m = -\\dfrac{\\sqrt{2\\mathrm{e}}}{2}$.</p><p>Tích của chúng là $M \\cdot m = \\left(\\dfrac{\\sqrt{2\\mathrm{e}}}{2}\\right) \\cdot \\left(-\\dfrac{\\sqrt{2\\mathrm{e}}}{2}\\right) = -\\dfrac{2\\mathrm{e}}{4} = -\\dfrac{1}{2}\\mathrm{e}$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Hàm số lượng giác và hàm số mũ đều xác định trên $\\mathbb{R}$, do đó tập xác định của hàm số là $D = \\mathbb{R}$.</p><p>b) Đúng.</p><p>Ta tính đạo hàm của hàm số.</p><p>$f'\\left(x\\right) = \\left(\\cos x\\right)' \\cdot \\mathrm{e}^{\\sin^2 x} + \\cos x \\cdot \\left(\\mathrm{e}^{\\sin^2 x}\\right)'$.</p><p>$= -\\sin x \\cdot \\mathrm{e}^{\\sin^2 x} + \\cos x \\cdot \\left(2 \\sin x \\cos x \\cdot \\mathrm{e}^{\\sin^2 x}\\right)$.</p><p>$= \\mathrm{e}^{\\sin^2 x} \\left(-\\sin x + 2 \\sin x \\cos^2 x\\right)$.</p><p>$= \\sin x \\cdot \\mathrm{e}^{\\sin^2 x} \\left(2 \\cos^2 x - 1\\right)$.</p><p>$= \\sin x \\cos 2x \\cdot \\mathrm{e}^{\\sin^2 x}$.</p><p>c) Sai.</p><p>Xét phương trình $f'\\left(x\\right) = 0$, do $\\mathrm{e}^{\\sin^2 x} > 0$ với mọi $x$ nên ta có.</p><p>$\\left[\\begin{aligned} \\begin{array}{l}\\sin x = 0\\\\\\cos 2x = 0\\end{array} \\end{aligned}\\right.$.</p><p>$\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = k\\pi\\\\2x = \\dfrac{\\pi}{2} + k\\pi\\end{array} \\end{aligned}\\right.$.</p><p>$\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = k\\pi\\\\x = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}\\end{array} \\end{aligned}\\right. \\quad \\left(k \\in \\mathbb{Z}\\right)$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, phương trình có các nghiệm là $x = 0$, $x = \\pi$, $x = \\dfrac{\\pi}{4}$ và $x = \\dfrac{3\\pi}{4}$.</p><p>Vậy phương trình có $4$ nghiệm phân biệt trên đoạn $\\left[0; \\pi\\right]$.</p><p>d) Đúng.</p><p>Ta tính các giá trị của hàm số tại các điểm tới hạn và hai đầu mút.</p><p>$f\\left(0\\right) = \\cos 0 \\cdot \\mathrm{e}^0 = 1$.</p><p>$f\\left(\\pi\\right) = \\cos \\pi \\cdot \\mathrm{e}^0 = -1$.</p><p>$f\\left(\\dfrac{\\pi}{4}\\right) = \\cos \\dfrac{\\pi}{4} \\cdot \\mathrm{e}^{\\sin^2 \\dfrac{\\pi}{4}} = \\dfrac{\\sqrt{2}}{2} \\mathrm{e}^{\\dfrac{1}{2}} = \\dfrac{\\sqrt{2\\mathrm{e}}}{2}$.</p><p>$f\\left(\\dfrac{3\\pi}{4}\\right) = \\cos \\dfrac{3\\pi}{4} \\cdot \\mathrm{e}^{\\sin^2 \\dfrac{3\\pi}{4}} = -\\dfrac{\\sqrt{2}}{2} \\mathrm{e}^{\\dfrac{1}{2}} = -\\dfrac{\\sqrt{2\\mathrm{e}}}{2}$.</p><p>Vì $\\dfrac{\\sqrt{2\\mathrm{e}}}{2} > 1$ nên giá trị lớn nhất là $M = \\dfrac{\\sqrt{2\\mathrm{e}}}{2}$ và giá trị nhỏ nhất là $m = -\\dfrac{\\sqrt{2\\mathrm{e}}}{2}$.</p><p>Tích của chúng là $M \\cdot m = \\left(\\dfrac{\\sqrt{2\\mathrm{e}}}{2}\\right) \\cdot \\left(-\\dfrac{\\sqrt{2\\mathrm{e}}}{2}\\right) = -\\dfrac{2\\mathrm{e}}{4} = -\\dfrac{1}{2}\\mathrm{e}$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|mu_luong_giac__q04",
         "family_title": "$f\\left(x\\right) = \\cos x \\cdot \\mathrm{e}^{\\sin^...",
@@ -4939,7 +4939,7 @@
             1,
             0
         ],
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(\\dfrac{\\pi}{2}\\right) = \\mathrm{e}^{\\cos\\left(\\pi/2\\right)} - \\cos\\left(\\dfrac{\\pi}{2}\\right) = \\mathrm{e}^0 - 0 = 1$.</p><p>Và $f\\left(0\\right) = \\mathrm{e}^{\\cos 0} - \\cos 0 = \\mathrm{e} - 1$.</p><p>Do đó $f\\left(\\dfrac{\\pi}{2}\\right) - f\\left(0\\right) = 1 - \\left(\\mathrm{e} - 1\\right) = 2 - \\mathrm{e}$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(\\cos x\\right)' \\cdot \\mathrm{e}^{\\cos x} - \\left(\\cos x\\right)' = -\\sin x \\cdot \\mathrm{e}^{\\cos x} + \\sin x$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow -\\sin x \\cdot \\mathrm{e}^{\\cos x} + \\sin x = 0 \\Leftrightarrow \\sin x \\cdot \\left(1 - \\mathrm{e}^{\\cos x}\\right) = 0$.</p><p>$\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}\\sin x = 0\\\\\\mathrm{e}^{\\cos x} = 1\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}\\sin x = 0\\\\\\cos x = 0\\end{array} \\end{aligned}\\right.$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, phương trình $\\sin x = 0$ có nghiệm $x \\in \\{0; \\pi\\}$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, phương trình $\\cos x = 0$ có nghiệm $x = \\dfrac{\\pi}{2}$.</p><p>Vậy tập nghiệm là $\\left\\{0; \\dfrac{\\pi}{2}; \\pi\\right\\}$.</p><p>d) Sai.</p><p>Ta có $f\\left(0\\right) = \\mathrm{e} - 1 \\approx 1{,}718$.</p><p>Và $f\\left(\\dfrac{\\pi}{2}\\right) = 1$.</p><p>Và $f\\left(\\pi\\right) = \\mathrm{e}^{\\cos \\pi} - \\cos \\pi = \\dfrac{1}{\\mathrm{e}} + 1 \\approx 1{,}368$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, giá trị lớn nhất $M = \\mathrm{e} - 1$ và giá trị nhỏ nhất $m = 1$.</p><p>Suy ra $M + m = \\left(\\mathrm{e} - 1\\right) + 1 = \\mathrm{e}$.</p><p>Do đó $\\dfrac{1}{M+m} = \\dfrac{1}{\\mathrm{e}} \\ne \\mathrm{e}$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>a) Đúng.</p><p>Ta có $f\\left(\\dfrac{\\pi}{2}\\right) = \\mathrm{e}^{\\cos\\left(\\pi/2\\right)} - \\cos\\left(\\dfrac{\\pi}{2}\\right) = \\mathrm{e}^0 - 0 = 1$.</p><p>Và $f\\left(0\\right) = \\mathrm{e}^{\\cos 0} - \\cos 0 = \\mathrm{e} - 1$.</p><p>Do đó $f\\left(\\dfrac{\\pi}{2}\\right) - f\\left(0\\right) = 1 - \\left(\\mathrm{e} - 1\\right) = 2 - \\mathrm{e}$.</p><p>b) Sai.</p><p>Đạo hàm của hàm số là $f'\\left(x\\right) = \\left(\\cos x\\right)' \\cdot \\mathrm{e}^{\\cos x} - \\left(\\cos x\\right)' = -\\sin x \\cdot \\mathrm{e}^{\\cos x} + \\sin x$.</p><p>c) Đúng.</p><p>Xét phương trình $f'\\left(x\\right) = 0 \\Leftrightarrow -\\sin x \\cdot \\mathrm{e}^{\\cos x} + \\sin x = 0 \\Leftrightarrow \\sin x \\cdot \\left(1 - \\mathrm{e}^{\\cos x}\\right) = 0$.</p><p>$\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}\\sin x = 0\\\\\\mathrm{e}^{\\cos x} = 1\\end{array} \\end{aligned}\\right.$ $\\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}\\sin x = 0\\\\\\cos x = 0\\end{array} \\end{aligned}\\right.$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, phương trình $\\sin x = 0$ có nghiệm $x \\in \\{0; \\pi\\}$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, phương trình $\\cos x = 0$ có nghiệm $x = \\dfrac{\\pi}{2}$.</p><p>Vậy tập nghiệm là $\\left\\{0; \\dfrac{\\pi}{2}; \\pi\\right\\}$.</p><p>d) Sai.</p><p>Ta có $f\\left(0\\right) = \\mathrm{e} - 1 \\approx 1{,}718$.</p><p>Và $f\\left(\\dfrac{\\pi}{2}\\right) = 1$.</p><p>Và $f\\left(\\pi\\right) = \\mathrm{e}^{\\cos \\pi} - \\cos \\pi = \\dfrac{1}{\\mathrm{e}} + 1 \\approx 1{,}368$.</p><p>Trên đoạn $\\left[0; \\pi\\right]$, giá trị lớn nhất $M = \\mathrm{e} - 1$ và giá trị nhỏ nhất $m = 1$.</p><p>Suy ra $M + m = \\left(\\mathrm{e} - 1\\right) + 1 = \\mathrm{e}$.</p><p>Do đó $\\dfrac{1}{M+m} = \\dfrac{1}{\\mathrm{e}} \\ne \\mathrm{e}$.</p>",
         "skill_tag": "Dạng 2.7",
         "family_key": "2.7|DS|mu_luong_giac__q06",
         "family_title": "$y = f\\left(x\\right) = \\mathrm{e}^{\\cos x} - \\cos...",
@@ -5048,76 +5048,76 @@
 ];
 
     global.NHCH_DANG_2_7_VARIANTS = {
-    "1212701": [],
-    "1212702": [],
-    "1212703": [],
-    "1212704": [],
-    "1212705": [],
-    "1212706": [],
-    "1212707": [],
-    "1212708": [],
-    "1212709": [],
-    "1212710": [],
-    "1212711": [],
-    "1212712": [],
-    "1212713": [],
-    "1212714": [],
-    "1212715": [],
-    "1212716": [],
-    "1212717": [],
-    "1212718": [],
-    "1212719": [],
-    "1212720": [],
-    "1212721": [],
-    "1212722": [],
-    "1212723": [],
-    "1212724": [],
-    "1212725": [],
-    "1212726": [],
-    "1212727": [],
-    "1212728": [],
-    "1212729": [],
-    "1212730": [],
-    "1212731": [],
-    "1212732": [],
-    "1212733": [],
-    "1212734": [],
-    "1212735": [],
-    "1212736": [],
-    "1212737": [],
-    "1212738": [],
-    "1212739": [],
-    "1212740": [],
-    "1212741": [],
-    "1212742": [],
-    "1212743": [],
-    "1212744": [],
-    "1212745": [],
-    "1212746": [],
-    "1212747": [],
-    "1212748": [],
-    "1212749": [],
-    "1212750": [],
-    "1212751": [],
-    "1212752": [],
-    "1212753": [],
-    "1212754": [],
-    "1212755": [],
-    "1212756": [],
-    "1212757": [],
-    "1212758": [],
-    "1212759": [],
-    "1212760": [],
-    "1212761": [],
-    "1212762": [],
-    "1212763": [],
-    "1212764": [],
-    "1212765": [],
-    "1212766": [],
-    "1212767": [],
-    "1212768": [],
-    "1212769": [],
-    "1212770": [],
-    "1212771": []
+  "1212701": [],
+  "1212702": [],
+  "1212703": [],
+  "1212704": [],
+  "1212705": [],
+  "1212706": [],
+  "1212707": [],
+  "1212708": [],
+  "1212709": [],
+  "1212710": [],
+  "1212711": [],
+  "1212712": [],
+  "1212713": [],
+  "1212714": [],
+  "1212715": [],
+  "1212716": [],
+  "1212717": [],
+  "1212718": [],
+  "1212719": [],
+  "1212720": [],
+  "1212721": [],
+  "1212722": [],
+  "1212723": [],
+  "1212724": [],
+  "1212725": [],
+  "1212726": [],
+  "1212727": [],
+  "1212728": [],
+  "1212729": [],
+  "1212730": [],
+  "1212731": [],
+  "1212732": [],
+  "1212733": [],
+  "1212734": [],
+  "1212735": [],
+  "1212736": [],
+  "1212737": [],
+  "1212738": [],
+  "1212739": [],
+  "1212740": [],
+  "1212741": [],
+  "1212742": [],
+  "1212743": [],
+  "1212744": [],
+  "1212745": [],
+  "1212746": [],
+  "1212747": [],
+  "1212748": [],
+  "1212749": [],
+  "1212750": [],
+  "1212751": [],
+  "1212752": [],
+  "1212753": [],
+  "1212754": [],
+  "1212755": [],
+  "1212756": [],
+  "1212757": [],
+  "1212758": [],
+  "1212759": [],
+  "1212760": [],
+  "1212761": [],
+  "1212762": [],
+  "1212763": [],
+  "1212764": [],
+  "1212765": [],
+  "1212766": [],
+  "1212767": [],
+  "1212768": [],
+  "1212769": [],
+  "1212770": [],
+  "1212771": []
 };
 })(typeof window !== 'undefined' ? window : this);

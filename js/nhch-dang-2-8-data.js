@@ -23,7 +23,7 @@
             "D. $m=2$."
         ],
         "correct_option": 3,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-2\\}$.</p><p>Đạo hàm $y' = \\dfrac{2m^2+1}{\\left(x+2\\right)^2} > 0$ với mọi $x \\in D$.</p><p>Do đó, hàm số đã cho luôn đồng biến trên đoạn $\\left[1;3\\right]$.</p><p>Giá trị nhỏ nhất của hàm số trên đoạn $\\left[1;3\\right]$ đạt tại $x=1$, tức là $y\\left(1\\right) = \\dfrac{m^2-1}{3}$.</p><p>Theo bài ra, ta có phương trình $\\dfrac{m^2-1}{3} = 1 \\Leftrightarrow m^2 - 1 = 3 \\Leftrightarrow m^2 = 4 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}m=2\\\\m=-2\\end{array} \\end{aligned}\\right.$.</p><p>Vì $m$ nhận giá trị dương nên ta chọn $m=2$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-2\\}$.</p><p>Đạo hàm $y' = \\dfrac{2m^2+1}{\\left(x+2\\right)^2} > 0$ với mọi $x \\in D$.</p><p>Do đó, hàm số đã cho luôn đồng biến trên đoạn $\\left[1;3\\right]$.</p><p>Giá trị nhỏ nhất của hàm số trên đoạn $\\left[1;3\\right]$ đạt tại $x=1$, tức là $y\\left(1\\right) = \\dfrac{m^2-1}{3}$.</p><p>Theo bài ra, ta có phương trình $\\dfrac{m^2-1}{3} = 1 \\Leftrightarrow m^2 - 1 = 3 \\Leftrightarrow m^2 = 4 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}m=2\\\\m=-2\\end{array} \\end{aligned}\\right.$.</p><p>Vì $m$ nhận giá trị dương nên ta chọn $m=2$.</p>",
         "skill_tag": "Dạng 2.8",
         "family_key": "2.8|TS|phanthuc_11_tham_so_m__multiple_choice_VD",
         "family_title": "Tham số m với GTLN/GTNN hàm phân thức bậc 1/1",
@@ -72,7 +72,7 @@
         "question_text": "Cho hàm số $f\\left(x\\right) = x^4 - 8x^2 + m$. Tính tổng tất cả các giá trị nguyên dương của tham số $m$ để giá trị lớn nhất $M$ của hàm số trên đoạn $\\left[1;2\\right]$ thỏa mãn $M \\le 12$?",
         "options": [],
         "correct_option": "190",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có đạo hàm $f'\\left(x\\right) = 4x^3 - 16x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 0\\\\x = 2\\\\x = -2\\end{array} \\end{aligned}\\right.$.</p><p>Xét trên đoạn $\\left[1; 2\\right]$, ta tính được các giá trị $f\\left(1\\right) = m - 7$ và $f\\left(2\\right) = m - 16$.</p><p>Vì $m - 7 > m - 16$ với mọi số thực $m$, nên giá trị lớn nhất của hàm số trên đoạn $\\left[1; 2\\right]$ là $M = \\max\\{f\\left(1\\right), f\\left(2\\right)\\} = m - 7$.</p><p>Theo yêu cầu bài toán, ta có $M \\le 12 \\Leftrightarrow m - 7 \\le 12 \\Leftrightarrow m \\le 19$.</p><p>Vì $m$ là số nguyên dương nên $m \\in \\{1; 2; \\ldots; 19\\}$.</p><p>Vậy tổng tất cả các giá trị nguyên dương của $m$ là $1 + 2 + \\ldots + 19 = 190$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có đạo hàm $f'\\left(x\\right) = 4x^3 - 16x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 0\\\\x = 2\\\\x = -2\\end{array} \\end{aligned}\\right.$.</p><p>Xét trên đoạn $\\left[1; 2\\right]$, ta tính được các giá trị $f\\left(1\\right) = m - 7$ và $f\\left(2\\right) = m - 16$.</p><p>Vì $m - 7 > m - 16$ với mọi số thực $m$, nên giá trị lớn nhất của hàm số trên đoạn $\\left[1; 2\\right]$ là $M = \\max\\{f\\left(1\\right), f\\left(2\\right)\\} = m - 7$.</p><p>Theo yêu cầu bài toán, ta có $M \\le 12 \\Leftrightarrow m - 7 \\le 12 \\Leftrightarrow m \\le 19$.</p><p>Vì $m$ là số nguyên dương nên $m \\in \\{1; 2; \\ldots; 19\\}$.</p><p>Vậy tổng tất cả các giá trị nguyên dương của $m$ là $1 + 2 + \\ldots + 19 = 190$.</p>",
         "skill_tag": "Dạng 2.8",
         "family_key": "2.8|TS|bac4_tham_so_m_doan__short_answer_VDC",
         "family_title": "Tham số m với GTLN hàm bậc bốn trên đoạn [a; b]",
@@ -156,8 +156,8 @@
 ];
 
     global.NHCH_DANG_2_8_VARIANTS = {
-    "1212801": [],
-    "1212802": [],
-    "1212803": []
+  "1212801": [],
+  "1212802": [],
+  "1212803": []
 };
 })(typeof window !== 'undefined' ? window : this);

@@ -2114,6 +2114,51 @@ document.addEventListener('DOMContentLoaded', async () => {
         renderSelectedQuestions();
     };
 
+    window.deleteQuestion = async function(qId) {
+        const vCount = typeof getVariantCountForQuestion === 'function' ? getVariantCountForQuestion(qId) : 0;
+        const msg = `Bạn có chắc muốn xóa vĩnh viễn câu hỏi #${qId}${vCount > 0 ? ` (cùng ${vCount} biến thể trong Family)` : ''} khỏi ngân hàng câu hỏi?`;
+        if (!confirm(msg)) return;
+
+        allQuestions = allQuestions.filter(item => String(item.id) !== String(qId));
+        selectedQuestions = selectedQuestions.filter(item => String(item.id) !== String(qId));
+
+        try {
+            if (currentMaterial && currentMaterial.id) {
+                localStorage.setItem('toansmart_mq_' + currentMaterial.id, JSON.stringify(selectedQuestions));
+            }
+            const dbQs = JSON.parse(localStorage.getItem('db_questions') || '[]');
+            if (Array.isArray(dbQs) && dbQs.length > 0) {
+                localStorage.setItem('db_questions', JSON.stringify(dbQs.filter(q => String(q.id) !== String(qId))));
+            }
+            const famMap = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}');
+            if (famMap && typeof famMap === 'object' && famMap[String(qId)]) {
+                delete famMap[String(qId)];
+                localStorage.setItem('toansmart_question_families', JSON.stringify(famMap));
+                if (window.QuestionFamilyEngine && typeof window.QuestionFamilyEngine.loadLocalCache === 'function') {
+                    window.QuestionFamilyEngine.loadLocalCache();
+                }
+            }
+            const deletedIds = JSON.parse(localStorage.getItem('toansmart_deleted_question_ids') || '[]');
+            const idStr = String(qId);
+            if (!deletedIds.map(String).includes(idStr)) {
+                deletedIds.push(idStr);
+                localStorage.setItem('toansmart_deleted_question_ids', JSON.stringify(deletedIds));
+            }
+        } catch (e) {}
+
+        if (isOnline && typeof supabaseClient !== 'undefined' && supabaseClient) {
+            try {
+                if (currentMaterial && currentMaterial.id) {
+                    await supabaseClient.from('material_questions').delete().eq('material_id', currentMaterial.id).eq('question_id', qId);
+                }
+                await supabaseClient.from('questions').delete().eq('id', qId);
+            } catch (e) {}
+        }
+
+        renderSourceQuestions();
+        renderSelectedQuestions();
+    };
+
     window.executeMergeSelectedFamilies = async function() {
         if (mergeSelectedMasterIds.length < 2 || typeof QuestionFamilyEngine === 'undefined') return;
         const targetId = mergeSelectedMasterIds[0];
@@ -2285,6 +2330,9 @@ document.addEventListener('DOMContentLoaded', async () => {
                             <button type="button" class="mm-icon-btn" onclick="editQuestion(${q.id})" title="Chỉnh sửa câu hỏi">
                                 <i class="fa-solid fa-pen-to-square"></i> Sửa
                             </button>
+                            <button type="button" class="mm-icon-btn danger" onclick="deleteQuestion(${q.id})" title="Xóa vĩnh viễn câu hỏi khỏi ngân hàng">
+                                <i class="fa-solid fa-trash-can"></i> Xóa
+                            </button>
                             ${isSelected ? `
                                 <button type="button" class="mm-icon-btn danger" onclick="toggleSelectQuestion(${q.id}, false)" title="Gỡ khỏi đề">
                                     <i class="fa-solid fa-minus"></i> Gỡ
@@ -2306,8 +2354,24 @@ document.addEventListener('DOMContentLoaded', async () => {
             `;
         };
 
+        const diffRank = { NB: 1, TH: 2, VD: 3, VDC: 4 };
+        const typeRank = { multiple_choice: 1, true_false: 2, short_answer: 3 };
+        const cmpPedagogy = (a, b) => {
+            const da = diffRank[String(a.difficulty || '').toUpperCase()] || 9;
+            const db = diffRank[String(b.difficulty || '').toUpperCase()] || 9;
+            if (da !== db) return da - db;
+            const ta = typeRank[a.question_type] || 9;
+            const tb = typeRank[b.question_type] || 9;
+            if (ta !== tb) return ta - tb;
+            const fa = Number.isFinite(Number(a.family_order)) ? Number(a.family_order) : 999;
+            const fb = Number.isFinite(Number(b.family_order)) ? Number(b.family_order) : 999;
+            if (fa !== fb) return fa - fb;
+            return (Number(a.id) || 0) - (Number(b.id) || 0);
+        };
+
         const hasClusters = available.some(q => q.cluster_key);
         if (!hasClusters) {
+            available.sort(cmpPedagogy);
             container.innerHTML = available.map(renderSourceCard).join('');
             return;
         }
@@ -2326,6 +2390,31 @@ document.addEventListener('DOMContentLoaded', async () => {
             clusterMap.get(ck).items.push(q);
         });
         const clusters = Array.from(clusterMap.values());
+        clusters.forEach(cl => cl.items.sort(cmpPedagogy));
+        clusters.sort((ca, cb) => {
+            const statsOf = (items, key) => {
+                const rs = items.map(x => diffRank[String(x.difficulty || '').toUpperCase()] || 9);
+                const trs = items.map(x => typeRank[x.question_type] || 9);
+                return {
+                    minR: Math.min(...rs),
+                    avgR: rs.reduce((s, v) => s + v, 0) / rs.length,
+                    maxR: Math.max(...rs),
+                    minT: Math.min(...trs),
+                    isOther: key === '__other__' ? 1 : 0,
+                    clOrder: Math.min(...items.map(x => Number.isFinite(Number(x.cluster_order)) ? Number(x.cluster_order) : 999)),
+                    firstId: Number(items[0]?.id) || 0
+                };
+            };
+            const sa = statsOf(ca.items, ca.key);
+            const sb = statsOf(cb.items, cb.key);
+            if (sa.minR !== sb.minR) return sa.minR - sb.minR;
+            if (Math.abs(sa.avgR - sb.avgR) > 1e-6) return sa.avgR - sb.avgR;
+            if (sa.maxR !== sb.maxR) return sa.maxR - sb.maxR;
+            if (sa.minT !== sb.minT) return sa.minT - sb.minT;
+            if (sa.isOther !== sb.isOther) return sa.isOther - sb.isOther;
+            if (sa.clOrder !== sb.clOrder) return sa.clOrder - sb.clOrder;
+            return sa.firstId - sb.firstId;
+        });
         if (countBadge) {
             const totalWithVars = available.reduce((acc, q) => acc + 1 + getQuestionVariantCount(q), 0);
             countBadge.textContent = `${clusters.length} Chùm • ${available.length} Family (${totalWithVars} câu)`;
@@ -2411,8 +2500,11 @@ document.addEventListener('DOMContentLoaded', async () => {
                             <button type="button" class="mm-icon-btn" onclick="editQuestion(${q.id})" title="Chỉnh sửa câu hỏi">
                                 <i class="fa-solid fa-pen-to-square"></i> Sửa
                             </button>
+                            <button type="button" class="mm-icon-btn danger" onclick="deleteQuestion(${q.id})" title="Xóa vĩnh viễn câu hỏi khỏi ngân hàng">
+                                <i class="fa-solid fa-trash-can"></i> Xóa
+                            </button>
                             <button type="button" class="mm-icon-btn danger" onclick="toggleSelectQuestion(${q.id}, false)" title="Gỡ khỏi đề">
-                                <i class="fa-solid fa-trash-can"></i> Gỡ
+                                <i class="fa-solid fa-minus"></i> Gỡ
                             </button>
                         </div>
                     </div>
@@ -2483,6 +2575,51 @@ document.addEventListener('DOMContentLoaded', async () => {
         try {
             localStorage.setItem('toansmart_mq_' + currentMaterial.id, JSON.stringify(selectedQuestions));
         } catch (e) {}
+        renderSourceQuestions();
+        renderSelectedQuestions();
+    };
+
+    window.deleteQuestion = async function(qId) {
+        const vCount = typeof getVariantCountForQuestion === 'function' ? getVariantCountForQuestion(qId) : 0;
+        const msg = `Bạn có chắc muốn xóa vĩnh viễn câu hỏi #${qId}${vCount > 0 ? ` (cùng ${vCount} biến thể trong Family)` : ''} khỏi ngân hàng câu hỏi?`;
+        if (!confirm(msg)) return;
+
+        allQuestions = allQuestions.filter(item => String(item.id) !== String(qId));
+        selectedQuestions = selectedQuestions.filter(item => String(item.id) !== String(qId));
+
+        try {
+            if (currentMaterial && currentMaterial.id) {
+                localStorage.setItem('toansmart_mq_' + currentMaterial.id, JSON.stringify(selectedQuestions));
+            }
+            const dbQs = JSON.parse(localStorage.getItem('db_questions') || '[]');
+            if (Array.isArray(dbQs) && dbQs.length > 0) {
+                localStorage.setItem('db_questions', JSON.stringify(dbQs.filter(q => String(q.id) !== String(qId))));
+            }
+            const famMap = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}');
+            if (famMap && typeof famMap === 'object' && famMap[String(qId)]) {
+                delete famMap[String(qId)];
+                localStorage.setItem('toansmart_question_families', JSON.stringify(famMap));
+                if (window.QuestionFamilyEngine && typeof window.QuestionFamilyEngine.loadLocalCache === 'function') {
+                    window.QuestionFamilyEngine.loadLocalCache();
+                }
+            }
+            const deletedIds = JSON.parse(localStorage.getItem('toansmart_deleted_question_ids') || '[]');
+            const idStr = String(qId);
+            if (!deletedIds.map(String).includes(idStr)) {
+                deletedIds.push(idStr);
+                localStorage.setItem('toansmart_deleted_question_ids', JSON.stringify(deletedIds));
+            }
+        } catch (e) {}
+
+        if (isOnline && typeof supabaseClient !== 'undefined' && supabaseClient) {
+            try {
+                if (currentMaterial && currentMaterial.id) {
+                    await supabaseClient.from('material_questions').delete().eq('material_id', currentMaterial.id).eq('question_id', qId);
+                }
+                await supabaseClient.from('questions').delete().eq('id', qId);
+            } catch (e) {}
+        }
+
         renderSourceQuestions();
         renderSelectedQuestions();
     };
@@ -3919,6 +4056,51 @@ let parsedWordQuestions = [];
         renderSelectedQuestions();
     };
 
+    window.deleteQuestion = async function(qId) {
+        const vCount = typeof getVariantCountForQuestion === 'function' ? getVariantCountForQuestion(qId) : 0;
+        const msg = `Bạn có chắc muốn xóa vĩnh viễn câu hỏi #${qId}${vCount > 0 ? ` (cùng ${vCount} biến thể trong Family)` : ''} khỏi ngân hàng câu hỏi?`;
+        if (!confirm(msg)) return;
+
+        allQuestions = allQuestions.filter(item => String(item.id) !== String(qId));
+        selectedQuestions = selectedQuestions.filter(item => String(item.id) !== String(qId));
+
+        try {
+            if (currentMaterial && currentMaterial.id) {
+                localStorage.setItem('toansmart_mq_' + currentMaterial.id, JSON.stringify(selectedQuestions));
+            }
+            const dbQs = JSON.parse(localStorage.getItem('db_questions') || '[]');
+            if (Array.isArray(dbQs) && dbQs.length > 0) {
+                localStorage.setItem('db_questions', JSON.stringify(dbQs.filter(q => String(q.id) !== String(qId))));
+            }
+            const famMap = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}');
+            if (famMap && typeof famMap === 'object' && famMap[String(qId)]) {
+                delete famMap[String(qId)];
+                localStorage.setItem('toansmart_question_families', JSON.stringify(famMap));
+                if (window.QuestionFamilyEngine && typeof window.QuestionFamilyEngine.loadLocalCache === 'function') {
+                    window.QuestionFamilyEngine.loadLocalCache();
+                }
+            }
+            const deletedIds = JSON.parse(localStorage.getItem('toansmart_deleted_question_ids') || '[]');
+            const idStr = String(qId);
+            if (!deletedIds.map(String).includes(idStr)) {
+                deletedIds.push(idStr);
+                localStorage.setItem('toansmart_deleted_question_ids', JSON.stringify(deletedIds));
+            }
+        } catch (e) {}
+
+        if (isOnline && typeof supabaseClient !== 'undefined' && supabaseClient) {
+            try {
+                if (currentMaterial && currentMaterial.id) {
+                    await supabaseClient.from('material_questions').delete().eq('material_id', currentMaterial.id).eq('question_id', qId);
+                }
+                await supabaseClient.from('questions').delete().eq('id', qId);
+            } catch (e) {}
+        }
+
+        renderSourceQuestions();
+        renderSelectedQuestions();
+    };
+
     window.closeQuestionFamilyModal = function() {
         const modal = document.getElementById('questionFamilyModal');
         if (modal) modal.classList.remove('active');
@@ -4117,6 +4299,51 @@ let parsedWordQuestions = [];
         renderSelectedQuestions();
     };
 
+    window.deleteQuestion = async function(qId) {
+        const vCount = typeof getVariantCountForQuestion === 'function' ? getVariantCountForQuestion(qId) : 0;
+        const msg = `Bạn có chắc muốn xóa vĩnh viễn câu hỏi #${qId}${vCount > 0 ? ` (cùng ${vCount} biến thể trong Family)` : ''} khỏi ngân hàng câu hỏi?`;
+        if (!confirm(msg)) return;
+
+        allQuestions = allQuestions.filter(item => String(item.id) !== String(qId));
+        selectedQuestions = selectedQuestions.filter(item => String(item.id) !== String(qId));
+
+        try {
+            if (currentMaterial && currentMaterial.id) {
+                localStorage.setItem('toansmart_mq_' + currentMaterial.id, JSON.stringify(selectedQuestions));
+            }
+            const dbQs = JSON.parse(localStorage.getItem('db_questions') || '[]');
+            if (Array.isArray(dbQs) && dbQs.length > 0) {
+                localStorage.setItem('db_questions', JSON.stringify(dbQs.filter(q => String(q.id) !== String(qId))));
+            }
+            const famMap = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}');
+            if (famMap && typeof famMap === 'object' && famMap[String(qId)]) {
+                delete famMap[String(qId)];
+                localStorage.setItem('toansmart_question_families', JSON.stringify(famMap));
+                if (window.QuestionFamilyEngine && typeof window.QuestionFamilyEngine.loadLocalCache === 'function') {
+                    window.QuestionFamilyEngine.loadLocalCache();
+                }
+            }
+            const deletedIds = JSON.parse(localStorage.getItem('toansmart_deleted_question_ids') || '[]');
+            const idStr = String(qId);
+            if (!deletedIds.map(String).includes(idStr)) {
+                deletedIds.push(idStr);
+                localStorage.setItem('toansmart_deleted_question_ids', JSON.stringify(deletedIds));
+            }
+        } catch (e) {}
+
+        if (isOnline && typeof supabaseClient !== 'undefined' && supabaseClient) {
+            try {
+                if (currentMaterial && currentMaterial.id) {
+                    await supabaseClient.from('material_questions').delete().eq('material_id', currentMaterial.id).eq('question_id', qId);
+                }
+                await supabaseClient.from('questions').delete().eq('id', qId);
+            } catch (e) {}
+        }
+
+        renderSourceQuestions();
+        renderSelectedQuestions();
+    };
+
     window.toggleMoveVariantPicker = function(variantId) {
         const picker = document.getElementById(`move_picker_${variantId}`);
         const sel = document.getElementById(`move_target_select_${variantId}`);
@@ -4159,6 +4386,51 @@ let parsedWordQuestions = [];
         if (idxSelTarget !== -1) selectedQuestions[idxSelTarget].variant_count = res.targetVariantCount;
 
         await renderFamilyVariantsList();
+        renderSourceQuestions();
+        renderSelectedQuestions();
+    };
+
+    window.deleteQuestion = async function(qId) {
+        const vCount = typeof getVariantCountForQuestion === 'function' ? getVariantCountForQuestion(qId) : 0;
+        const msg = `Bạn có chắc muốn xóa vĩnh viễn câu hỏi #${qId}${vCount > 0 ? ` (cùng ${vCount} biến thể trong Family)` : ''} khỏi ngân hàng câu hỏi?`;
+        if (!confirm(msg)) return;
+
+        allQuestions = allQuestions.filter(item => String(item.id) !== String(qId));
+        selectedQuestions = selectedQuestions.filter(item => String(item.id) !== String(qId));
+
+        try {
+            if (currentMaterial && currentMaterial.id) {
+                localStorage.setItem('toansmart_mq_' + currentMaterial.id, JSON.stringify(selectedQuestions));
+            }
+            const dbQs = JSON.parse(localStorage.getItem('db_questions') || '[]');
+            if (Array.isArray(dbQs) && dbQs.length > 0) {
+                localStorage.setItem('db_questions', JSON.stringify(dbQs.filter(q => String(q.id) !== String(qId))));
+            }
+            const famMap = JSON.parse(localStorage.getItem('toansmart_question_families') || '{}');
+            if (famMap && typeof famMap === 'object' && famMap[String(qId)]) {
+                delete famMap[String(qId)];
+                localStorage.setItem('toansmart_question_families', JSON.stringify(famMap));
+                if (window.QuestionFamilyEngine && typeof window.QuestionFamilyEngine.loadLocalCache === 'function') {
+                    window.QuestionFamilyEngine.loadLocalCache();
+                }
+            }
+            const deletedIds = JSON.parse(localStorage.getItem('toansmart_deleted_question_ids') || '[]');
+            const idStr = String(qId);
+            if (!deletedIds.map(String).includes(idStr)) {
+                deletedIds.push(idStr);
+                localStorage.setItem('toansmart_deleted_question_ids', JSON.stringify(deletedIds));
+            }
+        } catch (e) {}
+
+        if (isOnline && typeof supabaseClient !== 'undefined' && supabaseClient) {
+            try {
+                if (currentMaterial && currentMaterial.id) {
+                    await supabaseClient.from('material_questions').delete().eq('material_id', currentMaterial.id).eq('question_id', qId);
+                }
+                await supabaseClient.from('questions').delete().eq('id', qId);
+            } catch (e) {}
+        }
+
         renderSourceQuestions();
         renderSelectedQuestions();
     };
@@ -4557,6 +4829,21 @@ let parsedWordQuestions = [];
         }
         DocxExporter.openExportModal(selectedQuestions, {
             title: (currentMaterial && currentMaterial.title) ? currentMaterial.title : 'Đề luyện tập Toán'
+        });
+    };
+
+    window.assignSelectedQuestionsToClass = function () {
+        if (!selectedQuestions || !selectedQuestions.length) {
+            alert('Chưa có câu hỏi nào trong đề để giao cho lớp!');
+            return;
+        }
+        if (typeof ClassroomAssignModal === 'undefined' || typeof ClassroomAssignModal.openWithQuestions !== 'function') {
+            alert('Chưa tải được module giao bài lớp học (js/classroom-assign-modal.js).');
+            return;
+        }
+        ClassroomAssignModal.openWithQuestions(selectedQuestions, {
+            title: (currentMaterial && currentMaterial.title) ? currentMaterial.title : 'Đề luyện tập Toán',
+            materialId: currentMaterial ? currentMaterial.id : null
         });
     };
 

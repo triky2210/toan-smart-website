@@ -267,6 +267,9 @@ function setupDragAndDrop() {
     }, false);
 }
 
+const pendingPdfOptions = new WeakMap();
+let currentProcessAbortController = null;
+
 /**
  * Tiếp nhận file từ người dùng (Word, PDF, Ảnh), tự động nhận diện định dạng
  */
@@ -276,7 +279,41 @@ function handleUniversalFileSelect(files) {
     const newFiles = Array.from(files);
     pendingUploadFiles = pendingUploadFiles.concat(newFiles);
 
+    newFiles.forEach((file) => {
+        const ext = file.name.split('.').pop().toLowerCase();
+        if (ext === 'pdf' || file.type === 'application/pdf') {
+            pendingPdfOptions.set(file, { numPages: null, pageRange: '' });
+            if (typeof IngestionPipeline !== 'undefined' && typeof IngestionPipeline.getPdfPageCount === 'function') {
+                IngestionPipeline.getPdfPageCount(file).then((numPages) => {
+                    const current = pendingPdfOptions.get(file) || { numPages: null, pageRange: '' };
+                    current.numPages = numPages;
+                    pendingPdfOptions.set(file, current);
+                    renderFilePreviewCard();
+                }).catch(() => {});
+            }
+        }
+    });
+
     renderFilePreviewCard();
+}
+
+function updatePendingPdfRange(idx, val) {
+    const file = pendingUploadFiles[idx];
+    if (!file) return;
+    const current = pendingPdfOptions.get(file) || { numPages: null, pageRange: '' };
+    current.pageRange = String(val || '').trim();
+    pendingPdfOptions.set(file, current);
+}
+
+function stopUniversalFileProcess() {
+    if (currentProcessAbortController) {
+        currentProcessAbortController.abort();
+    }
+    const stopBtn = document.getElementById('btnStopProcess');
+    if (stopBtn) {
+        stopBtn.disabled = true;
+        stopBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Đang dừng...';
+    }
 }
 
 /**
@@ -311,8 +348,10 @@ function renderFilePreviewCard() {
             iconHtml = '<i class="fa-solid fa-file-word" style="color: #2563EB; font-size: 1.5rem;"></i>';
             badgeHtml = '<span style="background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700;"><i class="fa-solid fa-file-word"></i> Word (.docx)</span>';
         } else if (ext === 'pdf' || file.type === 'application/pdf') {
+            const pdfMeta = pendingPdfOptions.get(file) || { numPages: null, pageRange: '' };
+            const pageCountLabel = pdfMeta.numPages ? ` • ${pdfMeta.numPages} trang` : '';
             iconHtml = '<i class="fa-solid fa-file-pdf" style="color: #DC2626; font-size: 1.5rem;"></i>';
-            badgeHtml = '<span style="background: #FEE2E2; color: #DC2626; border: 1px solid #FECACA; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700;"><i class="fa-solid fa-file-pdf"></i> PDF</span>';
+            badgeHtml = `<span style="background: #FEE2E2; color: #DC2626; border: 1px solid #FECACA; padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; font-weight: 700;"><i class="fa-solid fa-file-pdf"></i> PDF${pageCountLabel}</span>`;
         } else if (file.type.startsWith('image/') || ['png', 'jpg', 'jpeg', 'webp', 'gif', 'svg'].includes(ext)) {
             const thumbUrl = URL.createObjectURL(file);
             iconHtml = `<img src="${thumbUrl}" alt="preview" style="width: 46px; height: 38px; object-fit: cover; border-radius: 6px; border: 1px solid #CBD5E1; background: #FFF;">`;
@@ -326,12 +365,26 @@ function renderFilePreviewCard() {
             ? `${(file.size / 1024).toFixed(1)} KB` 
             : `${(file.size / (1024 * 1024)).toFixed(2)} MB`;
 
+        const isPdf = (ext === 'pdf' || file.type === 'application/pdf');
+        const pdfMeta = isPdf ? (pendingPdfOptions.get(file) || { numPages: null, pageRange: '' }) : null;
+        const pdfRangeHtml = isPdf ? `
+            <div style="display: flex; align-items: center; gap: 6px; margin-left: auto; margin-right: 10px;">
+                <label style="font-size: 0.78rem; font-weight: 700; color: #475569; white-space: nowrap;">Trang:</label>
+                <input type="text"
+                       value="${escapeHtml(pdfMeta.pageRange || '')}"
+                       placeholder="Tất cả (VD: 13-32)"
+                       title="Để trống = đọc tất cả trang. Có thể nhập ví dụ: 13-32 hoặc 2, 5, 7-10"
+                       oninput="updatePendingPdfRange(${idx}, this.value)"
+                       style="width: 145px; padding: 4px 8px; border: 1px solid #CBD5E1; border-radius: 6px; font-size: 0.78rem; background: #FFFFFF; color: #0F172A;">
+            </div>
+        ` : '';
+
         return `
-            <div style="display: flex; justify-content: space-between; align-items: center; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 14px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 14px; gap: 8px; flex-wrap: wrap;">
                 <div style="display: flex; align-items: center; gap: 12px; overflow: hidden;">
                     ${iconHtml}
                     <div style="overflow: hidden;">
-                        <div style="font-weight: 700; font-size: 0.9rem; color: #1E293B; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 420px;" title="${escapeHtml(file.name)}">
+                        <div style="font-weight: 700; font-size: 0.9rem; color: #1E293B; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 360px;" title="${escapeHtml(file.name)}">
                             ${escapeHtml(file.name)}
                         </div>
                         <div style="font-size: 0.78rem; color: #64748B; display: flex; gap: 8px; align-items: center; margin-top: 2px;">
@@ -341,6 +394,7 @@ function renderFilePreviewCard() {
                         </div>
                     </div>
                 </div>
+                ${pdfRangeHtml}
                 <button type="button" onclick="removePendingFile(${idx})" title="Xóa file này" style="background: none; border: none; color: #94A3B8; cursor: pointer; padding: 4px 8px; font-size: 1rem;">
                     <i class="fa-solid fa-trash-can" style="color: #94A3B8;"></i>
                 </button>
@@ -516,9 +570,18 @@ async function startUniversalFileProcess() {
     // Live Stopwatch & Ticker thời gian thực
     const processStartTime = performance.now();
     let currentPercent = 15;
+    let isStreamingProgress = false;
+    currentProcessAbortController = new AbortController();
+    const stopBtn = document.getElementById('btnStopProcess');
+    if (stopBtn) {
+        stopBtn.style.display = 'inline-flex';
+        stopBtn.disabled = false;
+        stopBtn.innerHTML = '<i class="fa-solid fa-stop"></i> Dừng';
+    }
+
     let tickerInterval = setInterval(() => {
         const elapsedSec = ((performance.now() - processStartTime) / 1000).toFixed(1);
-        if (currentPercent < 78) {
+        if (!isStreamingProgress && currentPercent < 78) {
             currentPercent += 2;
             if (currentPercent > 78) currentPercent = 78;
             const bar = document.getElementById('trackerProgressBar');
@@ -535,16 +598,48 @@ async function startUniversalFileProcess() {
 
     try {
         for (let fIdx = 0; fIdx < filesToProcess.length; fIdx++) {
+            if (currentProcessAbortController.signal.aborted) break;
             const file = filesToProcess[fIdx];
             const ext = file.name.split('.').pop().toLowerCase();
             let questions = [];
+            let streamedAlready = false;
 
             if (ext === 'docx') {
                 setPipelineProgress({ percent: 50, step: 2, title: `Đang bóc tách file Word offline siêu tốc (${fIdx + 1}/${filesToProcess.length})...` });
                 questions = await IngestionPipeline.parseWordFile(file);
             } else if (ext === 'pdf' || file.type === 'application/pdf') {
-                setPipelineProgress({ percent: 45, step: 2, title: `Đang xử lý trang PDF (${fIdx + 1}/${filesToProcess.length})...` });
-                questions = await IngestionPipeline.parsePdf(file);
+                isStreamingProgress = true;
+                const pdfMeta = pendingPdfOptions.get(file) || { pageRange: '' };
+                setPipelineProgress({ percent: 10, step: 2, title: `Đang chuẩn bị đọc PDF (${fIdx + 1}/${filesToProcess.length})...` });
+                questions = await IngestionPipeline.parsePdf(file, {
+                    pageRange: pdfMeta.pageRange || '',
+                    signal: currentProcessAbortController.signal,
+                    onProgress: (prog) => {
+                        if (prog && prog.percent) {
+                            currentPercent = prog.percent;
+                            setPipelineProgress({
+                                percent: prog.percent,
+                                step: prog.step || 2,
+                                title: prog.title || 'AI đang đọc từng trang PDF...'
+                            });
+                        }
+                    },
+                    onPageQuestions: (newQs, meta) => {
+                        streamedAlready = true;
+                        if (meta && meta.updatedLastQuestion) {
+                            const updated = meta.updatedLastQuestion;
+                            const idxInStaging = stagingQuestions.findIndex(item => item.id === updated.id);
+                            if (idxInStaging !== -1) {
+                                stagingQuestions[idxInStaging] = updated;
+                                renderStagingView();
+                            }
+                        }
+                        if (newQs && newQs.length > 0) {
+                            appendStagingQuestions(newQs);
+                            totalAdded += newQs.length;
+                        }
+                    }
+                });
             } else if (file.type.startsWith('image/') || ['png', 'jpg', 'jpeg', 'webp', 'gif', 'svg'].includes(ext)) {
                 setPipelineProgress({ percent: 35, step: 2, title: `Đang gửi ảnh nén sang Google Gemini Vision AI (${fIdx + 1}/${filesToProcess.length})...` });
                 
@@ -563,15 +658,24 @@ async function startUniversalFileProcess() {
                 questions = IngestionPipeline.parseTextOrHtml(text, 'text');
             }
 
-            if (questions && questions.length > 0) {
+            if (!streamedAlready && questions && questions.length > 0) {
                 setPipelineProgress({ percent: 90, step: 3, title: 'Đang chuẩn hóa vector TikZ & công thức KaTeX...' });
                 appendStagingQuestions(questions);
                 totalAdded += questions.length;
             }
         }
 
+        const wasAbortedByUser = Boolean(currentProcessAbortController && currentProcessAbortController.signal.aborted);
         clearInterval(tickerInterval);
-        setPipelineProgress({ percent: 100, step: 4, title: `Hoàn tất! Đã nạp thành công ${totalAdded} câu hỏi vào Vùng đệm.` });
+        if (stopBtn) stopBtn.style.display = 'none';
+        currentProcessAbortController = null;
+        setPipelineProgress({
+            percent: 100,
+            step: 4,
+            title: wasAbortedByUser
+                ? `Đã dừng! Đã bảo lưu ${totalAdded} câu hỏi đã đọc xong vào Vùng đệm.`
+                : `Hoàn tất! Đã nạp thành công ${totalAdded} câu hỏi vào Vùng đệm.`
+        });
 
         // Kiểm tra xem có cảnh báo hạn ngạch / quá tải AI cần thông báo thông minh không
         if (window._lastAiWarning) {
@@ -607,6 +711,8 @@ async function startUniversalFileProcess() {
 
     } catch (err) {
         clearInterval(tickerInterval);
+        if (stopBtn) stopBtn.style.display = 'none';
+        currentProcessAbortController = null;
         if (tracker) tracker.style.display = 'none';
         if (btn) btn.disabled = false;
         if (btnIcon) btnIcon.className = 'fa-solid fa-bolt';
@@ -1299,12 +1405,58 @@ function applyDirectCrop() {
 
 async function applyDirectCropAndConvertTikz() {
     const idx = currentCroppingIndex;
-    const btn = document.getElementById('btnCropAndTikz');
     applyDirectCrop();
     if (idx >= 0) {
-        await convertQuestionImageToTikz(idx, btn);
+        const cardBtn = document.querySelector(`.math-diagram-container[data-qidx="${idx}"] button[onclick*="'auto'"]`);
+        await convertQuestionImageToTikz(idx, cardBtn, 'auto');
     }
 }
+
+async function applyDirectCropAndConvertSvg() {
+    const idx = currentCroppingIndex;
+    applyDirectCrop();
+    if (idx >= 0) {
+        const cardBtn = document.querySelector(`.math-diagram-container[data-qidx="${idx}"] button[onclick*="'svg'"]`);
+        await convertQuestionImageToTikz(idx, cardBtn, 'svg');
+    }
+}
+
+function toggleCommitTargetDrawer(forceState) {
+    const drawer = document.getElementById('commitTargetDrawer');
+    const chevron = document.getElementById('commitDrawerChevron');
+    if (!drawer) return;
+    const nextOpen = (typeof forceState === 'boolean') ? forceState : (drawer.style.display === 'none' || !drawer.style.display);
+    drawer.style.display = nextOpen ? 'block' : 'none';
+    if (chevron) {
+        chevron.className = nextOpen ? 'fa-solid fa-chevron-down' : 'fa-solid fa-chevron-up';
+    }
+}
+
+function updateCommitTargetSummary() {
+    const summaryEl = document.getElementById('commitTargetSummary');
+    if (!summaryEl) return;
+    const topicEl = document.getElementById('targetTopic');
+    const cdEl = document.getElementById('targetChuyenDe');
+    const lessonEl = document.getElementById('targetLesson');
+    const chapEl = document.getElementById('targetChapter');
+
+    const pickText = (el) => {
+        if (!el || !el.value) return '';
+        const opt = el.options[el.selectedIndex];
+        return opt ? opt.textContent.replace(/^--\s*|\s*--$/g, '').trim() : '';
+    };
+
+    const chosen = pickText(topicEl) || pickText(cdEl) || pickText(lessonEl) || pickText(chapEl) || 'Tự động AI';
+    summaryEl.textContent = chosen;
+}
+
+document.addEventListener('click', (e) => {
+    const bar = document.getElementById('commitStickyBar');
+    const drawer = document.getElementById('commitTargetDrawer');
+    if (bar && drawer && drawer.style.display === 'block' && !bar.contains(e.target)) {
+        toggleCommitTargetDrawer(false);
+    }
+});
 
 /**
  * Gửi ảnh đã Crop sạch sẽ lên Gemini AI để chuyển đổi sang mã TikZ / SVG
@@ -1328,11 +1480,21 @@ async function convertQuestionImageToTikz(index, triggerBtn = null, forceMode = 
     const origHtml = triggerBtn ? triggerBtn.innerHTML : '';
     if (triggerBtn) {
         triggerBtn.disabled = true;
-        triggerBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang chuyển TikZ...`;
+        triggerBtn.innerHTML = forceMode === 'svg'
+            ? `<i class="fa-solid fa-spinner fa-spin"></i> Đang vẽ Vector SVG...`
+            : `<i class="fa-solid fa-spinner fa-spin"></i> Đang chuyển TikZ...`;
     }
 
     try {
-        const res = await IngestionPipeline.convertDiagramImageToTikz(targetImg, q.question_text || '', { forceMode });
+        const res = await IngestionPipeline.convertDiagramImageToTikz(targetImg, q.question_text || '', {
+            forceMode,
+            highAccuracy: forceMode === 'svg',
+            onStatus: (msg) => {
+                if (triggerBtn && msg) {
+                    triggerBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> ${escapeHtml(msg)}`;
+                }
+            }
+        });
         if (!res.tikz_code && !res.svg_code) {
             throw new Error("AI chưa sinh được mã TikZ hoặc SVG cho hình này.");
         }
@@ -1473,9 +1635,10 @@ async function commitStagingToQuestionBank() {
             correct_option: dbCorrectInt,
             explanation: q.explanation || '',
             pedagogical_hints: normalizedHints,
-            tikz_code: q.tikz_code || null,
+            tikz_code: q.tikz_code || q.svg_code || null,
+            svg_code: q.svg_code || null,
             fallback_image_url: q.fallback_image_url || null,
-            preferred_diagram_view: q.preferred_diagram_view || (q.tikz_code ? 'tikz' : 'image'),
+            preferred_diagram_view: q.preferred_diagram_view || ((q.tikz_code || q.svg_code) ? 'tikz' : 'image'),
             source_type: q.source_type || 'manual',
             source_metadata: meta,
             skill_tag: skillTag,
@@ -1510,7 +1673,7 @@ async function commitStagingToQuestionBank() {
         if (typeof supabaseClient !== 'undefined' && supabaseClient) {
             try {
                 const dbRows = masterPayloads.map(({ supabaseRow }) => {
-                    const { topic_code, material_id, preferred_diagram_view, family_id, family_key, family_label, family_title, family_description, ...rest } = supabaseRow;
+                    const { topic_code, material_id, preferred_diagram_view, svg_code, family_id, family_key, family_label, family_title, family_description, ...rest } = supabaseRow;
                     return rest;
                 });
                 let { data, error } = await supabaseClient.from('questions').insert(dbRows).select('id');
@@ -1534,7 +1697,7 @@ async function commitStagingToQuestionBank() {
                         const targetFamId = mp.dbId || mp.localId;
                         mp.variants.forEach(vq => {
                             const vb = buildQuestionRow(vq, { isMaster: false, familyId: targetFamId, variantCount: 0 }).row;
-                            const { topic_code, material_id, preferred_diagram_view, family_key, family_label, family_title, family_description, ...cleanVar } = vb;
+                            const { topic_code, material_id, preferred_diagram_view, svg_code, family_key, family_label, family_title, family_description, ...cleanVar } = vb;
                             allVariantDbRows.push(cleanVar);
                         });
                     });
@@ -1720,6 +1883,7 @@ window.openImageCropperModal = openImageCropperModal;
 window.closeImageCropperModal = closeImageCropperModal;
 window.applyDirectCrop = applyDirectCrop;
 window.applyDirectCropAndConvertTikz = applyDirectCropAndConvertTikz;
+window.applyDirectCropAndConvertSvg = applyDirectCropAndConvertSvg;
 window.convertQuestionImageToTikz = convertQuestionImageToTikz;
 window.setQuestionPreferredView = setQuestionPreferredView;
 window.onTargetCourseChange = onTargetCourseChange;

@@ -53,6 +53,7 @@
 
         // Chương 5 (Phương pháp tọa độ trong không gian)
         { id: 1251, chapter_id: 1205, title: "Bài 14: Phương trình mặt phẳng", order_index: 1 },
+        { id: 1252, chapter_id: 1205, title: "Bài 15: Phương trình đường thẳng trong không gian", order_index: 2 },
 
         // Chương 6 (2 bài)
         { id: 1261, chapter_id: 1206, title: "Bài 18: Xác suất có điều kiện và quy tắc nhân xác suất", order_index: 1 },
@@ -101,8 +102,17 @@
         { id: 12514, lesson_id: 1251, title: "Dạng 14.4: Viết phương trình mặt phẳng song song hoặc vuông góc với mặt phẳng cho trước", type: "quiz", topic_code: "14.4", topic_id: 1404, order_index: 4 },
         { id: 12515, lesson_id: 1251, title: "Dạng 14.5: Xét vị trí tương đối giữa hai mặt phẳng và điều kiện song song, vuông góc, trùng nhau", type: "quiz", topic_code: "14.5", topic_id: 1405, order_index: 5 },
         { id: 12516, lesson_id: 1251, title: "Dạng 14.6: Tính khoảng cách từ điểm đến mặt phẳng và giữa hai mặt phẳng song song", type: "quiz", topic_code: "14.6", topic_id: 1406, order_index: 6 },
-        { id: 12517, lesson_id: 1251, title: "Dạng 14.7: Góc giữa hai mặt phẳng và bài toán ứng dụng thực tế về phương trình mặt phẳng", type: "quiz", topic_code: "14.7", topic_id: 1407, order_index: 7 },
+        { id: 12517, lesson_id: 1251, title: "Dạng 14.7: Bài toán ứng dụng thực tế và Đúng/Sai tổng hợp về phương trình mặt phẳng", type: "quiz", topic_code: "14.7", topic_id: 1407, order_index: 7 },
         { id: 12518, lesson_id: 1251, title: "Dạng 14.8: Các bài toán nâng cao, cực trị và tham số m về phương trình mặt phẳng (Ôn thi ĐGNL)", type: "quiz", topic_code: "14.8", topic_id: 1408, order_index: 8 },
+
+        // Bài 15: Phương trình đường thẳng trong không gian (7 Dạng)
+        { id: 12521, lesson_id: 1252, title: "Dạng 15.1: Vectơ chỉ phương, điểm thuộc đường thẳng và chuyển đổi tham số ↔ chính tắc", type: "quiz", topic_code: "15.1", topic_id: 1501, order_index: 1 },
+        { id: 12522, lesson_id: 1252, title: "Dạng 15.2: Viết phương trình đường thẳng cơ bản (qua điểm, qua 2 điểm, song song/vuông góc)", type: "quiz", topic_code: "15.2", topic_id: 1502, order_index: 2 },
+        { id: 12523, lesson_id: 1252, title: "Dạng 15.3: Vị trí tương đối và giao điểm (đường thẳng – đường thẳng, đường thẳng – mặt phẳng)", type: "quiz", topic_code: "15.3", topic_id: 1503, order_index: 3 },
+        { id: 12524, lesson_id: 1252, title: "Dạng 15.4: Hình chiếu vuông góc, điểm đối xứng và khoảng cách liên quan đến đường thẳng", type: "quiz", topic_code: "15.4", topic_id: 1504, order_index: 4 },
+        { id: 12525, lesson_id: 1252, title: "Dạng 15.5: Viết phương trình đường thẳng nâng cao (cắt đường thẳng/trục, đường vuông góc chung)", type: "quiz", topic_code: "15.5", topic_id: 1505, order_index: 5 },
+        { id: 12526, lesson_id: 1252, title: "Dạng 15.6: Bài toán ứng dụng thực tế và Đúng/Sai tổng hợp về phương trình đường thẳng", type: "quiz", topic_code: "15.6", topic_id: 1506, order_index: 6 },
+        { id: 12527, lesson_id: 1252, title: "Dạng 15.7: Tìm điểm thỏa điều kiện hình học và bài toán cực trị Oxyz (Ôn thi ĐGNL)", type: "quiz", topic_code: "15.7", topic_id: 1507, order_index: 7 },
 
         // Bài 16: Xác suất có điều kiện & Quy tắc nhân
         { id: 12611, lesson_id: 1261, title: "Dạng 18.1: Định nghĩa và tính xác suất có điều kiện P(A|B)", type: "quiz", topic_code: "18.1", topic_id: 1801, order_index: 1 },
@@ -200,6 +210,13 @@
         { materialId: 12516, masters: global.NHCH_DANG_13_6_MASTERS, variants: global.NHCH_DANG_13_6_VARIANTS },
         { materialId: 12517, masters: global.NHCH_DANG_13_7_MASTERS, variants: global.NHCH_DANG_13_7_VARIANTS },
         { materialId: 12518, masters: global.NHCH_DANG_13_8_MASTERS, variants: global.NHCH_DANG_13_8_VARIANTS },
+        ...(global.NHCH12_CD15_MODULES
+            ? Object.keys(global.NHCH12_CD15_MODULES).map(k => ({
+                materialId: Number(k),
+                masters: global.NHCH12_CD15_MODULES[k].masters,
+                variants: global.NHCH12_CD15_MODULES[k].variants
+            }))
+            : []),
         ...(global.NHCH11_CD15_MODULES
             ? Object.keys(global.NHCH11_CD15_MODULES).map(k => ({
                 materialId: Number(k),
@@ -327,7 +344,7 @@
             localStorage.setItem('db_materials', JSON.stringify(materials));
 
             // 4B. Di trú sạch dữ liệu Bài 2 khi tách Dạng 2.1 -> 2.1 (BBT) + 2.2 (Đồ thị) và dời 2.3..2.8
-            const BAI2_SCHEMA_VERSION = '2.18_nhch12_polish_std_v1';
+            const BAI2_SCHEMA_VERSION = '2.28_nhch12_bai15_duong_thang_v1';
             if (localStorage.getItem('toansmart_bai2_schema_v') !== BAI2_SCHEMA_VERSION) {
                 const isOldBai2SeedId = (id) => /^(?:12111|1212[1-8]|1251[1-8]|1151[1-7]|1152[1-9]|1153[1-6])\d{2}(?:\d{2})?$/.test(String(id || ''));
                 try {
@@ -377,7 +394,13 @@
                 }
             });
             // Loại bỏ hoàn toàn các câu hỏi Vi-ét hoặc Delta lớp 9 trong db_questions nếu có
+            let deletedIds = new Set();
+            try {
+                deletedIds = new Set(JSON.parse(localStorage.getItem('toansmart_deleted_question_ids') || '[]').map(String));
+            } catch (e) {}
+
             questions = questions.filter(q => {
+                if (deletedIds.has(String(q.id))) return false;
                 const txt = q.question_text || q.question || '';
                 return !txt.includes('x^2 - 5x + 6') && !txt.includes('hệ thức Vi-ét');
             });
@@ -387,7 +410,7 @@
             SEEDED_MODULES.forEach(mod => {
                 if (!Array.isArray(mod.masters) || mod.masters.length === 0) return;
                 const mqKey = 'toansmart_mq_' + mod.materialId;
-                const seededForMat = NHCH_QUESTIONS_12.filter(q => q.material_id === mod.materialId);
+                const seededForMat = NHCH_QUESTIONS_12.filter(q => q.material_id === mod.materialId && !deletedIds.has(String(q.id)));
                 let existingMq = [];
                 try { existingMq = JSON.parse(localStorage.getItem(mqKey) || '[]'); } catch (e) {}
                 const seedIds = new Set(seededForMat.map(q => String(q.id)));
@@ -405,6 +428,10 @@
                 if (!mod.variants || typeof mod.variants !== 'object') return;
                 hasSeededVariants = true;
                 Object.keys(mod.variants).forEach(masterId => {
+                    if (deletedIds.has(String(masterId))) {
+                        delete familiesMap[masterId];
+                        return;
+                    }
                     const seededVars = mod.variants[masterId] || [];
                     const prevList = Array.isArray(familiesMap[masterId]) ? familiesMap[masterId] : [];
                     const seededVarIds = new Set(seededVars.map(v => String(v.id)));

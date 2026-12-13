@@ -131,7 +131,7 @@
         ).join('');
 
         const assignments = asgnRes.data || [];
-        const submissions = subRes.data || [];
+        const submissions = (subRes.data || []).sort((a, b) => new Date(b.submitted_at || 0).getTime() - new Date(a.submitted_at || 0).getTime());
 
         // Tra cứu courseId & lessonId cho từng material_id để mở đúng link study.html
         const matIds = [...new Set(assignments.map(a => a.material_id).filter(Boolean))];
@@ -192,26 +192,49 @@
         }
         $('assignmentList').innerHTML = list.map(x => {
             const { a, cls, subs, bestScore, isOverdue, hasSubmitted, route } = x;
+            const nowTs = Date.now();
+            const notOpenYet = Boolean(a.available_from && nowTs < new Date(a.available_from).getTime());
+            const lateLocked = Boolean(isOverdue && a.allow_late === false);
             const maxAtt = Number(a.max_attempts) || 0;
             const reachedLimit = maxAtt > 0 && subs.length >= maxAtt;
-            const badge = hasSubmitted
-                ? (isOverdue && subs.every(s => new Date(s.submitted_at) > new Date(a.due_at))
-                    ? '<span class="pill amber">Nộp muộn</span>'
-                    : '<span class="pill green">Đã nộp</span>')
-                : (isOverdue
-                    ? '<span class="pill red">Quá hạn</span>'
-                    : '<span class="pill amber">Chưa làm</span>');
-            const studyUrl = `study.html?id=${route.courseId}&lesson_id=${route.lessonId}&material_id=${a.material_id}&assignment_id=${a.id}`;
-            const btnLabel = reachedLimit ? 'Hết lượt' : (hasSubmitted ? 'Làm lại' : 'Làm bài');
+            const canStart = !notOpenYet && !lateLocked && !reachedLimit;
+
+            const isExam = a.mode === 'exam';
+            const modePill = isExam
+                ? `<span class="pill indigo">Kiểm tra${a.time_limit_minutes > 0 ? ' · ' + a.time_limit_minutes + 'p' : ''}</span>`
+                : `<span class="pill slate">Luyện tập</span>`;
+            const reqFs = (a.require_fullscreen === true) || (isExam && a.require_fullscreen !== false);
+            const fsPill = reqFs
+                ? `<span class="pill green"><i class="fa-solid fa-expand"></i> Toàn màn hình</span>`
+                : '';
+
+            const badge = notOpenYet
+                ? '<span class="pill amber">Chưa mở</span>'
+                : (hasSubmitted
+                    ? (isOverdue && subs.every(s => new Date(s.submitted_at) > new Date(a.due_at))
+                        ? '<span class="pill amber">Nộp muộn</span>'
+                        : '<span class="pill green">Đã nộp</span>')
+                    : (lateLocked
+                        ? '<span class="pill red">Đã đóng hạn</span>'
+                        : (isOverdue ? '<span class="pill red">Quá hạn</span>' : '<span class="pill amber">Chưa làm</span>')));
+
+            const isCustomQs = (Array.isArray(a.custom_questions) && a.custom_questions.length > 0) || !a.material_id;
+            const studyUrl = isCustomQs
+                ? `study.html?assignment_id=${a.id}`
+                : `study.html?id=${route.courseId}&lesson_id=${route.lessonId}&material_id=${a.material_id}&assignment_id=${a.id}`;
+            const btnLabel = notOpenYet ? 'Chưa mở' : (lateLocked ? 'Đã đóng hạn' : (reachedLimit ? 'Hết lượt' : (hasSubmitted ? 'Làm lại' : 'Làm bài')));
 
             return `<div class="asgn-card">
                 <div>
                     <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
                         <span class="pill slate">${esc(cls?.name || 'Lớp')}</span>
+                        ${modePill}
+                        ${fsPill}
                         ${badge}
                     </div>
                     <div class="asgn-title">${esc(a.title)}</div>
                     <div class="asgn-meta">
+                        ${a.available_from ? `<span><i class="fa-regular fa-calendar-check"></i> Mở: ${fmt(a.available_from)}</span>` : ''}
                         <span><i class="fa-regular fa-clock"></i> Hạn: ${fmt(a.due_at)}</span>
                         <span><i class="fa-solid fa-rotate"></i> Đã làm: ${subs.length}${maxAtt > 0 ? '/' + maxAtt : ''} lần</span>
                     </div>
@@ -221,13 +244,42 @@
                         <div class="score-val">${bestScore !== null ? bestScore : '—'}</div>
                         <div class="score-lbl">Điểm cao nhất</div>
                     </div>
-                    <a class="btn primary ${reachedLimit ? 'disabled' : ''}" href="${reachedLimit ? 'javascript:void(0)' : studyUrl}">
-                        <i class="fa-solid fa-play"></i> ${btnLabel}
+                    ${subs.length > 0 ? `<button type="button" class="btn" data-history="${a.id}"><i class="fa-solid fa-eye"></i> Xem bài nộp (${subs.length})</button>` : ''}
+                    <a class="btn primary ${!canStart ? 'disabled' : ''}" href="${!canStart ? 'javascript:void(0)' : studyUrl}">
+                        <i class="fa-solid ${canStart ? 'fa-play' : 'fa-lock'}"></i> ${btnLabel}
                     </a>
                 </div>
             </div>`;
         }).join('');
+
+        $('assignmentList').querySelectorAll('[data-history]').forEach(btn => {
+            btn.onclick = () => {
+                const item = itemsCache.find(x => String(x.a.id) === String(btn.dataset.history));
+                if (item) openStudentHistoryModal(item);
+            };
+        });
     }
+
+    async function openStudentHistoryModal(item) {
+        const modal = $('mStudentHistory');
+        if (!modal) return;
+        $('shModalTitle').textContent = 'Bài đã nộp: ' + (item.a.title || '');
+        const body = $('shModalBody');
+        modal.classList.add('open');
+        if (typeof SubmissionReview !== 'undefined') {
+            body.innerHTML = '<div class="empty">Đang tải chi tiết bài làm...</div>';
+            const enriched = await SubmissionReview.enrichSubmissions(item.subs, item.a, db);
+            SubmissionReview.renderAttemptDetail(body, {
+                submissions: enriched,
+                assignment: item.a,
+                isTeacher: false
+            });
+        } else {
+            body.innerHTML = '<div class="empty">Chưa tải được module xem lại bài làm.</div>';
+        }
+    }
+    if ($('shBtnClose')) $('shBtnClose').onclick = () => $('mStudentHistory').classList.remove('open');
+    if ($('mStudentHistory')) $('mStudentHistory').onclick = (e) => { if (e.target === $('mStudentHistory')) $('mStudentHistory').classList.remove('open'); };
 
     init();
 })();

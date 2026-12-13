@@ -418,7 +418,7 @@
          * - Nén JPEG 0.85 chất lượng cao, giảm dung lượng từ 3-8MB xuống chỉ ~120-180KB
          * - Tăng tốc độ truyền tải mạng gấp 20 lần và giảm thời gian phản hồi AI từ 25s xuống 3-6s
          */
-        compressImageForVision(file, maxDim = 1280, quality = 0.85) {
+        compressImageForVision(file, maxDim = 1800, quality = 0.88) {
             return new Promise((resolve) => {
                 if (!file.type.startsWith('image/') || file.size < 120000) {
                     const reader = new FileReader();
@@ -570,7 +570,9 @@
                         const commaIdx = dataUrl.indexOf(',');
                         resolve({
                             mimeType: 'image/png',
-                            base64Data: dataUrl.substring(commaIdx + 1)
+                            base64Data: dataUrl.substring(commaIdx + 1),
+                            width: drawW,
+                            height: drawH
                         });
                     } catch (err) {
                         reject(err);
@@ -624,50 +626,60 @@
         }
 
         /**
-         * Helper dùng chung gọi Google Gemini Vision JSON API với danh sách model dự phòng
+         * Helper dùng chung gọi Google Gemini Vision JSON API với NHIỀU ảnh (phục vụ Pass 2 so sánh Ảnh Gốc vs Ảnh SVG)
          */
-        async callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey, customModels = null) {
+        async callGeminiJsonWithImages(prompt, imagesList = [], apiKey, customModels = null, options = {}) {
             const defaultFallback = [
-                'gemini-3.5-flash-lite',
-                'gemini-3.1-flash-lite-preview',
-                'gemini-flash-lite-latest',
+                'gemini-pro-latest',
                 'gemini-3.5-flash',
-                'gemini-3-flash-preview'
+                'gemini-3-flash-preview',
+                'gemini-flash-latest',
+                'gemini-3.5-flash-lite',
+                'gemini-flash-lite-latest'
             ];
-            const candidateModels = customModels || (
-                (window.GeminiKeyManager && typeof window.GeminiKeyManager.getCandidateModels === 'function')
-                    ? window.GeminiKeyManager.getCandidateModels(defaultFallback)
-                    : defaultFallback
-            );
+            const candidateModels = customModels || defaultFallback;
+            const timeoutMs = Number(options && options.timeoutMs) > 0 ? Number(options.timeoutMs) : 90000;
+            const maxOutputTokens = Number(options && options.maxOutputTokens) > 0 ? Number(options.maxOutputTokens) : 8192;
+            const externalSignal = options && options.signal ? options.signal : null;
+
+            const parts = [{ text: prompt }];
+            (imagesList || []).forEach((imgObj) => {
+                if (imgObj && imgObj.base64Data) {
+                    parts.push({
+                        inline_data: {
+                            mime_type: imgObj.mimeType || 'image/png',
+                            data: imgObj.base64Data
+                        }
+                    });
+                }
+            });
 
             const body = {
-                contents: [
-                    {
-                        parts: [
-                            { text: prompt },
-                            {
-                                inline_data: {
-                                    mime_type: mimeType || 'image/png',
-                                    data: base64Data
-                                }
-                            }
-                        ]
-                    }
-                ],
+                contents: [{ parts }],
                 generationConfig: {
                     response_mime_type: "application/json",
-                    temperature: 0.1
+                    temperature: 0.1,
+                    maxOutputTokens
                 }
             };
 
             let lastError = null;
             for (let i = 0; i < candidateModels.length; i++) {
+                if (externalSignal && externalSignal.aborted) {
+                    const abortErr = new Error("Người dùng đã dừng quá trình phân tích.");
+                    abortErr.code = 'USER_ABORTED';
+                    throw abortErr;
+                }
                 const model = candidateModels[i];
                 const controller = new AbortController();
-                const timeoutId = setTimeout(() => controller.abort(), 35000);
+                const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+                const onExternalAbort = () => controller.abort();
+                if (externalSignal) {
+                    externalSignal.addEventListener('abort', onExternalAbort, { once: true });
+                }
 
                 try {
-                    console.log(`[Gemini Vision] Đang gửi yêu cầu tới model: ${model}...`);
+                    console.log(`[Gemini Vision Multi-Image] Đang gửi yêu cầu tới model: ${model}...`);
                     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
                     const response = await fetch(endpoint, {
                         method: "POST",
@@ -675,6 +687,195 @@
                         body: JSON.stringify(body),
                         signal: controller.signal
                     });
+                    clearTimeout(timeoutId);
+
+                    if (!response.ok) {
+                        const errData = await response.json().catch(() => ({}));
+                        const errMsg = errData.error?.message || `HTTP ${response.status}`;
+                        if (response.status === 429 || errMsg.includes('RESOURCE_EXHAUSTED')) {
+                            lastError = new Error("Hạn ngạch Google Gemini API tạm thời đạt giới hạn (429).");
+                            lastError.code = 'QUOTA_EXCEEDED';
+                            await new Promise(r => setTimeout(r, 600));
+                            continue;
+                        }
+                        if (response.status === 403 || errMsg.includes('API_KEY_INVALID') || errMsg.includes('PERMISSION_DENIED') || (response.status === 400 && /API_KEY|key not valid|API key/i.test(errMsg))) {
+                            const err = new Error("API Key không hợp lệ hoặc chưa kích hoạt Gemini API.");
+                            err.code = 'INVALID_KEY';
+                            throw err;
+                        }
+                        if (response.status === 503 || /high demand|unavailable|overloaded/i.test(errMsg)) {
+                            lastError = new Error("Model Gemini đang quá tải tạm thời (503).");
+                            await new Promise(r => setTimeout(r, 450));
+                            continue;
+                        }
+                        lastError = new Error(errMsg);
+                        continue;
+                    }
+
+                    const data = await response.json();
+                    const respParts = data.candidates?.[0]?.content?.parts || [];
+                    const textPart = respParts.find(p => !p.thought && typeof p.text === 'string') || respParts.find(p => typeof p.text === 'string');
+                    const rawText = textPart ? textPart.text : '';
+                    if (!rawText) continue;
+                    return this.safeParseGeminiJson(rawText);
+                } catch (e) {
+                    clearTimeout(timeoutId);
+                    if (e.code === 'INVALID_KEY') throw e;
+                    lastError = e;
+                } finally {
+                    if (externalSignal) {
+                        externalSignal.removeEventListener('abort', onExternalAbort);
+                    }
+                }
+            }
+            throw lastError || new Error("Không thể đối chiếu ảnh bằng Gemini AI.");
+        }
+
+        /**
+         * Render chuỗi <svg> sang PNG base64 trên canvas nền trắng để Pass 2 tự soi lỗi trực quan
+         */
+        async renderSvgStringToPngBase64(svgCode, targetW = 480, targetH = 360) {
+            if (!svgCode || !svgCode.includes('<svg')) return null;
+            let safeSvg = String(svgCode).trim();
+            if (!/xmlns\s*=/.test(safeSvg)) {
+                safeSvg = safeSvg.replace(/<svg\b/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+            }
+            safeSvg = safeSvg.replace(/<svg\b([^>]*)>/i, (full, attrs) => {
+                let nextAttrs = attrs;
+                if (!/\bwidth\s*=/i.test(nextAttrs)) nextAttrs += ` width="${Math.round(targetW)}"`;
+                if (!/\bheight\s*=/i.test(nextAttrs)) nextAttrs += ` height="${Math.round(targetH)}"`;
+                return `<svg${nextAttrs}>`;
+            });
+
+            const blob = new Blob([safeSvg], { type: 'image/svg+xml;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            try {
+                return await new Promise((resolve) => {
+                    const img = new Image();
+                    img.onload = () => {
+                        try {
+                            const w = Math.max(240, Math.round(targetW * 2));
+                            const h = Math.max(180, Math.round(targetH * 2));
+                            const canvas = document.createElement('canvas');
+                            canvas.width = w;
+                            canvas.height = h;
+                            const ctx = canvas.getContext('2d');
+                            ctx.fillStyle = '#FFFFFF';
+                            ctx.fillRect(0, 0, w, h);
+                            ctx.drawImage(img, 0, 0, w, h);
+                            const dataUrl = canvas.toDataURL('image/png');
+                            resolve({
+                                mimeType: 'image/png',
+                                base64Data: dataUrl.substring(dataUrl.indexOf(',') + 1)
+                            });
+                        } catch (_) {
+                            resolve(null);
+                        } finally {
+                            URL.revokeObjectURL(url);
+                        }
+                    };
+                    img.onerror = () => {
+                        URL.revokeObjectURL(url);
+                        resolve(null);
+                    };
+                    img.src = url;
+                });
+            } catch (_) {
+                URL.revokeObjectURL(url);
+                return null;
+            }
+        }
+
+        /**
+         * Helper dùng chung gọi Google Gemini Vision JSON API với danh sách model dự phòng
+         */
+        async callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey, customModels = null, options = {}) {
+            const defaultFallback = [
+                'gemini-3.5-flash-lite',
+                'gemini-3.1-flash-lite-preview',
+                'gemini-flash-lite-latest',
+                'gemini-3.5-flash',
+                'gemini-3-flash-preview',
+                'gemini-flash-latest'
+            ];
+            const candidateModels = customModels || (
+                (window.GeminiKeyManager && typeof window.GeminiKeyManager.getCandidateModels === 'function')
+                    ? window.GeminiKeyManager.getCandidateModels(defaultFallback)
+                    : defaultFallback
+            );
+            const timeoutMs = Number(options && options.timeoutMs) > 0 ? Number(options.timeoutMs) : 45000;
+            const requestedMaxTokens = Number(options && options.maxOutputTokens) > 0 ? Number(options.maxOutputTokens) : 8192;
+            const externalSignal = options && options.signal ? options.signal : null;
+            const returnMeta = Boolean(options && options.returnMeta);
+            const hasThinkingBudget = options && typeof options.thinkingBudget === 'number';
+
+            const buildRequestBody = (modelName, allowThinking = true) => {
+                const maxOutputTokens = /gemini-2\.0-/i.test(modelName)
+                    ? Math.min(8192, requestedMaxTokens)
+                    : Math.min(32768, requestedMaxTokens);
+                const genCfg = {
+                    response_mime_type: "application/json",
+                    temperature: 0.1,
+                    maxOutputTokens
+                };
+                if (allowThinking && hasThinkingBudget && /gemini-2\.5-|gemini-flash-latest|gemini-3/i.test(modelName)) {
+                    genCfg.thinkingConfig = { thinkingBudget: options.thinkingBudget };
+                }
+                return {
+                    contents: [
+                        {
+                            parts: [
+                                { text: prompt },
+                                {
+                                    inline_data: {
+                                        mime_type: mimeType || 'image/png',
+                                        data: base64Data
+                                    }
+                                }
+                            ]
+                        }
+                    ],
+                    generationConfig: genCfg
+                };
+            };
+
+            let lastError = null;
+            for (let i = 0; i < candidateModels.length; i++) {
+                if (externalSignal && externalSignal.aborted) {
+                    const abortErr = new Error("Người dùng đã dừng quá trình phân tích.");
+                    abortErr.code = 'USER_ABORTED';
+                    throw abortErr;
+                }
+
+                const model = candidateModels[i];
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+                const onExternalAbort = () => controller.abort();
+                if (externalSignal) {
+                    externalSignal.addEventListener('abort', onExternalAbort, { once: true });
+                }
+
+                try {
+                    console.log(`[Gemini Vision] Đang gửi yêu cầu tới model: ${model}...`);
+                    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+                    let response = await fetch(endpoint, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify(buildRequestBody(model, true)),
+                        signal: controller.signal
+                    });
+                    if (response.status === 400 && hasThinkingBudget) {
+                        const peekErr = await response.clone().json().catch(() => ({}));
+                        const peekMsg = peekErr.error?.message || '';
+                        if (/thinking/i.test(peekMsg)) {
+                            response = await fetch(endpoint, {
+                                method: "POST",
+                                headers: { "Content-Type": "application/json" },
+                                body: JSON.stringify(buildRequestBody(model, false)),
+                                signal: controller.signal
+                            });
+                        }
+                    }
                     clearTimeout(timeoutId);
 
                     if (!response.ok) {
@@ -689,7 +890,7 @@
                             continue;
                         }
 
-                        if (response.status === 400 || response.status === 403 || errMsg.includes('API_KEY_INVALID') || errMsg.includes('PERMISSION_DENIED')) {
+                        if (response.status === 403 || errMsg.includes('API_KEY_INVALID') || errMsg.includes('PERMISSION_DENIED') || (response.status === 400 && /API_KEY|key not valid|API key/i.test(errMsg))) {
                             const err = new Error("API Key không hợp lệ hoặc tài khoản Google Cloud chưa kích hoạt dịch vụ Gemini API. Thầy vui lòng kiểm tra lại API Key.");
                             err.code = 'INVALID_KEY';
                             throw err;
@@ -711,18 +912,38 @@
                     }
 
                     const data = await response.json();
-                    const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+                    const respParts = data.candidates?.[0]?.content?.parts || [];
+                    const textPart = respParts.find(p => !p.thought && typeof p.text === 'string') || respParts.find(p => typeof p.text === 'string');
+                    const rawText = textPart ? textPart.text : '';
                     if (!rawText) continue;
 
-                    return this.safeParseGeminiJson(rawText);
+                    const parsedMeta = this.safeParseGeminiJsonWithMeta(rawText);
+                    if (returnMeta) {
+                        return {
+                            data: parsedMeta.data,
+                            finishReason: data.candidates?.[0]?.finishReason || '',
+                            recoveredFromTruncation: !!parsedMeta.recovered,
+                            model
+                        };
+                    }
+                    return parsedMeta.data;
                 } catch (e) {
                     clearTimeout(timeoutId);
+                    if (externalSignal && externalSignal.aborted) {
+                        const abortErr = new Error("Người dùng đã dừng quá trình phân tích.");
+                        abortErr.code = 'USER_ABORTED';
+                        throw abortErr;
+                    }
                     if (e.code === 'INVALID_KEY') throw e;
                     if (e.name === 'AbortError') {
-                        console.warn(`Model ${model} phản hồi quá thời gian chờ (Timeout 35s), đang thử model dự phòng...`);
-                        lastError = new Error(`Kết nối tới Google AI model ${model} quá thời gian chờ (Timeout 35s). Thầy hãy thử bấm phân tích lại nhé.`);
+                        console.warn(`Model ${model} phản hồi quá thời gian chờ (Timeout ${Math.round(timeoutMs / 1000)}s), đang thử model dự phòng...`);
+                        lastError = new Error(`Kết nối tới Google AI model ${model} quá thời gian chờ (Timeout ${Math.round(timeoutMs / 1000)}s). Thầy hãy thử bấm phân tích lại nhé.`);
                     } else {
                         lastError = e;
+                    }
+                } finally {
+                    if (externalSignal) {
+                        externalSignal.removeEventListener('abort', onExternalAbort);
                     }
                 }
             }
@@ -734,6 +955,10 @@
          * Phân tích JSON an toàn từ phản hồi Gemini khi có công thức LaTeX/TikZ chứa backslash đơn (\draw, \begin, \frac, \text...)
          */
         safeParseGeminiJson(rawText) {
+            return this.safeParseGeminiJsonWithMeta(rawText).data;
+        }
+
+        safeParseGeminiJsonWithMeta(rawText) {
             let clean = String(rawText || '').trim();
             const fenced = clean.match(/```(?:json)?\s*([\s\S]*?)```/i);
             if (fenced) {
@@ -743,7 +968,7 @@
             }
 
             try {
-                return JSON.parse(clean);
+                return { data: JSON.parse(clean), recovered: false };
             } catch (_) {}
 
             // Tách khối JSON ngoài cùng nếu có chữ dẫn quanh
@@ -759,7 +984,7 @@
             }
 
             try {
-                return JSON.parse(candidate);
+                return { data: JSON.parse(candidate), recovered: false };
             } catch (_) {}
 
             // Sửa ký tự escape không hợp lệ & xuống dòng thô trong chuỗi JSON
@@ -825,7 +1050,65 @@
                 }
             }
 
-            return JSON.parse(out);
+            try {
+                return { data: JSON.parse(out), recovered: false };
+            } catch (parseErr) {
+                const recovered = this.recoverTruncatedJsonArray(out);
+                if (recovered && recovered.length > 0) {
+                    console.warn(`[Gemini JSON] Đã cứu hộ thành công ${recovered.length} câu hỏi từ mảng JSON bị cắt cụt.`);
+                    return { data: recovered, recovered: true };
+                }
+                throw parseErr;
+            }
+        }
+
+        /**
+         * Cứu hộ mảng JSON bị cắt cụt giữa chừng (khi trang đề quá dài vượt maxOutputTokens)
+         */
+        recoverTruncatedJsonArray(str) {
+            if (!str || typeof str !== 'string') return null;
+            const arrStart = str.indexOf('[');
+            if (arrStart === -1) return null;
+
+            const objects = [];
+            let inStr = false;
+            let escaped = false;
+            let depth = 0;
+            let objStart = -1;
+
+            for (let i = arrStart + 1; i < str.length; i++) {
+                const ch = str[i];
+                if (inStr) {
+                    if (escaped) {
+                        escaped = false;
+                    } else if (ch === '\\') {
+                        escaped = true;
+                    } else if (ch === '"') {
+                        inStr = false;
+                    }
+                    continue;
+                }
+
+                if (ch === '"') {
+                    inStr = true;
+                } else if (ch === '{') {
+                    if (depth === 0) objStart = i;
+                    depth++;
+                } else if (ch === '}') {
+                    if (depth > 0) {
+                        depth--;
+                        if (depth === 0 && objStart !== -1) {
+                            const slice = str.slice(objStart, i + 1);
+                            try {
+                                objects.push(JSON.parse(slice));
+                            } catch (_) {}
+                            objStart = -1;
+                        }
+                    }
+                }
+            }
+
+            return objects.length > 0 ? objects : null;
         }
 
         /**
@@ -837,7 +1120,9 @@
                 .replace(/\x08([A-Za-z])/g, '\\b$1')
                 .replace(/\x0c([A-Za-z])/g, '\\f$1')
                 .replace(/\t(kz|ext|imes|an|heta|au|o\b|riangle|ikz)/gi, '\\t$1')
-                .replace(/\r(ight|ho)/gi, '\\r$1');
+                .replace(/\r(ight|ho)/gi, '\\r$1')
+                .replace(/\n(eq|abla|eg|ewline|less|gtr|parallel|subseteq|supseteq|sim|approx|cong|equiv|mid|exists)\b/g, '\\n$1')
+                .replace(/\$[^$]+\$/g, (m) => m.replace(/\n(ot|u|i|in)\b/g, '\\n$1'));
         }
 
         /**
@@ -865,6 +1150,295 @@ Mỗi câu gồm:
         }
 
         /**
+         * Gọi Gemini Vision chuyên biệt cho từng trang PDF đề Toán THPT (hỗ trợ cả đề + lời giải + ghép nối vắt trang)
+         */
+        async callGeminiVisionForPdfPage(base64Data, mimeType, apiKey, pageContext = {}) {
+            const pageNum = pageContext.pageNum || 1;
+            const totalPages = pageContext.totalPages || 1;
+            const prevSummary = pageContext.previousQuestionSummary || null;
+
+            const stitchBlock = prevSummary
+                ? `\nNGỮ CẢNH CÂU CUỐI TRANG TRƯỚC (Trang ${prevSummary.pageNum}):
+- Số câu: ${prevSummary.sourceNum || 'chưa rõ'}
+- Đề bài: "${prevSummary.textPreview}"
+- Hiện có ${prevSummary.optionsCount} phương án${prevSummary.hasExplanation ? ', đã có lời giải' : ', CHƯA có lời giải/đáp án'}.
+QUY TẮC GHÉP NỐI VẮT TRANG: Nếu ngay đầu trang ${pageNum} là phần NỐI TIẾP của câu trên (ví dụ: các phương án A/B/C/D bị rơi sang trang này, các mệnh đề b/c/d còn thiếu, hoặc phần tiếp theo của khung HƯỚNG DẪN GIẢI / Lời giải / Đáp án), HÃY trả về phần tử ĐẦU TIÊN trong mảng JSON với:
+{
+  "is_continuation": true,
+  "text_append": "Phần đề bài nối tiếp (nếu có, ngược lại chuỗi rỗng)",
+  "options": [... nếu trang này mới xuất hiện phương án A-D hoặc mệnh đề a-d bổ sung ...],
+  "correct": ... (nếu tìm thấy đáp án đúng ở trang này),
+  "explanation_append": "Phần lời giải / hướng dẫn giải nối tiếp (nếu có)"
+}\n`
+                : '';
+
+            const halfHint = pageContext.halfLabel
+                ? `\nCHÚ Ý PHẠM VI: Ảnh đính kèm là ${pageContext.halfLabel} của TRANG ${pageNum}/${totalPages}. Hãy trích xuất ĐẦY ĐỦ tất cả các câu hỏi bài tập nhìn thấy trong phần ảnh này.`
+                : '';
+
+            const prompt = `Bạn là chuyên gia số hóa đề thi & phiếu học tập Toán THPT Việt Nam (GDPT 2025).
+Ảnh đính kèm là TRANG ${pageNum}/${totalPages} của một tài liệu PDF Toán.${halfHint}
+Hãy trích xuất TẤT CẢ các câu hỏi bài tập có đánh số (Câu 1, Câu 2, Câu 35*, Bài 1...) trên ảnh thành một MẢNG JSON [...] (trả về [] nếu ảnh chỉ có tóm tắt lý thuyết, bảng công thức, hoặc Ví dụ minh họa thuộc phần lý thuyết mà không có Câu/Bài tập).
+${stitchBlock}
+QUY TẮC BẮT BUỘC:
+- CHỈ lấy các câu bài tập (Câu 1, Câu 2, Bài 1...). BỎ QUA phần tóm tắt lý thuyết và các mục "Ví dụ 1", "Ví dụ 2"... thuộc phần lý thuyết.
+- KHÔNG ĐƯỢC bỏ sót bất kỳ câu nào dù trang có nhiều câu (10-15 câu).
+- TUYỆT ĐỐI KHÔNG tự giải hoặc bịa lời giải: chỉ điền "explanation" khi trên ảnh thực sự có in mục "Hướng dẫn giải" / "Lời giải"; nếu không có thì BẮT BUỘC để "explanation": "".
+- Với câu tự luận có nhiều ý nhỏ a), b), c) (không phải câu Trắc nghiệm Đúng/Sai 4 mệnh đề), đặt "type": "short_answer" và giữ đầy đủ các ý a), b), c) trong "text".
+- Nếu câu hỏi có hình vẽ/đồ thị/bảng biến thiên đi kèm (kể cả hình đặt ở lề phải cạnh chữ "(Hình bên)" như hình tròn/bể bơi hoặc hình đặt bên dưới câu hỏi), BẮT BUỘC đặt "has_diagram": true, chèn "\\n[[HINH]]\\n" vào "text" tại đúng vị trí, và trả về "bbox": [ymin, xmin, ymax, xmax] (0-1000) khoanh gọn riêng phần hình.
+
+Mỗi câu hỏi trong mảng JSON gồm các trường:
+- "source_num": Số thứ tự câu gốc (ví dụ: "1", "13", "35*").
+- "type": "multiple_choice" | "true_false" | "short_answer"
+  + Trắc nghiệm 4 phương án A, B, C, D -> "multiple_choice"
+  + Trắc nghiệm Đúng/Sai 4 ý a), b), c), d) -> "true_false"
+  + Trả lời ngắn / Điền số / Tự luận -> "short_answer"
+- "difficulty": "NB" | "TH" | "VD" | "VDC" (nếu có dấu * ở số câu thì ưu tiên "VD" hoặc "VDC").
+- "tag": Tên dạng toán ngắn gọn phù hợp.
+- "text": Nội dung đề bài (bỏ tiền tố "Câu X.", "Câu X*."). Mọi công thức toán BẮT BUỘC bọc trong $...$ chuẩn KaTeX (ví dụ $\\begin{cases}...\\end{cases}$, $\\lim_{x \\to x_0^+}$, $\\frac{...}{...}$, $\\sqrt[3]{...}$). Nếu "has_diagram": true, đặt token [[HINH]] trên một dòng riêng tại đúng vị trí hình.
+- "options":
+  + multiple_choice: mảng 4 chuỗi ["A. ...", "B. ...", "C. ...", "D. ..."]
+  + true_false: mảng 4 object [{"text": "a) ...", "is_correct": true/false}, ...]
+  + short_answer: []
+- "correct":
+  + multiple_choice: số nguyên 0-3 (0=A, 1=B, 2=C, 3=D) suy ra từ dòng "Chọn A/B/C/D" hoặc dấu gạch chân/tô màu; nếu không có đáp án thì để 0.
+  + true_false: mảng 4 số [1,0,1,0] tương ứng ĐÚNG=1, SAI=0 cho 4 ý a,b,c,d.
+  + short_answer: chuỗi đáp số ngắn (ví dụ "2,25", "-9", "0") lấy từ "Đáp số: ..."; nếu không có đáp số số học thì để "".
+- "explanation": Trích xuất lời giải nếu có in trên ảnh; ngược lại để "".
+- "has_diagram": true nếu câu hỏi có Bảng biến thiên / Đồ thị / Hình vẽ; ngược lại false.
+- "bbox": Nếu "has_diagram" là true, mảng [ymin, xmin, ymax, xmax] (0-1000) khoanh vùng chặt chẽ phần hình vẽ; ngược lại null.
+
+QUAN TRỌNG VỀ JSON:
+- Chỉ trả về JSON mảng hợp lệ (không markdown thừa). Mọi dấu "\\" trong LaTeX phải escape thành "\\\\" (ví dụ "\\\\frac", "\\\\lim", "\\\\neq", "\\\\begin{cases}").`;
+
+            const preferredModel = (window.GeminiKeyManager && typeof window.GeminiKeyManager.getModel === 'function')
+                ? window.GeminiKeyManager.getModel()
+                : '';
+            const pdfModels = [];
+            const pushModel = (m) => {
+                const clean = String(m || '').trim();
+                if (clean && !pdfModels.includes(clean)) pdfModels.push(clean);
+            };
+            if (preferredModel && !/lite/i.test(preferredModel)) {
+                pushModel(preferredModel);
+            }
+            [
+                'gemini-3.5-flash',
+                'gemini-3-flash-preview',
+                'gemini-flash-latest',
+                'gemini-3.5-flash-lite',
+                'gemini-3.1-flash-lite-preview',
+                'gemini-flash-lite-latest'
+            ].forEach(pushModel);
+
+            const resMeta = await this.callGeminiJsonWithImage(
+                prompt,
+                base64Data,
+                mimeType,
+                apiKey,
+                pdfModels,
+                {
+                    timeoutMs: 90000,
+                    maxOutputTokens: 32768,
+                    thinkingBudget: 0,
+                    returnMeta: true,
+                    signal: pageContext.signal || null
+                }
+            );
+            const rawData = resMeta && resMeta.data !== undefined ? resMeta.data : resMeta;
+            const items = Array.isArray(rawData) ? rawData : (rawData ? [rawData] : []);
+            if (pageContext.returnMeta) {
+                return {
+                    items,
+                    finishReason: resMeta?.finishReason || '',
+                    recoveredFromTruncation: Boolean(resMeta?.recoveredFromTruncation),
+                    model: resMeta?.model || ''
+                };
+            }
+            return items;
+        }
+
+        extractTrueFalseStatements(rawText) {
+            const text = String(rawText || '').trim();
+            if (!text) return { stem: '', statements: [] };
+            const re = /(?:^|\n)\s*([a-d])\)\s*([^\n]+(?:\n(?!\s*[a-d]\)\s*)[^\n]+)*)/gi;
+            const statements = [];
+            let firstIdx = -1;
+            let m;
+            while ((m = re.exec(text)) !== null) {
+                if (firstIdx === -1) firstIdx = m.index;
+                const letter = m[1].toLowerCase();
+                const body = m[2].trim();
+                if (body) statements.push({ letter, text: `${letter}) ${body}` });
+            }
+            const stem = firstIdx >= 0 ? text.slice(0, firstIdx).trim() : text;
+            return { stem, statements };
+        }
+
+        /**
+         * Chuẩn hóa 1 item JSON từ Gemini Vision (dùng chung cho cả Ảnh và từng trang PDF)
+         */
+        async normalizeGeminiQuestionItem(q, meta = {}) {
+            if (!q || typeof q !== 'object') return null;
+
+            let qType = q.type || q.question_type || 'multiple_choice';
+            if (!['multiple_choice', 'true_false', 'short_answer'].includes(qType)) {
+                qType = 'multiple_choice';
+            }
+
+            let cleanQText = this.repairLatexControlChars(String(q.text || q.question_text || ''))
+                .replace(/!\[.*?\]\(.*?\)/gi, '')
+                .replace(/\\n(?![a-zA-Z])/g, '\n')
+                .replace(/^\[?\s*(?:Câu|Bài|Question)\s*\d+\*?\s*[\.:\s\]\-]+/i, '')
+                .trim();
+
+            let rawTikz = this.repairLatexControlChars(String(q.tikz || q.tikz_code || '').trim());
+            let rawSvg = String(q.svg || q.svg_code || '').trim();
+
+            const tikzInText = cleanQText.match(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/i);
+            if (tikzInText) {
+                if (!rawTikz) rawTikz = tikzInText[0].trim();
+                cleanQText = cleanQText.replace(tikzInText[0], '').trim();
+            }
+            const svgInText = cleanQText.match(/<svg[\s\S]*?<\/svg>/i);
+            if (svgInText) {
+                if (!rawSvg) rawSvg = svgInText[0].trim();
+                cleanQText = cleanQText.replace(svgInText[0], '').trim();
+            }
+            if (rawTikz.startsWith('<svg') || rawTikz.includes('<svg')) {
+                if (!rawSvg) rawSvg = rawTikz;
+                rawTikz = '';
+            }
+
+            const previewUrl = meta.previewUrl || null;
+            const textMentionsDiagram = /(bảng biến thiên|đồ thị|hình vẽ|hình bên|minh họa)/i.test(cleanQText);
+            let croppedImgUrl = null;
+            let bbox = q.bbox || q.diagram_bbox;
+            if (bbox && previewUrl) {
+                if (Array.isArray(bbox) && Array.isArray(bbox[0])) bbox = bbox[0];
+                if (Array.isArray(bbox) && bbox.length === 4) {
+                    try {
+                        croppedImgUrl = await this.cropImageByBbox(previewUrl, bbox);
+                    } catch (e) {
+                        console.warn("Lỗi cắt ảnh bbox:", e);
+                    }
+                }
+            }
+            if (!croppedImgUrl && previewUrl && (q.has_diagram || (!rawTikz && !rawSvg && textMentionsDiagram))) {
+                croppedImgUrl = previewUrl;
+            }
+
+            let cleanOptions = [];
+            let correctVal = (q.correct !== undefined) ? q.correct : q.correct_option;
+
+            if (qType === 'multiple_choice') {
+                const letters = ['A', 'B', 'C', 'D'];
+                const rawOpts = Array.isArray(q.options) ? q.options : [];
+                cleanOptions = rawOpts.map((opt, oIdx) => {
+                    let text = this.repairLatexControlChars(String(typeof opt === 'object' && opt !== null ? (opt.text || '') : opt)).trim();
+                    const prefix = letters[oIdx] || 'A';
+                    if (!text.match(/^[A-D][\.\)]/i)) {
+                        text = `${prefix}. ${text}`;
+                    }
+                    const afterLetter = text.replace(/^[A-D][\.\)]\s*/, '').trim();
+                    if (!afterLetter.includes('$') && /[\+\-\*\/\^\\_]|\([^\)]+;[^\)]+\)/.test(afterLetter)) {
+                        text = `${prefix}. $${afterLetter}$`;
+                    }
+                    return text;
+                });
+                while (cleanOptions.length < 4) {
+                    const l = letters[cleanOptions.length];
+                    cleanOptions.push(`${l}. Phương án ${l}`);
+                }
+                cleanOptions = cleanOptions.slice(0, 4);
+                if (typeof correctVal === 'string') {
+                    const letterMatch = correctVal.trim().toUpperCase().match(/^([A-D])/);
+                    if (letterMatch) {
+                        correctVal = letterMatch[1].charCodeAt(0) - 65;
+                    } else {
+                        correctVal = parseInt(correctVal, 10);
+                    }
+                }
+                if (typeof correctVal !== 'number' || isNaN(correctVal) || correctVal < 0 || correctVal > 3) {
+                    correctVal = 0;
+                }
+            } else if (qType === 'true_false') {
+                const subLetters = ['a', 'b', 'c', 'd'];
+                const rawOpts = Array.isArray(q.options) ? q.options : [];
+                cleanOptions = rawOpts.map((item, idx) => {
+                    const prefix = subLetters[idx] || 'a';
+                    let itemText = '';
+                    let isCorrect = true;
+                    if (typeof item === 'object' && item !== null) {
+                        itemText = this.repairLatexControlChars(String(item.text || '')).trim();
+                        isCorrect = (item.is_correct !== undefined)
+                            ? !!item.is_correct
+                            : (Array.isArray(correctVal) ? !!correctVal[idx] : true);
+                    } else {
+                        itemText = this.repairLatexControlChars(String(item)).trim();
+                        if (Array.isArray(correctVal)) {
+                            isCorrect = !!correctVal[idx];
+                        }
+                    }
+                    if (!itemText.match(/^[a-d][\.\)]/i)) {
+                        itemText = `${prefix}) ${itemText}`;
+                    }
+                    return { text: itemText, is_correct: isCorrect };
+                });
+                while (cleanOptions.length < 4) {
+                    const l = subLetters[cleanOptions.length];
+                    cleanOptions.push({ text: `${l}) Mệnh đề ${l}`, is_correct: true });
+                }
+                cleanOptions = cleanOptions.slice(0, 4);
+                const hasTfPlaceholder = cleanOptions.some(o => /^[a-d]\)\s*Mệnh đề [a-d]$/i.test(String(o.text || '').trim()));
+                if (hasTfPlaceholder) {
+                    const extracted = this.extractTrueFalseStatements(cleanQText);
+                    if (extracted.statements.length > 0) {
+                        extracted.statements.forEach(st => {
+                            const slot = subLetters.indexOf(st.letter);
+                            if (slot >= 0 && /^[a-d]\)\s*Mệnh đề [a-d]$/i.test(String(cleanOptions[slot].text || '').trim())) {
+                                cleanOptions[slot].text = st.text;
+                            }
+                        });
+                        cleanQText = extracted.stem;
+                    }
+                }
+                correctVal = cleanOptions.map(o => o.is_correct ? 1 : 0);
+            } else if (qType === 'short_answer') {
+                cleanOptions = [];
+                correctVal = this.repairLatexControlChars(String(correctVal !== undefined && correctVal !== null ? correctVal : '')).trim();
+            }
+
+            const cleanExplanation = this.repairLatexControlChars(String(q.explanation || ''))
+                .replace(/\\n(?![a-zA-Z])/g, '\n')
+                .trim();
+
+            return {
+                id: Date.now() + (meta.idOffset || 0),
+                question_type: qType,
+                difficulty: q.difficulty || 'TH',
+                question_text: cleanQText || `[Trích xuất từ ${meta.sourceLabel || 'tài liệu'}: ${meta.fileName || ''}]`,
+                options: cleanOptions,
+                correct_option: correctVal,
+                explanation: cleanExplanation,
+                original_image_url: previewUrl,
+                fallback_image_url: croppedImgUrl,
+                tikz_code: rawTikz || null,
+                svg_code: rawSvg || null,
+                preferred_diagram_view: 'image',
+                source_type: meta.sourceType || 'image_ai',
+                source_metadata: {
+                    fileName: meta.fileName || '',
+                    fileSize: meta.fileSize || 0,
+                    engine: meta.engine || 'Gemini Vision',
+                    pageNum: meta.pageNum || null,
+                    sourceQuestionNumber: q.source_num || null
+                },
+                skill_tag: q.tag || q.skill_tag || 'Toán THPT 2025'
+            };
+        }
+
+        /**
          * Dùng AI chuyển đổi một bức ảnh hình vẽ ĐÃ CROP GỌN thành mã TikZ / SVG chuẩn SGK
          * Hỗ trợ Phương án 1 (TikZRenderer nâng cấp + graph_spec) & Phương án 2 (SVG trực tiếp cho hình phức tạp)
          * @param {string} croppedImageUrl
@@ -886,7 +1460,16 @@ Mỗi câu gồm:
                     ? `\nCHẾ ĐỘ BẮT BUỘC: Người dùng yêu cầu xuất MÃ TIKZ / GRAPH_SPEC ("kind" chỉ được là "variation_table", "function_graph" hoặc "geometry", không trả về "complex_svg").`
                     : '');
 
-            const { base64Data, mimeType } = await this.imageUrlToBase64(croppedImageUrl);
+            const { base64Data, mimeType, width, height } = await this.imageUrlToBase64(croppedImageUrl);
+            const natW = Number(width) || 480;
+            const natH = Number(height) || 360;
+            const maxDim = Math.max(natW, natH) || 480;
+            const vbW = Math.max(160, Math.round((natW / maxDim) * 480));
+            const vbH = Math.max(160, Math.round((natH / maxDim) * 480));
+            const highAccuracy = (options && options.highAccuracy !== undefined) ? !!options.highAccuracy : (forceMode === 'svg');
+            const onStatus = (options && typeof options.onStatus === 'function') ? options.onStatus : null;
+
+            onStatus?.(forceMode === 'svg' ? 'Pass 1/2: Đang vẽ Vector SVG...' : 'Đang chuyển sang TikZ...');
             const prompt = `Bạn là chuyên gia số hóa hình vẽ Toán THPT Việt Nam (GDPT 2025).
 Ảnh đính kèm là HÌNH VẼ ĐÃ ĐƯỢC CẮT GỌN (chỉ gồm bảng biến thiên, đồ thị hàm số hoặc hình học).${questionContextText ? `\nNgữ cảnh đề bài: "${questionContextText.substring(0, 260)}"` : ''}${modeDirective}
 
@@ -972,14 +1555,17 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
      + Góc vuông: \\tkzMarkRightAngle(A,H,S);
      + Nhãn điểm / kích thước: \\node[above] at (S) {$S$}; \\node[below left] at (A) {$A$};
 
-4. Nếu kind = "complex_svg" (CHỈ dùng cho hình minh họa vật thể thực tế 3D/nhiều lớp phức tạp mà TikZ khó mô tả sát như: ly/cốc nghiêng chứa nước, bồn chứa đặt nằm ngang, công trình kiến trúc/mái vòm có chiều sâu, hoa văn/họa tiết đối xứng phức tạp, vật thể tròn xoay bị vạt chéo nhiều mặt...; KHÔNG dùng cho bảng biến thiên, đồ thị Oxy hay hình chữ nhật + parabol 2D đơn giản):
-   - Để "tikz": null, "graph_spec": null, viết mã <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">...</svg> hoàn chỉnh vào trường "svg".
-   - Phong cách Toán SGK Việt Nam (gọn sạch, chuẩn vector mượt):
-     + Nền trắng sạch (<rect width="420" height="320" fill="#FFFFFF"/>).
-     + MỌI đường cong (parabol, cung elip, cung tròn) BẮT BUỘC dùng lệnh SVG Bézier mượt (Q hoặc C hoặc A trên <path>) — ví dụ parabol từ (x0,y0) đến (x1,y0) có đỉnh (xm,yv) dùng ĐÚNG 1 lệnh Q xm,(2*yv-y0) x1,y0! TUYỆT ĐỐI KHÔNG chia nhỏ đường cong thành hàng chục đoạn thẳng gấp khúc/răng cưa.
-     + MỌI vùng tô màu dùng MỘT thẻ <path d="..." fill="#38BDF8" fill-opacity="0.25" stroke="none"/> (hoặc #64748B fill-opacity="0.22") khép kín liền mạch bằng Z; TUYỆT ĐỐI KHÔNG vẽ hàng loạt đường kẻ dọc/ngang hay răng cưa để giả lập tô màu!
-     + Nét vẽ sắc nét (#0F172A, stroke-width 1.5–1.8), nét khuất dùng stroke-dasharray="5,4", giữ tổng số phần tử SVG gọn dưới 30 thẻ.
-     + Mọi chữ cái biến toán học (x, y, r, h, S, A...) dùng font-family="'KaTeX_Main', 'Times New Roman', serif" font-style="italic", còn số/đơn vị (20 m, 10 cm) để font-style="normal", cỡ chữ 14–16px, dễ đọc, có viền trắng nhẹ (paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px) nếu đè lên nét.
+4. Nếu kind = "complex_svg" (DÙNG cho hình học phẳng/thực tế có tô màu, cung tròn, mũi tên hướng chuyển động, ký hiệu góc, hoặc vật thể 3D nhiều lớp phức tạp như: hồ bán nguyệt có dây cung & mũi tên, ly/cốc nghiêng, công trình kiến trúc/mái vòm, hoa văn đối xứng...; KHÔNG dùng cho bảng biến thiên hay đồ thị Oxy):
+   - Để "tikz": null, "graph_spec": null, viết mã <svg xmlns="http://www.w3.org/2000/svg" width="${vbW}" height="${vbH}" viewBox="0 0 ${vbW} ${vbH}">...</svg> hoàn chỉnh vào trường "svg" (giữ ĐÚNG tỷ lệ viewBox ${vbW} x ${vbH} của ảnh gốc).
+   - Phong cách Toán SGK Việt Nam (gọn sạch, chuẩn vector mượt, bảo toàn 100% màu sắc & chi tiết ảnh gốc):
+     + BẮT BUỘC ghi rõ width="${vbW}" height="${vbH}" viewBox="0 0 ${vbW} ${vbH}" trên thẻ <svg>, giữ lề ngoài tối thiểu 20px để chữ (A, B, C, 10 m, x, y, -2, 2) không bị cắt mép.
+     + Với hình tròn / nửa đường tròn / dây cung: tính chính xác tâm (cx, cy) và bán kính r, đặt điểm A, B, C nằm đúng trên đường tròn (x = cx + r*cos(θ), y = cy - r*sin(θ)), vẽ đường tròn/cung bằng <circle> hoặc lệnh A r r ..., và vẽ mũi tên cong dịch nhẹ ra ngoài cung với <marker orient="auto">.
+     + Nền trắng sạch (<rect width="${vbW}" height="${vbH}" fill="#FFFFFF"/>).
+     + MỌI đường cong (parabol, cung elip, cung tròn, nửa đường tròn) BẮT BUỘC dùng lệnh SVG mượt (Q, C hoặc A trên <path>) — ví dụ nửa đường tròn dùng lệnh A r r 0 0 1 x2 y2. TUYỆT ĐỐI KHÔNG chia nhỏ đường cong thành đoạn thẳng gấp khúc.
+     + Dùng <defs><marker id="arrow..." ...> để vẽ đầu mũi tên sắc nét cho cả đoạn thẳng có hướng lẫn mũi tên bám theo cung tròn.
+     + Bảo toàn đúng bảng màu của ảnh gốc (ví dụ vùng tô xanh dương nhạt fill="#BAE6FD" fill-opacity="0.55", viền xanh dương, đường đỏ đậm #991B1B, chấm tròn đậm).
+     + Nét vẽ sắc nét (stroke-width 1.8–2.5), nét khuất dùng stroke-dasharray="5,4", giữ mã SVG sạch gọn (dưới 80 phần tử).
+     + Mọi chữ cái biến toán học (x, y, r, h, S, A, C, α...) dùng font-family="'KaTeX_Main', 'Times New Roman', serif" font-style="italic", còn số/đơn vị (20 m, 10 cm) để font-style="normal", cỡ chữ 16–20px, dễ đọc, có viền trắng nhẹ (paint-order: stroke; stroke: #FFFFFF; stroke-width: 3px) nếu đè lên nét.
      + TUYỆT ĐỐI không chứa <script>, <image>, hay thuộc tính on*.
 
 - QUAN TRỌNG VỀ ĐỊNH DẠNG JSON: Mọi dấu gạch chéo ngược "\\" bên trong chuỗi JSON (ví dụ "\\\\draw", "\\\\begin", "\\\\node", "\\\\text") phải được escape thành "\\\\" để JSON hợp lệ.`;
@@ -989,21 +1575,26 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
             // - SVG trực tiếp: ưu tiên nhóm Flash suy luận chuẩn (giữ đúng tỷ lệ viewBox & đỉnh cong Q/C) rồi fallback sang Lite
             const smartModels = forceMode === 'svg'
                 ? [
+                    'gemini-pro-latest',
                     'gemini-3.5-flash',
                     'gemini-3-flash-preview',
+                    'gemini-flash-latest',
                     'gemini-3.5-flash-lite',
-                    'gemini-3.1-flash-lite-preview',
                     'gemini-flash-lite-latest'
                 ]
                 : [
                     'gemini-3.5-flash-lite',
                     'gemini-3.1-flash-lite-preview',
+                    'gemini-flash-lite-latest',
                     'gemini-3.5-flash',
                     'gemini-3-flash-preview',
-                    'gemini-flash-lite-latest'
+                    'gemini-flash-latest'
                 ];
 
-            const parsed = await this.callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey, smartModels);
+            const parsed = await this.callGeminiJsonWithImage(prompt, base64Data, mimeType, apiKey, smartModels, {
+                timeoutMs: forceMode === 'svg' ? 90000 : 45000,
+                maxOutputTokens: forceMode === 'svg' ? 16384 : 8192
+            });
             const obj = Array.isArray(parsed) ? parsed[0] : parsed;
             if (!obj) throw new Error("AI không trả về dữ liệu chuyển đổi hợp lệ.");
 
@@ -1019,7 +1610,7 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
                 svg = TikZRenderer.sanitizeSvgCode(svg);
             }
 
-            // Nếu người dùng ép xuất SVG trực tiếp hoặc AI phân loại là complex_svg -> ưu tiên svg_code
+            // Nếu người dùng ép xuất SVG trực tiếp hoặc AI phân loại là complex_svg -> ưu tiên svg_code (+ Pass 2 tự kiểm định thị giác)
             if (forceMode === 'svg' || obj.kind === 'complex_svg') {
                 if (svg) {
                     tikz = '';
@@ -1027,6 +1618,48 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
                     svg = TikZRenderer.parseTikzToSvg(tikz);
                     tikz = '';
                 }
+
+                if (svg && highAccuracy) {
+                    try {
+                        onStatus?.('Pass 2/2: Đang tự soi đối chiếu ảnh gốc...');
+                        const renderedPass1 = await this.renderSvgStringToPngBase64(svg, vbW, vbH);
+                        if (renderedPass1 && renderedPass1.base64Data) {
+                            const refinePrompt = `Bạn là chuyên gia kiểm định đồ họa Vector Toán học.
+Hãy so sánh kỹ **Ảnh 1 (Ảnh gốc)** và **Ảnh 2 (Kết quả SVG Pass 1)** dưới đây.
+Mã SVG Pass 1 hiện tại:
+\`\`\`xml
+${svg}
+\`\`\`
+Kiểm tra từng chi tiết:
+1. Hình dáng các cung tròn, nửa đường tròn, dây cung, góc có khớp tỷ lệ và vị trí với Ảnh 1 không?
+2. Các mũi tên (mũi tên thẳng, mũi tên cong bám cung) có đúng chiều, đúng vị trí và đủ rõ không?
+3. Các chữ cái, ký hiệu ($A, B, C, \\alpha, \\dots$), chấm tròn đậm và bảng màu tô có giống Ảnh 1 và không bị cắt mép không?
+
+Trả về đúng 1 JSON Object:
+- Nếu Ảnh 2 đã khớp sát Ảnh 1 (>95%): {"status": "ok", "svg": null}
+- Nếu có bất kỳ sai lệch nào: sửa trực tiếp mã SVG để khớp hoàn hảo với Ảnh 1 và trả về {"status": "refined", "svg": "<svg xmlns=\\"http://www.w3.org/2000/svg\\" viewBox=\\"0 0 ${vbW} ${vbH}\\">...</svg>"}`;
+
+                            const refineRes = await this.callGeminiJsonWithImages(
+                                refinePrompt,
+                                [{ mimeType, base64Data }, renderedPass1],
+                                apiKey,
+                                smartModels,
+                                { timeoutMs: 90000, maxOutputTokens: 16384 }
+                            );
+                            const refineObj = Array.isArray(refineRes) ? refineRes[0] : refineRes;
+                            if (refineObj && refineObj.svg && String(refineObj.svg).includes('<svg') && String(refineObj.svg).includes('</svg>')) {
+                                let refinedSvg = String(refineObj.svg).trim();
+                                if (typeof TikZRenderer !== 'undefined' && typeof TikZRenderer.sanitizeSvgCode === 'function') {
+                                    refinedSvg = TikZRenderer.sanitizeSvgCode(refinedSvg);
+                                }
+                                if (refinedSvg) svg = refinedSvg;
+                            }
+                        }
+                    } catch (refineErr) {
+                        console.warn('[Vector SVG Pass 2] Giữ kết quả Pass 1 do lỗi kiểm định:', refineErr);
+                    }
+                }
+
                 return {
                     kind: 'complex_svg',
                     tikz_code: null,
@@ -1231,8 +1864,8 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
                             title: `Google Gemini Vision AI đang đọc đề & nhận diện bảng biến thiên...`
                         });
 
-                        // Nén ảnh thông minh: giảm dung lượng 90-95% trước khi gửi lên API
-                        const { base64Data, mimeType } = await this.compressImageForVision(file, 1280, 0.85);
+                        // Nén ảnh thông minh: giữ độ nét cao cho công thức toán
+                        const { base64Data, mimeType } = await this.compressImageForVision(file, 1800, 0.88);
                         const aiQuestions = await this.callGeminiVision(base64Data, mimeType, apiKey);
 
                         onProgress?.({
@@ -1243,138 +1876,16 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
 
                         if (aiQuestions && aiQuestions.length > 0) {
                             for (let j = 0; j < aiQuestions.length; j++) {
-                                const q = aiQuestions[j];
-
-                                // 1. Xác định loại câu hỏi theo chuẩn GDPT 2025
-                                let qType = q.type || q.question_type || 'multiple_choice';
-                                if (!['multiple_choice', 'true_false', 'short_answer'].includes(qType)) {
-                                    qType = 'multiple_choice';
-                                }
-
-                                // 2. Làm sạch đề bài: bỏ markdown image ![...](...), tiền tố "Câu X.", và bóc tách mã TikZ/SVG nếu bị lọt vào text
-                                let cleanQText = (q.text || q.question_text || '')
-                                    .replace(/!\[.*?\]\(.*?\)/gi, '')
-                                    .replace(/\\n/g, '\n')
-                                    .replace(/^\[?\s*(?:Câu|Bài|Question)\s*\d+[\.:\s\]\-]+/i, '')
-                                    .trim();
-
-                                let rawTikz = (q.tikz || q.tikz_code || '').trim();
-                                let rawSvg = (q.svg || q.svg_code || '').trim();
-
-                                const tikzInText = cleanQText.match(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/i);
-                                if (tikzInText) {
-                                    if (!rawTikz) rawTikz = tikzInText[0].trim();
-                                    cleanQText = cleanQText.replace(tikzInText[0], '').trim();
-                                }
-                                const svgInText = cleanQText.match(/<svg[\s\S]*?<\/svg>/i);
-                                if (svgInText) {
-                                    if (!rawSvg) rawSvg = svgInText[0].trim();
-                                    cleanQText = cleanQText.replace(svgInText[0], '').trim();
-                                }
-
-                                // Nếu AI đặt mã <svg> vào trường tikz, chuyển sang rawSvg
-                                if (rawTikz.startsWith('<svg') || rawTikz.includes('<svg')) {
-                                    if (!rawSvg) rawSvg = rawTikz;
-                                    rawTikz = '';
-                                }
-
-                                // 3. Tự động cắt riêng Bảng biến thiên / Đồ thị nếu AI trả về bbox
-                                const textMentionsDiagram = /(bảng biến thiên|đồ thị|hình vẽ|hình bên|minh họa)/i.test(cleanQText);
-                                let croppedImgUrl = null;
-                                let bbox = q.bbox || q.diagram_bbox;
-                                if (bbox) {
-                                    if (Array.isArray(bbox) && Array.isArray(bbox[0])) bbox = bbox[0];
-                                    if (Array.isArray(bbox) && bbox.length === 4) {
-                                        try {
-                                            croppedImgUrl = await this.cropImageByBbox(previewUrl, bbox);
-                                        } catch (e) {
-                                            console.warn("Lỗi cắt ảnh bbox:", e);
-                                        }
-                                    }
-                                }
-                                // Nếu AI quên bbox nhưng đề bài có nhắc đồ thị/hình vẽ (hoặc has_diagram=true), giữ ảnh gốc làm dự phòng
-                                if (!croppedImgUrl && (q.has_diagram || (!rawTikz && !rawSvg && textMentionsDiagram))) {
-                                    croppedImgUrl = previewUrl;
-                                }
-
-                                // 4. Chuẩn hóa Phương án & Đáp án theo loại câu hỏi
-                                let cleanOptions = [];
-                                let correctVal = (q.correct !== undefined) ? q.correct : q.correct_option;
-
-                                if (qType === 'multiple_choice') {
-                                    const letters = ['A', 'B', 'C', 'D'];
-                                    const rawOpts = Array.isArray(q.options) ? q.options : [];
-                                    cleanOptions = rawOpts.map((opt, oIdx) => {
-                                        let text = String(typeof opt === 'object' && opt !== null ? (opt.text || '') : opt).trim();
-                                        const prefix = letters[oIdx] || 'A';
-                                        if (!text.match(/^[A-D][\.\)]/i)) {
-                                            text = `${prefix}. ${text}`;
-                                        }
-                                        const afterLetter = text.replace(/^[A-D][\.\)]\s*/, '').trim();
-                                        if (!afterLetter.includes('$') && /[\+\-\*\/\^\\_]|\([^\)]+;[^\)]+\)/.test(afterLetter)) {
-                                            text = `${prefix}. $${afterLetter}$`;
-                                        }
-                                        return text;
-                                    });
-                                    while (cleanOptions.length < 4) {
-                                        const l = letters[cleanOptions.length];
-                                        cleanOptions.push(`${l}. Phương án ${l}`);
-                                    }
-                                    cleanOptions = cleanOptions.slice(0, 4);
-                                    if (typeof correctVal !== 'number') {
-                                        correctVal = parseInt(correctVal, 10);
-                                        if (isNaN(correctVal) || correctVal < 0 || correctVal > 3) correctVal = 0;
-                                    }
-                                } else if (qType === 'true_false') {
-                                    const subLetters = ['a', 'b', 'c', 'd'];
-                                    const rawOpts = Array.isArray(q.options) ? q.options : [];
-                                    cleanOptions = rawOpts.map((item, idx) => {
-                                        const prefix = subLetters[idx] || 'a';
-                                        let itemText = '';
-                                        let isCorrect = true;
-                                        if (typeof item === 'object' && item !== null) {
-                                            itemText = String(item.text || '').trim();
-                                            isCorrect = !!item.is_correct;
-                                        } else {
-                                            itemText = String(item).trim();
-                                            if (Array.isArray(correctVal)) {
-                                                isCorrect = !!correctVal[idx];
-                                            }
-                                        }
-                                        if (!itemText.match(/^[a-d][\.\)]/i)) {
-                                            itemText = `${prefix}) ${itemText}`;
-                                        }
-                                        return { text: itemText, is_correct: isCorrect };
-                                    });
-                                    while (cleanOptions.length < 4) {
-                                        const l = subLetters[cleanOptions.length];
-                                        cleanOptions.push({ text: `${l}) Mệnh đề ${l}`, is_correct: true });
-                                    }
-                                    cleanOptions = cleanOptions.slice(0, 4);
-                                    correctVal = cleanOptions.map(o => o.is_correct ? 1 : 0);
-                                } else if (qType === 'short_answer') {
-                                    cleanOptions = [];
-                                    correctVal = String(correctVal !== undefined ? correctVal : '').trim();
-                                }
-
-                                // 5. Luôn giữ ảnh gốc (original_image_url) để tự Crop lại và mặc định hiển thị ảnh đã Crop cho mọi hình vẽ (BBT, đồ thị, hình học)
-                                results.push({
-                                    id: Date.now() + i * 100 + j,
-                                    question_type: qType,
-                                    difficulty: q.difficulty || 'TH',
-                                    question_text: cleanQText || `[Trích xuất từ ảnh: ${file.name}]`,
-                                    options: cleanOptions,
-                                    correct_option: correctVal,
-                                    explanation: (q.explanation || '').replace(/\\n/g, '\n').trim(),
-                                    original_image_url: previewUrl,
-                                    fallback_image_url: croppedImgUrl,
-                                    tikz_code: rawTikz || null,
-                                    svg_code: rawSvg || null,
-                                    preferred_diagram_view: 'image',
-                                    source_type: 'image_ai',
-                                    source_metadata: { fileName: file.name, fileSize: file.size, engine: 'Gemini Vision (Smart BBox Crop)' },
-                                    skill_tag: q.tag || q.skill_tag || 'Toán THPT 2025'
+                                const normalized = await this.normalizeGeminiQuestionItem(aiQuestions[j], {
+                                    previewUrl,
+                                    fileName: file.name,
+                                    fileSize: file.size,
+                                    idOffset: i * 100 + j,
+                                    sourceType: 'image_ai',
+                                    sourceLabel: 'ảnh',
+                                    engine: 'Gemini Vision (Smart BBox Crop)'
                                 });
+                                if (normalized) results.push(normalized);
                             }
                             continue;
                         } else {
@@ -1452,9 +1963,50 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
         }
 
         /**
-         * 4. BÓC TÁCH TỪ FILE PDF (PDF.js Text Extraction + KaTeX Math Detection + Scanned PDF Vision)
+         * Đọc nhanh tổng số trang của file PDF
          */
-        async parsePdf(file) {
+        async getPdfPageCount(file) {
+            if (typeof pdfjsLib === 'undefined') return null;
+            if (pdfjsLib.GlobalWorkerOptions && !pdfjsLib.GlobalWorkerOptions.workerSrc) {
+                pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+            }
+            const arrayBuffer = await file.arrayBuffer();
+            const pdfDoc = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+            return pdfDoc.numPages || null;
+        }
+
+        /**
+         * Phân tích chuỗi chọn trang (VD: "13-32", "2, 5, 7-10") thành mảng số trang tăng dần
+         */
+        parsePageRangeString(rangeStr, totalPages) {
+            const maxPage = Math.max(1, Number(totalPages) || 1);
+            const allPages = Array.from({ length: maxPage }, (_, i) => i + 1);
+            const raw = String(rangeStr || '').trim();
+            if (!raw) return allPages;
+
+            const selected = new Set();
+            const tokens = raw.split(/[,;\s]+/).filter(Boolean);
+            for (const token of tokens) {
+                const rangeMatch = token.match(/^(\d+)\s*[-–]\s*(\d+)$/);
+                if (rangeMatch) {
+                    let start = Math.max(1, parseInt(rangeMatch[1], 10));
+                    let end = Math.min(maxPage, parseInt(rangeMatch[2], 10));
+                    if (start > end) [start, end] = [end, start];
+                    for (let p = start; p <= end; p++) selected.add(p);
+                } else if (/^\d+$/.test(token)) {
+                    const p = parseInt(token, 10);
+                    if (p >= 1 && p <= maxPage) selected.add(p);
+                }
+            }
+
+            if (selected.size === 0) return allPages;
+            return Array.from(selected).sort((a, b) => a - b);
+        }
+
+        /**
+         * 4. BÓC TÁCH TỪ FILE PDF (Render từng trang -> Gemini Vision AI + Ghép nối vắt trang + Fallback text)
+         */
+        async parsePdf(file, options = {}) {
             if (typeof pdfjsLib === 'undefined') {
                 throw new Error("Thư viện PDF.js chưa được tải. Vui lòng kiểm tra lại kết nối mạng.");
             }
@@ -1463,17 +2015,390 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
                 pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
             }
 
+            const {
+                pageRange = '',
+                forceTextMode = false,
+                onProgress = null,
+                onPageQuestions = null,
+                signal = null
+            } = options || {};
+
             try {
                 const arrayBuffer = await file.arrayBuffer();
                 const loadingTask = pdfjsLib.getDocument({ data: arrayBuffer });
                 const pdfDoc = await loadingTask.promise;
                 const numPages = pdfDoc.numPages;
+                const targetPages = this.parsePageRangeString(pageRange, numPages);
 
+                const apiKey = (window.GeminiKeyManager && typeof window.GeminiKeyManager.getApiKey === 'function' ? window.GeminiKeyManager.getApiKey() : '') ||
+                               localStorage.getItem('toan_smart_gemini_api_key') ||
+                               (window.CONFIG && window.CONFIG.geminiApiKey) || '';
+
+                // LUỒNG CHÍNH: Đã có Gemini API Key -> Render từng trang PDF nét cao và gửi Gemini Vision
+                if (apiKey && !forceTextMode && targetPages.length > 0) {
+                    const allQuestions = [];
+                    let previousQuestionSummary = null;
+
+                    for (let idx = 0; idx < targetPages.length; idx++) {
+                        if (signal && signal.aborted) break;
+
+                        const pageNum = targetPages[idx];
+                        onProgress?.({
+                            percent: Math.max(5, Math.round((idx / targetPages.length) * 95)),
+                            step: 2,
+                            title: `Đang đọc trang ${pageNum}/${numPages} (${idx + 1}/${targetPages.length}) • Đã bóc được ${allQuestions.length} câu...`
+                        });
+
+                        const page = await pdfDoc.getPage(pageNum);
+                        const vp1 = page.getViewport({ scale: 1.0 });
+                        const maxSide = Math.max(vp1.width, vp1.height) || 1000;
+                        const renderScale = Math.min(2.2, Math.max(1.5, 2000 / maxSide));
+                        const viewport = page.getViewport({ scale: renderScale });
+
+                        const canvas = document.createElement('canvas');
+                        canvas.width = Math.round(viewport.width);
+                        canvas.height = Math.round(viewport.height);
+                        const ctx = canvas.getContext('2d');
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+                        await page.render({ canvasContext: ctx, viewport }).promise;
+
+                        const dataUrl = canvas.toDataURL('image/jpeg', 0.88);
+                        const base64Data = dataUrl.substring(dataUrl.indexOf(',') + 1);
+
+                        // Đếm số câu hỏi bài tập (Câu X / Bài X) từ lớp text PDF để phát hiện trang dày bị thiếu câu
+                        let expectedQuestionCount = 0;
+                        try {
+                            const textContent = await page.getTextContent();
+                            const pagePlain = (textContent.items || []).map(it => it.str || '').join(' ');
+                            const foundNums = new Set();
+                            const qNumRe = /(?:^|\s)(?:Câu|Bài)\s+(\d+)\*?\s*[\.:]/gi;
+                            let qm;
+                            while ((qm = qNumRe.exec(pagePlain)) !== null) {
+                                foundNums.add(qm[1]);
+                            }
+                            expectedQuestionCount = foundNums.size;
+                        } catch (_) {}
+
+                        let rawItems = [];
+                        let pageFinishReason = '';
+                        let pageRecovered = false;
+                        let pageSuccess = false;
+                        for (let attempt = 0; attempt < 2; attempt++) {
+                            if (signal && signal.aborted) break;
+                            try {
+                                const pageRes = await this.callGeminiVisionForPdfPage(base64Data, 'image/jpeg', apiKey, {
+                                    pageNum,
+                                    totalPages: numPages,
+                                    previousQuestionSummary,
+                                    returnMeta: true,
+                                    signal
+                                });
+                                rawItems = Array.isArray(pageRes?.items) ? pageRes.items : (Array.isArray(pageRes) ? pageRes : []);
+                                pageFinishReason = pageRes?.finishReason || '';
+                                pageRecovered = Boolean(pageRes?.recoveredFromTruncation);
+                                pageSuccess = true;
+                                break;
+                            } catch (err) {
+                                if (err.code === 'USER_ABORTED' || (signal && signal.aborted)) {
+                                    break;
+                                }
+                                if (err.code === 'INVALID_KEY') {
+                                    throw err;
+                                }
+                                if (err.code === 'QUOTA_EXCEEDED' && attempt === 0) {
+                                    for (let sec = 12; sec > 0; sec--) {
+                                        if (signal && signal.aborted) break;
+                                        onProgress?.({
+                                            percent: Math.max(5, Math.round((idx / targetPages.length) * 95)),
+                                            step: 2,
+                                            title: `Tạm chạm giới hạn 15 lượt/phút ở trang ${pageNum}. Đang tự thử lại sau ${sec}s...`
+                                        });
+                                        await new Promise(r => setTimeout(r, 1000));
+                                    }
+                                    continue;
+                                }
+                                if (!window._lastAiWarning) {
+                                    window._lastAiWarning = err;
+                                }
+                                console.warn(`[PDF Vision] Lỗi tại trang ${pageNum}:`, err);
+                                break;
+                            }
+                        }
+
+                        if (signal && signal.aborted) break;
+                        if (!pageSuccess && window._lastAiWarning && window._lastAiWarning.code === 'QUOTA_EXCEEDED') {
+                            break;
+                        }
+
+                        // Nếu trang bị cắt cụt (MAX_TOKENS / recovered) hoặc số câu bóc được ít hơn nhiều so với số "Câu X" trên trang -> tự động chia đôi trang có vùng gối để đọc đủ
+                        const extractedNonCont = rawItems.filter(it => it && !it.is_continuation).length;
+                        const needsSplitRetry = pageSuccess && !(signal && signal.aborted) && (
+                            pageFinishReason === 'MAX_TOKENS' ||
+                            pageRecovered ||
+                            (expectedQuestionCount >= 4 && extractedNonCont < Math.ceil(expectedQuestionCount * 0.75))
+                        );
+
+                        if (needsSplitRetry) {
+                            try {
+                                onProgress?.({
+                                    percent: Math.max(5, Math.round((idx / targetPages.length) * 95)),
+                                    step: 2,
+                                    title: `Trang ${pageNum}/${numPages} dày câu hỏi (${extractedNonCont}/${expectedQuestionCount || '?'}) • Đang chia đôi trang để đọc đủ...`
+                                });
+
+                                const cropHalfToBase64 = (yStartRatio, yEndRatio) => {
+                                    const sy = Math.max(0, Math.round(canvas.height * yStartRatio));
+                                    const ey = Math.min(canvas.height, Math.round(canvas.height * yEndRatio));
+                                    const sh = Math.max(10, ey - sy);
+                                    const halfCanvas = document.createElement('canvas');
+                                    halfCanvas.width = canvas.width;
+                                    halfCanvas.height = sh;
+                                    const hCtx = halfCanvas.getContext('2d');
+                                    hCtx.fillStyle = '#FFFFFF';
+                                    hCtx.fillRect(0, 0, halfCanvas.width, sh);
+                                    hCtx.drawImage(canvas, 0, sy, canvas.width, sh, 0, 0, canvas.width, sh);
+                                    const hUrl = halfCanvas.toDataURL('image/jpeg', 0.88);
+                                    return hUrl.substring(hUrl.indexOf(',') + 1);
+                                };
+
+                                const remapHalfBbox = (items, yOffsetRatio, ySpanRatio) => {
+                                    return (items || []).map(it => {
+                                        if (!it || typeof it !== 'object') return it;
+                                        const cloned = { ...it };
+                                        let bb = cloned.bbox || cloned.diagram_bbox;
+                                        if (Array.isArray(bb) && Array.isArray(bb[0])) bb = bb[0];
+                                        if (Array.isArray(bb) && bb.length === 4) {
+                                            let [ymin, xmin, ymax, xmax] = bb.map(Number);
+                                            if (Math.max(ymin, xmin, ymax, xmax) <= 1.0 && ymax > 0 && xmax > 0) {
+                                                ymin *= 1000; xmin *= 1000; ymax *= 1000; xmax *= 1000;
+                                            }
+                                            if ([ymin, xmin, ymax, xmax].every(isFinite)) {
+                                                const newYmin = Math.max(0, Math.min(1000, Math.round(yOffsetRatio * 1000 + ymin * ySpanRatio)));
+                                                const newYmax = Math.max(0, Math.min(1000, Math.round(yOffsetRatio * 1000 + ymax * ySpanRatio)));
+                                                cloned.bbox = [newYmin, Math.round(xmin), newYmax, Math.round(xmax)];
+                                            }
+                                        }
+                                        return cloned;
+                                    });
+                                };
+
+                                const topB64 = cropHalfToBase64(0, 0.56);
+                                const topRes = await this.callGeminiVisionForPdfPage(topB64, 'image/jpeg', apiKey, {
+                                    pageNum,
+                                    totalPages: numPages,
+                                    previousQuestionSummary,
+                                    halfLabel: 'NỬA TRÊN',
+                                    returnMeta: true,
+                                    signal
+                                });
+                                const topItems = remapHalfBbox(topRes?.items || [], 0, 0.56);
+
+                                const lastTop = [...topItems].reverse().find(it => it && !it.is_continuation);
+                                const midSummary = lastTop ? {
+                                    pageNum,
+                                    sourceNum: lastTop.source_num || '',
+                                    textPreview: String(lastTop.text || '').replace(/\s+/g, ' ').slice(0, 180),
+                                    optionsCount: Array.isArray(lastTop.options) ? lastTop.options.length : 0,
+                                    hasExplanation: Boolean(lastTop.explanation && String(lastTop.explanation).trim())
+                                } : previousQuestionSummary;
+
+                                const botB64 = cropHalfToBase64(0.44, 1.0);
+                                const botRes = await this.callGeminiVisionForPdfPage(botB64, 'image/jpeg', apiKey, {
+                                    pageNum,
+                                    totalPages: numPages,
+                                    previousQuestionSummary: midSummary,
+                                    halfLabel: 'NỬA DƯỚI',
+                                    returnMeta: true,
+                                    signal
+                                });
+                                const botItems = remapHalfBbox(botRes?.items || [], 0.44, 0.56);
+
+                                const merged = [];
+                                const seenSourceNums = new Map();
+                                const normNum = (s) => String(s || '').replace(/\*/g, '').trim();
+                                for (const it of [...topItems, ...botItems]) {
+                                    if (!it || typeof it !== 'object') continue;
+                                    if (it.is_continuation) {
+                                        if (merged.length === 0) merged.push(it);
+                                        continue;
+                                    }
+                                    const key = normNum(it.source_num);
+                                    if (!key) {
+                                        merged.push(it);
+                                        continue;
+                                    }
+                                    if (!seenSourceNums.has(key)) {
+                                        seenSourceNums.set(key, merged.length);
+                                        merged.push(it);
+                                    } else {
+                                        const prevIdx = seenSourceNums.get(key);
+                                        const prevIt = merged[prevIdx];
+                                        const prevScore = String(prevIt.text || '').length + (Array.isArray(prevIt.options) ? prevIt.options.length * 40 : 0) + (prevIt.bbox ? 80 : 0);
+                                        const curScore = String(it.text || '').length + (Array.isArray(it.options) ? it.options.length * 40 : 0) + (it.bbox ? 80 : 0);
+                                        if (curScore > prevScore) {
+                                            merged[prevIdx] = it;
+                                        }
+                                    }
+                                }
+
+                                if (merged.length > rawItems.length) {
+                                    console.log(`[PDF Vision] Chia đôi trang ${pageNum} thành công: ${rawItems.length} -> ${merged.length} mục.`);
+                                    rawItems = merged;
+                                }
+                            } catch (splitErr) {
+                                console.warn(`[PDF Vision] Lỗi khi chia đôi trang ${pageNum}, giữ kết quả lần 1:`, splitErr);
+                            }
+                        }
+
+                        const pageNewQuestions = [];
+                        for (let j = 0; j < rawItems.length; j++) {
+                            const item = rawItems[j];
+                            if (!item || typeof item !== 'object') continue;
+
+                            // Ghép nối phần bị vắt từ cuối trang trước sang đầu trang này
+                            if (j === 0 && item.is_continuation === true && allQuestions.length > 0) {
+                                const lastQ = allQuestions[allQuestions.length - 1];
+                                const textAppend = this.repairLatexControlChars(String(item.text_append || '')).replace(/\\n(?![a-zA-Z])/g, '\n').trim();
+                                if (textAppend) {
+                                    if (lastQ.question_type === 'true_false') {
+                                        const ext = this.extractTrueFalseStatements(textAppend);
+                                        if (ext.statements.length > 0) {
+                                            const subLetters = ['a', 'b', 'c', 'd'];
+                                            lastQ.options = Array.isArray(lastQ.options) ? [...lastQ.options] : [];
+                                            while (lastQ.options.length < 4) {
+                                                const l = subLetters[lastQ.options.length];
+                                                lastQ.options.push({ text: `${l}) Mệnh đề ${l}`, is_correct: true });
+                                            }
+                                            ext.statements.forEach(st => {
+                                                const slot = subLetters.indexOf(st.letter);
+                                                if (slot >= 0 && (!lastQ.options[slot] || /^[a-d]\)\s*Mệnh đề [a-d]$/i.test(String(lastQ.options[slot].text || '').trim()))) {
+                                                    lastQ.options[slot] = { text: st.text, is_correct: lastQ.options[slot]?.is_correct ?? true };
+                                                }
+                                            });
+                                            lastQ.correct_option = lastQ.options.map(o => o.is_correct ? 1 : 0);
+                                        }
+                                        if (ext.stem) {
+                                            lastQ.question_text = (lastQ.question_text + '\n' + ext.stem).trim();
+                                        }
+                                    } else {
+                                        lastQ.question_text = (lastQ.question_text + '\n' + textAppend).trim();
+                                    }
+                                }
+
+                                if (Array.isArray(item.options) && item.options.length > 0) {
+                                    if (lastQ.question_type === 'multiple_choice') {
+                                        const hasPlaceholder = (lastQ.options || []).some(o => /^([A-D])\.\s*Phương án \1$/i.test(String(o).trim()));
+                                        if (hasPlaceholder || (lastQ.options || []).length < 4) {
+                                            const normCont = await this.normalizeGeminiQuestionItem({
+                                                type: 'multiple_choice',
+                                                options: item.options,
+                                                correct: item.correct
+                                            }, { fileName: file.name, fileSize: file.size });
+                                            if (normCont && normCont.options.length === 4) {
+                                                lastQ.options = normCont.options;
+                                            }
+                                        }
+                                    } else if (lastQ.question_type === 'true_false') {
+                                        const merged = [...(lastQ.options || [])].filter(o => !/^[a-d]\)\s*Mệnh đề [a-d]$/i.test(String(o.text || '').trim()));
+                                        for (const newOpt of item.options) {
+                                            const t = typeof newOpt === 'object' && newOpt !== null ? String(newOpt.text || '').trim() : String(newOpt).trim();
+                                            const c = typeof newOpt === 'object' && newOpt !== null ? !!newOpt.is_correct : true;
+                                            if (t && merged.length < 4) {
+                                                merged.push({ text: this.repairLatexControlChars(t), is_correct: c });
+                                            }
+                                        }
+                                        if (merged.length > 0) {
+                                            const subLetters = ['a', 'b', 'c', 'd'];
+                                            while (merged.length < 4) {
+                                                const l = subLetters[merged.length];
+                                                merged.push({ text: `${l}) Mệnh đề ${l}`, is_correct: true });
+                                            }
+                                            lastQ.options = merged.slice(0, 4);
+                                            lastQ.correct_option = lastQ.options.map(o => o.is_correct ? 1 : 0);
+                                        }
+                                    }
+                                }
+
+                                if (item.correct !== undefined && item.correct !== null && item.correct !== '') {
+                                    if (lastQ.question_type === 'multiple_choice') {
+                                        let cVal = item.correct;
+                                        if (typeof cVal === 'string') {
+                                            const lm = cVal.trim().toUpperCase().match(/^([A-D])/);
+                                            cVal = lm ? (lm[1].charCodeAt(0) - 65) : parseInt(cVal, 10);
+                                        }
+                                        if (typeof cVal === 'number' && cVal >= 0 && cVal <= 3) {
+                                            lastQ.correct_option = cVal;
+                                        }
+                                    } else if (lastQ.question_type === 'true_false' && Array.isArray(item.correct) && item.correct.length === 4) {
+                                        lastQ.correct_option = item.correct.map(v => v ? 1 : 0);
+                                        lastQ.options = (lastQ.options || []).map((o, oi) => ({ ...o, is_correct: !!lastQ.correct_option[oi] }));
+                                    } else if (lastQ.question_type === 'short_answer') {
+                                        lastQ.correct_option = this.repairLatexControlChars(String(item.correct)).trim();
+                                    }
+                                }
+
+                                const expAppend = this.repairLatexControlChars(String(item.explanation_append || '')).replace(/\\n(?![a-zA-Z])/g, '\n').trim();
+                                if (expAppend) {
+                                    lastQ.explanation = lastQ.explanation ? (lastQ.explanation + '\n' + expAppend) : expAppend;
+                                }
+
+                                const updatedQ = this.auditQuestions([lastQ])[0];
+                                allQuestions[allQuestions.length - 1] = updatedQ;
+                                onPageQuestions?.([], { updatedLastQuestion: updatedQ, pageNum });
+                                continue;
+                            }
+
+                            const normalized = await this.normalizeGeminiQuestionItem(item, {
+                                previewUrl: dataUrl,
+                                fileName: file.name,
+                                fileSize: file.size,
+                                idOffset: pageNum * 1000 + j,
+                                sourceType: 'pdf_ai',
+                                sourceLabel: 'PDF',
+                                engine: 'Gemini Vision (PDF Page)',
+                                pageNum
+                            });
+                            if (normalized) pageNewQuestions.push(normalized);
+                        }
+
+                        if (pageNewQuestions.length > 0) {
+                            const auditedPageNew = this.auditQuestions(pageNewQuestions);
+                            allQuestions.push(...auditedPageNew);
+                            onPageQuestions?.(auditedPageNew, { pageNum });
+                        }
+
+                        if (allQuestions.length > 0) {
+                            const lastQ = allQuestions[allQuestions.length - 1];
+                            previousQuestionSummary = {
+                                pageNum,
+                                sourceNum: lastQ.source_metadata?.sourceQuestionNumber || '',
+                                textPreview: String(lastQ.question_text || '').replace(/\s+/g, ' ').slice(0, 180),
+                                optionsCount: Array.isArray(lastQ.options) ? lastQ.options.length : 0,
+                                hasExplanation: Boolean(lastQ.explanation && lastQ.explanation.trim())
+                            };
+                        }
+
+                        if (idx < targetPages.length - 1 && !(signal && signal.aborted)) {
+                            await new Promise(r => setTimeout(r, 600));
+                        }
+                    }
+
+                    onProgress?.({
+                        percent: 100,
+                        step: 4,
+                        title: `Hoàn tất đọc PDF! Đã bóc tách ${allQuestions.length} câu hỏi.`
+                    });
+
+                    return allQuestions;
+                }
+
+                // FALLBACK OFFLINE (Khi chưa có Gemini API Key): đọc text bằng pdf.js trên các trang đã chọn
                 let fullExtractedText = "";
-                for (let pageNum = 1; pageNum <= numPages; pageNum++) {
+                for (const pageNum of targetPages) {
                     const page = await pdfDoc.getPage(pageNum);
                     const textContent = await page.getTextContent();
-                    
+
                     let lastY = null;
                     let pageText = "";
                     for (const item of textContent.items) {
@@ -1485,57 +2410,18 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
                         pageText += item.str;
                         lastY = item.transform[5];
                     }
-                    fullExtractedText += `\n--- Trang ${pageNum} ---\n` + pageText + "\n";
+                    fullExtractedText += pageText + "\n";
                 }
 
-                // Nếu PDF có lớp văn bản đầy đủ (> 30 ký tự)
-                if (fullExtractedText.trim() && fullExtractedText.replace(/--- Trang \d+ ---/g, '').trim().length >= 30) {
+                if (fullExtractedText.trim().length >= 30) {
                     return this.parseTextOrHtml(fullExtractedText, 'pdf');
                 }
 
-                // Nếu PDF dạng ảnh Scan (không có text layer)
-                const apiKey = (window.GeminiKeyManager && typeof window.GeminiKeyManager.getApiKey === 'function' ? window.GeminiKeyManager.getApiKey() : '') ||
-                               localStorage.getItem('toan_smart_gemini_api_key') ||
-                               (window.CONFIG && window.CONFIG.geminiApiKey) || '';
-
-                if (apiKey && numPages > 0) {
-                    // Render trang 1 sang Canvas để đưa vào Gemini Vision
-                    const firstPage = await pdfDoc.getPage(1);
-                    const viewport = firstPage.getViewport({ scale: 1.5 });
-                    const canvas = document.createElement('canvas');
-                    canvas.width = viewport.width;
-                    canvas.height = viewport.height;
-                    const ctx = canvas.getContext('2d');
-                    await firstPage.render({ canvasContext: ctx, viewport: viewport }).promise;
-                    
-                    const dataUrl = canvas.toDataURL('image/png');
-                    const base64Data = dataUrl.substring(dataUrl.indexOf(',') + 1);
-                    const questions = await this.callGeminiVision(base64Data, 'image/png', apiKey);
-                    if (questions && questions.length > 0) {
-                        return this.auditQuestions(questions.map((q, idx) => ({
-                            id: Date.now() + idx,
-                            question_type: q.question_type || 'multiple_choice',
-                            difficulty: q.difficulty || 'TH',
-                            question_text: q.question_text || `[Trích xuất từ PDF Scan: ${file.name}]`,
-                            options: (q.options && q.options.length >= 4) ? q.options.slice(0, 4) : [
-                                "A. Phương án A", "B. Phương án B", "C. Phương án C", "D. Phương án D"
-                            ],
-                            correct_option: (typeof q.correct_option === 'number') ? q.correct_option : 0,
-                            explanation: q.explanation || '',
-                            fallback_image_url: dataUrl,
-                            source_type: 'pdf_ai',
-                            source_metadata: { fileName: file.name, fileSize: file.size, engine: 'Gemini Vision (PDF Scan)' },
-                            skill_tag: q.skill_tag || 'Đề thi PDF'
-                        })));
-                    }
-                }
-
-                // Fallback nếu không có key hoặc không thể bóc tách
                 return [{
                     id: Date.now(),
                     question_type: 'multiple_choice',
                     difficulty: 'TH',
-                    question_text: `[Tài liệu PDF Scan: ${file.name}] Tài liệu PDF này ở dạng ảnh scan hoặc không có lớp văn bản. Hãy kết nối Gemini AI Key để tự động bóc tách.`,
+                    question_text: `[Tài liệu PDF Scan: ${file.name}] Tài liệu PDF này ở dạng ảnh scan hoặc không có lớp văn bản. Hãy kết nối Gemini AI Key để tự động bóc tách từng trang.`,
                     options: [
                         "A. Phương án A",
                         "B. Phương án B",
@@ -1562,11 +2448,11 @@ QUY TẮC TỪNG LOẠI (để đạt độ chính xác 100%):
             const normalized = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
             
             // Tìm vị trí của "Câu 1" hoặc "Câu 01" đầu tiên để LOẠI BỎ TIÊU ĐỀ/HEADER PHÍA TRƯỚC
-            const firstQMatch = normalized.search(/(?:^|\n)\s*\[?\s*(?:Câu|Bài|Question)\s*0?1[\.:\s\]]/i);
+            const firstQMatch = normalized.search(/(?:^|\n)\s*\[?\s*(?:Câu|Bài|Question)\s*0?1\*?[\.:\s\]]/i);
             const content = (firstQMatch !== -1) ? normalized.substring(firstQMatch).trim() : normalized;
 
-            // Regex nhận diện bắt đầu câu: "Câu 1", "Câu 01", "Bài 1", "[Câu 1]"
-            const regex = /(?:^|\n)(?=(?:\[?\s*(?:Câu|Bài|Question)\s*\d+[\.:\s\]]))/gi;
+            // Regex nhận diện bắt đầu câu: "Câu 1", "Câu 01", "Câu 35*", "Bài 1", "[Câu 1]"
+            const regex = /(?:^|\n)(?=(?:\[?\s*(?:Câu|Bài|Question)\s*\d+\*?[\.:\s\]]))/gi;
             const parts = content.split(regex).map(p => p.trim()).filter(p => p.length > 5);
 
             if (parts.length > 0) return parts;

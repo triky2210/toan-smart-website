@@ -80,6 +80,8 @@ class ToanSmartDevHandler(SimpleHTTPRequestHandler):
         if clean_path == f"/{SECRETS_REL_PATH}" or clean_path.startswith("/__local/"):
             self.send_header("Cache-Control", "no-store, no-cache, must-revalidate")
             self.send_header("Pragma", "no-cache")
+        elif clean_path.endswith((".html", ".js", ".css")) or clean_path == "/":
+            self.send_header("Cache-Control", "no-cache, must-revalidate")
         super().end_headers()
 
     def _send_json(self, status_code: int, payload: dict) -> None:

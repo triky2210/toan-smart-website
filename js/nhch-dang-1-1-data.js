@@ -42,7 +42,20 @@
         "cluster_key": "1.1|CL|bbt_da_thuc",
         "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
         "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     },
     {
         "id": 1211102,
@@ -85,7 +98,20 @@
         "cluster_key": "1.1|CL|bbt_da_thuc",
         "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
         "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     },
     {
         "id": 1211103,
@@ -101,7 +127,7 @@
         "chuyen_de_id": 1,
         "question_type": "multiple_choice",
         "difficulty": "NB",
-        "question_text": "Cho hàm số $y=f\\left(x\\right)$có bảng biến thiên như hình bên.\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+        "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
         "options": [
             "A. $\\left(-\\infty;0\\right)$.",
             "B. $\\left(0;+\\infty\\right)$.",
@@ -128,50 +154,20 @@
         "cluster_key": "1.1|CL|bbt_da_thuc",
         "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
         "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
-        "pedagogical_hints": []
-    },
-    {
-        "id": 1211104,
-        "family_id": 1211104,
-        "is_master": true,
-        "variant_count": 2,
-        "material_id": 12111,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1211,
-        "topic_id": 101,
-        "topic_code": "1.1",
-        "chuyen_de_id": 1,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\mathbb{R}\\setminus\\{-6\\}$ và có bảng biến thiên như sau\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ đồng biến trên khoảng nào trong các khoảng dưới đây?",
-        "options": [
-            "A. $\\left(-7;-6\\right)$.",
-            "B. $\\left(-6;+\\infty\\right)$.",
-            "C. $\\left(-10;1\\right)$.",
-            "D. $\\left(0;+\\infty\\right)$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-7; -6\\right)$ và $\\left(-6; 0\\right)$.</p><p>Do đó hàm số đồng biến trên các khoảng $\\left(-7; -6\\right)$ và $\\left(-6; 0\\right)$.</p><p>Đối chiếu các đáp án, ta thấy hàm số đồng biến trên khoảng $\\left(-7; -6\\right)$.</p>",
-        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-7$, $-6$, $0$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, d, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-6$, +D-/ $+\\infty$/ $-\\infty$, +/ $-15$, -/ $-\\infty$}\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "skill_tag": "Dạng 1.1",
-        "family_key": "1.1|BBT|-,0,+,||,+,0,-__multiple_choice_NB",
-        "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-        "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
-        "family_label": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 6,
-            "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-            "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-        },
-        "cluster_key": "1.1|CL|bbt_phan_thuc",
-        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-        "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     },
     {
         "id": 1211105,
@@ -214,136 +210,20 @@
         "cluster_key": "1.1|CL|bbt_da_thuc",
         "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
         "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
-        "pedagogical_hints": []
-    },
-    {
-        "id": 1211106,
-        "family_id": 1211106,
-        "is_master": true,
-        "variant_count": 2,
-        "material_id": 12111,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1211,
-        "topic_id": 101,
-        "topic_code": "1.1",
-        "chuyen_de_id": 1,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-        "options": [
-            "A. $\\left(-\\infty; 0\\right)$.",
-            "B. $\\left(2; +\\infty\\right)$.",
-            "C. $\\left(0; +\\infty\\right)$.",
-            "D. $\\left(-1; 2\\right)$."
-        ],
-        "correct_option": 1,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số đã cho đồng biến trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy hàm số đồng biến trên khoảng $\\left(2; +\\infty\\right)$.</p>",
-        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-1$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "skill_tag": "Dạng 1.1",
-        "family_key": "1.1|BXD|+,0,-,||,-,0,+__multiple_choice_NB",
-        "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-        "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
-        "family_label": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 8,
-            "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-            "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-        },
-        "cluster_key": "1.1|CL|bxd_f_phay",
-        "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-        "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
-        "pedagogical_hints": []
-    },
-    {
-        "id": 1211107,
-        "family_id": 1211107,
-        "is_master": true,
-        "variant_count": 3,
-        "material_id": 12111,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1211,
-        "topic_id": 101,
-        "topic_code": "1.1",
-        "chuyen_de_id": 1,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trong khoảng nào?",
-        "options": [
-            "A. $\\left(1; +\\infty\\right)$.",
-            "B. $\\left(-\\infty; 2\\right)$.",
-            "C. $\\left(0; 1\\right)$.",
-            "D. $\\left(0; +\\infty\\right)$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, hàm số đồng biến trên khoảng $\\left(1; +\\infty\\right)$.</p>",
-        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "skill_tag": "Dạng 1.1",
-        "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
-        "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-        "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-        "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 9,
-            "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-        },
-        "cluster_key": "1.1|CL|bbt_phan_thuc",
-        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-        "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
-        "pedagogical_hints": []
-    },
-    {
-        "id": 1211108,
-        "family_id": 1211108,
-        "is_master": true,
-        "variant_count": 2,
-        "material_id": 12111,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1211,
-        "topic_id": 101,
-        "topic_code": "1.1",
-        "chuyen_de_id": 1,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng xét dấu của đạo hàm như sau\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-        "options": [
-            "A. $\\left(-3; 0\\right)$.",
-            "B. $\\left(0; +\\infty\\right)$.",
-            "C. $\\left(0; 2\\right)$.",
-            "D. $\\left(-\\infty; -3\\right)$."
-        ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'\\left(x\\right) < 0$ trên các khoảng $\\left(-3; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên các khoảng $\\left(-3; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy hàm số nghịch biến trên khoảng $\\left(-3; 0\\right)$.</p>",
-        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-3$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "skill_tag": "Dạng 1.1",
-        "family_key": "1.1|BXD|+,0,-,0,+,0,-__multiple_choice_NB",
-        "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-        "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
-        "family_label": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 12,
-            "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-            "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-        },
-        "cluster_key": "1.1|CL|bxd_f_phay",
-        "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-        "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     },
     {
         "id": 1211109,
@@ -386,7 +266,132 @@
         "cluster_key": "1.1|CL|bbt_da_thuc",
         "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
         "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
+    },
+    {
+        "id": 1211104,
+        "family_id": 1211104,
+        "is_master": true,
+        "variant_count": 2,
+        "material_id": 12111,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1211,
+        "topic_id": 101,
+        "topic_code": "1.1",
+        "chuyen_de_id": 1,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\mathbb{R}\\setminus\\{-6\\}$ và có bảng biến thiên như sau\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ đồng biến trên khoảng nào trong các khoảng dưới đây?",
+        "options": [
+            "A. $\\left(-7;-6\\right)$.",
+            "B. $\\left(-6;+\\infty\\right)$.",
+            "C. $\\left(-10;1\\right)$.",
+            "D. $\\left(0;+\\infty\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-7; -6\\right)$ và $\\left(-6; 0\\right)$.</p><p>Do đó hàm số đồng biến trên các khoảng $\\left(-7; -6\\right)$ và $\\left(-6; 0\\right)$.</p><p>Đối chiếu các đáp án, ta thấy hàm số đồng biến trên khoảng $\\left(-7; -6\\right)$.</p>",
+        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-7$, $-6$, $0$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, d, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-6$, +D-/ $+\\infty$/ $-\\infty$, +/ $-15$, -/ $-\\infty$}\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "skill_tag": "Dạng 1.1",
+        "family_key": "1.1|BBT|-,0,+,||,+,0,-__multiple_choice_NB",
+        "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+        "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
+        "family_label": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 6,
+            "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+            "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
+            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+        },
+        "cluster_key": "1.1|CL|bbt_phan_thuc",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+        "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
+    },
+    {
+        "id": 1211107,
+        "family_id": 1211107,
+        "is_master": true,
+        "variant_count": 3,
+        "material_id": 12111,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1211,
+        "topic_id": 101,
+        "topic_code": "1.1",
+        "chuyen_de_id": 1,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trong khoảng nào?",
+        "options": [
+            "A. $\\left(1; +\\infty\\right)$.",
+            "B. $\\left(-\\infty; 2\\right)$.",
+            "C. $\\left(0; 1\\right)$.",
+            "D. $\\left(0; +\\infty\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, hàm số đồng biến trên khoảng $\\left(1; +\\infty\\right)$.</p>",
+        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "skill_tag": "Dạng 1.1",
+        "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
+        "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+        "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+        "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 9,
+            "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+            "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+        },
+        "cluster_key": "1.1|CL|bbt_phan_thuc",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+        "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     },
     {
         "id": 1211110,
@@ -429,50 +434,20 @@
         "cluster_key": "1.1|CL|bbt_phan_thuc",
         "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
         "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
-        "pedagogical_hints": []
-    },
-    {
-        "id": 1211111,
-        "family_id": 1211111,
-        "is_master": true,
-        "variant_count": 1,
-        "material_id": 12111,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1211,
-        "topic_id": 101,
-        "topic_code": "1.1",
-        "chuyen_de_id": 1,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng xét dấu đạo hàm như sau\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-        "options": [
-            "A. $\\left(-\\infty;2\\right)$.",
-            "B. $\\left(3;4\\right)$.",
-            "C. $\\left(4;+\\infty\\right)$.",
-            "D. $\\left(1;3\\right)$."
-        ],
-        "correct_option": 1,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $y' < 0$ trên các khoảng $\\left(-\\infty;1\\right)$ và $\\left(3;4\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên khoảng $\\left(3;4\\right)$.</p>",
-        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1}{$-\\infty$, $1$, $2$, $3$, $4$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, +, 0, -, 0, +,}\n\\end{tikzpicture}",
-        "preferred_diagram_view": "tikz",
-        "skill_tag": "Dạng 1.1",
-        "family_key": "1.1|BXD|-,0,+,0,+,0,-,0,+__multiple_choice_NB",
-        "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
-        "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
-        "family_label": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 21,
-            "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
-            "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-        },
-        "cluster_key": "1.1|CL|bxd_f_phay",
-        "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-        "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     },
     {
         "id": 1211112,
@@ -515,1627 +490,2340 @@
         "cluster_key": "1.1|CL|bbt_phan_thuc",
         "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
         "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
-        "pedagogical_hints": []
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
+    },
+    {
+        "id": 1211106,
+        "family_id": 1211106,
+        "is_master": true,
+        "variant_count": 2,
+        "material_id": 12111,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1211,
+        "topic_id": 101,
+        "topic_code": "1.1",
+        "chuyen_de_id": 1,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+        "options": [
+            "A. $\\left(-\\infty; 0\\right)$.",
+            "B. $\\left(2; +\\infty\\right)$.",
+            "C. $\\left(0; +\\infty\\right)$.",
+            "D. $\\left(-1; 2\\right)$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số đã cho đồng biến trên các khoảng $\\left(-\\infty; -1\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy hàm số đồng biến trên khoảng $\\left(2; +\\infty\\right)$.</p>",
+        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-1$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "skill_tag": "Dạng 1.1",
+        "family_key": "1.1|BXD|+,0,-,||,-,0,+__multiple_choice_NB",
+        "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+        "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
+        "family_label": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 8,
+            "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+            "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
+            "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+        },
+        "cluster_key": "1.1|CL|bxd_f_phay",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+        "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
+    },
+    {
+        "id": 1211108,
+        "family_id": 1211108,
+        "is_master": true,
+        "variant_count": 2,
+        "material_id": 12111,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1211,
+        "topic_id": 101,
+        "topic_code": "1.1",
+        "chuyen_de_id": 1,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng xét dấu của đạo hàm như sau\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+        "options": [
+            "A. $\\left(-3; 0\\right)$.",
+            "B. $\\left(0; +\\infty\\right)$.",
+            "C. $\\left(0; 2\\right)$.",
+            "D. $\\left(-\\infty; -3\\right)$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'\\left(x\\right) < 0$ trên các khoảng $\\left(-3; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên các khoảng $\\left(-3; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy hàm số nghịch biến trên khoảng $\\left(-3; 0\\right)$.</p>",
+        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-3$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "skill_tag": "Dạng 1.1",
+        "family_key": "1.1|BXD|+,0,-,0,+,0,-__multiple_choice_NB",
+        "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+        "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
+        "family_label": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 12,
+            "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+            "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
+            "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+        },
+        "cluster_key": "1.1|CL|bxd_f_phay",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+        "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
+    },
+    {
+        "id": 1211111,
+        "family_id": 1211111,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12111,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1211,
+        "topic_id": 101,
+        "topic_code": "1.1",
+        "chuyen_de_id": 1,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng xét dấu đạo hàm như sau\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+        "options": [
+            "A. $\\left(-\\infty;2\\right)$.",
+            "B. $\\left(3;4\\right)$.",
+            "C. $\\left(4;+\\infty\\right)$.",
+            "D. $\\left(1;3\\right)$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $y' < 0$ trên các khoảng $\\left(-\\infty;1\\right)$ và $\\left(3;4\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên khoảng $\\left(3;4\\right)$.</p>",
+        "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1}{$-\\infty$, $1$, $2$, $3$, $4$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, +, 0, -, 0, +,}\n\\end{tikzpicture}",
+        "preferred_diagram_view": "tikz",
+        "skill_tag": "Dạng 1.1",
+        "family_key": "1.1|BXD|-,0,+,0,+,0,-,0,+__multiple_choice_NB",
+        "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
+        "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
+        "family_label": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 21,
+            "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
+            "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
+            "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+        },
+        "cluster_key": "1.1|CL|bxd_f_phay",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+        "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+            }
+        ]
     }
 ];
 
     global.NHCH_DANG_1_1_VARIANTS = {
-    "1211101": [
+  "1211101": [
+    {
+      "id": 121110101,
+      "family_id": 1211101,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên $\\mathbb{R}$, có bảng biến thiên như hình vẽ sau:\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ đồng biến trên khoảng nào trong các khoảng sau?",
+      "options": [
+        "A. $\\left(2026;+\\infty\\right)$.",
+        "B. $\\left(0;+\\infty\\right)$.",
+        "C. $\\left(-1;1\\right)$.",
+        "D. $\\left(-2;-1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy hàm số đồng biến trên các khoảng $\\left(-1; 0\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Vì khoảng $\\left(2026;+\\infty\\right)$ là tập con của khoảng $\\left(1;+\\infty\\right)$ nên hàm số đồng biến trên khoảng $\\left(2026;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-2$, +/ $0$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+      "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 10,
+        "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+        "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121110101,
-            "family_id": 1211101,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên $\\mathbb{R}$, có bảng biến thiên như hình vẽ sau:\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ đồng biến trên khoảng nào trong các khoảng sau?",
-            "options": [
-                "A. $\\left(2026;+\\infty\\right)$.",
-                "B. $\\left(0;+\\infty\\right)$.",
-                "C. $\\left(-1;1\\right)$.",
-                "D. $\\left(-2;-1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy hàm số đồng biến trên các khoảng $\\left(-1; 0\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Vì khoảng $\\left(2026;+\\infty\\right)$ là tập con của khoảng $\\left(1;+\\infty\\right)$ nên hàm số đồng biến trên khoảng $\\left(2026;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-2$, +/ $0$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-            "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 10,
-                "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-                "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
         },
         {
-            "id": 121110102,
-            "family_id": 1211101,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như hình vẽ dưới đây.\n[[HINH]]\nHàm số đồng biến trên khoảng nào?",
-            "options": [
-                "A. $\\left(-3; 0\\right)$.",
-                "B. $\\left(0; +\\infty\\right)$.",
-                "C. $\\left(-\\infty; 3\\right)$.",
-                "D. $\\left(-3; 3\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-3; 0\\right)$ và $\\left(3; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-3; 0\\right)$ và $\\left(3; +\\infty\\right)$.</p><p>Đối chiếu với các phương án, ta chọn $\\left(-3; 0\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-3$, $0$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-1$, +/ $1$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-            "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 16,
-                "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-                "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
         },
         {
-            "id": 121110103,
-            "family_id": 1211101,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-1; 0\\right)$.",
-                "B. $\\left(-\\infty; -1\\right)$.",
-                "C. $\\left(-1; 1\\right)$.",
-                "D. $\\left(0; 1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-1; 0\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Vậy hàm số đồng biến trên khoảng $\\left(-1; 0\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Dựa vào các phương án, ta chọn khoảng $\\left(-1; 0\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-1$, +/ $4$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-            "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 22,
-                "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-                "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110104,
-            "family_id": 1211101,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng.",
-            "options": [
-                "A. $\\left(-2;3\\right)$.",
-                "B. $\\left(-2;+\\infty\\right)$.",
-                "C. $\\left(-\\infty;-1\\right)$.",
-                "D. $\\left(-1;0\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-1;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Vậy hàm số đã cho đồng biến trên các khoảng $\\left(-1;0\\right)$ và $\\left(1;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-2$, +/ $3$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-            "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 35,
-                "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-                "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110105,
-            "family_id": 1211101,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(1;2\\right)$.",
-                "B. $\\left(2;3\\right)$.",
-                "C. $\\left(-1;2\\right)$.",
-                "D. $\\left(1;+\\infty\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-1; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số $y=f\\left(x\\right)$ đồng biến trên các khoảng $\\left(-1; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Vì $\\left(2; 3\\right) \\subset \\left(2; +\\infty\\right)$ nên hàm số đồng biến trên khoảng $\\left(2; 3\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $1$, +/ $2$, -/ $1$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-            "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 42,
-                "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
-                "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211102": [
+      ]
+    },
+    {
+      "id": 121110102,
+      "family_id": 1211101,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như hình vẽ dưới đây.\n[[HINH]]\nHàm số đồng biến trên khoảng nào?",
+      "options": [
+        "A. $\\left(-3; 0\\right)$.",
+        "B. $\\left(0; +\\infty\\right)$.",
+        "C. $\\left(-\\infty; 3\\right)$.",
+        "D. $\\left(-3; 3\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-3; 0\\right)$ và $\\left(3; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-3; 0\\right)$ và $\\left(3; +\\infty\\right)$.</p><p>Đối chiếu với các phương án, ta chọn $\\left(-3; 0\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-3$, $0$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-1$, +/ $1$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+      "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 16,
+        "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+        "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121110201,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-1;3\\right)$.",
-                "B. $\\left(3;+\\infty\\right)$.",
-                "C. $\\left(-3;+\\infty\\right)$.",
-                "D. $\\left(-\\infty;1\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(3;+\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(3;+\\infty\\right)$.</p><p>Đối chiếu các đáp án, ta chọn $\\left(3;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $1$, -/ $-3$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 3,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
         },
         {
-            "id": 121110202,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-1;1\\right)$.",
-                "B. $\\left(-2;2\\right)$.",
-                "C. $\\left(1;+\\infty\\right)$.",
-                "D. $\\left(-2;1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) < 0$ trên khoảng $\\left(-1;1\\right)$.</p><p>Vậy hàm số đã cho nghịch biến trên khoảng $\\left(-1;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 5,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
         },
         {
-            "id": 121110203,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-3;6\\right)$.",
-                "B. $\\left(6;+\\infty\\right)$.",
-                "C. $\\left(-1;+\\infty\\right)$.",
-                "D. $\\left(-\\infty;5\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(6; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(6; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, khoảng $\\left(6;+\\infty\\right)$ là đáp án đúng.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-3$, $6$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $5$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 17,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110204,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau.\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-26;6\\right)$.",
-                "B. $\\left(-\\infty;-1\\right)$.",
-                "C. $\\left(3;+\\infty\\right)$.",
-                "D. $\\left(-1;2\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên khoảng $\\left(-1; 3\\right)$.</p><p>Vì $\\left(-1; 2\\right) \\subset \\left(-1; 3\\right)$ nên hàm số nghịch biến trên khoảng $\\left(-1; 2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $6$, -/ $-26$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 18,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110205,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-2;2\\right)$.",
-                "B. $\\left(-1;1\\right)$.",
-                "C. $\\left(-2;1\\right)$.",
-                "D. $\\left(-1;+\\infty\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) < 0$ trên khoảng $\\left(-1;1\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên khoảng $\\left(-1;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 26,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110206,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định và liên tục trên khoảng $\\left(-\\infty;+\\infty\\right)$, có bảng biến thiên như hình sau:\n[[HINH]]\nMệnh đề nào sau đây đúng?",
-            "options": [
-                "A. Hàm số nghịch biến trên khoảng $\\left(-\\infty;-1\\right)$.",
-                "B. Hàm số nghịch biến trên khoảng $\\left(-\\infty;2\\right)$.",
-                "C. Hàm số đồng biến trên khoảng $\\left(1;+\\infty\\right)$.",
-                "D. Hàm số đồng biến trên khoảng $\\left(-1;+\\infty\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Suy ra hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Đối chiếu với các phương án, mệnh đề đúng là hàm số đồng biến trên khoảng $\\left(1;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 30,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110207,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-2;0\\right)$.",
-                "B. $\\left(-1;2\\right)$.",
-                "C. $\\left(-\\infty;-1\\right)$.",
-                "D. $\\left(2;+\\infty\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) < 0$ trên khoảng $\\left(-1;2\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên khoảng $\\left(-1;2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $0$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 33,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110208,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-2;0\\right)$.",
-                "B. $\\left(-\\infty;0\\right)$.",
-                "C. $\\left(3;+\\infty\\right)$.",
-                "D. $\\left(1;3\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên khoảng $\\left(1;3\\right)$.</p><p>Suy ra hàm số đã cho nghịch biến trên khoảng $\\left(1;3\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $0$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 40,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110209,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số có bảng biến thiên như hình vẽ bên.\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(2;+\\infty\\right)$.",
-                "B. $\\left(-\\infty;4\\right)$.",
-                "C. $\\left(0;+\\infty\\right)$.",
-                "D. $\\left(-\\infty;2\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên khoảng $\\left(2;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $4$, -/ $0$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 43,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110210,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(0;+\\infty\\right)$.",
-                "B. $\\left(-\\infty;0\\right)$.",
-                "C. $\\left(0;2\\right)$.",
-                "D. $\\left(-4;1\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, khoảng $\\left(-\\infty; 0\\right)$ thỏa mãn.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $4$, -/ $0$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 44,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110211,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho bảng biến thiên của hàm số $y=f\\left(x\\right)$, hàm số đã cho đồng biến trên khoảng nào trong các khoảng sau đây?",
-            "options": [
-                "A. $\\left(1; 2\\right)$.",
-                "B. $\\left(0; 1\\right)$.",
-                "C. $\\left(-2; 0\\right)$.",
-                "D. $\\left(-1; 1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Vì $\\left(1;2\\right) \\subset \\left(1;+\\infty\\right)$ nên hàm số đồng biến trên khoảng $\\left(1;2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 45,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110212,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ nghịch biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-\\infty;1\\right)$.",
-                "B. $\\left(3;+\\infty\\right)$.",
-                "C. $\\left(-1;2\\right)$.",
-                "D. $\\left(-1;4\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên khoảng $\\left(-1;3\\right)$.</p><p>Do đó, hàm số nghịch biến trên khoảng $\\left(-1;3\\right)$.</p><p>Vì $\\left(-1;2\\right) \\subset \\left(-1;3\\right)$ nên hàm số cũng nghịch biến trên khoảng $\\left(-1;2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $6$, -/ $-26$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 49,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110213,
-            "family_id": 1211102,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(0;+\\infty\\right)$.",
-                "B. $\\left(-\\infty;0\\right)$.",
-                "C. $\\left(0;2\\right)$.",
-                "D. $\\left(-1;2\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Do đó, hàm số đã cho đồng biến trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Vậy hàm số đồng biến trên khoảng $\\left(-\\infty;0\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $-1$, -/ $-5$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-            "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 50,
-                "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
-                "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211103": [
+      ]
+    },
+    {
+      "id": 121110103,
+      "family_id": 1211101,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-1; 0\\right)$.",
+        "B. $\\left(-\\infty; -1\\right)$.",
+        "C. $\\left(-1; 1\\right)$.",
+        "D. $\\left(0; 1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-1; 0\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Vậy hàm số đồng biến trên khoảng $\\left(-1; 0\\right)$ và $\\left(1; +\\infty\\right)$.</p><p>Dựa vào các phương án, ta chọn khoảng $\\left(-1; 0\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-1$, +/ $4$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+      "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 22,
+        "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+        "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121110301,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên được cho như sau:\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-2; 1\\right)$.",
-                "B. $\\left(-\\infty; -2\\right)$.",
-                "C. $\\left(1; +\\infty\\right)$.",
-                "D. $\\left(-2; 3\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên khoảng $\\left(-2; 1\\right)$.</p><p>Do đó hàm số $y=f\\left(x\\right)$ đồng biến trên khoảng $\\left(-2; 1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-2$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-2$, +/ $3$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 23,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
         },
         {
-            "id": 121110302,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\mathbb{R}$, có bảng biến thiên như hình vẽ dưới đây.\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ nghịch biến trên khoảng nào trong các khoảng sau?",
-            "options": [
-                "A. $\\left(0;1\\right)$.",
-                "B. $\\left(-\\infty;22\\right)$.",
-                "C. $\\left(0;+\\infty\\right)$.",
-                "D. $\\left(2;+\\infty\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy hàm số nghịch biến trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Vì $\\left(2;+\\infty\\right) \\subset \\left(1;+\\infty\\right)$ nên hàm số cũng nghịch biến trên khoảng $\\left(2;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $20$, +/ $22$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 25,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
         },
         {
-            "id": 121110303,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số bậc ba $y = f\\left(x\\right)$ có bảng biến thiên như hình sau\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-2;1\\right)$.",
-                "B. $\\left(-\\infty;-1\\right)$.",
-                "C. $\\left(-1;1\\right)$.",
-                "D. $\\left(-4;0\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên khoảng $\\left(-1;1\\right)$ nên hàm số đồng biến trên khoảng $\\left(-1;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-4$, +/ $0$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 27,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110304,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình vẽ.\n[[HINH]]\nHàm số đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-\\infty;-3\\right)$.",
-                "B. $\\left(2;+\\infty\\right)$.",
-                "C. $\\left(-2;2\\right)$.",
-                "D. $\\left(0;3\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên khoảng $\\left(-3;2\\right)$.</p><p>Do đó hàm số đồng biến trên khoảng $\\left(-3;2\\right)$.</p><p>Vì $\\left(-2;2\\right) \\subset \\left(-3;2\\right)$ nên hàm số đồng biến trên khoảng $\\left(-2;2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $y=f(x)$/2}{$-\\infty$, $-3$, $2$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $0$, +/ $3$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 28,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110305,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình vẽ dưới đây\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng.",
-            "options": [
-                "A. $\\left(0;+\\infty\\right)$.",
-                "B. $\\left(-\\infty;0\\right)$.",
-                "C. $\\left(0;1\\right)$.",
-                "D. $\\left(-\\infty;5\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Do đó hàm số nghịch biến trên khoảng $\\left(-\\infty;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Đối chiếu các đáp án, ta chọn $\\left(-\\infty;0\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $4$, +/ $5$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 31,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110306,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-2;+\\infty\\right)$.",
-                "B. $\\left(-2;3\\right)$.",
-                "C. $\\left(3;+\\infty\\right)$.",
-                "D. $\\left(-\\infty;-2\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên khoảng $\\left(-2;3\\right)$.</p><p>Vậy hàm số đã cho đồng biến trên khoảng $\\left(-2;3\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-2$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $1$, +/ $4$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 37,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110307,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có đạo hàm trên $\\mathbb{R}$. Hàm số đã cho có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào trong các khoảng sau?",
-            "options": [
-                "A. $\\left(-2;3\\right)$.",
-                "B. $\\left(-\\infty;4\\right)$.",
-                "C. $\\left(3;+\\infty\\right)$.",
-                "D. $\\left(1;4\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên khoảng $\\left(-2;3\\right)$.</p><p>Vậy hàm số đã cho đồng biến trên khoảng $\\left(-2;3\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-2$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $1$, +/ $4$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 39,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
-        },
-        {
-            "id": 121110308,
-            "family_id": 1211103,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nKhẳng định nào sau đây là đúng?",
-            "options": [
-                "A. Hàm số nghịch biến trên khoảng $\\left(-1;+\\infty\\right)$.",
-                "B. Hàm số đồng biến trên khoảng $\\left(0;2\\right)$.",
-                "C. Hàm số nghịch biến trên khoảng $\\left(-\\infty;0\\right)$.",
-                "D. Hàm số đồng biến trên khoảng $\\left(-1;0\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên khoảng $\\left(-1;0\\right)$ ta có $y' > 0$ nên hàm số đồng biến trên khoảng $\\left(-1;0\\right)$.</p><p>Vậy khẳng định đúng là \" Hàm số đồng biến trên khoảng $\\left(-1;0\\right)$\".</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $0$, +/ $2$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-            "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 41,
-                "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
-                "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211104": [
+      ]
+    },
+    {
+      "id": 121110104,
+      "family_id": 1211101,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-2;3\\right)$.",
+        "B. $\\left(-2;+\\infty\\right)$.",
+        "C. $\\left(-\\infty;-1\\right)$.",
+        "D. $\\left(-1;0\\right)$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-1;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Vậy hàm số đã cho đồng biến trên các khoảng $\\left(-1;0\\right)$ và $\\left(1;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-2$, +/ $3$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+      "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 35,
+        "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+        "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121110401,
-            "family_id": 1211104,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-2;0\\right)$.",
-                "B. $\\left(-2;-1\\right)$.",
-                "C. $\\left(-\\infty;0\\right)$.",
-                "D. $\\left(4;+\\infty\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-2;-1\\right)$ và $\\left(-1;0\\right)$.</p><p>Do đó, hàm số đã cho đồng biến trên các khoảng $\\left(-2;-1\\right)$ và $\\left(-1;0\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy hàm số đồng biến trên khoảng $\\left(-2;-1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-2$, $-1$, $0$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, d, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $4$, +D-/ $+\\infty$/ $-\\infty$, +/ $0$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,||,+,0,-__multiple_choice_NB",
-            "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-            "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
-            "family_label": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 11,
-                "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-                "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
-                "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_phan_thuc",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-            "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
         },
         {
-            "id": 121110402,
-            "family_id": 1211104,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ đồng biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(2; 4\\right)$.",
-                "B. $\\left(3; +\\infty\\right)$.",
-                "C. $\\left(1; 2\\right)$.",
-                "D. $\\left(0; 1\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(1; 2\\right)$ và $\\left(2; 3\\right)$.</p><p>Do đó, hàm số $y = f\\left(x\\right)$ đồng biến trên các khoảng $\\left(1; 2\\right)$ và $\\left(2; 3\\right)$.</p><p>Đối chiếu với các phương án, ta thấy hàm số đồng biến trên khoảng $\\left(1; 2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $1$, $2$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, d, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $0$, +D-/ $+\\infty$/ $-\\infty$, +/ $-4$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|-,0,+,||,+,0,-__multiple_choice_NB",
-            "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-            "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
-            "family_label": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 19,
-                "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
-                "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
-                "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_phan_thuc",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-            "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||."
-        }
-    ],
-    "1211105": [],
-    "1211106": [
-        {
-            "id": 121110601,
-            "family_id": 1211106,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$, có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nKhẳng định nào dưới đây đúng?",
-            "options": [
-                "A. Hàm số nghịch biến trên khoảng $\\left(-\\infty;0\\right)$.",
-                "B. Hàm số đồng biến trên khoảng $\\left(1;+\\infty\\right)$.",
-                "C. Hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.",
-                "D. Hàm số nghịch biến trên khoảng $\\left(0;4\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng xét dấu, ta thấy $f'\\left(x\\right) > 0$ trên khoảng $\\left(-\\infty;-2\\right)$.</p><p>Do đó, hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-2$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BXD|+,0,-,||,-,0,+__multiple_choice_NB",
-            "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-            "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
-            "family_label": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 29,
-                "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-                "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
-                "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bxd_f_phay",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-            "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x)."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
         },
         {
-            "id": 121110602,
-            "family_id": 1211106,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng xét dấu của đạo hàm như sau:\n[[HINH]]\nMệnh đề nào dưới đây đúng?",
-            "options": [
-                "A. Hàm số nghịch biến trên khoảng $\\left(0;+\\infty\\right)$.",
-                "B. Hàm số đồng biến trên khoảng $\\left(-\\infty;0\\right)$.",
-                "C. Hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.",
-                "D. Hàm số đồng biến trên khoảng $\\left(-2;0\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu, ta thấy $y'>0$ trên khoảng $\\left(-\\infty;-2\\right)$, do đó hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1}{$-\\infty$, $-2$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BXD|+,0,-,||,-,0,+__multiple_choice_NB",
-            "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-            "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
-            "family_label": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 47,
-                "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
-                "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
-                "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bxd_f_phay",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-            "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x)."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211107": [
+      ]
+    },
+    {
+      "id": 121110105,
+      "family_id": 1211101,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(1;2\\right)$.",
+        "B. $\\left(2;3\\right)$.",
+        "C. $\\left(-1;2\\right)$.",
+        "D. $\\left(1;+\\infty\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-1; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số $y=f\\left(x\\right)$ đồng biến trên các khoảng $\\left(-1; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Vì $\\left(2; 3\\right) \\subset \\left(2; +\\infty\\right)$ nên hàm số đồng biến trên khoảng $\\left(2; 3\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -, 0, +,}\n\\tkzTabVar{+/ $+\\infty$, -/ $1$, +/ $2$, -/ $1$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+      "family_label": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 42,
+        "family_title": "BBT bậc 4 dạng W (− 0 + 0 − 0 +)",
+        "family_description": "3 cực trị (2 CT, 1 CĐ); lưu ý khoảng con và không nhầm khoảng x với giá trị y",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121110701,
-            "family_id": 1211107,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số nghịch biến trên khoảng nào sau đây?",
-            "options": [
-                "A. $\\left(-1; 1\\right)$.",
-                "B. $\\left(0; 1\\right)$.",
-                "C. $\\left(4; +\\infty\\right)$.",
-                "D. $\\left(-\\infty; -1\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-1; 0\\right)$ và $\\left(0; 1\\right)$.</p><p>Do đó, hàm số nghịch biến trên khoảng $\\left(-1; 0\\right)$ và $\\left(0; 1\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy khoảng $\\left(0; 1\\right)$ thỏa mãn.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
-            "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-            "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 34,
-                "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-                "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-                "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_phan_thuc",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-            "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
         },
         {
-            "id": 121110702,
-            "family_id": 1211107,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ nghịch biến trong khoảng nào trong các khoảng sau?",
-            "options": [
-                "A. $\\left(-1;1\\right)$.",
-                "B. $\\left(0;1\\right)$.",
-                "C. $\\left(1;+\\infty\\right)$.",
-                "D. $\\left(-\\infty;2\\right)$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-1;0\\right)$ và $\\left(0;1\\right)$.</p><p>Do đó, hàm số nghịch biến trên khoảng $\\left(-1;0\\right)$ và khoảng $\\left(0;1\\right)$.</p><p>Đối chiếu với các phương án đề bài đưa ra, ta chọn khoảng $\\left(0;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
-            "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-            "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 38,
-                "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-                "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-                "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_phan_thuc",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-            "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
         },
         {
-            "id": 121110703,
-            "family_id": 1211107,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình vẽ:\n[[HINH]]\nHàm số nghịch biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-\\infty;-1\\right)$.",
-                "B. $\\left(4;+\\infty\\right)$.",
-                "C. $\\left(-1;1\\right)$.",
-                "D. $\\left(0;1\\right)$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-1;0\\right)$ và $\\left(0;1\\right)$.</p><p>Suy ra hàm số nghịch biến trên các khoảng $\\left(-1;0\\right)$ và $\\left(0;1\\right)$.</p><p>Đối chiếu với các phương án, ta chọn $\\left(0;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
-            "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-            "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 48,
-                "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
-                "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
-                "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_phan_thuc",
-            "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
-            "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211108": [
+      ]
+    }
+  ],
+  "1211102": [
+    {
+      "id": 121110201,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-1;3\\right)$.",
+        "B. $\\left(3;+\\infty\\right)$.",
+        "C. $\\left(-3;+\\infty\\right)$.",
+        "D. $\\left(-\\infty;1\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(3;+\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(3;+\\infty\\right)$.</p><p>Đối chiếu các đáp án, ta chọn $\\left(3;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $1$, -/ $-3$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 3,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121110801,
-            "family_id": 1211108,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ và có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ đồng biến trên khoảng nào trong các khoảng sau đây?",
-            "options": [
-                "A. $\\left(0;1\\right)$.",
-                "B. $\\left(-3;0\\right)$.",
-                "C. $\\left(2;+\\infty\\right)$.",
-                "D. $\\left(-\\infty;-1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng xét dấu, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(0; 2\\right)$.</p><p>Do đó hàm số đồng biến trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(0; 2\\right)$.</p><p>Vì $\\left(0; 1\\right) \\subset \\left(0; 2\\right)$ nên hàm số đồng biến trên khoảng $\\left(0; 1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1}{$-\\infty$, $-3$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BXD|+,0,-,0,+,0,-__multiple_choice_NB",
-            "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-            "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
-            "family_label": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 20,
-                "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-                "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
-                "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bxd_f_phay",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-            "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x)."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
         },
         {
-            "id": 121110802,
-            "family_id": 1211108,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng xét dấu của đạo hàm như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-3;0\\right)$.",
-                "B. $\\left(0;+\\infty\\right)$.",
-                "C. $\\left(0;2\\right)$.",
-                "D. $\\left(-\\infty;-3\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu, ta thấy $f'\\left(x\\right) < 0$ trên các khoảng $\\left(-3;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Vậy hàm số nghịch biến trên khoảng $\\left(-3;0\\right)$ và $\\left(2;+\\infty\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-3$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BXD|+,0,-,0,+,0,-__multiple_choice_NB",
-            "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-            "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
-            "family_label": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 24,
-                "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
-                "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
-                "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bxd_f_phay",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-            "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x)."
-        }
-    ],
-    "1211109": [
-        {
-            "id": 121110901,
-            "family_id": 1211109,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(0;1\\right)$.",
-                "B. $\\left(1;+\\infty\\right)$.",
-                "C. $\\left(-1;1\\right)$.",
-                "D. $\\left(-1;0\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $1$, +/ $2$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
-            "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
-            "family_label": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 14,
-                "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
-                "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
         },
         {
-            "id": 121110902,
-            "family_id": 1211109,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(-1;1\\right)$.",
-                "B. $\\left(1;+\\infty\\right)$.",
-                "C. $\\left(0;1\\right)$.",
-                "D. $\\left(-1;0\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p><p>Vậy hàm số đồng biến trên khoảng $\\left(0;1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $1$, +/ $2$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BBT|+,0,-,0,+,0,-__multiple_choice_NB",
-            "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
-            "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
-            "family_label": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 32,
-                "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
-                "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
-                "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bbt_da_thuc",
-            "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
-            "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211110": [],
-    "1211111": [
+      ]
+    },
+    {
+      "id": 121110202,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-1;1\\right)$.",
+        "B. $\\left(-2;2\\right)$.",
+        "C. $\\left(1;+\\infty\\right)$.",
+        "D. $\\left(-2;1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) < 0$ trên khoảng $\\left(-1;1\\right)$.</p><p>Vậy hàm số đã cho nghịch biến trên khoảng $\\left(-1;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 5,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
         {
-            "id": 121111101,
-            "family_id": 1211111,
-            "is_master": false,
-            "material_id": 12111,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1211,
-            "topic_id": 101,
-            "topic_code": "1.1",
-            "chuyen_de_id": 1,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
-            "options": [
-                "A. $\\left(1;3\\right)$.",
-                "B. $\\left(3;4\\right)$.",
-                "C. $\\left(2;4\\right)$.",
-                "D. $\\left(-\\infty;-1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'\\left(x\\right) \\ge 0$ với mọi $x \\in \\left(1;3\\right)$ và $f'\\left(x\\right) = 0$ tại các điểm $x = 2$, $x = 3$.</p><p>Do đó, hàm số đồng biến trên khoảng $\\left(1;3\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $1$, $2$, $3$, $4$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, +, 0, -, 0, +,}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 1.1",
-            "family_key": "1.1|BXD|-,0,+,0,+,0,-,0,+__multiple_choice_NB",
-            "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
-            "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
-            "family_label": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 46,
-                "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
-                "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
-                "cluster_title": "Bảng xét dấu f'(x) hai hàng"
-            },
-            "variant_count": 0,
-            "cluster_key": "1.1|CL|bxd_f_phay",
-            "cluster_title": "Bảng xét dấu f'(x) hai hàng",
-            "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x)."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
         }
-    ],
-    "1211112": []
+      ]
+    },
+    {
+      "id": 121110203,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-3;6\\right)$.",
+        "B. $\\left(6;+\\infty\\right)$.",
+        "C. $\\left(-1;+\\infty\\right)$.",
+        "D. $\\left(-\\infty;5\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(6; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(6; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, khoảng $\\left(6;+\\infty\\right)$ là đáp án đúng.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-3$, $6$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $5$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 17,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110204,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau.\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-26;6\\right)$.",
+        "B. $\\left(-\\infty;-1\\right)$.",
+        "C. $\\left(3;+\\infty\\right)$.",
+        "D. $\\left(-1;2\\right)$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên khoảng $\\left(-1; 3\\right)$.</p><p>Vì $\\left(-1; 2\\right) \\subset \\left(-1; 3\\right)$ nên hàm số nghịch biến trên khoảng $\\left(-1; 2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $6$, -/ $-26$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 18,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110205,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-2;2\\right)$.",
+        "B. $\\left(-1;1\\right)$.",
+        "C. $\\left(-2;1\\right)$.",
+        "D. $\\left(-1;+\\infty\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) < 0$ trên khoảng $\\left(-1;1\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên khoảng $\\left(-1;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 26,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110206,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định và liên tục trên khoảng $\\left(-\\infty;+\\infty\\right)$, có bảng biến thiên như hình sau:\n[[HINH]]\nMệnh đề nào sau đây đúng?",
+      "options": [
+        "A. Hàm số nghịch biến trên khoảng $\\left(-\\infty;-1\\right)$.",
+        "B. Hàm số nghịch biến trên khoảng $\\left(-\\infty;2\\right)$.",
+        "C. Hàm số đồng biến trên khoảng $\\left(1;+\\infty\\right)$.",
+        "D. Hàm số đồng biến trên khoảng $\\left(-1;+\\infty\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Suy ra hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Đối chiếu với các phương án, mệnh đề đúng là hàm số đồng biến trên khoảng $\\left(1;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-1$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 30,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110207,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-2;0\\right)$.",
+        "B. $\\left(-1;2\\right)$.",
+        "C. $\\left(-\\infty;-1\\right)$.",
+        "D. $\\left(2;+\\infty\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) < 0$ trên khoảng $\\left(-1;2\\right)$.</p><p>Do đó, hàm số đã cho nghịch biến trên khoảng $\\left(-1;2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $0$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 33,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110208,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-2;0\\right)$.",
+        "B. $\\left(-\\infty;0\\right)$.",
+        "C. $\\left(3;+\\infty\\right)$.",
+        "D. $\\left(1;3\\right)$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên khoảng $\\left(1;3\\right)$.</p><p>Suy ra hàm số đã cho nghịch biến trên khoảng $\\left(1;3\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $0$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 40,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110209,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số có bảng biến thiên như hình vẽ bên.\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(2;+\\infty\\right)$.",
+        "B. $\\left(-\\infty;4\\right)$.",
+        "C. $\\left(0;+\\infty\\right)$.",
+        "D. $\\left(-\\infty;2\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên khoảng $\\left(2;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $4$, -/ $0$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 43,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110210,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(0;+\\infty\\right)$.",
+        "B. $\\left(-\\infty;0\\right)$.",
+        "C. $\\left(0;2\\right)$.",
+        "D. $\\left(-4;1\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty; 0\\right)$ và $\\left(2; +\\infty\\right)$.</p><p>Đối chiếu với các đáp án, khoảng $\\left(-\\infty; 0\\right)$ thỏa mãn.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $4$, -/ $0$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 44,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110211,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho bảng biến thiên của hàm số $y=f\\left(x\\right)$, hàm số đã cho đồng biến trên khoảng nào trong các khoảng sau đây?",
+      "options": [
+        "A. $\\left(1; 2\\right)$.",
+        "B. $\\left(0; 1\\right)$.",
+        "C. $\\left(-2; 0\\right)$.",
+        "D. $\\left(-1; 1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Vì $\\left(1;2\\right) \\subset \\left(1;+\\infty\\right)$ nên hàm số đồng biến trên khoảng $\\left(1;2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 45,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110212,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ nghịch biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-\\infty;1\\right)$.",
+        "B. $\\left(3;+\\infty\\right)$.",
+        "C. $\\left(-1;2\\right)$.",
+        "D. $\\left(-1;4\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên khoảng $\\left(-1;3\\right)$.</p><p>Do đó, hàm số nghịch biến trên khoảng $\\left(-1;3\\right)$.</p><p>Vì $\\left(-1;2\\right) \\subset \\left(-1;3\\right)$ nên hàm số cũng nghịch biến trên khoảng $\\left(-1;2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $6$, -/ $-26$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 49,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110213,
+      "family_id": 1211102,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(0;+\\infty\\right)$.",
+        "B. $\\left(-\\infty;0\\right)$.",
+        "C. $\\left(0;2\\right)$.",
+        "D. $\\left(-1;2\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Do đó, hàm số đã cho đồng biến trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Vậy hàm số đồng biến trên khoảng $\\left(-\\infty;0\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $-1$, -/ $-5$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+      "family_label": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 50,
+        "family_title": "BBT bậc 3 nhánh lên (+ 0 − 0 +)",
+        "family_description": "2 cực trị (CĐ trước CT); hỏi khoảng ĐB/NB, khoảng con hoặc mệnh đề đúng",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211103": [
+    {
+      "id": 121110301,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên được cho như sau:\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-2; 1\\right)$.",
+        "B. $\\left(-\\infty; -2\\right)$.",
+        "C. $\\left(1; +\\infty\\right)$.",
+        "D. $\\left(-2; 3\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên khoảng $\\left(-2; 1\\right)$.</p><p>Do đó hàm số $y=f\\left(x\\right)$ đồng biến trên khoảng $\\left(-2; 1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-2$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-2$, +/ $3$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 23,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110302,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\mathbb{R}$, có bảng biến thiên như hình vẽ dưới đây.\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ nghịch biến trên khoảng nào trong các khoảng sau?",
+      "options": [
+        "A. $\\left(0;1\\right)$.",
+        "B. $\\left(-\\infty;22\\right)$.",
+        "C. $\\left(0;+\\infty\\right)$.",
+        "D. $\\left(2;+\\infty\\right)$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy hàm số nghịch biến trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Vì $\\left(2;+\\infty\\right) \\subset \\left(1;+\\infty\\right)$ nên hàm số cũng nghịch biến trên khoảng $\\left(2;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $20$, +/ $22$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 25,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110303,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số bậc ba $y = f\\left(x\\right)$ có bảng biến thiên như hình sau\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-2;1\\right)$.",
+        "B. $\\left(-\\infty;-1\\right)$.",
+        "C. $\\left(-1;1\\right)$.",
+        "D. $\\left(-4;0\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên khoảng $\\left(-1;1\\right)$ nên hàm số đồng biến trên khoảng $\\left(-1;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-4$, +/ $0$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 27,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110304,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình vẽ.\n[[HINH]]\nHàm số đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-\\infty;-3\\right)$.",
+        "B. $\\left(2;+\\infty\\right)$.",
+        "C. $\\left(-2;2\\right)$.",
+        "D. $\\left(0;3\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên khoảng $\\left(-3;2\\right)$.</p><p>Do đó hàm số đồng biến trên khoảng $\\left(-3;2\\right)$.</p><p>Vì $\\left(-2;2\\right) \\subset \\left(-3;2\\right)$ nên hàm số đồng biến trên khoảng $\\left(-2;2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $y=f(x)$/2}{$-\\infty$, $-3$, $2$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $0$, +/ $3$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 28,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110305,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình vẽ dưới đây\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(0;+\\infty\\right)$.",
+        "B. $\\left(-\\infty;0\\right)$.",
+        "C. $\\left(0;1\\right)$.",
+        "D. $\\left(-\\infty;5\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-\\infty;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Do đó hàm số nghịch biến trên khoảng $\\left(-\\infty;0\\right)$ và $\\left(1;+\\infty\\right)$.</p><p>Đối chiếu các đáp án, ta chọn $\\left(-\\infty;0\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $4$, +/ $5$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 31,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110306,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-2;+\\infty\\right)$.",
+        "B. $\\left(-2;3\\right)$.",
+        "C. $\\left(3;+\\infty\\right)$.",
+        "D. $\\left(-\\infty;-2\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên khoảng $\\left(-2;3\\right)$.</p><p>Vậy hàm số đã cho đồng biến trên khoảng $\\left(-2;3\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-2$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $1$, +/ $4$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 37,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110307,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có đạo hàm trên $\\mathbb{R}$. Hàm số đã cho có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào trong các khoảng sau?",
+      "options": [
+        "A. $\\left(-2;3\\right)$.",
+        "B. $\\left(-\\infty;4\\right)$.",
+        "C. $\\left(3;+\\infty\\right)$.",
+        "D. $\\left(1;4\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên khoảng $\\left(-2;3\\right)$.</p><p>Vậy hàm số đã cho đồng biến trên khoảng $\\left(-2;3\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-2$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $1$, +/ $4$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 39,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110308,
+      "family_id": 1211103,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nKhẳng định nào sau đây là đúng?",
+      "options": [
+        "A. Hàm số nghịch biến trên khoảng $\\left(-1;+\\infty\\right)$.",
+        "B. Hàm số đồng biến trên khoảng $\\left(0;2\\right)$.",
+        "C. Hàm số nghịch biến trên khoảng $\\left(-\\infty;0\\right)$.",
+        "D. Hàm số đồng biến trên khoảng $\\left(-1;0\\right)$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên khoảng $\\left(-1;0\\right)$ ta có $y' > 0$ nên hàm số đồng biến trên khoảng $\\left(-1;0\\right)$.</p><p>Vậy khẳng định đúng là \" Hàm số đồng biến trên khoảng $\\left(-1;0\\right)$\".</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $0$, +/ $2$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+      "family_label": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 41,
+        "family_title": "BBT bậc 3 nhánh xuống (− 0 + 0 −)",
+        "family_description": "2 cực trị (CT trước CĐ); lưu ý nhánh nghịch biến ở 2 đầu và khoảng con",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211104": [
+    {
+      "id": 121110401,
+      "family_id": 1211104,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-2;0\\right)$.",
+        "B. $\\left(-2;-1\\right)$.",
+        "C. $\\left(-\\infty;0\\right)$.",
+        "D. $\\left(4;+\\infty\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-2;-1\\right)$ và $\\left(-1;0\\right)$.</p><p>Do đó, hàm số đã cho đồng biến trên các khoảng $\\left(-2;-1\\right)$ và $\\left(-1;0\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy hàm số đồng biến trên khoảng $\\left(-2;-1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-2$, $-1$, $0$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, d, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $4$, +D-/ $+\\infty$/ $-\\infty$, +/ $0$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,||,+,0,-__multiple_choice_NB",
+      "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+      "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
+      "family_label": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 11,
+        "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+        "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_phan_thuc",
+      "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+      "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110402,
+      "family_id": 1211104,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số $y = f\\left(x\\right)$ đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(2; 4\\right)$.",
+        "B. $\\left(3; +\\infty\\right)$.",
+        "C. $\\left(1; 2\\right)$.",
+        "D. $\\left(0; 1\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' > 0$ trên các khoảng $\\left(1; 2\\right)$ và $\\left(2; 3\\right)$.</p><p>Do đó, hàm số $y = f\\left(x\\right)$ đồng biến trên các khoảng $\\left(1; 2\\right)$ và $\\left(2; 3\\right)$.</p><p>Đối chiếu với các phương án, ta thấy hàm số đồng biến trên khoảng $\\left(1; 2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $1$, $2$, $3$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, d, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $0$, +D-/ $+\\infty$/ $-\\infty$, +/ $-4$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|-,0,+,||,+,0,-__multiple_choice_NB",
+      "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+      "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
+      "family_label": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 19,
+        "family_title": "BBT phân thức có || kiểu U/n (− 0 + || + 0 −)",
+        "family_description": "2 cực trị + 1 điểm không xác định ||; tránh gộp 2 khoảng đồng biến qua ||",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_phan_thuc",
+      "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+      "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211105": [],
+  "1211106": [
+    {
+      "id": 121110601,
+      "family_id": 1211106,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$, có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nKhẳng định nào dưới đây đúng?",
+      "options": [
+        "A. Hàm số nghịch biến trên khoảng $\\left(-\\infty;0\\right)$.",
+        "B. Hàm số đồng biến trên khoảng $\\left(1;+\\infty\\right)$.",
+        "C. Hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.",
+        "D. Hàm số nghịch biến trên khoảng $\\left(0;4\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng xét dấu, ta thấy $f'\\left(x\\right) > 0$ trên khoảng $\\left(-\\infty;-2\\right)$.</p><p>Do đó, hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-2$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BXD|+,0,-,||,-,0,+__multiple_choice_NB",
+      "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+      "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
+      "family_label": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 29,
+        "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+        "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bxd_f_phay",
+      "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+      "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110602,
+      "family_id": 1211106,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng xét dấu của đạo hàm như sau:\n[[HINH]]\nMệnh đề nào dưới đây đúng?",
+      "options": [
+        "A. Hàm số nghịch biến trên khoảng $\\left(0;+\\infty\\right)$.",
+        "B. Hàm số đồng biến trên khoảng $\\left(-\\infty;0\\right)$.",
+        "C. Hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.",
+        "D. Hàm số đồng biến trên khoảng $\\left(-2;0\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu, ta thấy $y'>0$ trên khoảng $\\left(-\\infty;-2\\right)$, do đó hàm số đồng biến trên khoảng $\\left(-\\infty;-2\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1}{$-\\infty$, $-2$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BXD|+,0,-,||,-,0,+__multiple_choice_NB",
+      "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+      "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
+      "family_label": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 47,
+        "family_title": "Bảng xét dấu 2 hàng có || (+ 0 − || − 0 +)",
+        "family_description": "Chỉ cho dòng x và f'(x), có điểm gián đoạn ||; không gộp 2 khoảng nghịch biến qua ||",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bxd_f_phay",
+      "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+      "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211107": [
+    {
+      "id": 121110701,
+      "family_id": 1211107,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số nghịch biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $\\left(-1; 1\\right)$.",
+        "B. $\\left(0; 1\\right)$.",
+        "C. $\\left(4; +\\infty\\right)$.",
+        "D. $\\left(-\\infty; -1\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-1; 0\\right)$ và $\\left(0; 1\\right)$.</p><p>Do đó, hàm số nghịch biến trên khoảng $\\left(-1; 0\\right)$ và $\\left(0; 1\\right)$.</p><p>Đối chiếu với các đáp án, ta thấy khoảng $\\left(0; 1\\right)$ thỏa mãn.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
+      "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+      "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+      "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 34,
+        "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+        "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_phan_thuc",
+      "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+      "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110702,
+      "family_id": 1211107,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau:\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ nghịch biến trong khoảng nào trong các khoảng sau?",
+      "options": [
+        "A. $\\left(-1;1\\right)$.",
+        "B. $\\left(0;1\\right)$.",
+        "C. $\\left(1;+\\infty\\right)$.",
+        "D. $\\left(-\\infty;2\\right)$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-1;0\\right)$ và $\\left(0;1\\right)$.</p><p>Do đó, hàm số nghịch biến trên khoảng $\\left(-1;0\\right)$ và khoảng $\\left(0;1\\right)$.</p><p>Đối chiếu với các phương án đề bài đưa ra, ta chọn khoảng $\\left(0;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
+      "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+      "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+      "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 38,
+        "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+        "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_phan_thuc",
+      "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+      "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110703,
+      "family_id": 1211107,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình vẽ:\n[[HINH]]\nHàm số nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-\\infty;-1\\right)$.",
+        "B. $\\left(4;+\\infty\\right)$.",
+        "C. $\\left(-1;1\\right)$.",
+        "D. $\\left(0;1\\right)$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $y' < 0$ trên các khoảng $\\left(-1;0\\right)$ và $\\left(0;1\\right)$.</p><p>Suy ra hàm số nghịch biến trên các khoảng $\\left(-1;0\\right)$ và $\\left(0;1\\right)$.</p><p>Đối chiếu với các phương án, ta chọn $\\left(0;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, d, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -D+/ $-\\infty$/ $+\\infty$, -/ $4$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,||,-,0,+__multiple_choice_NB",
+      "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+      "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+      "family_label": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 48,
+        "family_title": "BBT phân thức có || kiểu n/U (+ 0 − || − 0 +)",
+        "family_description": "2 cực trị + 1 TCĐ ||; đọc khoảng ĐB/NB tách rời hai bên tiệm cận đứng",
+        "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_phan_thuc",
+      "cluster_title": "BBT hàm phân thức (có tiệm cận đứng ||)",
+      "cluster_description": "Đọc khoảng đơn điệu từ BBT hàm phân thức, chú ý không gộp qua dấu ||.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211108": [
+    {
+      "id": 121110801,
+      "family_id": 1211108,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ và có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nHàm số $y=f\\left(x\\right)$ đồng biến trên khoảng nào trong các khoảng sau đây?",
+      "options": [
+        "A. $\\left(0;1\\right)$.",
+        "B. $\\left(-3;0\\right)$.",
+        "C. $\\left(2;+\\infty\\right)$.",
+        "D. $\\left(-\\infty;-1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng xét dấu, ta thấy $y' > 0$ trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(0; 2\\right)$.</p><p>Do đó hàm số đồng biến trên các khoảng $\\left(-\\infty; -3\\right)$ và $\\left(0; 2\\right)$.</p><p>Vì $\\left(0; 1\\right) \\subset \\left(0; 2\\right)$ nên hàm số đồng biến trên khoảng $\\left(0; 1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1}{$-\\infty$, $-3$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BXD|+,0,-,0,+,0,-__multiple_choice_NB",
+      "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+      "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
+      "family_label": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 20,
+        "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+        "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bxd_f_phay",
+      "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+      "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110802,
+      "family_id": 1211108,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng xét dấu của đạo hàm như sau:\n[[HINH]]\nHàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-3;0\\right)$.",
+        "B. $\\left(0;+\\infty\\right)$.",
+        "C. $\\left(0;2\\right)$.",
+        "D. $\\left(-\\infty;-3\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu, ta thấy $f'\\left(x\\right) < 0$ trên các khoảng $\\left(-3;0\\right)$ và $\\left(2;+\\infty\\right)$.</p><p>Vậy hàm số nghịch biến trên khoảng $\\left(-3;0\\right)$ và $\\left(2;+\\infty\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-3$, $0$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BXD|+,0,-,0,+,0,-__multiple_choice_NB",
+      "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+      "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
+      "family_label": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 24,
+        "family_title": "Bảng xét dấu 2 hàng 3 nghiệm (+ 0 − 0 + 0 −)",
+        "family_description": "4 khoảng đan dấu liên tiếp trên R; chú ý kiểm tra khoảng con trong đáp án",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bxd_f_phay",
+      "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+      "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211109": [
+    {
+      "id": 121110901,
+      "family_id": 1211109,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(0;1\\right)$.",
+        "B. $\\left(1;+\\infty\\right)$.",
+        "C. $\\left(-1;1\\right)$.",
+        "D. $\\left(-1;0\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $1$, +/ $2$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
+      "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
+      "family_label": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 14,
+        "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
+        "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    },
+    {
+      "id": 121110902,
+      "family_id": 1211109,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(-1;1\\right)$.",
+        "B. $\\left(1;+\\infty\\right)$.",
+        "C. $\\left(0;1\\right)$.",
+        "D. $\\left(-1;0\\right)$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy $f'\\left(x\\right) > 0$ trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p><p>Do đó, hàm số đồng biến trên các khoảng $\\left(-\\infty;-1\\right)$ và $\\left(0;1\\right)$.</p><p>Vậy hàm số đồng biến trên khoảng $\\left(0;1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $0$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $1$, +/ $2$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BBT|+,0,-,0,+,0,-__multiple_choice_NB",
+      "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
+      "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
+      "family_label": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 32,
+        "family_title": "BBT bậc 4 dạng M (+ 0 − 0 + 0 −)",
+        "family_description": "3 cực trị (2 CĐ, 1 CT); phân biệt khoảng đồng biến (trái/giữa) và giá trị cực trị",
+        "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bbt_da_thuc",
+      "cluster_title": "BBT hàm đa thức (bậc 3, bậc 4)",
+      "cluster_description": "Đọc khoảng đồng biến, nghịch biến từ bảng biến thiên của hàm đa thức.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211110": [],
+  "1211111": [
+    {
+      "id": 121111101,
+      "family_id": 1211111,
+      "is_master": false,
+      "material_id": 12111,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1211,
+      "topic_id": 101,
+      "topic_code": "1.1",
+      "chuyen_de_id": 1,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng xét dấu đạo hàm như sau:\n[[HINH]]\nHàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "A. $\\left(1;3\\right)$.",
+        "B. $\\left(3;4\\right)$.",
+        "C. $\\left(2;4\\right)$.",
+        "D. $\\left(-\\infty;-1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng xét dấu đạo hàm, ta thấy $f'\\left(x\\right) \\ge 0$ với mọi $x \\in \\left(1;3\\right)$ và $f'\\left(x\\right) = 0$ tại các điểm $x = 2$, $x = 3$.</p><p>Do đó, hàm số đồng biến trên khoảng $\\left(1;3\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $1$, $2$, $3$, $4$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, +, 0, -, 0, +,}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 1.1",
+      "family_key": "1.1|BXD|-,0,+,0,+,0,-,0,+__multiple_choice_NB",
+      "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
+      "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
+      "family_label": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "Đọc khoảng đơn điệu từ bảng biến thiên hoặc bảng xét dấu_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 46,
+        "family_title": "Bảng xét dấu 2 hàng có nghiệm kép (− 0 + 0 + 0 − 0 +)",
+        "family_description": "4 nghiệm f'(x)=0 với 1 nghiệm kép không đổi dấu; gộp hai khoảng (+) kề nhau",
+        "cluster_title": "Bảng xét dấu f'(x) hai hàng"
+      },
+      "variant_count": 0,
+      "cluster_key": "1.1|CL|bxd_f_phay",
+      "cluster_title": "Bảng xét dấu f'(x) hai hàng",
+      "cluster_description": "Xác định khoảng đồng biến, nghịch biến trực tiếp từ dấu của f'(x).",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát dòng $f'(x)$ (hoặc chiều mũi tên của $f(x)$) trên bảng biến thiên để xác định các khoảng đồng biến, nghịch biến."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Hàm số đồng biến trên khoảng mà $f'(x) > 0$ (mũi tên đi lên); nghịch biến trên khoảng mà $f'(x) < 0$ (mũi tên đi xuống)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khoảng đơn điệu luôn đọc trên dòng $x$, tuyệt đối không lấy giá trị ở dòng $y$; đồng thời kiểm tra xem đáp án có phải là khoảng con của khoảng đơn điệu hay không."
+        }
+      ]
+    }
+  ],
+  "1211112": []
 };
 })(typeof window !== 'undefined' ? window : this);

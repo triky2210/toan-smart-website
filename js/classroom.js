@@ -384,10 +384,29 @@
             const avg = submittedCount ? (bestByStu.reduce((p, c) => p + c, 0) / submittedCount).toFixed(1) : '—';
             const pct = totalStu ? Math.round((submittedCount / totalStu) * 100) : 0;
 
+            const isExam = a.mode === 'exam';
+            const modeBadge = isExam
+                ? `<span class="badge-ok" style="background:#EEF2FF;color:#4338CA">Kiểm tra${a.time_limit_minutes > 0 ? ' · ' + a.time_limit_minutes + 'p' : ''}</span>`
+                : `<span class="badge-ok" style="background:#E0F2FE;color:#0369A1">Luyện tập</span>`;
+            const customBadge = (Array.isArray(a.custom_questions) && a.custom_questions.length > 0)
+                ? `<span class="badge-ok" style="background:#F3E8FF;color:#7E22CE">NHCH (${a.custom_questions.length} câu)</span>`
+                : '';
+            const reqFs = (a.require_fullscreen === true) || (isExam && a.require_fullscreen !== false);
+            const fsBadge = reqFs
+                ? `<span class="badge-ok" style="background:#ECFDF5;color:#047857" title="Bắt buộc toàn màn hình">Toàn MH</span>`
+                : '';
+            const notOpenBadge = (a.available_from && Date.now() < new Date(a.available_from).getTime())
+                ? `<span class="badge-err" style="background:#FEF3C7;color:#92400E">Chưa mở</span>`
+                : '';
+            const lockIcon = (a.due_at && a.allow_late === false) ? ' <i class="fa-solid fa-lock" title="Khóa nộp sau hạn" style="color:#DC2626;font-size:0.72rem"></i>' : '';
+
             return `<tr>
-                <td><b>${esc(a.title)}</b></td>
-                <td>${fmt(a.assigned_at)}</td>
-                <td>${a.due_at ? fmt(a.due_at) : 'Vô thời hạn'}</td>
+                <td>
+                    <div><b>${esc(a.title)}</b></div>
+                    <div style="display:flex;gap:4px;flex-wrap:wrap;margin-top:3px">${modeBadge}${fsBadge}${customBadge}${notOpenBadge}</div>
+                </td>
+                <td>${fmt(a.assigned_at)}${a.available_from ? `<div class="muted" style="font-size:0.72rem">Mở: ${fmt(a.available_from)}</div>` : ''}</td>
+                <td>${a.due_at ? fmt(a.due_at) + lockIcon : 'Vô thời hạn'}</td>
                 <td>
                     <div style="font-weight:700;font-size:0.78rem">${submittedCount}/${totalStu} (${pct}%)</div>
                     <div style="height:5px;background:#E2E8F0;border-radius:99px;overflow:hidden;width:84px;margin-top:3px">
@@ -398,6 +417,7 @@
                 <td>${a.max_attempts ? a.max_attempts : '∞'}</td>
                 <td style="white-space:nowrap">
                     <button class="btn primary sm" data-viewsub="${a.id}"><i class="fa-solid fa-list-check"></i> Xem bài làm</button>
+                    <button class="btn sm" data-editas="${a.id}" title="Sửa bài giao"><i class="fa-solid fa-pen"></i></button>
                     <button class="btn danger sm" data-delas="${a.id}" title="Hủy bài đã giao"><i class="fa-solid fa-trash"></i></button>
                 </td>
             </tr>`;
@@ -407,6 +427,12 @@
         document.querySelectorAll('[data-viewsub]').forEach(b => b.onclick = () => {
             const asgn = assignments.find(x => x.id == b.dataset.viewsub);
             if (asgn) openSubmissionsModal(asgn);
+        });
+        document.querySelectorAll('[data-editas]').forEach(b => b.onclick = () => {
+            const asgn = assignments.find(x => x.id == b.dataset.editas);
+            if (asgn && typeof ClassroomAssignModal !== 'undefined') {
+                ClassroomAssignModal.openEdit(asgn, { onSaved: () => loadClassData() });
+            }
         });
         document.querySelectorAll('[data-delas]').forEach(b => b.onclick = async () => {
             if (!confirm('Hủy bài đã giao?')) return;
@@ -440,11 +466,17 @@
             const badge = r.status === 'not_started'
                 ? '<span class="badge-err">Chưa làm</span>'
                 : (r.status === 'late' ? '<span class="badge-err" style="background:#FEF3C7;color:#92400E">Nộp muộn</span>' : '<span class="badge-ok">Đã nộp</span>');
+            const vInfo = (r.latest && typeof SubmissionReview !== 'undefined' && typeof SubmissionReview.extractViolationInfo === 'function')
+                ? SubmissionReview.extractViolationInfo(r.latest)
+                : { violationCount: Number(r.latest?.violation_count) || 0 };
+            const vPill = vInfo.violationCount > 0
+                ? ` <span class="badge-err" title="Số lần rời màn hình ở lần nộp gần nhất">⚠ ${vInfo.violationCount} lần rời MH</span>`
+                : '';
             return `<tr>
                 <td>${i + 1}</td>
                 <td>${esc(r.st.student_name)}</td>
                 <td><span class="code">${esc(r.st.username)}</span></td>
-                <td>${badge}</td>
+                <td>${badge}${vPill}</td>
                 <td><b>${r.bestScore !== null ? r.bestScore : '—'}</b></td>
                 <td>${r.stSubs.length}</td>
                 <td>${r.latest ? fmtDuration(r.latest.duration_seconds) : '—'}</td>
@@ -459,18 +491,62 @@
         });
     }
 
+    let enrichedAsgnSubs = null;
+
+    function switchSubTab(subTab) {
+        document.querySelectorAll('#subModalTabs [data-subtab]').forEach(b => b.classList.toggle('active', b.dataset.subtab === subTab));
+        $('subTabByStudent').style.display = subTab === 'by-student' ? '' : 'none';
+        $('subTabByQuestion').style.display = subTab === 'by-question' ? '' : 'none';
+        if (subTab === 'by-question') renderQuestionStatsTab();
+    }
+    document.querySelectorAll('#subModalTabs [data-subtab]').forEach(b => b.onclick = () => switchSubTab(b.dataset.subtab));
+
+    async function renderQuestionStatsTab() {
+        const wrap = $('subTabByQuestion');
+        if (!wrap || !activeSubAssignment) return;
+        if (typeof SubmissionReview === 'undefined') {
+            wrap.innerHTML = '<div class="empty">Chưa tải được module thống kê.</div>';
+            return;
+        }
+        wrap.innerHTML = '<div class="empty">Đang tổng hợp thống kê câu hỏi...</div>';
+        if (!enrichedAsgnSubs) {
+            const rawSubs = classSubmissions.filter(s => s.assignment_id === activeSubAssignment.id);
+            enrichedAsgnSubs = await SubmissionReview.enrichSubmissions(rawSubs, activeSubAssignment, db);
+        }
+        SubmissionReview.renderQuestionStats(wrap, {
+            submissions: enrichedAsgnSubs,
+            students,
+            assignment: activeSubAssignment
+        });
+    }
+
     function openSubmissionsModal(asgn) {
         activeSubAssignment = asgn;
+        enrichedAsgnSubs = null;
         $('subModalTitle').textContent = 'Bài làm: ' + asgn.title;
         $('subFilter').value = 'all';
+        switchSubTab('by-student');
         renderSubmissionsModalRows();
         open('mSubmissions');
     }
     $('subFilter').onchange = renderSubmissionsModalRows;
 
-    function openSubDetailModal(item) {
+    async function openSubDetailModal(item) {
         $('subDetailTitle').textContent = `${item.st.student_name} (${item.st.username})`;
-        $('subDetailBody').innerHTML = item.stSubs.map((s, idx) => {
+        const body = $('subDetailBody');
+        open('mSubDetail');
+        if (typeof SubmissionReview !== 'undefined') {
+            body.innerHTML = '<div class="empty">Đang tải chi tiết bài làm...</div>';
+            const enriched = await SubmissionReview.enrichSubmissions(item.stSubs, activeSubAssignment, db);
+            SubmissionReview.renderAttemptDetail(body, {
+                submissions: enriched,
+                assignment: activeSubAssignment,
+                isTeacher: true,
+                studentName: item.st.student_name
+            });
+            return;
+        }
+        body.innerHTML = item.stSubs.map((s, idx) => {
             const ans = Array.isArray(s.answers_json) ? s.answers_json : [];
             const chips = ans.map((a, qIdx) =>
                 `<span class="${a.isCorrect ? 'badge-ok' : 'badge-err'}" style="margin:2px">Lượt ${qIdx + 1}: ${a.isCorrect ? 'Đúng' : 'Sai'}</span>`
@@ -483,7 +559,6 @@
                 <div style="display:flex;flex-wrap:wrap;gap:3px">${chips || '<span class="muted">Không có chi tiết từng câu</span>'}</div>
             </div>`;
         }).join('');
-        open('mSubDetail');
     }
 
     $('btnExportSubs').onclick = () => {
@@ -545,49 +620,13 @@
         a.click();
     };
 
-    const fill = (sel, items, label, ph) => {
-        sel.innerHTML = `<option value="">${ph}</option>` + items.map(i => `<option value="${i.id}">${esc(i[label])}</option>`).join('');
-    };
-    async function loadTree() {
-        if (tree.courses.length) return;
-        const [c, ch, l, m] = await Promise.all([
-            db.from('courses').select('id,title').order('id'),
-            db.from('chapters').select('id,course_id,title').order('order_index'),
-            db.from('lessons').select('id,chapter_id,title').order('order_index'),
-            db.from('materials').select('id,lesson_id,title,type').in('type', ['quiz', 'exercise']).order('order_index')
-        ]);
-        tree = { courses: c.data || [], chapters: ch.data || [], lessons: l.data || [], materials: m.data || [] };
-    }
-    $('btnAssign').onclick = async () => {
-        await loadTree();
-        fill($('aCourse'), tree.courses, 'title', '-- Chọn khóa học --');
-        fill($('aChapter'), [], 'title', '-- Chọn chương --');
-        fill($('aLesson'), [], 'title', '-- Chọn bài --');
-        fill($('aMaterial'), [], 'title', '-- Chọn học liệu --');
-        $('aDue').value = ''; $('aAttempts').value = 0;
-        open('mAssign');
-    };
-    $('aCourse').onchange = () => {
-        fill($('aChapter'), tree.chapters.filter(x => x.course_id == $('aCourse').value), 'title', '-- Chọn chương --');
-        fill($('aLesson'), [], 'title', '-- Chọn bài --'); fill($('aMaterial'), [], 'title', '-- Chọn học liệu --');
-    };
-    $('aChapter').onchange = () => {
-        fill($('aLesson'), tree.lessons.filter(x => x.chapter_id == $('aChapter').value), 'title', '-- Chọn bài --');
-        fill($('aMaterial'), [], 'title', '-- Chọn học liệu --');
-    };
-    $('aLesson').onchange = () => fill($('aMaterial'), tree.materials.filter(x => x.lesson_id == $('aLesson').value), 'title', '-- Chọn học liệu --');
-    $('btnSaveAssign').onclick = async () => {
-        const mid = $('aMaterial').value;
-        if (!mid) return alert('Chọn học liệu cần giao.');
-        const mat = tree.materials.find(x => x.id == mid);
-        const { error } = await db.from('class_assignments').insert({
-            class_id: current.id, material_id: Number(mid), title: mat.title,
-            due_at: $('aDue').value ? new Date($('aDue').value).toISOString() : null,
-            max_attempts: Number($('aAttempts').value) || 0
-        });
-        if (error) return dbError(error);
-        close('mAssign');
-        loadAssignments();
+    $('btnAssign').onclick = () => {
+        if (typeof ClassroomAssignModal !== 'undefined') {
+            ClassroomAssignModal.openCreate({
+                defaultClassId: current ? current.id : null,
+                onSaved: () => loadClassData()
+            });
+        }
     };
 
     loadClasses();

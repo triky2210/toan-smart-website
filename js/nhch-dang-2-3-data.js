@@ -2,6 +2,222 @@
 (function(global) {
     global.NHCH_DANG_2_3_MASTERS = [
     {
+        "id": 1212306,
+        "family_id": 1212306,
+        "is_master": true,
+        "variant_count": 7,
+        "material_id": 12123,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 203,
+        "topic_code": "2.3",
+        "chuyen_de_id": 2,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Giá trị lớn nhất của hàm số $y=\\dfrac{3x-1}{x-3}$ trên đoạn $\\left[0; 2\\right]$ là",
+        "options": [
+            "A. $5$.",
+            "B. $-5$.",
+            "C. $\\dfrac{1}{3}$.",
+            "D. $-\\dfrac{1}{3}$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[0; 2\\right]$.</p><p>Ta có $y' = \\dfrac{3\\cdot\\left(-3\\right) - \\left(-1\\right)\\cdot 1}{\\left(x-3\\right)^2} = \\dfrac{-8}{\\left(x-3\\right)^2} < 0, \\forall x \\in \\left[0; 2\\right]$.</p><p>Suy ra hàm số nghịch biến trên đoạn $\\left[0; 2\\right]$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[0; 2\\right]$ là $\\max\\limits_{\\left[0; 2\\right]} y = y\\left(0\\right) = \\dfrac{3\\cdot 0 - 1}{0 - 3} = \\dfrac{-1}{-3} = \\dfrac{1}{3}$.</p>",
+        "skill_tag": "Dạng 2.3",
+        "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+            }
+        ],
+        "cluster_key": "2.3|CL|phan_thuc_doan",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+        "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+    },
+    {
+        "id": 1212307,
+        "family_id": 1212307,
+        "is_master": true,
+        "variant_count": 3,
+        "material_id": 12123,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 203,
+        "topic_code": "2.3",
+        "chuyen_de_id": 2,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Tìm giá trị nhỏ nhất của hàm số $y = f\\left(x\\right) = \\dfrac{x^2 + 3}{x + 1}$ trên đoạn $\\left[-4; -2\\right]$.",
+        "options": [
+            "A. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -\\dfrac{19}{3}$.",
+            "B. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -8$.",
+            "C. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -6$.",
+            "D. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -7$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[-4; -2\\right]$.</p><p>Ta có $f'\\left(x\\right) = \\dfrac{2x\\left(x + 1\\right) - \\left(x^2 + 3\\right)}{\\left(x + 1\\right)^2} = \\dfrac{x^2 + 2x - 3}{\\left(x + 1\\right)^2}$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow x^2 + 2x - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\notin \\left[-4; -2\\right]\\\\x = -3 \\in \\left[-4; -2\\right]\\end{array}\\right.$.</p><p>Tính các giá trị:</p><p>$f\\left(-4\\right) = \\dfrac{\\left(-4\\right)^2 + 3}{-4 + 1} = -\\dfrac{19}{3}$.</p><p>$f\\left(-3\\right) = \\dfrac{\\left(-3\\right)^2 + 3}{-3 + 1} = -6$.</p><p>$f\\left(-2\\right) = \\dfrac{\\left(-2\\right)^2 + 3}{-2 + 1} = -7$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất là $-7$.</p><p>Vậy $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -7$.</p>",
+        "skill_tag": "Dạng 2.3",
+        "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
+        "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+        "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+        "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 11,
+            "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+            "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Với hàm phân thức dạng $\\frac{ax^2+bx+c}{dx+e}$ hoặc $x + c + \\frac{k}{x+d}$ liên tục trên đoạn $\\left[a; b\\right]$, dùng đạo hàm tìm điểm cực trị trong đoạn."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra điểm không xác định không thuộc $\\left[a; b\\right]$, tính $y'$ và giải $y'=0$ (hoặc biến đổi để dùng AM-GM nếu tìm GTNN với biểu thức dương)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Khi giải $y'=0$ ra hai nghiệm, nhớ loại nghiệm nằm ngoài đoạn $\\left[a; b\\right]$ và thử lại dấu khi xét giá trị âm."
+            }
+        ],
+        "cluster_key": "2.3|CL|phan_thuc_doan",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+        "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+    },
+    {
+        "id": 1212309,
+        "family_id": 1212309,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12123,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 203,
+        "topic_code": "2.3",
+        "chuyen_de_id": 2,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Nếu hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ thỏa mãn $f\\left(x\\right) \\ge m, \\forall x \\in \\mathbb{R}$ và tồn tại $a \\in \\mathbb{R}$ sao cho $f\\left(a\\right) = m$ thì.",
+        "options": [
+            "A. Hàm số $y=f\\left(x\\right)$ đạt giá trị lớn nhất bằng $m$.",
+            "B. Hàm số $y=f\\left(x\\right)$ đạt giá trị cực tiểu bằng $m$.",
+            "C. Hàm số $y=f\\left(x\\right)$ đạt giá trị nhỏ nhất bằng $m$.",
+            "D. Hàm số $y=f\\left(x\\right)$ đạt giá trị cực đại bằng $m$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Theo định nghĩa giá trị lớn nhất, giá trị nhỏ nhất của hàm số, nếu $f\\left(x\\right) \\ge m$ với mọi $x \\in \\mathbb{R}$ và tồn tại $x = a$ sao cho $f\\left(a\\right) = m$ thì $m$ chính là giá trị nhỏ nhất của hàm số $f\\left(x\\right)$ trên $\\mathbb{R}$.</p>",
+        "skill_tag": "Dạng 2.3",
+        "family_key": "2.3|LT|dinh_nghia_gtln_gtnn__multiple_choice_NB",
+        "family_title": "Nhận diện định nghĩa GTLN và GTNN của hàm số",
+        "family_description": "Phân biệt điều kiện bất đẳng thức toàn cục kèm dấu bằng tồn tại với khái niệm cực trị.",
+        "family_label": "Nhận diện định nghĩa GTLN và GTNN của hàm số",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 1,
+            "family_title": "Nhận diện định nghĩa GTLN và GTNN của hàm số",
+            "family_description": "Phân biệt điều kiện bất đẳng thức toàn cục kèm dấu bằng tồn tại với khái niệm cực trị.",
+            "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đối chiếu trực tiếp định nghĩa GTLN và GTNN của hàm số trên tập $D$: gồm hai điều kiện đồng thời (bất đẳng thức trên toàn tập $D$ và có ít nhất một điểm đạt dấu bằng)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra chiều bất đẳng thức: $f\\left(x\\right) \\ge m$ với mọi $x \\in D$ gắn với GTNN, còn $f\\left(x\\right) \\le M$ với mọi $x \\in D$ gắn với GTLN."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Không nhầm lẫn giữa giá trị nhỏ nhất/lớn nhất (trên toàn tập) với giá trị cực tiểu/cực đại (chỉ có tính chất địa phương)."
+            }
+        ],
+        "cluster_key": "2.3|CL|ly_thuyet_dao_ham",
+        "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)",
+        "cluster_description": "Nhận diện định nghĩa GTLN/GTNN hoặc suy luận từ công thức f'(x)."
+    },
+    {
+        "id": 1212308,
+        "family_id": 1212308,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12123,
+        "course_id": 1200,
+        "chapter_id": 1201,
+        "lesson_id": 1212,
+        "topic_id": 203,
+        "topic_code": "2.3",
+        "chuyen_de_id": 2,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Cho hàm số $y=f\\left(x\\right)$ có đạo hàm $f'\\left(x\\right)=\\left(2x-1\\right)\\left(x+1\\right)$. Hàm số $y=f\\left(x\\right)$ có giá trị lớn nhất trên $\\left[-2;0\\right]$ bằng",
+        "options": [
+            "A. $f\\left(-2\\right)$.",
+            "B. $f\\left(-\\dfrac{1}{2}\\right)$.",
+            "C. $f\\left(0\\right)$.",
+            "D. $f\\left(-1\\right)$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}2x-1 = 0\\\\x+1 = 0\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{array}{l}x = \\dfrac{1}{2} \\notin \\left[-2;0\\right]\\\\x = -1 \\in \\left[-2;0\\right].\\end{array}\\right$.</p><p>Xét dấu $f'\\left(x\\right)$ trên đoạn $\\left[-2;0\\right]$: với $x \\in \\left[-2; -1\\right)$ thì $2x-1 < 0$ và $x+1 < 0$ nên $f'\\left(x\\right) > 0$ (hàm số đồng biến); với $x \\in \\left(-1; 0\\right]$ thì $2x-1 < 0$ và $x+1 > 0$ nên $f'\\left(x\\right) < 0$ (hàm số nghịch biến).</p><p>Do đó, hàm số đạt giá trị lớn nhất trên đoạn $\\left[-2;0\\right]$ tại $x = -1$.</p><p>Vậy $\\max\\limits_{\\left[-2;0\\right]} f\\left(x\\right) = f\\left(-1\\right)$.</p>",
+        "skill_tag": "Dạng 2.3",
+        "family_key": "2.3|CT|cho_dao_ham_doan__multiple_choice_TH",
+        "family_title": "GTLN/GTNN trên đoạn khi biết công thức f'(x)",
+        "family_description": "Lập bảng xét dấu f'(x) trên [a; b] để xác định chiều biến thiên mà không cần tìm f(x).",
+        "family_label": "GTLN/GTNN trên đoạn khi biết công thức f'(x)",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+            "sourceQuestionNumber": 13,
+            "family_title": "GTLN/GTNN trên đoạn khi biết công thức f'(x)",
+            "family_description": "Lập bảng xét dấu f'(x) trên [a; b] để xác định chiều biến thiên mà không cần tìm f(x).",
+            "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Khi đề bài chỉ cho công thức $f'\\left(x\\right)$ mà không cho $f\\left(x\\right)$, hãy xét dấu $f'\\left(x\\right)$ trên $\\left[a; b\\right]$ để lập chiều biến thiên."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Giải $f'\\left(x\\right)=0$, giữ các nghiệm thuộc $\\left(a; b\\right)$ và xét dấu $f'\\left(x\\right)$ trên từng khoảng con."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Nếu trên đoạn chỉ có 1 điểm đổi dấu từ $+$ sang $-$ thì hàm số đạt GTLN ngay tại điểm đó; không cần biết công thức tường minh của $f\\left(x\\right)$."
+            }
+        ],
+        "cluster_key": "2.3|CL|ly_thuyet_dao_ham",
+        "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)",
+        "cluster_description": "Nhận diện định nghĩa GTLN/GTNN hoặc suy luận từ công thức f'(x)."
+    },
+    {
         "id": 1212301,
         "family_id": 1212301,
         "is_master": true,
@@ -77,7 +293,7 @@
             "D. $2$."
         ],
         "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 3x^2 + 2$ trên đoạn $\\left[-2; 2\\right]$.</p><p>Ta có đạo hàm $y' = 3x^2 - 6x$.</p><p>Cho $y' = 0 \\Leftrightarrow 3x^2 - 6x = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x = 0\\\\x = 2\\cdot \\end{array} \\end{aligned}\\right$.</p><p>Cả hai nghiệm $x = 0$ và $x = 2$ đều thuộc đoạn $\\left[-2; 2\\right]$.</p><p>Ta tính được các giá trị của hàm số:</p><p>$y\\left(-2\\right) = \\left(-2\\right)^3 - 3 \\cdot \\left(-2\\right)^2 + 2 = -18$.</p><p>$y\\left(0\\right) = 0^3 - 3 \\cdot 0^2 + 2 = 2$.</p><p>$y\\left(2\\right) = 2^3 - 3 \\cdot 2^2 + 2 = -2$.</p><p>Từ đó suy ra giá trị lớn nhất $M = 2$ và giá trị nhỏ nhất $m = -18$.</p><p>Vậy $M - m = 2 - \\left(-18\\right) = 20$.</p>",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 3x^2 + 2$ trên đoạn $\\left[-2; 2\\right]$.</p><p>Ta có đạo hàm $y' = 3x^2 - 6x$.</p><p>Cho $y' = 0 \\Leftrightarrow 3x^2 - 6x = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x = 0\\\\x = 2\\cdot \\end{array} \\end{aligned}\\right.$.</p><p>Cả hai nghiệm $x = 0$ và $x = 2$ đều thuộc đoạn $\\left[-2; 2\\right]$.</p><p>Ta tính được các giá trị của hàm số:</p><p>$y\\left(-2\\right) = \\left(-2\\right)^3 - 3 \\cdot \\left(-2\\right)^2 + 2 = -18$.</p><p>$y\\left(0\\right) = 0^3 - 3 \\cdot 0^2 + 2 = 2$.</p><p>$y\\left(2\\right) = 2^3 - 3 \\cdot 2^2 + 2 = -2$.</p><p>Từ đó suy ra giá trị lớn nhất $M = 2$ và giá trị nhỏ nhất $m = -18$.</p><p>Vậy $M - m = 2 - \\left(-18\\right) = 20$.</p>",
         "skill_tag": "Dạng 2.3",
         "family_key": "2.3|CT|bac3_tong_hieu_M_m__multiple_choice_TH",
         "family_title": "Tính biểu thức M − m của hàm bậc ba trên [a; b]",
@@ -265,1558 +481,1804 @@
                 "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
             }
         ]
-    },
-    {
-        "id": 1212306,
-        "family_id": 1212306,
-        "is_master": true,
-        "variant_count": 7,
-        "material_id": 12123,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 203,
-        "topic_code": "2.3",
-        "chuyen_de_id": 2,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Giá trị lớn nhất của hàm số $y=\\dfrac{3x-1}{x-3}$ trên đoạn $\\left[0; 2\\right]$ là",
-        "options": [
-            "A. $5$.",
-            "B. $-5$.",
-            "C. $\\dfrac{1}{3}$.",
-            "D. $-\\dfrac{1}{3}$."
-        ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[0; 2\\right]$.</p><p>Ta có $y' = \\dfrac{3\\cdot\\left(-3\\right) - \\left(-1\\right)\\cdot 1}{\\left(x-3\\right)^2} = \\dfrac{-8}{\\left(x-3\\right)^2} < 0, \\forall x \\in \\left[0; 2\\right]$.</p><p>Suy ra hàm số nghịch biến trên đoạn $\\left[0; 2\\right]$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[0; 2\\right]$ là $\\max\\limits_{\\left[0; 2\\right]} y = y\\left(0\\right) = \\dfrac{3\\cdot 0 - 1}{0 - 3} = \\dfrac{-1}{-3} = \\dfrac{1}{3}$.</p>",
-        "skill_tag": "Dạng 2.3",
-        "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-        "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 1,
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
-            }
-        ],
-        "cluster_key": "2.3|CL|phan_thuc_doan",
-        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-        "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
-    },
-    {
-        "id": 1212307,
-        "family_id": 1212307,
-        "is_master": true,
-        "variant_count": 3,
-        "material_id": 12123,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 203,
-        "topic_code": "2.3",
-        "chuyen_de_id": 2,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Tìm giá trị nhỏ nhất của hàm số $y = f\\left(x\\right) = \\dfrac{x^2 + 3}{x + 1}$ trên đoạn $\\left[-4; -2\\right]$.",
-        "options": [
-            "A. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -\\dfrac{19}{3}$.",
-            "B. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -8$.",
-            "C. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -6$.",
-            "D. $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -7$."
-        ],
-        "correct_option": 3,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[-4; -2\\right]$.</p><p>Ta có $f'\\left(x\\right) = \\dfrac{2x\\left(x + 1\\right) - \\left(x^2 + 3\\right)}{\\left(x + 1\\right)^2} = \\dfrac{x^2 + 2x - 3}{\\left(x + 1\\right)^2}$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow x^2 + 2x - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\notin \\left[-4; -2\\right]\\\\x = -3 \\in \\left[-4; -2\\right]\\end{array}\\right.$.</p><p>Tính các giá trị:</p><p>$f\\left(-4\\right) = \\dfrac{\\left(-4\\right)^2 + 3}{-4 + 1} = -\\dfrac{19}{3}$.</p><p>$f\\left(-3\\right) = \\dfrac{\\left(-3\\right)^2 + 3}{-3 + 1} = -6$.</p><p>$f\\left(-2\\right) = \\dfrac{\\left(-2\\right)^2 + 3}{-2 + 1} = -7$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất là $-7$.</p><p>Vậy $\\min\\limits_{\\left[-4; -2\\right]} f\\left(x\\right) = -7$.</p>",
-        "skill_tag": "Dạng 2.3",
-        "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
-        "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-        "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-        "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 11,
-            "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Với hàm phân thức dạng $\\frac{ax^2+bx+c}{dx+e}$ hoặc $x + c + \\frac{k}{x+d}$ liên tục trên đoạn $\\left[a; b\\right]$, dùng đạo hàm tìm điểm cực trị trong đoạn."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra điểm không xác định không thuộc $\\left[a; b\\right]$, tính $y'$ và giải $y'=0$ (hoặc biến đổi để dùng AM-GM nếu tìm GTNN với biểu thức dương)."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Khi giải $y'=0$ ra hai nghiệm, nhớ loại nghiệm nằm ngoài đoạn $\\left[a; b\\right]$ và thử lại dấu khi xét giá trị âm."
-            }
-        ],
-        "cluster_key": "2.3|CL|phan_thuc_doan",
-        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-        "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
-    },
-    {
-        "id": 1212308,
-        "family_id": 1212308,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12123,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 203,
-        "topic_code": "2.3",
-        "chuyen_de_id": 2,
-        "question_type": "multiple_choice",
-        "difficulty": "TH",
-        "question_text": "Cho hàm số $y=f\\left(x\\right)$ có đạo hàm $f'\\left(x\\right)=\\left(2x-1\\right)\\left(x+1\\right)$. Hàm số $y=f\\left(x\\right)$ có giá trị lớn nhất trên $\\left[-2;0\\right]$ bằng",
-        "options": [
-            "A. $f\\left(-2\\right)$.",
-            "B. $f\\left(-\\dfrac{1}{2}\\right)$.",
-            "C. $f\\left(0\\right)$.",
-            "D. $f\\left(-1\\right)$."
-        ],
-        "correct_option": 3,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}2x-1 = 0\\\\x+1 = 0\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{array}{l}x = \\dfrac{1}{2} \\notin \\left[-2;0\\right]\\\\x = -1 \\in \\left[-2;0\\right].\\end{array}\\right$.</p><p>Xét dấu $f'\\left(x\\right)$ trên đoạn $\\left[-2;0\\right]$: với $x \\in \\left[-2; -1\\right)$ thì $2x-1 < 0$ và $x+1 < 0$ nên $f'\\left(x\\right) > 0$ (hàm số đồng biến); với $x \\in \\left(-1; 0\\right]$ thì $2x-1 < 0$ và $x+1 > 0$ nên $f'\\left(x\\right) < 0$ (hàm số nghịch biến).</p><p>Do đó, hàm số đạt giá trị lớn nhất trên đoạn $\\left[-2;0\\right]$ tại $x = -1$.</p><p>Vậy $\\max\\limits_{\\left[-2;0\\right]} f\\left(x\\right) = f\\left(-1\\right)$.</p>",
-        "skill_tag": "Dạng 2.3",
-        "family_key": "2.3|CT|cho_dao_ham_doan__multiple_choice_TH",
-        "family_title": "GTLN/GTNN trên đoạn khi biết công thức f'(x)",
-        "family_description": "Lập bảng xét dấu f'(x) trên [a; b] để xác định chiều biến thiên mà không cần tìm f(x).",
-        "family_label": "GTLN/GTNN trên đoạn khi biết công thức f'(x)",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 13,
-            "family_title": "GTLN/GTNN trên đoạn khi biết công thức f'(x)",
-            "family_description": "Lập bảng xét dấu f'(x) trên [a; b] để xác định chiều biến thiên mà không cần tìm f(x).",
-            "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Khi đề bài chỉ cho công thức $f'\\left(x\\right)$ mà không cho $f\\left(x\\right)$, hãy xét dấu $f'\\left(x\\right)$ trên $\\left[a; b\\right]$ để lập chiều biến thiên."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Giải $f'\\left(x\\right)=0$, giữ các nghiệm thuộc $\\left(a; b\\right)$ và xét dấu $f'\\left(x\\right)$ trên từng khoảng con."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Nếu trên đoạn chỉ có 1 điểm đổi dấu từ $+$ sang $-$ thì hàm số đạt GTLN ngay tại điểm đó; không cần biết công thức tường minh của $f\\left(x\\right)$."
-            }
-        ],
-        "cluster_key": "2.3|CL|ly_thuyet_dao_ham",
-        "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)",
-        "cluster_description": "Nhận diện định nghĩa GTLN/GTNN hoặc suy luận từ công thức f'(x)."
-    },
-    {
-        "id": 1212309,
-        "family_id": 1212309,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12123,
-        "course_id": 1200,
-        "chapter_id": 1201,
-        "lesson_id": 1212,
-        "topic_id": 203,
-        "topic_code": "2.3",
-        "chuyen_de_id": 2,
-        "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Nếu hàm số $y=f\\left(x\\right)$ liên tục trên $\\mathbb{R}$ thỏa mãn $f\\left(x\\right) \\ge m, \\forall x \\in \\mathbb{R}$ và tồn tại $a \\in \\mathbb{R}$ sao cho $f\\left(a\\right) = m$ thì.",
-        "options": [
-            "A. Hàm số $y=f\\left(x\\right)$ đạt giá trị lớn nhất bằng $m$.",
-            "B. Hàm số $y=f\\left(x\\right)$ đạt giá trị cực tiểu bằng $m$.",
-            "C. Hàm số $y=f\\left(x\\right)$ đạt giá trị nhỏ nhất bằng $m$.",
-            "D. Hàm số $y=f\\left(x\\right)$ đạt giá trị cực đại bằng $m$."
-        ],
-        "correct_option": 2,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Theo định nghĩa giá trị lớn nhất, giá trị nhỏ nhất của hàm số, nếu $f\\left(x\\right) \\ge m$ với mọi $x \\in \\mathbb{R}$ và tồn tại $x = a$ sao cho $f\\left(a\\right) = m$ thì $m$ chính là giá trị nhỏ nhất của hàm số $f\\left(x\\right)$ trên $\\mathbb{R}$.</p>",
-        "skill_tag": "Dạng 2.3",
-        "family_key": "2.3|LT|dinh_nghia_gtln_gtnn__multiple_choice_NB",
-        "family_title": "Nhận diện định nghĩa GTLN và GTNN của hàm số",
-        "family_description": "Phân biệt điều kiện bất đẳng thức toàn cục kèm dấu bằng tồn tại với khái niệm cực trị.",
-        "family_label": "Nhận diện định nghĩa GTLN và GTNN của hàm số",
-        "source_type": "docx",
-        "source_metadata": {
-            "fileName": "6. Kiểm tra nhiều tính chất liên quan giá trị lớn nhất, nhỏ nhất_Phần 1 (Giải).docx",
-            "sourceQuestionNumber": 1,
-            "family_title": "Nhận diện định nghĩa GTLN và GTNN của hàm số",
-            "family_description": "Phân biệt điều kiện bất đẳng thức toàn cục kèm dấu bằng tồn tại với khái niệm cực trị.",
-            "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Đối chiếu trực tiếp định nghĩa GTLN và GTNN của hàm số trên tập $D$: gồm hai điều kiện đồng thời (bất đẳng thức trên toàn tập $D$ và có ít nhất một điểm đạt dấu bằng)."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "Kiểm tra chiều bất đẳng thức: $f\\left(x\\right) \\ge m$ với mọi $x \\in D$ gắn với GTNN, còn $f\\left(x\\right) \\le M$ với mọi $x \\in D$ gắn với GTLN."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Không nhầm lẫn giữa giá trị nhỏ nhất/lớn nhất (trên toàn tập) với giá trị cực tiểu/cực đại (chỉ có tính chất địa phương)."
-            }
-        ],
-        "cluster_key": "2.3|CL|ly_thuyet_dao_ham",
-        "cluster_title": "Lý thuyết định nghĩa & cho trước f'(x)",
-        "cluster_description": "Nhận diện định nghĩa GTLN/GTNN hoặc suy luận từ công thức f'(x)."
     }
 ];
 
     global.NHCH_DANG_2_3_VARIANTS = {
-    "1212301": [
+  "1212301": [
+    {
+      "id": 121230101,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right)=-2x^3+3x^2+1$ trên đoạn $\\left[-1;1\\right]$ bằng",
+      "options": [
+        "A. $7$.",
+        "B. $2$.",
+        "C. $6$.",
+        "D. $5$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right)=-6x^2+6x$.</p><p>$f'\\left(x\\right)=0 \\Leftrightarrow -6x^2+6x=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[-1;1\\right]\\\\x=1 \\in \\left[-1;1\\right].\\end{array}\\right$.</p><p>Ta có $f\\left(-1\\right)=6$; $f\\left(0\\right)=1$; $f\\left(1\\right)=2$.</p><p>Vậy $\\max\\limits_{\\left[-1;1\\right]}f\\left(x\\right)=f\\left(-1\\right)=6$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 5,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
         {
-            "id": 121230101,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right)=-2x^3+3x^2+1$ trên đoạn $\\left[-1;1\\right]$ bằng",
-            "options": [
-                "A. $7$.",
-                "B. $2$.",
-                "C. $6$.",
-                "D. $5$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right)=-6x^2+6x$.</p><p>$f'\\left(x\\right)=0 \\Leftrightarrow -6x^2+6x=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[-1;1\\right]\\\\x=1 \\in \\left[-1;1\\right].\\end{array}\\right$.</p><p>Ta có $f\\left(-1\\right)=6$; $f\\left(0\\right)=1$; $f\\left(1\\right)=2$.</p><p>Vậy $\\max\\limits_{\\left[-1;1\\right]}f\\left(x\\right)=f\\left(-1\\right)=6$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 5,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
         },
         {
-            "id": 121230102,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^3 - 30x$ trên đoạn $\\left[2; 19\\right]$ bằng",
-            "options": [
-                "A. $-52$.",
-                "B. $20\\sqrt{10}$.",
-                "C. $-63$.",
-                "D. $-20\\sqrt{10}$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right) = x^3 - 30x$ xác định và liên tục trên đoạn $\\left[2; 19\\right]$.</p><p>Ta có $f'\\left(x\\right) = 3x^2 - 30$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 30 = 0 \\Leftrightarrow x^2 = 10 \\Leftrightarrow \\left[\\begin{array}{l}x = \\sqrt{10} \\in \\left[2; 19\\right]\\\\x = -\\sqrt{10} \\notin \\left[2; 19\\right].\\end{array}\\right.$ Tính các giá trị: $f\\left(2\\right) = 2^3 - 30 \\cdot 2 = -52$; $f\\left(\\sqrt{10}\\right) = \\left(\\sqrt{10}\\right)^3 - 30\\sqrt{10} = -20\\sqrt{10}$; $f\\left(19\\right) = 19^3 - 30 \\cdot 19 = 6289$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất là $-20\\sqrt{10}$ (vì $-20\\sqrt{10} \\approx -63{,}24 < -52$ ).</p><p>Vậy $\\min\\limits_{\\left[2; 19\\right]} f\\left(x\\right) = -20\\sqrt{10}$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 12,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
         },
         {
-            "id": 121230103,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $y = x^3 - 3x + 5$ trên đoạn $\\left[2;4\\right]$ là",
-            "options": [
-                "A. $\\min\\limits_{\\left[2;4\\right]} y = 5$.",
-                "B. $\\min\\limits_{\\left[2;4\\right]} y = 0$.",
-                "C. $\\min\\limits_{\\left[2;4\\right]} y = 3$.",
-                "D. $\\min\\limits_{\\left[2;4\\right]} y = 7$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 3x^2 - 3$. $y' = 0 \\Leftrightarrow x^2 - 1 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\notin \\left[2;4\\right]\\\\x = -1 \\notin \\left[2;4\\right].\\end{array}\\right$.</p><p>Tính giá trị của hàm số tại các đầu mút: $y\\left(2\\right) = 2^3 - 3 \\cdot 2 + 5 = 7$, $y\\left(4\\right) = 4^3 - 3 \\cdot 4 + 5 = 57$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[2;4\\right]$ là $\\min\\limits_{\\left[2;4\\right]} y = 7$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 15,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230104,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 7x^2 + 11x - 2$ trên đoạn $\\left[0;3\\right]$ là",
-            "options": [
-                "A. $-5$.",
-                "B. $-2$.",
-                "C. $3$.",
-                "D. $5$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 7x^2 + 11x - 2$ trên đoạn $\\left[0;3\\right]$.</p><p>Ta có $y' = 3x^2 - 14x + 11$.</p><p>Cho $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;3\\right]\\\\x = \\dfrac{11}{3} \\notin \\left[0;3\\right].\\end{array}\\right$.</p><p>Tính các giá trị của hàm số tại các điểm:</p><p>$y\\left(0\\right) = -2$.</p><p>$y\\left(1\\right) = 3$.</p><p>$y\\left(3\\right) = -5$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[0;3\\right]$ là $\\max\\limits_{\\left[0;3\\right]} y = 3$ tại $x = 1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 17,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230105,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $y=x^3-3x+2$ trên đoạn $\\left[0;3\\right]$ bằng",
-            "options": [
-                "A. $2$.",
-                "B. $3$.",
-                "C. $20$.",
-                "D. $0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 3x + 2$ trên đoạn $\\left[0;3\\right]$.</p><p>$y' = 3x^2 - 3$.</p><p>$y' = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;3\\right]\\\\x = -1 \\notin \\left[0;3\\right].\\end{array}\\right$.</p><p>Ta có: $y\\left(0\\right) = 2$, $y\\left(1\\right) = 0$, $y\\left(3\\right) = 20$.</p><p>Vậy $\\max\\limits_{x \\in \\left[0;3\\right]} y = y\\left(3\\right) = 20$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 21,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230106,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = x^3 - 3x^2 - 9x + 10$ trên đoạn $\\left[-2;2\\right]$ bằng",
-            "options": [
-                "A. $-1$.",
-                "B. $-12$.",
-                "C. $15$.",
-                "D. $10$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = 3x^2 - 6x - 9$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 6x - 9 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = -1 \\in \\left[-2;2\\right]\\\\x = 3 \\notin \\left[-2;2\\right].\\end{array}\\right$.</p><p>Tính các giá trị: $f\\left(-2\\right) = 8$, $f\\left(-1\\right) = 15$, $f\\left(2\\right) = -12$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-2;2\\right]$ là $\\max\\limits_{\\left[-2;2\\right]} f\\left(x\\right) = 15$ khi $x = -1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 23,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230107,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^3 - 3x + 1$ trên đoạn $\\left[-2; 0\\right]$ bằng",
-            "options": [
-                "A. $1$.",
-                "B. $-2$.",
-                "C. $-1$.",
-                "D. $3$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có đạo hàm $f'\\left(x\\right) = 3x^2 - 3$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\notin \\left[-2; 0\\right]\\\\x = -1 \\in \\left[-2; 0\\right]\\end{array}\\right.$.</p><p>Tính các giá trị.</p><p>Tại $x = -2$, $f\\left(-2\\right) = \\left(-2\\right)^3 - 3\\left(-2\\right) + 1 = -1$.</p><p>Tại $x = -1$, $f\\left(-1\\right) = \\left(-1\\right)^3 - 3\\left(-1\\right) + 1 = 3$.</p><p>Tại $x = 0$, $f\\left(0\\right) = 0^3 - 3\\left(0\\right) + 1 = 1$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2; 0\\right]$ là $-1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 26,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230108,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $y=x^3-3x+4$ trên đoạn $\\left[0;2\\right]$ bằng",
-            "options": [
-                "A. $2$.",
-                "B. $-12$.",
-                "C. $4$.",
-                "D. $-6$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 3x^2 - 3$.</p><p>Cho $y' = 0 \\Leftrightarrow x = 1$ (nhận) hoặc $x = -1$ (loại).</p><p>Tính các giá trị: $y\\left(0\\right)=4$, $y\\left(1\\right)=2$, $y\\left(2\\right)=6$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0;2\\right]$ bằng $2$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 27,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230109,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 24x$ trên đoạn $\\left[-8;-2\\right]$ bằng",
-            "options": [
-                "A. $40$.",
-                "B. $32\\sqrt{2}$.",
-                "C. $46$.",
-                "D. $45$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có đạo hàm $y' = 3x^2 - 24$.</p><p>Cho $y' = 0 \\Leftrightarrow 3x^2 - 24 = 0 \\Leftrightarrow x = \\pm 2\\sqrt{2}$.</p><p>Trên đoạn $\\left[-8;-2\\right]$, ta nhận nghiệm $x = -2\\sqrt{2}$.</p><p>Ta có $y\\left(-8\\right) = -320$; $y\\left(-2\\sqrt{2}\\right) = 32\\sqrt{2}$; $y\\left(-2\\right) = 40$.</p><p>So sánh các giá trị, ta được $\\max\\limits_{\\left[-8;-2\\right]} y = 32\\sqrt{2}$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 31,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230110,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất $M$ của hàm số $y = x^3 + 3x^2 - 9x - 6$ trên đoạn $\\left[-1;2\\right]$ là",
-            "options": [
-                "A. $M=5$.",
-                "B. $M=7$.",
-                "C. $M=21$.",
-                "D. $M=-11$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $f\\left(x\\right) = x^3 + 3x^2 - 9x - 6$ trên đoạn $\\left[-1;2\\right]$.</p><p>Ta có $f'\\left(x\\right) = 3x^2 + 6x - 9$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 + 6x - 9 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x=1 \\in \\left[-1;2\\right]\\\\x=-3 \\notin \\left[-1;2\\right].\\end{array}\\right$.</p><p>Ta có:</p><p>$f\\left(-1\\right) = 5$.</p><p>$f\\left(1\\right) = -11$.</p><p>$f\\left(2\\right) = -4$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-1;2\\right]$ là $M=5$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 34,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230111,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = -x^3 - x + 2$ trên đoạn $\\left[-2;0\\right]$ bằng",
-            "options": [
-                "A. $2$.",
-                "B. $-2$.",
-                "C. $0$.",
-                "D. $-8$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đạo hàm $f'\\left(x\\right) = -3x^2 - 1 < 0$ với mọi $x \\in \\mathbb{R}$.</p><p>Suy ra hàm số $f\\left(x\\right)$ nghịch biến trên đoạn $\\left[-2; 0\\right]$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2; 0\\right]$ đạt được tại $x = 0$.</p><p>Vậy $\\min\\limits_{x \\in \\left[-2; 0\\right]} f\\left(x\\right) = f\\left(0\\right) = 2$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 39,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230112,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 3x$ trên đoạn $\\left[0;3\\right]$ bằng",
-            "options": [
-                "A. $2$.",
-                "B. $18$.",
-                "C. $-2$.",
-                "D. $0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 3x$ trên đoạn $\\left[0;3\\right]$.</p><p>Ta có đạo hàm: $y' = 3x^2 - 3$.</p><p>Cho $y' = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow x^2 = 1 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;3\\right]\\\\x = -1 \\notin \\left[0;3\\right].\\end{array}\\right$.</p><p>Tính giá trị của hàm số tại các điểm đầu mút và điểm cực trị:</p><p>$y\\left(0\\right) = 0^3 - 3\\cdot 0 = 0$.</p><p>$y\\left(1\\right) = 1^3 - 3\\cdot 1 = -2$.</p><p>$y\\left(3\\right) = 3^3 - 3\\cdot 3 = 27 - 9 = 18$.</p><p>So sánh các giá trị trên, ta thấy giá trị lớn nhất của hàm số trên đoạn $\\left[0;3\\right]$ là $18$ tại $x=3$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 42,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230113,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^3 + 3x - 6$ trên đoạn $\\left[1;3\\right]$ là",
-            "options": [
-                "A. $-2$.",
-                "B. $-39$.",
-                "C. $-6$.",
-                "D. $-10$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho liên tục trên đoạn $\\left[1;3\\right]$.</p><p>Đạo hàm $f'\\left(x\\right) = 3x^2 + 3 > 0, \\forall x \\in \\left[1;3\\right]$.</p><p>Suy ra hàm số $f\\left(x\\right)$ đồng biến trên đoạn $\\left[1;3\\right]$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[1;3\\right]$ đạt được tại $x=1$.</p><p>Ta có $\\min\\limits_{x\\in \\left[1;3\\right]} f\\left(x\\right) = f\\left(1\\right) = 1^3 + 3 \\cdot 1 - 6 = -2$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 43,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230114,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right)=x^3-3x+2$ trên đoạn $\\left[-3;3\\right]$ bằng",
-            "options": [
-                "A. $0$.",
-                "B. $-16$.",
-                "C. $4$.",
-                "D. $20$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right)=x^3-3x+2$ xác định và liên tục trên đoạn $\\left[-3;3\\right]$.</p><p>Ta có $f'\\left(x\\right) = 3x^2 - 3$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x=1 \\in \\left[-3;3\\right]\\\\x=-1 \\in \\left[-3;3\\right].\\end{array}\\right$.</p><p>Ta tính các giá trị:</p><p>$f\\left(-3\\right) = \\left(-3\\right)^3 - 3\\left(-3\\right) + 2 = -16$.</p><p>$f\\left(-1\\right) = \\left(-1\\right)^3 - 3\\left(-1\\right) + 2 = 4$.</p><p>$f\\left(1\\right) = 1^3 - 3\\left(1\\right) + 2 = 0$.</p><p>$f\\left(3\\right) = 3^3 - 3\\left(3\\right) + 2 = 20$.</p><p>So sánh các giá trị trên, ta được $\\min\\limits_{x \\in \\left[-3;3\\right]} f\\left(x\\right) = -16$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-3;3\\right]$ là $-16$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 44,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230115,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 3x + 1$ trên $\\left[-2;0\\right]$ là",
-            "options": [
-                "A. $1$.",
-                "B. $3$.",
-                "C. $-1$.",
-                "D. $2$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 3x^2 - 3$. Cho $y' = 0 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x=1 \\text{ (loai)}\\\\x=-1 \\text{ (nhan)}\\end{array} \\end{aligned}\\right.$.</p><p>Ta có $y\\left(-2\\right) = -1$, $y\\left(-1\\right) = 3$, $y\\left(0\\right) = 1$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-2;0\\right]$ bằng $3$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 45,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230116,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất $M$ của hàm số $y = \\dfrac{1}{3}x^3 - x^2 + x - \\dfrac{4}{3}$ trên đoạn $\\left[-1;1\\right]$ bằng",
-            "options": [
-                "A. $M = -\\dfrac{4}{3}$.",
-                "B. $M = -1$.",
-                "C. $M = -\\dfrac{11}{3}$.",
-                "D. $M = 1$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số trên là $D = \\mathbb{R}$.</p><p>Đạo hàm $y' = x^2 - 2x + 1 = \\left(x-1\\right)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$.</p><p>Do đó, hàm số đồng biến trên đoạn $\\left[-1;1\\right]$.</p><p>Giá trị lớn nhất của hàm số trên $\\left[-1;1\\right]$ đạt được tại $x = 1$.</p><p>Ta có $M = y\\left(1\\right) = \\dfrac{1}{3} - 1 + 1 - \\dfrac{4}{3} = -1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 48,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230117,
-            "family_id": 1212301,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $y=x^3-3x+2$ trên đoạn $\\left[0;2\\right]$ bằng",
-            "options": [
-                "A. $5$.",
-                "B. $0$.",
-                "C. $4$.",
-                "D. $2$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y'=3x^2-3$.</p><p>Xét $y'=0 \\Leftrightarrow 3x^2-3=0 \\Leftrightarrow \\left[\\begin{array}{l}x=1 \\in \\left[0;2\\right]\\\\x=-1 \\notin \\left[0;2\\right]\\end{array}\\right.$.</p><p>Ta có $y\\left(0\\right)=2$, $y\\left(1\\right)=0$, $y\\left(2\\right)=4$.</p><p>Vậy giá trị lớn nhất của hàm số trên $\\left[0;2\\right]$ bằng $4$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-            "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 1,
-                "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
-                "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
         }
-    ],
-    "1212302": [],
-    "1212303": [],
-    "1212304": [
+      ]
+    },
+    {
+      "id": 121230102,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^3 - 30x$ trên đoạn $\\left[2; 19\\right]$ bằng",
+      "options": [
+        "A. $-52$.",
+        "B. $20\\sqrt{10}$.",
+        "C. $-63$.",
+        "D. $-20\\sqrt{10}$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right) = x^3 - 30x$ xác định và liên tục trên đoạn $\\left[2; 19\\right]$.</p><p>Ta có $f'\\left(x\\right) = 3x^2 - 30$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 30 = 0 \\Leftrightarrow x^2 = 10 \\Leftrightarrow \\left[\\begin{array}{l}x = \\sqrt{10} \\in \\left[2; 19\\right]\\\\x = -\\sqrt{10} \\notin \\left[2; 19\\right].\\end{array}\\right.$ Tính các giá trị: $f\\left(2\\right) = 2^3 - 30 \\cdot 2 = -52$; $f\\left(\\sqrt{10}\\right) = \\left(\\sqrt{10}\\right)^3 - 30\\sqrt{10} = -20\\sqrt{10}$; $f\\left(19\\right) = 19^3 - 30 \\cdot 19 = 6289$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất là $-20\\sqrt{10}$ (vì $-20\\sqrt{10} \\approx -63{,}24 < -52$ ).</p><p>Vậy $\\min\\limits_{\\left[2; 19\\right]} f\\left(x\\right) = -20\\sqrt{10}$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 12,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
         {
-            "id": 121230401,
-            "family_id": 1212304,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right)=x^4-12x^2-4$ trên đoạn $\\left[0;9\\right]$ bằng",
-            "options": [
-                "A. $-39$.",
-                "B. $-4$.",
-                "C. $-40$.",
-                "D. $-36$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right)$ liên tục trên đoạn $\\left[0;9\\right]$.</p><p>Ta có $f'\\left(x\\right)=4x^3-24x$.</p><p>$f'\\left(x\\right)=0 \\Leftrightarrow 4x\\left(x^2-6\\right)=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[0;9\\right]\\\\x=\\sqrt{6} \\in \\left[0;9\\right]\\\\x=-\\sqrt{6} \\notin \\left[0;9\\right]\\end{array}\\right$.</p><p>Ta có $f\\left(0\\right)=-4$; $f\\left(\\sqrt{6}\\right)=\\left(\\sqrt{6}\\right)^4-12\\left(\\sqrt{6}\\right)^2-4 = 36-72-4 = -40$; $f\\left(9\\right)=9^4-12\\cdot 9^2-4=5585$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0;9\\right]$ là $\\min\\limits_{\\left[0;9\\right]} f\\left(x\\right) = -40$ khi $x=\\sqrt{6}$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-            "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 3,
-                "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-                "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
         },
         {
-            "id": 121230402,
-            "family_id": 1212304,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = x^4 - 2x^2 + 5$ trên đoạn $\\left[-2; 2\\right]$ là",
-            "options": [
-                "A. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 13$.",
-                "B. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 14$.",
-                "C. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = -4$.",
-                "D. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 23$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right) = x^4 - 2x^2 + 5$ xác định và liên tục trên đoạn $\\left[-2; 2\\right]$.</p><p>Ta có $f'\\left(x\\right) = 4x^3 - 4x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 4x^3 - 4x = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0 \\in \\left[-2; 2\\right]\\\\x = 1 \\in \\left[-2; 2\\right]\\\\x = -1 \\in \\left[-2; 2\\right].\\end{array}\\right$.</p><p>Tính các giá trị:</p><p>• $f\\left(-2\\right) = \\left(-2\\right)^4 - 2\\left(-2\\right)^2 + 5 = 13$.</p><p>• $f\\left(-1\\right) = \\left(-1\\right)^4 - 2\\left(-1\\right)^2 + 5 = 4$.</p><p>• $f\\left(0\\right) = 0^4 - 2 \\cdot 0^2 + 5 = 5$.</p><p>• $f\\left(1\\right) = 1^4 - 2 \\cdot 1^2 + 5 = 4$.</p><p>• $f\\left(2\\right) = 2^4 - 2 \\cdot 2^2 + 5 = 13$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-2; 2\\right]$ là $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 13$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-            "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 8,
-                "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-                "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
         },
         {
-            "id": 121230403,
-            "family_id": 1212304,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $y=x^4-2x^2+3$ trên đoạn $\\left[0;2\\right]$ bằng",
-            "options": [
-                "A. $3$.",
-                "B. $2$.",
-                "C. $-2$.",
-                "D. $4$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y=x^4-2x^2+3$ trên đoạn $\\left[0;2\\right]$.</p><p>Ta có $y' = 4x^3 - 4x$; $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[0;2\\right]\\\\x=1 \\in \\left[0;2\\right]\\\\x=-1 \\notin \\left[0;2\\right]\\end{array}\\right.$.</p><p>Tính các giá trị: $y\\left(0\\right)=3$; $y\\left(1\\right)=2$; $y\\left(2\\right)=11$.</p><p>Vậy $\\min\\limits_{\\left[0;2\\right]} y = 2$ khi $x=1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-            "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 14,
-                "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-                "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230404,
-            "family_id": 1212304,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^4 - 8x^2 + a, \\left(a \\in \\mathbb{R}\\right)$ trên đoạn $\\left[-1; 3\\right]$ bằng",
-            "options": [
-                "A. $-6$.",
-                "B. $a$.",
-                "C. $-16 + a$.",
-                "D. $9 + a$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đạo hàm $f'\\left(x\\right) = 4x^3 - 16x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 4x\\left(x^2 - 4\\right) = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0 \\in \\left[-1; 3\\right]\\\\x = 2 \\in \\left[-1; 3\\right]\\\\x = -2 \\notin \\left[-1; 3\\right].\\end{array}\\right$.</p><p>Ta tính các giá trị tại các điểm biên và điểm tới hạn: $f\\left(-1\\right) = 1 - 8 + a = a - 7$.</p><p>$f\\left(0\\right) = a$.</p><p>$f\\left(2\\right) = 16 - 32 + a = a - 16$.</p><p>$f\\left(3\\right) = 81 - 72 + a = a + 9$.</p><p>So sánh các giá trị, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1; 3\\right]$ là $a - 16$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-            "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 24,
-                "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-                "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230405,
-            "family_id": 1212304,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $y=x^4-2x^2-5$ trên đoạn $\\left[-2;3\\right]$ bằng",
-            "options": [
-                "A. $-5$.",
-                "B. $-51$.",
-                "C. $-1$.",
-                "D. $-6$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 4x^3-4x$.</p><p>Cho $y'=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[-2;3\\right]\\\\x=1 \\in \\left[-2;3\\right]\\\\x=-1 \\in \\left[-2;3\\right].\\end{array}\\right$.</p><p>Tính các giá trị:</p><p>$y\\left(-2\\right) = 3$.</p><p>$y\\left(-1\\right) = -6$.</p><p>$y\\left(0\\right) = -5$.</p><p>$y\\left(1\\right) = -6$.</p><p>$y\\left(3\\right) = 58$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2;3\\right]$ là $-6$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-            "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 35,
-                "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-                "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
-        },
-        {
-            "id": 121230406,
-            "family_id": 1212304,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = -x^4 + 12x^2 + 1$ trên đoạn $\\left[-1;2\\right]$ bằng",
-            "options": [
-                "A. $37$.",
-                "B. $1$.",
-                "C. $12$.",
-                "D. $33$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho liên tục trên đoạn $\\left[-1;2\\right]$.</p><p>Ta có $f'\\left(x\\right) = -4x^3 + 24x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow -4x\\left(x^2 - 6\\right) = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0 \\in \\left[-1;2\\right]\\\\x = \\sqrt{6} \\notin \\left[-1;2\\right]\\\\x = -\\sqrt{6} \\notin \\left[-1;2\\right]\\end{array}\\right.$.</p><p>Tính các giá trị của hàm số tại các điểm đầu mút và điểm tới hạn:</p><p>$f\\left(-1\\right) = -\\left(-1\\right)^4 + 12\\left(-1\\right)^2 + 1 = 12$.</p><p>$f\\left(0\\right) = 1$.</p><p>$f\\left(2\\right) = -2^4 + 12 \\cdot 2^2 + 1 = 33$.</p><p>Vậy $\\max\\limits_{x \\in \\left[-1;2\\right]} f\\left(x\\right) = f\\left(2\\right) = 33$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-            "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 41,
-                "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
-                "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
-                "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|da_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
-            "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
         }
-    ],
-    "1212305": [],
-    "1212306": [
+      ]
+    },
+    {
+      "id": 121230103,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $y = x^3 - 3x + 5$ trên đoạn $\\left[2;4\\right]$ là",
+      "options": [
+        "A. $\\min\\limits_{\\left[2;4\\right]} y = 5$.",
+        "B. $\\min\\limits_{\\left[2;4\\right]} y = 0$.",
+        "C. $\\min\\limits_{\\left[2;4\\right]} y = 3$.",
+        "D. $\\min\\limits_{\\left[2;4\\right]} y = 7$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 3x^2 - 3$. $y' = 0 \\Leftrightarrow x^2 - 1 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\notin \\left[2;4\\right]\\\\x = -1 \\notin \\left[2;4\\right].\\end{array}\\right$.</p><p>Tính giá trị của hàm số tại các đầu mút: $y\\left(2\\right) = 2^3 - 3 \\cdot 2 + 5 = 7$, $y\\left(4\\right) = 4^3 - 3 \\cdot 4 + 5 = 57$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[2;4\\right]$ là $\\min\\limits_{\\left[2;4\\right]} y = 7$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 15,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
         {
-            "id": 121230601,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = \\dfrac{3x + 7}{x + 1}$. Giá trị lớn nhất của hàm số đã cho trên đoạn $\\left[0; 3\\right]$ bằng",
-            "options": [
-                "A. $4$.",
-                "B. $3$.",
-                "C. $7$.",
-                "D. $0$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $y = \\dfrac{3x + 7}{x + 1}$ xác định và liên tục trên đoạn $\\left[0; 3\\right]$.</p><p>Ta có đạo hàm $y' = \\dfrac{3 \\cdot 1 - 7 \\cdot 1}{\\left(x + 1\\right)^2} = \\dfrac{-4}{\\left(x + 1\\right)^2} < 0$ với mọi $x \\in \\left[0; 3\\right]$.</p><p>Do đó, hàm số nghịch biến trên đoạn $\\left[0; 3\\right]$.</p><p>Suy ra giá trị lớn nhất của hàm số trên đoạn $\\left[0; 3\\right]$ đạt được tại $x = 0$.</p><p>Ta có $\\max\\limits_{\\left[0; 3\\right]} y = y\\left(0\\right) = \\dfrac{3 \\cdot 0 + 7}{0 + 1} = 7$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 7,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
         },
         {
-            "id": 121230602,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = \\dfrac{2x+3}{x-1}$ trên đoạn $\\left[2;5\\right]$ bằng",
-            "options": [
-                "A. $5$.",
-                "B. $\\dfrac{13}{4}$.",
-                "C. $2$.",
-                "D. $7$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[2;5\\right]$.</p><p>Ta có $f'\\left(x\\right) = \\dfrac{2 \\cdot \\left(-1\\right) - 3 \\cdot 1}{\\left(x-1\\right)^2} = \\dfrac{-5}{\\left(x-1\\right)^2} < 0$, $\\forall x \\in \\left[2;5\\right]$.</p><p>Do đó, hàm số $f\\left(x\\right)$ nghịch biến trên đoạn $\\left[2;5\\right]$.</p><p>Suy ra giá trị lớn nhất của hàm số trên đoạn $\\left[2;5\\right]$ là $\\max\\limits_{x \\in \\left[2;5\\right]} f\\left(x\\right) = f\\left(2\\right) = \\dfrac{2 \\cdot 2 + 3}{2 - 1} = 7$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 9,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
         },
         {
-            "id": 121230603,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Giá trị lớn nhất của hàm số $y = \\dfrac{3x + 2}{x + 1}$ trên đoạn $\\left[0; 2\\right]$ bằng",
-            "options": [
-                "A. $\\dfrac{10}{3}$.",
-                "B. $\\dfrac{8}{3}$.",
-                "C. $3$.",
-                "D. $2$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-1\\}$.</p><p>Hàm số liên tục và xác định trên đoạn $\\left[0; 2\\right]$.</p><p>Đạo hàm $y' = \\dfrac{3 \\cdot 1 - 2 \\cdot 1}{\\left(x + 1\\right)^2} = \\dfrac{1}{\\left(x + 1\\right)^2} > 0, \\forall x \\in \\left[0; 2\\right]$.</p><p>Do đó, hàm số đồng biến trên đoạn $\\left[0; 2\\right]$.</p><p>Giá trị lớn nhất của hàm số trên đoạn $\\left[0; 2\\right]$ đạt được tại $x = 2$.</p><p>Vậy $\\max\\limits_{\\left[0; 2\\right]} y = y\\left(2\\right) = \\dfrac{3 \\cdot 2 + 2}{2 + 1} = \\dfrac{8}{3}$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 10,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
-        },
-        {
-            "id": 121230604,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Tìm giá trị lớn nhất của hàm số $y=\\dfrac{2x+3}{x-1}$ trên đoạn $\\left[2;4\\right]$.",
-            "options": [
-                "A. $8$.",
-                "B. $\\dfrac{9}{2}$.",
-                "C. $7$.",
-                "D. $\\dfrac{11}{3}$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = \\dfrac{-5}{\\left(x-1\\right)^2} < 0$, với mọi $x \\in \\left[2;4\\right]$.</p><p>Hàm số nghịch biến trên đoạn $\\left[2;4\\right]$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[2;4\\right]$ là $y\\left(2\\right) = \\dfrac{2\\left(2\\right)+3}{2-1} = 7$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 16,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
-        },
-        {
-            "id": 121230605,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Tìm giá trị lớn nhất của hàm số $y = \\dfrac{2x-1}{x+1}$ trên đoạn $\\left[1; 2\\right]$.",
-            "options": [
-                "A. $\\max\\limits_{\\left[1; 2\\right]} y = \\dfrac{1}{2}$.",
-                "B. $\\max\\limits_{\\left[1; 2\\right]} y = -\\dfrac{1}{2}$.",
-                "C. $\\max\\limits_{\\left[1; 2\\right]} y = -\\dfrac{1}{3}$.",
-                "D. $\\max\\limits_{\\left[1; 2\\right]} y = 1$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-1\\}$.</p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[1; 2\\right]$.</p><p>Ta có đạo hàm $y' = \\dfrac{2 \\cdot 1 - \\left(-1\\right) \\cdot 1}{\\left(x+1\\right)^2} = \\dfrac{3}{\\left(x+1\\right)^2} > 0, \\, \\forall x \\in \\left[1; 2\\right]$.</p><p>Suy ra hàm số đồng biến trên đoạn $\\left[1; 2\\right]$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[1; 2\\right]$ đạt được tại $x = 2$.</p><p>Vậy $\\max\\limits_{\\left[1; 2\\right]} y = y\\left(2\\right) = \\dfrac{2 \\cdot 2 - 1}{2 + 1} = 1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 20,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
-        },
-        {
-            "id": 121230606,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Xét hàm số $y=\\dfrac{x-1}{2x+1}$ trên $\\left[0;1\\right]$. Khẳng định nào sau đây đúng?",
-            "options": [
-                "A. $\\max\\limits_{\\left[0;1\\right]} y = 0$.",
-                "B. $\\min\\limits_{\\left[0;1\\right]} y = -\\dfrac{1}{2}$.",
-                "C. $\\min\\limits_{\\left[0;1\\right]} y = \\dfrac{1}{2}$.",
-                "D. $\\max\\limits_{\\left[0;1\\right]} y = 1$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $y=\\dfrac{x-1}{2x+1}$ có tập xác định là $D = \\mathbb{R} \\setminus \\left\\{-\\dfrac{1}{2}\\right\\}$, liên tục trên đoạn $\\left[0;1\\right]$.</p><p>Ta có $y' = \\dfrac{1 \\cdot 1 - \\left(-1\\right) \\cdot 2}{\\left(2x+1\\right)^2} = \\dfrac{3}{\\left(2x+1\\right)^2} > 0, \\forall x \\in \\left[0;1\\right]$.</p><p>Do đó hàm số đồng biến trên đoạn $\\left[0;1\\right]$.</p><p>Suy ra $\\max\\limits_{\\left[0;1\\right]} y = y\\left(1\\right) = \\dfrac{1-1}{2\\left(1\\right)+1} = 0$.</p><p>Và $\\min\\limits_{\\left[0;1\\right]} y = y\\left(0\\right) = \\dfrac{0-1}{2\\left(0\\right)+1} = -1$.</p><p>Vậy khẳng định đúng là $\\max\\limits_{\\left[0;1\\right]} y = 0$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 25,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
-        },
-        {
-            "id": 121230607,
-            "family_id": 1212306,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Giá trị lớn nhất của hàm số $y = \\dfrac{2x+3}{x-2}$ trên đoạn $\\left[-1;1\\right]$ bằng",
-            "options": [
-                "A. $1$.",
-                "B. $-\\dfrac{5}{3}$.",
-                "C. $-\\dfrac{1}{3}$.",
-                "D. $-1$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $y = \\dfrac{2x+3}{x-2}$ xác định và liên tục trên đoạn $\\left[-1;1\\right]$.</p><p>Đạo hàm $y' = \\dfrac{2 \\cdot \\left(-2\\right) - 1 \\cdot 3}{\\left(x-2\\right)^2} = \\dfrac{-7}{\\left(x-2\\right)^2} < 0, \\forall x \\in \\left[-1;1\\right]$.</p><p>Do đó, hàm số nghịch biến trên đoạn $\\left[-1;1\\right]$.</p><p>Giá trị lớn nhất của hàm số trên đoạn $\\left[-1;1\\right]$ là $\\max\\limits_{x \\in \\left[-1;1\\right]} y = y\\left(-1\\right) = -\\dfrac{1}{3}$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 30,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
-                "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
         }
-    ],
-    "1212307": [
+      ]
+    },
+    {
+      "id": 121230104,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 7x^2 + 11x - 2$ trên đoạn $\\left[0;3\\right]$ là",
+      "options": [
+        "A. $-5$.",
+        "B. $-2$.",
+        "C. $3$.",
+        "D. $5$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 7x^2 + 11x - 2$ trên đoạn $\\left[0;3\\right]$.</p><p>Ta có $y' = 3x^2 - 14x + 11$.</p><p>Cho $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;3\\right]\\\\x = \\dfrac{11}{3} \\notin \\left[0;3\\right].\\end{array}\\right$.</p><p>Tính các giá trị của hàm số tại các điểm:</p><p>$y\\left(0\\right) = -2$.</p><p>$y\\left(1\\right) = 3$.</p><p>$y\\left(3\\right) = -5$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[0;3\\right]$ là $\\max\\limits_{\\left[0;3\\right]} y = 3$ tại $x = 1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 17,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
         {
-            "id": 121230701,
-            "family_id": 1212307,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Tích của giá trị nhỏ nhất và giá trị lớn nhất của hàm số $y=x+\\dfrac{4}{x}$ trên đoạn $\\left[1;3\\right]$ bằng",
-            "options": [
-                "A. $6$.",
-                "B. $\\dfrac{52}{3}$.",
-                "C. $\\dfrac{65}{3}$.",
-                "D. $20$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = f\\left(x\\right) = x + \\dfrac{4}{x}$ trên đoạn $\\left[1;3\\right]$.</p><p>Ta có $y' = 1 - \\dfrac{4}{x^2} = \\dfrac{x^2-4}{x^2}$.</p><p>$y' = 0 \\Leftrightarrow x^2 - 4 = 0 \\Leftrightarrow x = \\pm 2$.</p><p>Trên đoạn $\\left[1;3\\right]$, ta có $x=2$ thỏa mãn.</p><p>Ta có: $f\\left(1\\right) = 5$; $f\\left(2\\right) = 4$; $f\\left(3\\right) = 3 + \\dfrac{4}{3} = \\dfrac{13}{3}$.</p><p>Do đó $\\max\\limits_{\\left[1;3\\right]} f\\left(x\\right) = f\\left(1\\right) = 5$ và $\\min\\limits_{\\left[1;3\\right]} f\\left(x\\right) = f\\left(2\\right) = 4$.</p><p>Tích của chúng là $5 \\cdot 4 = 20$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 22,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-                "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
         },
         {
-            "id": 121230702,
-            "family_id": 1212307,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $y = x - 3 + \\dfrac{9}{x+2}$ trên đoạn $\\left[-1; 3\\right]$ bằng",
-            "options": [
-                "A. $0$.",
-                "B. $5$.",
-                "C. $1$.",
-                "D. $\\dfrac{9}{5}$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[-1; 3\\right]$.</p><p>Ta có $y' = 1 - \\dfrac{9}{\\left(x+2\\right)^2}$.</p><p>Cho $y' = 0 \\Leftrightarrow \\dfrac{9}{\\left(x+2\\right)^2} = 1 \\Leftrightarrow \\left(x+2\\right)^2 = 9 \\Leftrightarrow \\left\\left[\\begin{aligned} \\begin{array}{l}x+2 = 3\\\\x+2 = -3\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[-1; 3\\right]\\\\x = -5 \\notin \\left[-1; 3\\right].\\end{array}\\right$.</p><p>Tính các giá trị của hàm số tại các điểm đầu mút và điểm tới hạn:</p><p>• $y\\left(-1\\right) = -1 - 3 + \\dfrac{9}{-1+2} = 5$.</p><p>• $y\\left(1\\right) = 1 - 3 + \\dfrac{9}{1+2} = 1$.</p><p>• $y\\left(3\\right) = 3 - 3 + \\dfrac{9}{3+2} = \\dfrac{9}{5} = 1{,}8$.</p><p>So sánh các giá trị trên, ta được $\\min\\limits_{\\left[-1; 3\\right]} y = 1$ tại $x = 1$.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 33,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-                "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
         },
         {
-            "id": 121230703,
-            "family_id": 1212307,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12123,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 203,
-            "topic_code": "2.3",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x + 1 + \\dfrac{4}{x - 1}$ trên đoạn $\\left[2; 30\\right]$ bằng",
-            "options": [
-                "A. 6.",
-                "B. 8.",
-                "C. 7.",
-                "D. 4."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có thể viết lại hàm số dưới dạng: $f\\left(x\\right) = x - 1 + \\dfrac{4}{x - 1} + 2$.</p><p>Với $x \\in \\left[2; 30\\right]$, ta luôn có $x - 1 > 0$.</p><p>Áp dụng bất đẳng thức AM-GM cho hai số dương $x - 1$ và $\\dfrac{4}{x - 1}$, ta được:</p><p>$x - 1 + \\dfrac{4}{x - 1} \\ge 2\\sqrt{\\left(x-1\\right)\\cdot\\dfrac{4}{x-1}} = 4$.</p><p>Suy ra $f\\left(x\\right) \\ge 4 + 2 = 6$.</p><p>Dấu \" =\" xảy ra khi và chỉ khi $x - 1 = \\dfrac{4}{x - 1} \\Leftrightarrow \\left(x-1\\right)^2 = 4 \\Leftrightarrow x - 1 = 2$ (do $x - 1 > 0$ ).</p><p>Tương đương với $x = 3$. Giá trị $x = 3$ thuộc đoạn $\\left[2; 30\\right]$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[2; 30\\right]$ bằng 6.</p>",
-            "skill_tag": "Dạng 2.3",
-            "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
-            "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-            "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 49,
-                "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
-                "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
-                "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
-            },
-            "cluster_key": "2.3|CL|phan_thuc_doan",
-            "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
-            "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b]."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
         }
-    ],
-    "1212308": [],
-    "1212309": []
+      ]
+    },
+    {
+      "id": 121230105,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $y=x^3-3x+2$ trên đoạn $\\left[0;3\\right]$ bằng",
+      "options": [
+        "A. $2$.",
+        "B. $3$.",
+        "C. $20$.",
+        "D. $0$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 3x + 2$ trên đoạn $\\left[0;3\\right]$.</p><p>$y' = 3x^2 - 3$.</p><p>$y' = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;3\\right]\\\\x = -1 \\notin \\left[0;3\\right].\\end{array}\\right$.</p><p>Ta có: $y\\left(0\\right) = 2$, $y\\left(1\\right) = 0$, $y\\left(3\\right) = 20$.</p><p>Vậy $\\max\\limits_{x \\in \\left[0;3\\right]} y = y\\left(3\\right) = 20$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 21,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230106,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = x^3 - 3x^2 - 9x + 10$ trên đoạn $\\left[-2;2\\right]$ bằng",
+      "options": [
+        "A. $-1$.",
+        "B. $-12$.",
+        "C. $15$.",
+        "D. $10$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $f'\\left(x\\right) = 3x^2 - 6x - 9$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 6x - 9 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = -1 \\in \\left[-2;2\\right]\\\\x = 3 \\notin \\left[-2;2\\right].\\end{array}\\right$.</p><p>Tính các giá trị: $f\\left(-2\\right) = 8$, $f\\left(-1\\right) = 15$, $f\\left(2\\right) = -12$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-2;2\\right]$ là $\\max\\limits_{\\left[-2;2\\right]} f\\left(x\\right) = 15$ khi $x = -1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 23,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230107,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^3 - 3x + 1$ trên đoạn $\\left[-2; 0\\right]$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $-2$.",
+        "C. $-1$.",
+        "D. $3$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có đạo hàm $f'\\left(x\\right) = 3x^2 - 3$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\notin \\left[-2; 0\\right]\\\\x = -1 \\in \\left[-2; 0\\right]\\end{array}\\right.$.</p><p>Tính các giá trị.</p><p>Tại $x = -2$, $f\\left(-2\\right) = \\left(-2\\right)^3 - 3\\left(-2\\right) + 1 = -1$.</p><p>Tại $x = -1$, $f\\left(-1\\right) = \\left(-1\\right)^3 - 3\\left(-1\\right) + 1 = 3$.</p><p>Tại $x = 0$, $f\\left(0\\right) = 0^3 - 3\\left(0\\right) + 1 = 1$.</p><p>So sánh các giá trị trên, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2; 0\\right]$ là $-1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 26,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230108,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $y=x^3-3x+4$ trên đoạn $\\left[0;2\\right]$ bằng",
+      "options": [
+        "A. $2$.",
+        "B. $-12$.",
+        "C. $4$.",
+        "D. $-6$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 3x^2 - 3$.</p><p>Cho $y' = 0 \\Leftrightarrow x = 1$ (nhận) hoặc $x = -1$ (loại).</p><p>Tính các giá trị: $y\\left(0\\right)=4$, $y\\left(1\\right)=2$, $y\\left(2\\right)=6$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0;2\\right]$ bằng $2$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 27,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230109,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 24x$ trên đoạn $\\left[-8;-2\\right]$ bằng",
+      "options": [
+        "A. $40$.",
+        "B. $32\\sqrt{2}$.",
+        "C. $46$.",
+        "D. $45$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có đạo hàm $y' = 3x^2 - 24$.</p><p>Cho $y' = 0 \\Leftrightarrow 3x^2 - 24 = 0 \\Leftrightarrow x = \\pm 2\\sqrt{2}$.</p><p>Trên đoạn $\\left[-8;-2\\right]$, ta nhận nghiệm $x = -2\\sqrt{2}$.</p><p>Ta có $y\\left(-8\\right) = -320$; $y\\left(-2\\sqrt{2}\\right) = 32\\sqrt{2}$; $y\\left(-2\\right) = 40$.</p><p>So sánh các giá trị, ta được $\\max\\limits_{\\left[-8;-2\\right]} y = 32\\sqrt{2}$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 31,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230110,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất $M$ của hàm số $y = x^3 + 3x^2 - 9x - 6$ trên đoạn $\\left[-1;2\\right]$ là",
+      "options": [
+        "A. $M=5$.",
+        "B. $M=7$.",
+        "C. $M=21$.",
+        "D. $M=-11$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $f\\left(x\\right) = x^3 + 3x^2 - 9x - 6$ trên đoạn $\\left[-1;2\\right]$.</p><p>Ta có $f'\\left(x\\right) = 3x^2 + 6x - 9$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 + 6x - 9 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x=1 \\in \\left[-1;2\\right]\\\\x=-3 \\notin \\left[-1;2\\right].\\end{array}\\right$.</p><p>Ta có:</p><p>$f\\left(-1\\right) = 5$.</p><p>$f\\left(1\\right) = -11$.</p><p>$f\\left(2\\right) = -4$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-1;2\\right]$ là $M=5$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 34,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230111,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = -x^3 - x + 2$ trên đoạn $\\left[-2;0\\right]$ bằng",
+      "options": [
+        "A. $2$.",
+        "B. $-2$.",
+        "C. $0$.",
+        "D. $-8$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đạo hàm $f'\\left(x\\right) = -3x^2 - 1 < 0$ với mọi $x \\in \\mathbb{R}$.</p><p>Suy ra hàm số $f\\left(x\\right)$ nghịch biến trên đoạn $\\left[-2; 0\\right]$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2; 0\\right]$ đạt được tại $x = 0$.</p><p>Vậy $\\min\\limits_{x \\in \\left[-2; 0\\right]} f\\left(x\\right) = f\\left(0\\right) = 2$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 39,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230112,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 3x$ trên đoạn $\\left[0;3\\right]$ bằng",
+      "options": [
+        "A. $2$.",
+        "B. $18$.",
+        "C. $-2$.",
+        "D. $0$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = x^3 - 3x$ trên đoạn $\\left[0;3\\right]$.</p><p>Ta có đạo hàm: $y' = 3x^2 - 3$.</p><p>Cho $y' = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow x^2 = 1 \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[0;3\\right]\\\\x = -1 \\notin \\left[0;3\\right].\\end{array}\\right$.</p><p>Tính giá trị của hàm số tại các điểm đầu mút và điểm cực trị:</p><p>$y\\left(0\\right) = 0^3 - 3\\cdot 0 = 0$.</p><p>$y\\left(1\\right) = 1^3 - 3\\cdot 1 = -2$.</p><p>$y\\left(3\\right) = 3^3 - 3\\cdot 3 = 27 - 9 = 18$.</p><p>So sánh các giá trị trên, ta thấy giá trị lớn nhất của hàm số trên đoạn $\\left[0;3\\right]$ là $18$ tại $x=3$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 42,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230113,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^3 + 3x - 6$ trên đoạn $\\left[1;3\\right]$ là",
+      "options": [
+        "A. $-2$.",
+        "B. $-39$.",
+        "C. $-6$.",
+        "D. $-10$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho liên tục trên đoạn $\\left[1;3\\right]$.</p><p>Đạo hàm $f'\\left(x\\right) = 3x^2 + 3 > 0, \\forall x \\in \\left[1;3\\right]$.</p><p>Suy ra hàm số $f\\left(x\\right)$ đồng biến trên đoạn $\\left[1;3\\right]$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[1;3\\right]$ đạt được tại $x=1$.</p><p>Ta có $\\min\\limits_{x\\in \\left[1;3\\right]} f\\left(x\\right) = f\\left(1\\right) = 1^3 + 3 \\cdot 1 - 6 = -2$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 43,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230114,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right)=x^3-3x+2$ trên đoạn $\\left[-3;3\\right]$ bằng",
+      "options": [
+        "A. $0$.",
+        "B. $-16$.",
+        "C. $4$.",
+        "D. $20$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right)=x^3-3x+2$ xác định và liên tục trên đoạn $\\left[-3;3\\right]$.</p><p>Ta có $f'\\left(x\\right) = 3x^2 - 3$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 3x^2 - 3 = 0 \\Leftrightarrow \\left[\\begin{array}{l}x=1 \\in \\left[-3;3\\right]\\\\x=-1 \\in \\left[-3;3\\right].\\end{array}\\right$.</p><p>Ta tính các giá trị:</p><p>$f\\left(-3\\right) = \\left(-3\\right)^3 - 3\\left(-3\\right) + 2 = -16$.</p><p>$f\\left(-1\\right) = \\left(-1\\right)^3 - 3\\left(-1\\right) + 2 = 4$.</p><p>$f\\left(1\\right) = 1^3 - 3\\left(1\\right) + 2 = 0$.</p><p>$f\\left(3\\right) = 3^3 - 3\\left(3\\right) + 2 = 20$.</p><p>So sánh các giá trị trên, ta được $\\min\\limits_{x \\in \\left[-3;3\\right]} f\\left(x\\right) = -16$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-3;3\\right]$ là $-16$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 44,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230115,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $y = x^3 - 3x + 1$ trên $\\left[-2;0\\right]$ là",
+      "options": [
+        "A. $1$.",
+        "B. $3$.",
+        "C. $-1$.",
+        "D. $2$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 3x^2 - 3$. Cho $y' = 0 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x=1 \\text{ (loai)}\\\\x=-1 \\text{ (nhan)}\\end{array} \\end{aligned}\\right.$.</p><p>Ta có $y\\left(-2\\right) = -1$, $y\\left(-1\\right) = 3$, $y\\left(0\\right) = 1$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-2;0\\right]$ bằng $3$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 45,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230116,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất $M$ của hàm số $y = \\dfrac{1}{3}x^3 - x^2 + x - \\dfrac{4}{3}$ trên đoạn $\\left[-1;1\\right]$ bằng",
+      "options": [
+        "A. $M = -\\dfrac{4}{3}$.",
+        "B. $M = -1$.",
+        "C. $M = -\\dfrac{11}{3}$.",
+        "D. $M = 1$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số trên là $D = \\mathbb{R}$.</p><p>Đạo hàm $y' = x^2 - 2x + 1 = \\left(x-1\\right)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$.</p><p>Do đó, hàm số đồng biến trên đoạn $\\left[-1;1\\right]$.</p><p>Giá trị lớn nhất của hàm số trên $\\left[-1;1\\right]$ đạt được tại $x = 1$.</p><p>Ta có $M = y\\left(1\\right) = \\dfrac{1}{3} - 1 + 1 - \\dfrac{4}{3} = -1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 48,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    },
+    {
+      "id": 121230117,
+      "family_id": 1212301,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $y=x^3-3x+2$ trên đoạn $\\left[0;2\\right]$ bằng",
+      "options": [
+        "A. $5$.",
+        "B. $0$.",
+        "C. $4$.",
+        "D. $2$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y'=3x^2-3$.</p><p>Xét $y'=0 \\Leftrightarrow 3x^2-3=0 \\Leftrightarrow \\left[\\begin{array}{l}x=1 \\in \\left[0;2\\right]\\\\x=-1 \\notin \\left[0;2\\right]\\end{array}\\right.$.</p><p>Ta có $y\\left(0\\right)=2$, $y\\left(1\\right)=0$, $y\\left(2\\right)=4$.</p><p>Vậy giá trị lớn nhất của hàm số trên $\\left[0;2\\right]$ bằng $4$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac3_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+      "family_label": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 2 (Giải).docx",
+        "sourceQuestionNumber": 1,
+        "family_title": "GTLN/GTNN hàm bậc ba trên đoạn [a; b]",
+        "family_description": "Tìm nghiệm f'(x)=0 thuộc [a; b], tính giá trị tại hai đầu mút và điểm tới hạn.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm đa thức bậc ba liên tục trên đoạn $\\left[a; b\\right]$ nên luôn đạt GTLN và GTNN trên đoạn đó theo quy trình tính đạo hàm và so sánh giá trị."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $y' = f'\\left(x\\right)$ và giải phương trình $f'\\left(x\\right) = 0$. Chỉ giữ lại các nghiệm $x_i \\in \\left(a; b\\right)$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Loại bỏ ngay các nghiệm của $f'\\left(x\\right)=0$ nằm ngoài đoạn $\\left[a; b\\right]$, sau đó tính đủ $f\\left(a\\right)$, $f\\left(b\\right)$ và $f\\left(x_i\\right)$ trước khi so sánh."
+        }
+      ]
+    }
+  ],
+  "1212302": [],
+  "1212303": [],
+  "1212304": [
+    {
+      "id": 121230401,
+      "family_id": 1212304,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right)=x^4-12x^2-4$ trên đoạn $\\left[0;9\\right]$ bằng",
+      "options": [
+        "A. $-39$.",
+        "B. $-4$.",
+        "C. $-40$.",
+        "D. $-36$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right)$ liên tục trên đoạn $\\left[0;9\\right]$.</p><p>Ta có $f'\\left(x\\right)=4x^3-24x$.</p><p>$f'\\left(x\\right)=0 \\Leftrightarrow 4x\\left(x^2-6\\right)=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[0;9\\right]\\\\x=\\sqrt{6} \\in \\left[0;9\\right]\\\\x=-\\sqrt{6} \\notin \\left[0;9\\right]\\end{array}\\right$.</p><p>Ta có $f\\left(0\\right)=-4$; $f\\left(\\sqrt{6}\\right)=\\left(\\sqrt{6}\\right)^4-12\\left(\\sqrt{6}\\right)^2-4 = 36-72-4 = -40$; $f\\left(9\\right)=9^4-12\\cdot 9^2-4=5585$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[0;9\\right]$ là $\\min\\limits_{\\left[0;9\\right]} f\\left(x\\right) = -40$ khi $x=\\sqrt{6}$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+      "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 3,
+        "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+        "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm bậc bốn liên tục trên mọi đoạn $\\left[a; b\\right]$; cần tìm đủ các điểm tới hạn nằm trong $\\left(a; b\\right)$ trước khi so sánh."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $f'\\left(x\\right)$ (dạng bậc ba, thường đặt nhân tử chung $x$ hoặc nhẩm nghiệm), giải $f'\\left(x\\right)=0$ và lọc nghiệm thuộc $\\left[a; b\\right]$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
+        }
+      ]
+    },
+    {
+      "id": 121230402,
+      "family_id": 1212304,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = x^4 - 2x^2 + 5$ trên đoạn $\\left[-2; 2\\right]$ là",
+      "options": [
+        "A. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 13$.",
+        "B. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 14$.",
+        "C. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = -4$.",
+        "D. $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 23$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $f\\left(x\\right) = x^4 - 2x^2 + 5$ xác định và liên tục trên đoạn $\\left[-2; 2\\right]$.</p><p>Ta có $f'\\left(x\\right) = 4x^3 - 4x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 4x^3 - 4x = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0 \\in \\left[-2; 2\\right]\\\\x = 1 \\in \\left[-2; 2\\right]\\\\x = -1 \\in \\left[-2; 2\\right].\\end{array}\\right$.</p><p>Tính các giá trị:</p><p>• $f\\left(-2\\right) = \\left(-2\\right)^4 - 2\\left(-2\\right)^2 + 5 = 13$.</p><p>• $f\\left(-1\\right) = \\left(-1\\right)^4 - 2\\left(-1\\right)^2 + 5 = 4$.</p><p>• $f\\left(0\\right) = 0^4 - 2 \\cdot 0^2 + 5 = 5$.</p><p>• $f\\left(1\\right) = 1^4 - 2 \\cdot 1^2 + 5 = 4$.</p><p>• $f\\left(2\\right) = 2^4 - 2 \\cdot 2^2 + 5 = 13$.</p><p>Vậy giá trị lớn nhất của hàm số trên đoạn $\\left[-2; 2\\right]$ là $\\max\\limits_{\\left[-2; 2\\right]} f\\left(x\\right) = 13$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+      "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 8,
+        "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+        "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm bậc bốn liên tục trên mọi đoạn $\\left[a; b\\right]$; cần tìm đủ các điểm tới hạn nằm trong $\\left(a; b\\right)$ trước khi so sánh."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $f'\\left(x\\right)$ (dạng bậc ba, thường đặt nhân tử chung $x$ hoặc nhẩm nghiệm), giải $f'\\left(x\\right)=0$ và lọc nghiệm thuộc $\\left[a; b\\right]$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
+        }
+      ]
+    },
+    {
+      "id": 121230403,
+      "family_id": 1212304,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $y=x^4-2x^2+3$ trên đoạn $\\left[0;2\\right]$ bằng",
+      "options": [
+        "A. $3$.",
+        "B. $2$.",
+        "C. $-2$.",
+        "D. $4$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y=x^4-2x^2+3$ trên đoạn $\\left[0;2\\right]$.</p><p>Ta có $y' = 4x^3 - 4x$; $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[0;2\\right]\\\\x=1 \\in \\left[0;2\\right]\\\\x=-1 \\notin \\left[0;2\\right]\\end{array}\\right.$.</p><p>Tính các giá trị: $y\\left(0\\right)=3$; $y\\left(1\\right)=2$; $y\\left(2\\right)=11$.</p><p>Vậy $\\min\\limits_{\\left[0;2\\right]} y = 2$ khi $x=1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+      "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 14,
+        "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+        "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm bậc bốn liên tục trên mọi đoạn $\\left[a; b\\right]$; cần tìm đủ các điểm tới hạn nằm trong $\\left(a; b\\right)$ trước khi so sánh."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $f'\\left(x\\right)$ (dạng bậc ba, thường đặt nhân tử chung $x$ hoặc nhẩm nghiệm), giải $f'\\left(x\\right)=0$ và lọc nghiệm thuộc $\\left[a; b\\right]$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
+        }
+      ]
+    },
+    {
+      "id": 121230404,
+      "family_id": 1212304,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x^4 - 8x^2 + a, \\left(a \\in \\mathbb{R}\\right)$ trên đoạn $\\left[-1; 3\\right]$ bằng",
+      "options": [
+        "A. $-6$.",
+        "B. $a$.",
+        "C. $-16 + a$.",
+        "D. $9 + a$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Đạo hàm $f'\\left(x\\right) = 4x^3 - 16x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow 4x\\left(x^2 - 4\\right) = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0 \\in \\left[-1; 3\\right]\\\\x = 2 \\in \\left[-1; 3\\right]\\\\x = -2 \\notin \\left[-1; 3\\right].\\end{array}\\right$.</p><p>Ta tính các giá trị tại các điểm biên và điểm tới hạn: $f\\left(-1\\right) = 1 - 8 + a = a - 7$.</p><p>$f\\left(0\\right) = a$.</p><p>$f\\left(2\\right) = 16 - 32 + a = a - 16$.</p><p>$f\\left(3\\right) = 81 - 72 + a = a + 9$.</p><p>So sánh các giá trị, ta thấy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1; 3\\right]$ là $a - 16$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+      "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 24,
+        "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+        "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm bậc bốn liên tục trên mọi đoạn $\\left[a; b\\right]$; cần tìm đủ các điểm tới hạn nằm trong $\\left(a; b\\right)$ trước khi so sánh."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $f'\\left(x\\right)$ (dạng bậc ba, thường đặt nhân tử chung $x$ hoặc nhẩm nghiệm), giải $f'\\left(x\\right)=0$ và lọc nghiệm thuộc $\\left[a; b\\right]$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
+        }
+      ]
+    },
+    {
+      "id": 121230405,
+      "family_id": 1212304,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $y=x^4-2x^2-5$ trên đoạn $\\left[-2;3\\right]$ bằng",
+      "options": [
+        "A. $-5$.",
+        "B. $-51$.",
+        "C. $-1$.",
+        "D. $-6$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = 4x^3-4x$.</p><p>Cho $y'=0 \\Leftrightarrow \\left[\\begin{array}{l}x=0 \\in \\left[-2;3\\right]\\\\x=1 \\in \\left[-2;3\\right]\\\\x=-1 \\in \\left[-2;3\\right].\\end{array}\\right$.</p><p>Tính các giá trị:</p><p>$y\\left(-2\\right) = 3$.</p><p>$y\\left(-1\\right) = -6$.</p><p>$y\\left(0\\right) = -5$.</p><p>$y\\left(1\\right) = -6$.</p><p>$y\\left(3\\right) = 58$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[-2;3\\right]$ là $-6$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+      "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 35,
+        "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+        "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm bậc bốn liên tục trên mọi đoạn $\\left[a; b\\right]$; cần tìm đủ các điểm tới hạn nằm trong $\\left(a; b\\right)$ trước khi so sánh."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $f'\\left(x\\right)$ (dạng bậc ba, thường đặt nhân tử chung $x$ hoặc nhẩm nghiệm), giải $f'\\left(x\\right)=0$ và lọc nghiệm thuộc $\\left[a; b\\right]$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
+        }
+      ]
+    },
+    {
+      "id": 121230406,
+      "family_id": 1212304,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = -x^4 + 12x^2 + 1$ trên đoạn $\\left[-1;2\\right]$ bằng",
+      "options": [
+        "A. $37$.",
+        "B. $1$.",
+        "C. $12$.",
+        "D. $33$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho liên tục trên đoạn $\\left[-1;2\\right]$.</p><p>Ta có $f'\\left(x\\right) = -4x^3 + 24x$.</p><p>Cho $f'\\left(x\\right) = 0 \\Leftrightarrow -4x\\left(x^2 - 6\\right) = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0 \\in \\left[-1;2\\right]\\\\x = \\sqrt{6} \\notin \\left[-1;2\\right]\\\\x = -\\sqrt{6} \\notin \\left[-1;2\\right]\\end{array}\\right.$.</p><p>Tính các giá trị của hàm số tại các điểm đầu mút và điểm tới hạn:</p><p>$f\\left(-1\\right) = -\\left(-1\\right)^4 + 12\\left(-1\\right)^2 + 1 = 12$.</p><p>$f\\left(0\\right) = 1$.</p><p>$f\\left(2\\right) = -2^4 + 12 \\cdot 2^2 + 1 = 33$.</p><p>Vậy $\\max\\limits_{x \\in \\left[-1;2\\right]} f\\left(x\\right) = f\\left(2\\right) = 33$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|bac4_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+      "family_label": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 41,
+        "family_title": "GTLN/GTNN hàm bậc bốn trên đoạn [a; b]",
+        "family_description": "Giải phương trình bậc ba f'(x)=0 lấy các nghiệm trong đoạn và so sánh đủ các giá trị.",
+        "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|da_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm đa thức trên đoạn [a; b]",
+      "cluster_description": "Tính đạo hàm, tìm nghiệm thuộc (a; b) và so sánh giá trị tại các điểm.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm bậc bốn liên tục trên mọi đoạn $\\left[a; b\\right]$; cần tìm đủ các điểm tới hạn nằm trong $\\left(a; b\\right)$ trước khi so sánh."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Tính $f'\\left(x\\right)$ (dạng bậc ba, thường đặt nhân tử chung $x$ hoặc nhẩm nghiệm), giải $f'\\left(x\\right)=0$ và lọc nghiệm thuộc $\\left[a; b\\right]$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đừng bỏ sót nghiệm $x=0$ ở hàm trùng phương $ax^4+bx^2+c$ và chú ý dấu của tham số/hằng số đi kèm nếu có."
+        }
+      ]
+    }
+  ],
+  "1212305": [],
+  "1212306": [
+    {
+      "id": 121230601,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = \\dfrac{3x + 7}{x + 1}$. Giá trị lớn nhất của hàm số đã cho trên đoạn $\\left[0; 3\\right]$ bằng",
+      "options": [
+        "A. $4$.",
+        "B. $3$.",
+        "C. $7$.",
+        "D. $0$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $y = \\dfrac{3x + 7}{x + 1}$ xác định và liên tục trên đoạn $\\left[0; 3\\right]$.</p><p>Ta có đạo hàm $y' = \\dfrac{3 \\cdot 1 - 7 \\cdot 1}{\\left(x + 1\\right)^2} = \\dfrac{-4}{\\left(x + 1\\right)^2} < 0$ với mọi $x \\in \\left[0; 3\\right]$.</p><p>Do đó, hàm số nghịch biến trên đoạn $\\left[0; 3\\right]$.</p><p>Suy ra giá trị lớn nhất của hàm số trên đoạn $\\left[0; 3\\right]$ đạt được tại $x = 0$.</p><p>Ta có $\\max\\limits_{\\left[0; 3\\right]} y = y\\left(0\\right) = \\dfrac{3 \\cdot 0 + 7}{0 + 1} = 7$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 7,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    },
+    {
+      "id": 121230602,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Giá trị lớn nhất của hàm số $f\\left(x\\right) = \\dfrac{2x+3}{x-1}$ trên đoạn $\\left[2;5\\right]$ bằng",
+      "options": [
+        "A. $5$.",
+        "B. $\\dfrac{13}{4}$.",
+        "C. $2$.",
+        "D. $7$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[2;5\\right]$.</p><p>Ta có $f'\\left(x\\right) = \\dfrac{2 \\cdot \\left(-1\\right) - 3 \\cdot 1}{\\left(x-1\\right)^2} = \\dfrac{-5}{\\left(x-1\\right)^2} < 0$, $\\forall x \\in \\left[2;5\\right]$.</p><p>Do đó, hàm số $f\\left(x\\right)$ nghịch biến trên đoạn $\\left[2;5\\right]$.</p><p>Suy ra giá trị lớn nhất của hàm số trên đoạn $\\left[2;5\\right]$ là $\\max\\limits_{x \\in \\left[2;5\\right]} f\\left(x\\right) = f\\left(2\\right) = \\dfrac{2 \\cdot 2 + 3}{2 - 1} = 7$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 9,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    },
+    {
+      "id": 121230603,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Giá trị lớn nhất của hàm số $y = \\dfrac{3x + 2}{x + 1}$ trên đoạn $\\left[0; 2\\right]$ bằng",
+      "options": [
+        "A. $\\dfrac{10}{3}$.",
+        "B. $\\dfrac{8}{3}$.",
+        "C. $3$.",
+        "D. $2$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-1\\}$.</p><p>Hàm số liên tục và xác định trên đoạn $\\left[0; 2\\right]$.</p><p>Đạo hàm $y' = \\dfrac{3 \\cdot 1 - 2 \\cdot 1}{\\left(x + 1\\right)^2} = \\dfrac{1}{\\left(x + 1\\right)^2} > 0, \\forall x \\in \\left[0; 2\\right]$.</p><p>Do đó, hàm số đồng biến trên đoạn $\\left[0; 2\\right]$.</p><p>Giá trị lớn nhất của hàm số trên đoạn $\\left[0; 2\\right]$ đạt được tại $x = 2$.</p><p>Vậy $\\max\\limits_{\\left[0; 2\\right]} y = y\\left(2\\right) = \\dfrac{3 \\cdot 2 + 2}{2 + 1} = \\dfrac{8}{3}$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 10,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    },
+    {
+      "id": 121230604,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Tìm giá trị lớn nhất của hàm số $y=\\dfrac{2x+3}{x-1}$ trên đoạn $\\left[2;4\\right]$.",
+      "options": [
+        "A. $8$.",
+        "B. $\\dfrac{9}{2}$.",
+        "C. $7$.",
+        "D. $\\dfrac{11}{3}$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $y' = \\dfrac{-5}{\\left(x-1\\right)^2} < 0$, với mọi $x \\in \\left[2;4\\right]$.</p><p>Hàm số nghịch biến trên đoạn $\\left[2;4\\right]$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[2;4\\right]$ là $y\\left(2\\right) = \\dfrac{2\\left(2\\right)+3}{2-1} = 7$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 16,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    },
+    {
+      "id": 121230605,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Tìm giá trị lớn nhất của hàm số $y = \\dfrac{2x-1}{x+1}$ trên đoạn $\\left[1; 2\\right]$.",
+      "options": [
+        "A. $\\max\\limits_{\\left[1; 2\\right]} y = \\dfrac{1}{2}$.",
+        "B. $\\max\\limits_{\\left[1; 2\\right]} y = -\\dfrac{1}{2}$.",
+        "C. $\\max\\limits_{\\left[1; 2\\right]} y = -\\dfrac{1}{3}$.",
+        "D. $\\max\\limits_{\\left[1; 2\\right]} y = 1$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-1\\}$.</p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[1; 2\\right]$.</p><p>Ta có đạo hàm $y' = \\dfrac{2 \\cdot 1 - \\left(-1\\right) \\cdot 1}{\\left(x+1\\right)^2} = \\dfrac{3}{\\left(x+1\\right)^2} > 0, \\, \\forall x \\in \\left[1; 2\\right]$.</p><p>Suy ra hàm số đồng biến trên đoạn $\\left[1; 2\\right]$.</p><p>Do đó, giá trị lớn nhất của hàm số trên đoạn $\\left[1; 2\\right]$ đạt được tại $x = 2$.</p><p>Vậy $\\max\\limits_{\\left[1; 2\\right]} y = y\\left(2\\right) = \\dfrac{2 \\cdot 2 - 1}{2 + 1} = 1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 20,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    },
+    {
+      "id": 121230606,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Xét hàm số $y=\\dfrac{x-1}{2x+1}$ trên $\\left[0;1\\right]$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\max\\limits_{\\left[0;1\\right]} y = 0$.",
+        "B. $\\min\\limits_{\\left[0;1\\right]} y = -\\dfrac{1}{2}$.",
+        "C. $\\min\\limits_{\\left[0;1\\right]} y = \\dfrac{1}{2}$.",
+        "D. $\\max\\limits_{\\left[0;1\\right]} y = 1$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $y=\\dfrac{x-1}{2x+1}$ có tập xác định là $D = \\mathbb{R} \\setminus \\left\\{-\\dfrac{1}{2}\\right\\}$, liên tục trên đoạn $\\left[0;1\\right]$.</p><p>Ta có $y' = \\dfrac{1 \\cdot 1 - \\left(-1\\right) \\cdot 2}{\\left(2x+1\\right)^2} = \\dfrac{3}{\\left(2x+1\\right)^2} > 0, \\forall x \\in \\left[0;1\\right]$.</p><p>Do đó hàm số đồng biến trên đoạn $\\left[0;1\\right]$.</p><p>Suy ra $\\max\\limits_{\\left[0;1\\right]} y = y\\left(1\\right) = \\dfrac{1-1}{2\\left(1\\right)+1} = 0$.</p><p>Và $\\min\\limits_{\\left[0;1\\right]} y = y\\left(0\\right) = \\dfrac{0-1}{2\\left(0\\right)+1} = -1$.</p><p>Vậy khẳng định đúng là $\\max\\limits_{\\left[0;1\\right]} y = 0$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 25,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    },
+    {
+      "id": 121230607,
+      "family_id": 1212306,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Giá trị lớn nhất của hàm số $y = \\dfrac{2x+3}{x-2}$ trên đoạn $\\left[-1;1\\right]$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $-\\dfrac{5}{3}$.",
+        "C. $-\\dfrac{1}{3}$.",
+        "D. $-1$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số $y = \\dfrac{2x+3}{x-2}$ xác định và liên tục trên đoạn $\\left[-1;1\\right]$.</p><p>Đạo hàm $y' = \\dfrac{2 \\cdot \\left(-2\\right) - 1 \\cdot 3}{\\left(x-2\\right)^2} = \\dfrac{-7}{\\left(x-2\\right)^2} < 0, \\forall x \\in \\left[-1;1\\right]$.</p><p>Do đó, hàm số nghịch biến trên đoạn $\\left[-1;1\\right]$.</p><p>Giá trị lớn nhất của hàm số trên đoạn $\\left[-1;1\\right]$ là $\\max\\limits_{x \\in \\left[-1;1\\right]} y = y\\left(-1\\right) = -\\dfrac{1}{3}$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_11_doan__multiple_choice_NB",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 30,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 1/1 trên đoạn [a; b]",
+        "family_description": "Hàm luôn đơn điệu trên đoạn xác định nên min/max chỉ đạt tại hai đầu mút f(a), f(b).",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Hàm phân thức bậc nhất trên bậc nhất $y=\\frac{ax+b}{cx+d}$ luôn đơn điệu trên mỗi khoảng xác định nên GTLN/GTNN trên $\\left[\\alpha; \\beta\\right]$ nằm tại hai đầu mút."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra nghiệm mẫu $-\\frac{d}{c} \\notin \\left[\\alpha; \\beta\\right]$ rồi tính $y' = \\frac{ad-bc}{\\left(cx+d\\right)^2}$ để xác định hàm đồng biến hay nghịch biến."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Tính thật cẩn thận dấu của tử và mẫu khi thay hai đầu mút (ví dụ $\\frac{-1}{-3} = \\frac{1}{3}$), tránh nhầm $y\\left(\\alpha\\right)$ với $y\\left(\\beta\\right)$."
+        }
+      ]
+    }
+  ],
+  "1212307": [
+    {
+      "id": 121230701,
+      "family_id": 1212307,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Tích của giá trị nhỏ nhất và giá trị lớn nhất của hàm số $y=x+\\dfrac{4}{x}$ trên đoạn $\\left[1;3\\right]$ bằng",
+      "options": [
+        "A. $6$.",
+        "B. $\\dfrac{52}{3}$.",
+        "C. $\\dfrac{65}{3}$.",
+        "D. $20$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Xét hàm số $y = f\\left(x\\right) = x + \\dfrac{4}{x}$ trên đoạn $\\left[1;3\\right]$.</p><p>Ta có $y' = 1 - \\dfrac{4}{x^2} = \\dfrac{x^2-4}{x^2}$.</p><p>$y' = 0 \\Leftrightarrow x^2 - 4 = 0 \\Leftrightarrow x = \\pm 2$.</p><p>Trên đoạn $\\left[1;3\\right]$, ta có $x=2$ thỏa mãn.</p><p>Ta có: $f\\left(1\\right) = 5$; $f\\left(2\\right) = 4$; $f\\left(3\\right) = 3 + \\dfrac{4}{3} = \\dfrac{13}{3}$.</p><p>Do đó $\\max\\limits_{\\left[1;3\\right]} f\\left(x\\right) = f\\left(1\\right) = 5$ và $\\min\\limits_{\\left[1;3\\right]} f\\left(x\\right) = f\\left(2\\right) = 4$.</p><p>Tích của chúng là $5 \\cdot 4 = 20$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+      "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 22,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+        "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Với hàm phân thức dạng $\\frac{ax^2+bx+c}{dx+e}$ hoặc $x + c + \\frac{k}{x+d}$ liên tục trên đoạn $\\left[a; b\\right]$, dùng đạo hàm tìm điểm cực trị trong đoạn."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra điểm không xác định không thuộc $\\left[a; b\\right]$, tính $y'$ và giải $y'=0$ (hoặc biến đổi để dùng AM-GM nếu tìm GTNN với biểu thức dương)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi giải $y'=0$ ra hai nghiệm, nhớ loại nghiệm nằm ngoài đoạn $\\left[a; b\\right]$ và thử lại dấu khi xét giá trị âm."
+        }
+      ]
+    },
+    {
+      "id": 121230702,
+      "family_id": 1212307,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $y = x - 3 + \\dfrac{9}{x+2}$ trên đoạn $\\left[-1; 3\\right]$ bằng",
+      "options": [
+        "A. $0$.",
+        "B. $5$.",
+        "C. $1$.",
+        "D. $\\dfrac{9}{5}$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hàm số đã cho xác định và liên tục trên đoạn $\\left[-1; 3\\right]$.</p><p>Ta có $y' = 1 - \\dfrac{9}{\\left(x+2\\right)^2}$.</p><p>Cho $y' = 0 \\Leftrightarrow \\dfrac{9}{\\left(x+2\\right)^2} = 1 \\Leftrightarrow \\left(x+2\\right)^2 = 9 \\Leftrightarrow \\left[\\begin{aligned} \\begin{array}{l}x+2 = 3\\\\x+2 = -3\\end{array} \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{array}{l}x = 1 \\in \\left[-1; 3\\right]\\\\x = -5 \\notin \\left[-1; 3\\right].\\end{array}\\right$.</p><p>Tính các giá trị của hàm số tại các điểm đầu mút và điểm tới hạn:</p><p>• $y\\left(-1\\right) = -1 - 3 + \\dfrac{9}{-1+2} = 5$.</p><p>• $y\\left(1\\right) = 1 - 3 + \\dfrac{9}{1+2} = 1$.</p><p>• $y\\left(3\\right) = 3 - 3 + \\dfrac{9}{3+2} = \\dfrac{9}{5} = 1{,}8$.</p><p>So sánh các giá trị trên, ta được $\\min\\limits_{\\left[-1; 3\\right]} y = 1$ tại $x = 1$.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+      "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 33,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+        "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Với hàm phân thức dạng $\\frac{ax^2+bx+c}{dx+e}$ hoặc $x + c + \\frac{k}{x+d}$ liên tục trên đoạn $\\left[a; b\\right]$, dùng đạo hàm tìm điểm cực trị trong đoạn."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra điểm không xác định không thuộc $\\left[a; b\\right]$, tính $y'$ và giải $y'=0$ (hoặc biến đổi để dùng AM-GM nếu tìm GTNN với biểu thức dương)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi giải $y'=0$ ra hai nghiệm, nhớ loại nghiệm nằm ngoài đoạn $\\left[a; b\\right]$ và thử lại dấu khi xét giá trị âm."
+        }
+      ]
+    },
+    {
+      "id": 121230703,
+      "family_id": 1212307,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12123,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 203,
+      "topic_code": "2.3",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Giá trị nhỏ nhất của hàm số $f\\left(x\\right) = x + 1 + \\dfrac{4}{x - 1}$ trên đoạn $\\left[2; 30\\right]$ bằng",
+      "options": [
+        "A. 6.",
+        "B. 8.",
+        "C. 7.",
+        "D. 4."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có thể viết lại hàm số dưới dạng: $f\\left(x\\right) = x - 1 + \\dfrac{4}{x - 1} + 2$.</p><p>Với $x \\in \\left[2; 30\\right]$, ta luôn có $x - 1 > 0$.</p><p>Áp dụng bất đẳng thức AM-GM cho hai số dương $x - 1$ và $\\dfrac{4}{x - 1}$, ta được:</p><p>$x - 1 + \\dfrac{4}{x - 1} \\ge 2\\sqrt{\\left(x-1\\right)\\cdot\\dfrac{4}{x-1}} = 4$.</p><p>Suy ra $f\\left(x\\right) \\ge 4 + 2 = 6$.</p><p>Dấu \" =\" xảy ra khi và chỉ khi $x - 1 = \\dfrac{4}{x - 1} \\Leftrightarrow \\left(x-1\\right)^2 = 4 \\Leftrightarrow x - 1 = 2$ (do $x - 1 > 0$ ).</p><p>Tương đương với $x = 3$. Giá trị $x = 3$ thuộc đoạn $\\left[2; 30\\right]$.</p><p>Vậy giá trị nhỏ nhất của hàm số trên đoạn $\\left[2; 30\\right]$ bằng 6.</p>",
+      "skill_tag": "Dạng 2.3",
+      "family_key": "2.3|CT|phanthuc_21_doan__multiple_choice_TH",
+      "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+      "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+      "family_label": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "2. Tìm giá trị lớn nhất, nhỏ nhất của hàm đa thức hoặc phân thức trên đoạn_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 49,
+        "family_title": "GTLN/GTNN hàm phân thức bậc 2/1 trên đoạn [a; b]",
+        "family_description": "Kiểm tra điều kiện mẫu khác 0 trên đoạn rồi giải f'(x)=0 hoặc dùng AM-GM nếu cùng dấu.",
+        "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]"
+      },
+      "cluster_key": "2.3|CL|phan_thuc_doan",
+      "cluster_title": "GTLN/GTNN hàm phân thức trên đoạn [a; b]",
+      "cluster_description": "Kiểm tra điều kiện xác định và xét tính đơn điệu hoặc cực trị trên [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Với hàm phân thức dạng $\\frac{ax^2+bx+c}{dx+e}$ hoặc $x + c + \\frac{k}{x+d}$ liên tục trên đoạn $\\left[a; b\\right]$, dùng đạo hàm tìm điểm cực trị trong đoạn."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra điểm không xác định không thuộc $\\left[a; b\\right]$, tính $y'$ và giải $y'=0$ (hoặc biến đổi để dùng AM-GM nếu tìm GTNN với biểu thức dương)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi giải $y'=0$ ra hai nghiệm, nhớ loại nghiệm nằm ngoài đoạn $\\left[a; b\\right]$ và thử lại dấu khi xét giá trị âm."
+        }
+      ]
+    }
+  ],
+  "1212308": [],
+  "1212309": []
 };
 })(typeof window !== 'undefined' ? window : this);

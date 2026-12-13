@@ -5,7 +5,7 @@
         "id": 1251501,
         "family_id": 1251501,
         "is_master": true,
-        "variant_count": 5,
+        "variant_count": 2,
         "material_id": 12515,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -25,16 +25,16 @@
         "correct_option": 3,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng song song với $\\left(P\\right): x + 5y - 2z - 2 = 0 $ có phương trình dạng $ x + 5y - 2z + D = 0 $ với $ D \\neq -2$.</p><p>Xét các đáp án, ta thấy mặt phẳng $2x + 10y - 4z + 1 = 0 \\Leftrightarrow x + 5y - 2z + \\dfrac{1}{2} = 0 $ thỏa mãn điều kiện song song với $\\left(P\\right)$ do có cùng vectơ pháp tuyến $\\overrightarrow{n} = \\left(1; 5; -2\\right)$ và $ D = \\dfrac{1}{2} \\neq -2$.</p>",
         "skill_tag": "Dạng 14.5",
-        "family_key": "14.5|VTTD|xet_vi_tri_tuong_doi__multiple_choice_NB",
-        "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-        "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-        "family_label": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
+        "family_key": "14.5|VTTD|nhan_dien_song_song__multiple_choice_NB",
+        "family_title": "Nhận diện hai mặt phẳng song song",
+        "family_description": "Kiểm tra hệ số x, y, z tỉ lệ và hệ số tự do khác tỉ lệ",
+        "family_label": "Nhận diện hai mặt phẳng song song",
         "source_type": "docx",
         "source_metadata": {
             "fileName": "6. Xét vị trí tương đối của hai mặt phẳng (Giải).docx",
             "sourceQuestionNumber": 1,
-            "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+            "family_title": "Nhận diện hai mặt phẳng song song",
+            "family_description": "Kiểm tra hệ số x, y, z tỉ lệ và hệ số tự do khác tỉ lệ",
             "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
         },
         "pedagogical_hints": [
@@ -44,7 +44,7 @@
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "$\\left(\\alpha\\right)\\parallel\\left(\\beta\\right) \\Leftrightarrow \\frac{A_1}{A_2}=\\frac{B_1}{B_2}=\\frac{C_1}{C_2}\\neq\\frac{D_1}{D_2}$; còn $\\left(\\alpha\\right)\\perp\\left(\\beta\\right) \\Leftrightarrow A_1A_2+B_1B_2+C_1C_2=0$."
+                "content": "$\\left(\\alpha\\right)\\parallel\\left(\\beta\\right) \\Leftrightarrow \\dfrac{A_1}{A_2}=\\dfrac{B_1}{B_2}=\\dfrac{C_1}{C_2}\\neq\\dfrac{D_1}{D_2}$; còn $\\left(\\alpha\\right)\\perp\\left(\\beta\\right) \\Leftrightarrow A_1A_2+B_1B_2+C_1C_2=0$."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
@@ -53,7 +53,171 @@
         ],
         "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
         "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-        "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối."
+        "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+        "cluster_order": 1,
+        "family_order": 1
+    },
+    {
+        "id": 1251507,
+        "family_id": 1251507,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12515,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1405,
+        "topic_code": "14.5",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): x - 2y + 3z - 4 = 0$ và $(Q): 2x - 4y + 6z - 8 = 0$. Khẳng định nào sau đây đúng?",
+        "options": [
+            "A. $(P)$ và $(Q)$ song song với nhau.",
+            "B. $(P)$ và $(Q)$ trùng nhau.",
+            "C. $(P)$ và $(Q)$ vuông góc với nhau.",
+            "D. $(P)$ và $(Q)$ cắt nhau nhưng không vuông góc."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Ta có $\\dfrac{1}{2} = \\dfrac{-2}{-4} = \\dfrac{3}{6} = \\dfrac{-4}{-8} = \\dfrac{1}{2}$ nên hai mặt phẳng $(P)$ và $(Q)$ trùng nhau.</p>",
+        "skill_tag": "Dạng 14.5",
+        "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
+        "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
+        "cluster_description": "Kiểm tra điều kiện tỉ lệ VTPT và hệ số tự do để phân biệt song song và trùng nhau",
+        "family_key": "14.5|VTTD|nhan_dien_trung_nhau__multiple_choice_NB",
+        "family_title": "Nhận diện hai mặt phẳng trùng nhau",
+        "family_description": "Phân biệt hai mặt phẳng trùng nhau (cả 4 hệ số A, B, C, D cùng tỉ lệ)",
+        "family_label": "Nhận diện hai mặt phẳng trùng nhau",
+        "source_type": "sgk_kntt",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "So sánh bộ bốn hệ số $(A; B; C; D)$ của hai mặt phẳng $(P)$ và $(Q)$."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Hai mặt phẳng trùng nhau khi và chỉ khi $\\dfrac{A_1}{A_2} = \\dfrac{B_1}{B_2} = \\dfrac{C_1}{C_2} = \\dfrac{D_1}{D_2}$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Phân biệt kỹ với trường hợp song song (chỉ tỉ lệ $A, B, C$ còn $D$ khác tỉ lệ)."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 2
+    },
+    {
+        "id": 125150103,
+        "family_id": 125150103,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12515,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1405,
+        "topic_code": "14.5",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng $\\left(\\alpha\\right): 3x-2y-z+5=0$ vuông góc với mặt phẳng nào dưới đây?",
+        "options": [
+            "A. $\\left(\\beta_1\\right): x-y+5z-3=0$.",
+            "B. $\\left(\\beta_2\\right): x+y+5z+7=0$.",
+            "C. $\\left(\\beta_3\\right): 3x-2y-z-2=0$.",
+            "D. $\\left(\\beta_4\\right): 3x+y-z-6=0$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\alpha} = \\left(3;-2;-1\\right)$.</p><p>Mặt phẳng $\\left(\\beta_2\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\beta_2} = \\left(1;1;5\\right)$.</p><p>Ta có $\\overrightarrow{n}_{\\alpha} \\cdot \\overrightarrow{n}_{\\beta_2} = 3\\cdot 1 + \\left(-2\\right)\\cdot 1 + \\left(-1\\right)\\cdot 5 = 3 - 2 - 5 = -4 \\neq 0$.</p><p>(Kiểm tra lại: A. $\\overrightarrow{n}_1=\\left(1;-1;5\\right) \\Rightarrow 3\\left(1\\right)-2\\left(-1\\right)-1\\left(5\\right) = 3+2-5 = 0$. Vậy vuông góc).</p><p>Kiểm tra lại phương án A: $\\overrightarrow{n}_{\\alpha} \\cdot \\overrightarrow{n}_{\\beta_1} = 3\\cdot 1 + \\left(-2\\right)\\cdot \\left(-1\\right) + \\left(-1\\right)\\cdot 5 = 3 + 2 - 5 = 0$.</p><p>Vậy $\\left(\\alpha\\right) \\perp \\left(\\beta_1\\right)$.</p>",
+        "shuffle_options": false,
+        "skill_tag": "Dạng 14.5",
+        "family_key": "14.5|VTTD|nhan_dien_vuong_goc__multiple_choice_NB",
+        "family_title": "Nhận diện hai mặt phẳng vuông góc",
+        "family_description": "Kiểm tra tích vô hướng hai VTPT bằng 0",
+        "family_label": "Nhận diện hai mặt phẳng vuông góc",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "6. Xét vị trí tương đối của hai mặt phẳng (Giải).docx",
+            "sourceQuestionNumber": 4,
+            "family_title": "Nhận diện hai mặt phẳng vuông góc",
+            "family_description": "Kiểm tra tích vô hướng hai VTPT bằng 0",
+            "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
+        },
+        "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
+        "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
+        "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Hai mặt phẳng vuông góc với nhau khi và chỉ khi hai vectơ pháp tuyến của chúng vuông góc."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Tính tích vô hướng $\\overrightarrow{n}_{\\alpha}\\cdot\\overrightarrow{n}_{\\beta} = A_1A_2 + B_1B_2 + C_1C_2 = 0$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra nhanh từng phương án bằng phép nhân vô hướng."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 3
+    },
+    {
+        "id": 125150105,
+        "family_id": 125150105,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12515,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1405,
+        "topic_code": "14.5",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian tọa độ $Oxyz $, cho ba mặt phẳng $\\left(\\alpha\\right): x + y + z + 2 = 0 $, $\\left(\\beta\\right): x + y - 2z + 5 = 0 $ và $\\left(\\gamma\\right): x - y + 1 = 0$. Mệnh đề nào sau đây <strong>sai</strong>?",
+        "options": [
+            "A. $\\left(\\alpha\\right) \\perp \\left(\\beta\\right)$.",
+            "B. $\\left(\\gamma\\right) \\perp \\left(\\beta\\right)$.",
+            "C. $\\left(\\alpha\\right) \\parallel \\left(\\beta\\right)$.",
+            "D. $\\left(\\alpha\\right) \\perp \\left(\\gamma\\right)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Các VTPT lần lượt là $\\overrightarrow{n}_{\\alpha} = \\left(1; 1; 1\\right)$, $\\overrightarrow{n}_{\\beta} = \\left(1; 1; -2\\right)$, $\\overrightarrow{n}_{\\gamma} = \\left(1; -1; 0\\right)$.</p><p>Ta có $\\overrightarrow{n}_{\\alpha}\\cdot\\overrightarrow{n}_{\\beta} = 1 + 1 - 2 = 0 $, $\\overrightarrow{n}_{\\gamma}\\cdot\\overrightarrow{n}_{\\beta} = 1 - 1 + 0 = 0 $ và $\\overrightarrow{n}_{\\alpha}\\cdot\\overrightarrow{n}_{\\gamma} = 1 - 1 + 0 = 0 $, nên ba mặt phẳng đôi một vuông góc nhau. Do đó mệnh đề $\\left(\\alpha\\right) \\parallel \\left(\\beta\\right)$ là sai.</p>",
+        "skill_tag": "Dạng 14.5",
+        "family_key": "14.5|VTTD|xet_3_mp_menh_de_sai__multiple_choice_NB",
+        "family_title": "Xét quan hệ song song/vuông góc giữa 3 mp",
+        "family_description": "So sánh VTPT từng cặp mặt phẳng để tìm mệnh đề sai",
+        "family_label": "Xét quan hệ song song/vuông góc giữa 3 mp",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 35,
+            "family_title": "Xét quan hệ song song/vuông góc giữa 3 mp",
+            "family_description": "So sánh VTPT từng cặp mặt phẳng để tìm mệnh đề sai",
+            "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
+        },
+        "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
+        "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
+        "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Đọc bộ ba VTPT $\\overrightarrow{n}_{\\alpha}, \\overrightarrow{n}_{\\beta}, \\overrightarrow{n}_{\\gamma}$ của ba mặt phẳng."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Kiểm tra từng cặp: tích vô hướng bằng $0$ là vuông góc; các thành phần tỉ lệ là song song hoặc trùng nhau."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Đọc kỹ yêu cầu đề bài tìm mệnh đề SAI."
+            }
+        ],
+        "cluster_order": 1,
+        "family_order": 4
     },
     {
         "id": 1251502,
@@ -68,7 +232,7 @@
         "topic_code": "14.5",
         "chuyen_de_id": 14,
         "question_type": "multiple_choice",
-        "difficulty": "NB",
+        "difficulty": "TH",
         "question_text": "Trong không gian $Oxyz $, cho mặt phẳng $\\left(\\alpha\\right): x - 2y - z + 1 = 0 $ và mặt phẳng $\\left(\\beta\\right): 2x - 4y + mz = 0 $. Hai mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ vuông góc với nhau khi.",
         "options": [
             "A. $m = 10$.",
@@ -79,8 +243,8 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ có VTPT $\\overrightarrow{n}_{\\alpha} = \\left(1; -2; -1\\right)$, mặt phẳng $\\left(\\beta\\right)$ có VTPT $\\overrightarrow{n}_{\\beta} = \\left(2; -4; m\\right)$.</p><p>Hai mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ vuông góc với nhau khi và chỉ khi $\\overrightarrow{n}_{\\alpha}\\cdot\\overrightarrow{n}_{\\beta} = 0 \\Leftrightarrow 2 + 8 - m = 0 \\Leftrightarrow m = 10$.</p>",
         "skill_tag": "Dạng 14.5",
-        "family_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn__vuong_goc_NB",
-        "family_title": "Tìm tham số để hai mặt phẳng vuông góc (NB)",
+        "family_key": "14.5|VTTD|tham_so_vuong_goc__multiple_choice_TH",
+        "family_title": "Tìm tham số để hai mặt phẳng vuông góc",
         "family_description": "Dùng điều kiện tích vô hướng hai VTPT bằng 0 để tìm tham số.",
         "family_label": "Tìm tham số để hai mặt phẳng vuông góc (NB)",
         "source_type": "docx",
@@ -105,15 +269,122 @@
                 "content": "Thay ngược giá trị tham số vừa tìm vào cả hai phương trình để xác nhận không rơi vào trường hợp trùng nhau."
             }
         ],
-        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn",
-        "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc",
-        "cluster_description": "Áp dụng điều kiện tích vô hướng bằng 0 khi vuông góc hoặc tỉ lệ hệ số kèm điều kiện khác tỷ số tự do."
+        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc",
+        "cluster_title": "Tìm tham số để hai mặt phẳng song song, trùng, vuông góc",
+        "cluster_description": "Áp dụng điều kiện tích vô hướng bằng 0 khi vuông góc hoặc tỉ lệ hệ số kèm điều kiện khác tỷ số tự do.",
+        "cluster_order": 2,
+        "family_order": 1
+    },
+    {
+        "id": 1251508,
+        "family_id": 1251508,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12515,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1405,
+        "topic_code": "14.5",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): 2x - y + 3z - 1 = 0$ và $(Q): 4x - 2y + 6z + m = 0$. Hai mặt phẳng $(P)$ và $(Q)$ trùng nhau khi",
+        "options": [
+            "A. $m = -2$.",
+            "B. $m = 2$.",
+            "C. $m \\neq -2$.",
+            "D. $m = -1$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hai mặt phẳng $(P)$ và $(Q)$ trùng nhau khi $\\dfrac{2}{4} = \\dfrac{-1}{-2} = \\dfrac{3}{6} = \\dfrac{-1}{m} \\Leftrightarrow m = -2$.</p>",
+        "skill_tag": "Dạng 14.5",
+        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc",
+        "cluster_title": "Tìm tham số để hai mặt phẳng song song, trùng, vuông góc",
+        "cluster_description": "Thiết lập điều kiện tỉ lệ hoặc tích vô hướng theo tham số",
+        "family_key": "14.5|VTTD|tham_so_trung_nhau__multiple_choice_TH",
+        "family_title": "Tìm tham số để hai mặt phẳng trùng nhau",
+        "family_description": "Giải điều kiện A1/A2 = B1/B2 = C1/C2 = D1/D2",
+        "family_label": "Tìm tham số để hai mặt phẳng trùng nhau",
+        "source_type": "sgk_kntt",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Áp dụng điều kiện để hai mặt phẳng $(P)$ và $(Q)$ trùng nhau."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Thiết lập dãy tỉ số bằng nhau $\\dfrac{A_1}{A_2} = \\dfrac{B_1}{B_2} = \\dfrac{C_1}{C_2} = \\dfrac{D_1}{D_2}$ để giải tìm $m$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý giữ đúng dấu của $D_1$ và $D_2$ khi chuyển về cùng một vế."
+            }
+        ],
+        "cluster_order": 2,
+        "family_order": 2
+    },
+    {
+        "id": 1251504,
+        "family_id": 1251504,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12515,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1405,
+        "topic_code": "14.5",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian tọa độ $Oxyz $, cho hai mặt phẳng $\\left(P\\right): x + 2y - z + 3 = 0 $ và $\\left(Q\\right): x - 4y + \\left(m - 1\\right)z + 1 = 0 $ với $ m $ là tham số. Tìm $ m $ để $\\left(P\\right) \\perp \\left(Q\\right)$.",
+        "options": [
+            "A. $m = -6$.",
+            "B. $m = -3$.",
+            "C. $m = 1$.",
+            "D. $m = 2$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Để $\\left(P\\right) \\perp \\left(Q\\right)$ thì $\\overrightarrow{n}_P\\cdot\\overrightarrow{n}_Q = 0 \\Leftrightarrow 1\\cdot 1 + 2\\left(-4\\right) - \\left(m - 1\\right) = 0 \\Leftrightarrow -6 - m = 0 \\Leftrightarrow m = -6$.</p>",
+        "skill_tag": "Dạng 14.5",
+        "family_key": "14.5|VTTD|tham_so_song_song_1_an__multiple_choice_TH",
+        "family_title": "Tìm tham số để hai mặt phẳng song song",
+        "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
+        "family_label": "Tìm tham số để hai mặt phẳng song song (NB)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 36,
+            "family_title": "Tìm tham số để hai mặt phẳng song song (NB)",
+            "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
+            "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc"
+        },
+        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc",
+        "cluster_title": "Tìm tham số để hai mặt phẳng song song, trùng, vuông góc",
+        "cluster_description": "Áp dụng điều kiện tích vô hướng bằng 0 khi vuông góc hoặc tỉ lệ hệ số kèm điều kiện khác tỷ số tự do.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Lập phương trình cho tham số dựa trên tích vô hướng bằng $0$ (nếu vuông góc) hoặc hệ tỉ lệ bằng nhau của VTPT kèm điều kiện khác hệ số tự do (nếu song song)."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Với điều kiện song song $\\overrightarrow{n}_1 = k\\overrightarrow{n}_2 $, nhớ kiểm tra thêm $ D_1 \\neq kD_2$ để loại giá trị làm hai mặt phẳng trùng nhau."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Thay ngược giá trị tham số vừa tìm vào cả hai phương trình để xác nhận không rơi vào trường hợp trùng nhau."
+            }
+        ],
+        "cluster_order": 2,
+        "family_order": 3
     },
     {
         "id": 1251503,
         "family_id": 1251503,
         "is_master": true,
-        "variant_count": 1,
+        "variant_count": 0,
         "material_id": 12515,
         "course_id": 1200,
         "chapter_id": 1205,
@@ -133,20 +404,20 @@
         "correct_option": 0,
         "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Để $\\left(\\alpha\\right) \\parallel \\left(\\beta\\right)$ cần $\\dfrac{1}{-2} = \\dfrac{1}{m} = \\dfrac{-1}{2} \\neq \\dfrac{1}{-2}$.</p><p>Ta thấy từ hệ số của $x $ và hằng số tự do đã có $\\dfrac{1}{-2} = \\dfrac{1}{-2}$ (nếu $ m = -2 $ thì hai mặt phẳng trùng nhau). Vậy không có giá trị $ m $ nào để $\\left(\\alpha\\right) \\parallel \\left(\\beta\\right)$.</p>",
         "skill_tag": "Dạng 14.5",
-        "family_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn__song_song_TH",
-        "family_title": "Tìm tham số để hai mặt phẳng song song (TH)",
-        "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
-        "family_label": "Tìm tham số để hai mặt phẳng song song (TH)",
+        "family_key": "14.5|VTTD|dem_m_song_song__multiple_choice_TH",
+        "family_title": "Đếm số giá trị m để 2 mặt phẳng song song",
+        "family_description": "Kiểm tra điều kiện tỉ lệ kèm điều kiện khác nhau ở hệ số tự do",
+        "family_label": "Đếm số giá trị m để 2 mặt phẳng song song",
         "source_type": "pdf_curated",
         "source_metadata": {
             "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
             "sourceQuestionNumber": 19,
-            "family_title": "Tìm tham số để hai mặt phẳng song song (TH)",
-            "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
+            "family_title": "Đếm số giá trị m để 2 mặt phẳng song song",
+            "family_description": "Kiểm tra điều kiện tỉ lệ kèm điều kiện khác nhau ở hệ số tự do",
             "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc"
         },
-        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn",
-        "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc",
+        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc",
+        "cluster_title": "Tìm tham số để hai mặt phẳng song song, trùng, vuông góc",
         "cluster_description": "Áp dụng điều kiện tích vô hướng bằng 0 khi vuông góc hoặc tỉ lệ hệ số kèm điều kiện khác tỷ số tự do.",
         "pedagogical_hints": [
             {
@@ -161,11 +432,13 @@
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
                 "content": "Thay ngược giá trị tham số vừa tìm vào cả hai phương trình để xác nhận không rơi vào trường hợp trùng nhau."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 4
     },
     {
-        "id": 1251504,
-        "family_id": 1251504,
+        "id": 125150301,
+        "family_id": 125150301,
         "is_master": true,
         "variant_count": 0,
         "material_id": 12515,
@@ -176,46 +449,99 @@
         "topic_code": "14.5",
         "chuyen_de_id": 14,
         "question_type": "multiple_choice",
-        "difficulty": "NB",
-        "question_text": "Trong không gian tọa độ $Oxyz $, cho hai mặt phẳng $\\left(P\\right): x + 2y - z + 3 = 0 $ và $\\left(Q\\right): x - 4y + \\left(m - 1\\right)z + 1 = 0 $ với $ m $ là tham số. Tìm $ m $ để $\\left(P\\right) \\perp \\left(Q\\right)$.",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho hai mặt phẳng $\\left(P\\right): 2x + by + 4z - 3 = 0 $ và $\\left(Q\\right): ax + 3y - 2z + 1 = 0 $ ($ a, b \\in \\mathbb{R}$ ). Với giá trị nào của $ a, b $ thì hai mặt phẳng $\\left(P\\right)$ và $\\left(Q\\right)$ song song với nhau?",
         "options": [
-            "A. $m = -6$.",
-            "B. $m = -3$.",
-            "C. $m = 1$.",
-            "D. $m = 2$."
+            "A. $a = -1; b = 6$.",
+            "B. $a = 1; b = 6$.",
+            "C. $a = -1; b = -6$.",
+            "D. $a = 1; b = -6$."
         ],
-        "correct_option": 0,
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Để $\\left(P\\right) \\perp \\left(Q\\right)$ thì $\\overrightarrow{n}_P\\cdot\\overrightarrow{n}_Q = 0 \\Leftrightarrow 1\\cdot 1 + 2\\left(-4\\right) - \\left(m - 1\\right) = 0 \\Leftrightarrow -6 - m = 0 \\Leftrightarrow m = -6$.</p>",
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Để $\\left(P\\right) \\parallel \\left(Q\\right)$ khi và chỉ khi $\\dfrac{2}{a} = \\dfrac{b}{3} = \\dfrac{4}{-2} \\neq \\dfrac{-3}{1}$.</p><p>Từ $\\dfrac{4}{-2} = -2 $, suy ra $\\dfrac{2}{a} = -2 \\Leftrightarrow a = -1 $ và $\\dfrac{b}{3} = -2 \\Leftrightarrow b = -6 $ (khi đó tỉ số tự do $-3 \\neq -2$ thỏa mãn).</p>",
         "skill_tag": "Dạng 14.5",
-        "family_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn__song_song_NB",
-        "family_title": "Tìm tham số để hai mặt phẳng song song (NB)",
-        "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
-        "family_label": "Tìm tham số để hai mặt phẳng song song (NB)",
+        "family_key": "14.5|VTTD|tim_2_tham_so_song_song__multiple_choice_TH",
+        "family_title": "Tìm 2 tham số a, b để 2 mặt phẳng song song",
+        "family_description": "Giải hệ tỉ lệ A1/A2 = B1/B2 = C1/C2",
+        "family_label": "Tìm 2 tham số a, b để 2 mặt phẳng song song",
         "source_type": "pdf_curated",
         "source_metadata": {
-            "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-            "sourceQuestionNumber": 36,
-            "family_title": "Tìm tham số để hai mặt phẳng song song (NB)",
-            "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
+            "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
+            "sourceQuestionNumber": 20,
+            "family_title": "Tìm 2 tham số a, b để 2 mặt phẳng song song",
+            "family_description": "Giải hệ tỉ lệ A1/A2 = B1/B2 = C1/C2",
             "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc"
         },
-        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn",
-        "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc",
+        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc",
+        "cluster_title": "Tìm tham số để hai mặt phẳng song song, trùng, vuông góc",
         "cluster_description": "Áp dụng điều kiện tích vô hướng bằng 0 khi vuông góc hoặc tỉ lệ hệ số kèm điều kiện khác tỷ số tự do.",
         "pedagogical_hints": [
             {
                 "title": "Định hướng & Phương pháp giải",
-                "content": "Lập phương trình cho tham số dựa trên tích vô hướng bằng $0$ (nếu vuông góc) hoặc hệ tỉ lệ bằng nhau của VTPT kèm điều kiện khác hệ số tự do (nếu song song)."
+                "content": "Áp dụng điều kiện song song của hai mặt phẳng: $\\dfrac{A_1}{A_2}=\\dfrac{B_1}{B_2}=\\dfrac{C_1}{C_2}\\neq\\dfrac{D_1}{D_2}$."
             },
             {
                 "title": "Công thức / Bước khởi đầu",
-                "content": "Với điều kiện song song $\\overrightarrow{n}_1 = k\\overrightarrow{n}_2 $, nhớ kiểm tra thêm $ D_1 \\neq kD_2$ để loại giá trị làm hai mặt phẳng trùng nhau."
+                "content": "Giải từng tỉ lệ để tìm $a$ và $b$, sau đó đối chiếu với tỉ lệ của hệ số tự do."
             },
             {
                 "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Thay ngược giá trị tham số vừa tìm vào cả hai phương trình để xác nhận không rơi vào trường hợp trùng nhau."
+                "content": "Kiểm tra lại xem $a, b$ tìm được có làm hệ số tự do khác tỉ lệ không."
             }
-        ]
+        ],
+        "cluster_order": 2,
+        "family_order": 5
+    },
+    {
+        "id": 1251506,
+        "family_id": 1251506,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12515,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1405,
+        "topic_code": "14.5",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, cho $\\left(\\alpha\\right): x + 2y - z - 1 = 0 $ và $\\left(\\beta\\right): 2x + 4y - mz + 2 = 0 $. Tìm $ m $ để hai mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ song song với nhau.",
+        "options": [],
+        "correct_option": "2",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hai mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ song song khi và chỉ khi $\\dfrac{1}{2} = \\dfrac{2}{4} = \\dfrac{-1}{-m} \\neq \\dfrac{-1}{2}$.</p><p>Điều này tương đương $\\dfrac{1}{m} = \\dfrac{1}{2} \\Leftrightarrow m = 2 $ (khi đó tỉ số tự do $\\dfrac{-1}{2} \\neq \\dfrac{1}{2}$ thỏa mãn). Vậy $ m = 2$.</p>",
+        "skill_tag": "Dạng 14.5",
+        "family_key": "14.5|VTTD|tham_so_song_song_tln__short_answer_TH",
+        "family_title": "Tìm tham số để hai mặt phẳng song song (TLN)",
+        "family_description": "Thiết lập tỉ lệ song song A1/A2 = B1/B2 = C1/C2 != D1/D2 để tìm tham số m.",
+        "family_label": "Tìm tham số để hai mặt phẳng song song (TLN)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
+            "sourceQuestionNumber": 40,
+            "family_title": "Tìm tham số để hai mặt phẳng song song (TLN)",
+            "family_description": "Thiết lập tỉ lệ song song A1/A2 = B1/B2 = C1/C2 != D1/D2 để tìm tham số m.",
+            "cluster_title": "Tìm tham số để hai mặt phẳng song song (TLN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Dùng điều kiện hai VTPT cùng phương $\\overrightarrow{n}_2 = k\\overrightarrow{n}_1 $ để tìm tham số $ m$, sau đó kiểm tra hệ số tự do để chắc chắn chúng không trùng nhau."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "So sánh trực tiếp tỉ số các hệ số của $x, y, z$ giữa hai mặt phẳng."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Chú ý dấu âm đứng trước tham số (ví dụ $-mz$) khi đối chiếu hệ số."
+            }
+        ],
+        "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc",
+        "cluster_title": "Tìm tham số để hai mặt phẳng song song, trùng, vuông góc",
+        "cluster_description": "Thiết lập tỉ lệ song song A1/A2 = B1/B2 = C1/C2 != D1/D2 để tìm tham số m.",
+        "cluster_order": 2,
+        "family_order": 6
     },
     {
         "id": 1251505,
@@ -286,56 +612,9 @@
         ],
         "cluster_key": "14.5|DS|dung_sai_vttd_hai_mp",
         "cluster_title": "Đúng/Sai tổng hợp: Vị trí tương đối hai mặt phẳng",
-        "cluster_description": "Kiểm tra điều kiện vuông góc, song song, trùng nhau và lập mặt phẳng song song đi qua gốc O hoặc điểm."
-    },
-    {
-        "id": 1251506,
-        "family_id": 1251506,
-        "is_master": true,
-        "variant_count": 0,
-        "material_id": 12515,
-        "course_id": 1200,
-        "chapter_id": 1205,
-        "lesson_id": 1251,
-        "topic_id": 1405,
-        "topic_code": "14.5",
-        "chuyen_de_id": 14,
-        "question_type": "short_answer",
-        "difficulty": "TH",
-        "question_text": "Trong không gian $Oxyz $, cho $\\left(\\alpha\\right): x + 2y - z - 1 = 0 $ và $\\left(\\beta\\right): 2x + 4y - mz + 2 = 0 $. Tìm $ m $ để hai mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ song song với nhau.",
-        "options": [],
-        "correct_option": "2",
-        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hai mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ song song khi và chỉ khi $\\dfrac{1}{2} = \\dfrac{2}{4} = \\dfrac{-1}{-m} \\neq \\dfrac{-1}{2}$.</p><p>Điều này tương đương $\\dfrac{1}{m} = \\dfrac{1}{2} \\Leftrightarrow m = 2 $ (khi đó tỉ số tự do $\\dfrac{-1}{2} \\neq \\dfrac{1}{2}$ thỏa mãn). Vậy $ m = 2$.</p>",
-        "skill_tag": "Dạng 14.5",
-        "family_key": "14.5|VTTD|tham_so_song_song_tln__short_answer_TH",
-        "family_title": "Tìm tham số để hai mặt phẳng song song (TLN)",
-        "family_description": "Thiết lập tỉ lệ song song A1/A2 = B1/B2 = C1/C2 != D1/D2 để tìm tham số m.",
-        "family_label": "Tìm tham số để hai mặt phẳng song song (TLN)",
-        "source_type": "pdf_curated",
-        "source_metadata": {
-            "fileName": "C5-BÀI 1-PHƯƠNG TRÌNH MẶT PHẲNG-P2.pdf",
-            "sourceQuestionNumber": 40,
-            "family_title": "Tìm tham số để hai mặt phẳng song song (TLN)",
-            "family_description": "Thiết lập tỉ lệ song song A1/A2 = B1/B2 = C1/C2 != D1/D2 để tìm tham số m.",
-            "cluster_title": "Tìm tham số để hai mặt phẳng song song (TLN)"
-        },
-        "pedagogical_hints": [
-            {
-                "title": "Định hướng & Phương pháp giải",
-                "content": "Dùng điều kiện hai VTPT cùng phương $\\overrightarrow{n}_2 = k\\overrightarrow{n}_1 $ để tìm tham số $ m$, sau đó kiểm tra hệ số tự do để chắc chắn chúng không trùng nhau."
-            },
-            {
-                "title": "Công thức / Bước khởi đầu",
-                "content": "So sánh trực tiếp tỉ số các hệ số của $x, y, z$ giữa hai mặt phẳng."
-            },
-            {
-                "title": "Lưu ý bẫy & Mẹo kiểm tra",
-                "content": "Chú ý dấu âm đứng trước tham số (ví dụ $-mz$) khi đối chiếu hệ số."
-            }
-        ],
-        "cluster_key": "14.5|VTTD|tham_so_song_song_tln",
-        "cluster_title": "Tìm tham số để hai mặt phẳng song song (TLN)",
-        "cluster_description": "Thiết lập tỉ lệ song song A1/A2 = B1/B2 = C1/C2 != D1/D2 để tìm tham số m."
+        "cluster_description": "Kiểm tra điều kiện vuông góc, song song, trùng nhau và lập mặt phẳng song song đi qua gốc O hoặc điểm.",
+        "cluster_order": 3,
+        "family_order": 1
     }
 ];
 
@@ -345,7 +624,6 @@
             "id": 125150101,
             "family_id": 1251501,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12515,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -365,27 +643,43 @@
             "correct_option": 3,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Hai mặt phẳng song song khi các hệ số của $x, y, z$ tỉ lệ đồng thời hệ số tự do khác nhau.</p><p>Mặt phẳng $\\left(\\alpha\\right)$ có pháp vectơ $\\overrightarrow{n} = \\left(1;1;2\\right)$ và hệ số tự do $ D = 2$.</p><p>Xét mặt phẳng $\\left(R\\right): x+y+2z+1=0 $, có cùng pháp vectơ $\\overrightarrow{n} = \\left(1;1;2\\right)$ và hệ số tự do $ D' = 1 \\ne 2$.</p><p>Vậy mặt phẳng $\\left(R\\right)$ song song với mặt phẳng $\\left(\\alpha\\right)$.</p>",
             "skill_tag": "Dạng 14.5",
-            "family_key": "14.5|VTTD|xet_vi_tri_tuong_doi__multiple_choice_NB",
-            "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-            "family_label": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
+            "family_key": "14.5|VTTD|nhan_dien_song_song__multiple_choice_NB",
+            "family_title": "Nhận diện hai mặt phẳng song song",
+            "family_description": "Kiểm tra hệ số x, y, z tỉ lệ và hệ số tự do khác tỉ lệ",
+            "family_label": "Nhận diện hai mặt phẳng song song",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "6. Xét vị trí tương đối của hai mặt phẳng (Giải).docx",
                 "sourceQuestionNumber": 2,
-                "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-                "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+                "family_title": "Nhận diện hai mặt phẳng song song",
+                "family_description": "Kiểm tra hệ số x, y, z tỉ lệ và hệ số tự do khác tỉ lệ",
                 "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
             },
             "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
             "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối."
+            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đọc hai VTPT $\\overrightarrow{n}_1, \\overrightarrow{n}_2$: kiểm tra song song/trùng nhau bằng tỉ số hệ số, kiểm tra vuông góc bằng tích vô hướng."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "$\\left(\\alpha\\right)\\parallel\\left(\\beta\\right) \\Leftrightarrow \\dfrac{A_1}{A_2}=\\dfrac{B_1}{B_2}=\\dfrac{C_1}{C_2}\\neq\\dfrac{D_1}{D_2}$; còn $\\left(\\alpha\\right)\\perp\\left(\\beta\\right) \\Leftrightarrow A_1A_2+B_1B_2+C_1C_2=0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đừng nhầm giữa hai mặt phẳng trùng nhau (bốn tỉ số bằng nhau) và hai mặt phẳng song song (ba tỉ số đầu bằng nhau nhưng khác tỉ số tự do)."
+                }
+            ],
+            "variant_count": 0
         },
         {
             "id": 125150102,
             "family_id": 1251501,
             "is_master": false,
-            "variant_count": 0,
             "material_id": 12515,
             "course_id": 1200,
             "chapter_id": 1205,
@@ -405,189 +699,39 @@
             "correct_option": 0,
             "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\alpha} = \\left(1; -2; -1\\right)$.</p><p>Mặt phẳng $\\left(\\beta_2\\right): 2x - 4y - 2z + 7 = 0 $ có vectơ pháp tuyến $\\overrightarrow{n}_{\\beta_2} = \\left(2; -4; -2\\right) = 2\\left(1; -2; -1\\right) = 2\\overrightarrow{n}_{\\alpha}$.</p><p>Hơn nữa, điểm $M\\left(0; 0; 5\\right) \\in \\left(\\alpha\\right)$ nhưng $ M \\notin \\left(\\beta_2\\right)$.</p><p>Vậy $\\left(\\alpha\\right) \\parallel \\left(\\beta_2\\right)$.</p><p>Chú ý: $\\left(\\beta_3\\right)$ trùng với $\\left(\\alpha\\right)$.</p>",
             "skill_tag": "Dạng 14.5",
-            "family_key": "14.5|VTTD|xet_vi_tri_tuong_doi__multiple_choice_NB",
-            "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-            "family_label": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
+            "family_key": "14.5|VTTD|nhan_dien_song_song__multiple_choice_NB",
+            "family_title": "Nhận diện hai mặt phẳng song song",
+            "family_description": "Kiểm tra hệ số x, y, z tỉ lệ và hệ số tự do khác tỉ lệ",
+            "family_label": "Nhận diện hai mặt phẳng song song",
             "source_type": "docx",
             "source_metadata": {
                 "fileName": "6. Xét vị trí tương đối của hai mặt phẳng (Giải).docx",
                 "sourceQuestionNumber": 3,
-                "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-                "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+                "family_title": "Nhận diện hai mặt phẳng song song",
+                "family_description": "Kiểm tra hệ số x, y, z tỉ lệ và hệ số tự do khác tỉ lệ",
                 "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
             },
             "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
             "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối."
-        },
-        {
-            "id": 125150103,
-            "family_id": 1251501,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12515,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1405,
-            "topic_code": "14.5",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, mặt phẳng $\\left(\\alpha\\right): 3x-2y-z+5=0$ vuông góc với mặt phẳng nào dưới đây?",
-            "options": [
-                "A. $\\left(\\beta_1\\right): x-y+5z-3=0$.",
-                "B. $\\left(\\beta_2\\right): x+y+5z+7=0$.",
-                "C. $\\left(\\beta_3\\right): 3x-2y-z-2=0$.",
-                "D. $\\left(\\beta_4\\right): 3x+y-z-6=0$."
+            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
+            "cluster_order": 1,
+            "family_order": 1,
+            "pedagogical_hints": [
+                {
+                    "title": "Định hướng & Phương pháp giải",
+                    "content": "Đọc hai VTPT $\\overrightarrow{n}_1, \\overrightarrow{n}_2$: kiểm tra song song/trùng nhau bằng tỉ số hệ số, kiểm tra vuông góc bằng tích vô hướng."
+                },
+                {
+                    "title": "Công thức / Bước khởi đầu",
+                    "content": "$\\left(\\alpha\\right)\\parallel\\left(\\beta\\right) \\Leftrightarrow \\dfrac{A_1}{A_2}=\\dfrac{B_1}{B_2}=\\dfrac{C_1}{C_2}\\neq\\dfrac{D_1}{D_2}$; còn $\\left(\\alpha\\right)\\perp\\left(\\beta\\right) \\Leftrightarrow A_1A_2+B_1B_2+C_1C_2=0$."
+                },
+                {
+                    "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                    "content": "Đừng nhầm giữa hai mặt phẳng trùng nhau (bốn tỉ số bằng nhau) và hai mặt phẳng song song (ba tỉ số đầu bằng nhau nhưng khác tỉ số tự do)."
+                }
             ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\alpha} = \\left(3;-2;-1\\right)$.</p><p>Mặt phẳng $\\left(\\beta_2\\right)$ có vectơ pháp tuyến $\\overrightarrow{n}_{\\beta_2} = \\left(1;1;5\\right)$.</p><p>Ta có $\\overrightarrow{n}_{\\alpha} \\cdot \\overrightarrow{n}_{\\beta_2} = 3\\cdot 1 + \\left(-2\\right)\\cdot 1 + \\left(-1\\right)\\cdot 5 = 3 - 2 - 5 = -4 \\neq 0$.</p><p>(Kiểm tra lại: A. $\\overrightarrow{n}_1=\\left(1;-1;5\\right) \\Rightarrow 3\\left(1\\right)-2\\left(-1\\right)-1\\left(5\\right) = 3+2-5 = 0$. Vậy vuông góc).</p><p>Kiểm tra lại phương án A: $\\overrightarrow{n}_{\\alpha} \\cdot \\overrightarrow{n}_{\\beta_1} = 3\\cdot 1 + \\left(-2\\right)\\cdot \\left(-1\\right) + \\left(-1\\right)\\cdot 5 = 3 + 2 - 5 = 0$.</p><p>Vậy $\\left(\\alpha\\right) \\perp \\left(\\beta_1\\right)$.</p>",
-            "shuffle_options": false,
-            "skill_tag": "Dạng 14.5",
-            "family_key": "14.5|VTTD|xet_vi_tri_tuong_doi__multiple_choice_NB",
-            "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-            "family_label": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "6. Xét vị trí tương đối của hai mặt phẳng (Giải).docx",
-                "sourceQuestionNumber": 4,
-                "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-                "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-                "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
-            },
-            "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
-            "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối."
-        },
-        {
-            "id": 125150104,
-            "family_id": 1251501,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12515,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1405,
-            "topic_code": "14.5",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian với hệ trục tọa độ $Oxyz $, mặt phẳng $\\left(P\\right): x+2y-z-2=0$ cắt trục hoành tại điểm có tọa độ.",
-            "options": [
-                "A. $\\left(1;2;-1\\right)$.",
-                "B. $\\left(0;0;2\\right)$.",
-                "C. $\\left(2;0;0\\right)$.",
-                "D. $\\left(0;2;0\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Trục hoành có phương trình là $\\left\\{\\begin{array}{l}y=0\\\\z=0\\end{array}\\right.$.</p><p>Tọa độ giao điểm của mặt phẳng $\\left(P\\right)$ và trục hoành là nghiệm của hệ phương trình.</p><p>$\\left\\{\\begin{array}{l}x+2y-z-2=0\\\\y=0\\\\z=0\\end{array}\\right$.</p><p>$\\Leftrightarrow \\left\\{\\begin{array}{l}x=2\\\\y=0\\\\z=0\\cdot \\end{array}\\right$.</p><p>Vậy mặt phẳng $\\left(P\\right)$ cắt trục hoành tại điểm có tọa độ $\\left(2;0;0\\right)$.</p>",
-            "skill_tag": "Dạng 14.5",
-            "family_key": "14.5|VTTD|xet_vi_tri_tuong_doi__multiple_choice_NB",
-            "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-            "family_label": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
-                "sourceQuestionNumber": 11,
-                "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-                "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-                "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
-            },
-            "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
-            "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối."
-        },
-        {
-            "id": 125150105,
-            "family_id": 1251501,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12515,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1405,
-            "topic_code": "14.5",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Trong không gian tọa độ $Oxyz $, cho ba mặt phẳng $\\left(\\alpha\\right): x + y + z + 2 = 0 $, $\\left(\\beta\\right): x + y - 2z + 5 = 0 $ và $\\left(\\gamma\\right): x - y + 1 = 0$. Mệnh đề nào sau đây <strong>sai</strong>?",
-            "options": [
-                "A. $\\left(\\alpha\\right) \\perp \\left(\\beta\\right)$.",
-                "B. $\\left(\\gamma\\right) \\perp \\left(\\beta\\right)$.",
-                "C. $\\left(\\alpha\\right) \\parallel \\left(\\beta\\right)$.",
-                "D. $\\left(\\alpha\\right) \\perp \\left(\\gamma\\right)$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Các VTPT lần lượt là $\\overrightarrow{n}_{\\alpha} = \\left(1; 1; 1\\right)$, $\\overrightarrow{n}_{\\beta} = \\left(1; 1; -2\\right)$, $\\overrightarrow{n}_{\\gamma} = \\left(1; -1; 0\\right)$.</p><p>Ta có $\\overrightarrow{n}_{\\alpha}\\cdot\\overrightarrow{n}_{\\beta} = 1 + 1 - 2 = 0 $, $\\overrightarrow{n}_{\\gamma}\\cdot\\overrightarrow{n}_{\\beta} = 1 - 1 + 0 = 0 $ và $\\overrightarrow{n}_{\\alpha}\\cdot\\overrightarrow{n}_{\\gamma} = 1 - 1 + 0 = 0 $, nên ba mặt phẳng đôi một vuông góc nhau. Do đó mệnh đề $\\left(\\alpha\\right) \\parallel \\left(\\beta\\right)$ là sai.</p>",
-            "skill_tag": "Dạng 14.5",
-            "family_key": "14.5|VTTD|xet_vi_tri_tuong_doi__multiple_choice_NB",
-            "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-            "family_label": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "HH12-Ch3-Bai2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 35,
-                "family_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-                "family_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối.",
-                "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc"
-            },
-            "cluster_key": "14.5|VTTD|xet_vi_tri_tuong_doi",
-            "cluster_title": "Nhận dạng hai mặt phẳng song song, cắt, vuông góc",
-            "cluster_description": "So sánh tỉ lệ các cặp hệ số (A; B; C; D) và xét tích vô hướng hai VTPT để phân biệt vị trí tương đối."
+            "variant_count": 0
         }
-    ],
-    "1251502": [],
-    "1251503": [
-        {
-            "id": 125150301,
-            "family_id": 1251503,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12515,
-            "course_id": 1200,
-            "chapter_id": 1205,
-            "lesson_id": 1251,
-            "topic_id": 1405,
-            "topic_code": "14.5",
-            "chuyen_de_id": 14,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Trong không gian $Oxyz $, cho hai mặt phẳng $\\left(P\\right): 2x + by + 4z - 3 = 0 $ và $\\left(Q\\right): ax + 3y - 2z + 1 = 0 $ ($ a, b \\in \\mathbb{R}$ ). Với giá trị nào của $ a, b $ thì hai mặt phẳng $\\left(P\\right)$ và $\\left(Q\\right)$ song song với nhau?",
-            "options": [
-                "A. $a = -1; b = 6$.",
-                "B. $a = 1; b = 6$.",
-                "C. $a = -1; b = -6$.",
-                "D. $a = 1; b = -6$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Để $\\left(P\\right) \\parallel \\left(Q\\right)$ khi và chỉ khi $\\dfrac{2}{a} = \\dfrac{b}{3} = \\dfrac{4}{-2} \\neq \\dfrac{-3}{1}$.</p><p>Từ $\\dfrac{4}{-2} = -2 $, suy ra $\\dfrac{2}{a} = -2 \\Leftrightarrow a = -1 $ và $\\dfrac{b}{3} = -2 \\Leftrightarrow b = -6 $ (khi đó tỉ số tự do $-3 \\neq -2$ thỏa mãn).</p>",
-            "skill_tag": "Dạng 14.5",
-            "family_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn__song_song_TH",
-            "family_title": "Tìm tham số để hai mặt phẳng song song (TH)",
-            "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
-            "family_label": "Tìm tham số để hai mặt phẳng song song (TH)",
-            "source_type": "pdf_curated",
-            "source_metadata": {
-                "fileName": "EE2-Phuong-trinh-mat-phang.pdf",
-                "sourceQuestionNumber": 20,
-                "family_title": "Tìm tham số để hai mặt phẳng song song (TH)",
-                "family_description": "Dùng điều kiện tỉ lệ hệ số và D1 != k.D2 để tìm tham số.",
-                "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc"
-            },
-            "cluster_key": "14.5|VTTD|tham_so_song_song_vuong_goc_tn",
-            "cluster_title": "Tìm tham số để hai mặt phẳng song song, vuông góc",
-            "cluster_description": "Áp dụng điều kiện tích vô hướng bằng 0 khi vuông góc hoặc tỉ lệ hệ số kèm điều kiện khác tỷ số tự do."
-        }
-    ],
-    "1251504": [],
-    "1251505": [],
-    "1251506": []
+    ]
 };
 })(typeof window !== 'undefined' ? window : this);

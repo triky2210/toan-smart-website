@@ -341,479 +341,633 @@
 ];
 
     global.NHCH_DANG_2_1_VARIANTS = {
-    "1212101": [
+  "1212101": [
+    {
+      "id": 121210101,
+      "family_id": 1212101,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có bảng biến thiên trên đoạn $\\left[-1;3\\right]$ như hình vẽ bên.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(0\\right)$.",
+        "B. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(3\\right)$.",
+        "C. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(2\\right)$.",
+        "D. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(-1\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy giá trị lớn nhất của hàm số trên đoạn $\\left[-1;3\\right]$ là $5$, đạt được tại $x=0$.</p><p>Suy ra $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(0\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-1$, $0$, $2$, $3$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $0$, +/ $5$, -/ $1$, +/ $4$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|doan_bac3_len__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+      "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
+      "family_label": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 45,
+        "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+        "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
+      },
+      "cluster_key": "2.1|CL|bbt_doan",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
+      "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b].",
+      "pedagogical_hints": [
         {
-            "id": 121210101,
-            "family_id": 1212101,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có bảng biến thiên trên đoạn $\\left[-1;3\\right]$ như hình vẽ bên.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
-            "options": [
-                "A. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(0\\right)$.",
-                "B. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(3\\right)$.",
-                "C. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(2\\right)$.",
-                "D. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=f\\left(-1\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, ta thấy giá trị lớn nhất của hàm số trên đoạn $\\left[-1;3\\right]$ là $5$, đạt được tại $x=0$.</p><p>Suy ra $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right) = f\\left(0\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-1$, $0$, $2$, $3$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $0$, +/ $5$, -/ $1$, +/ $4$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|doan_bac3_len__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-            "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
-            "family_label": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 45,
-                "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-                "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
-            },
-            "cluster_key": "2.1|CL|bbt_doan",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
-            "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b]."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Trên đoạn $\\left[a; b\\right]$, dựa vào dòng $f\\left(x\\right)$ (hoặc $y$) của bảng biến thiên để so sánh các giá trị tại hai đầu mút và các điểm cực trị nằm trong đoạn."
         },
         {
-            "id": 121210102,
-            "family_id": 1212101,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có bảng biến thiên trên đoạn $\\left[-1;3\\right]$ như hình vẽ bên.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
-            "options": [
-                "A. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=4$.",
-                "B. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=5$.",
-                "C. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=1$.",
-                "D. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=0$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát bảng biến thiên, ta thấy trên đoạn $\\left[-1;3\\right]$ hàm số đạt giá trị lớn nhất bằng $5$ tại $x=0$.</p><p>Vậy $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=5$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-1$, $0$, $2$, $3$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $0$, +/ $5$, -/ $1$, +/ $4$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|doan_bac3_len__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-            "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
-            "family_label": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 48,
-                "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-                "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
-            },
-            "cluster_key": "2.1|CL|bbt_doan",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
-            "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b]."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Liệt kê toàn bộ tung độ ở hàng cuối tại $x=a$, $x=b$ và các điểm mà $f'\\left(x\\right)=0$ bên trong đoạn $\\left(a; b\\right)$."
         },
         {
-            "id": 121210103,
-            "family_id": 1212101,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên đoạn $\\left[-3;3\\right]$ có bảng biến thiên như hình vẽ\n[[HINH]]\nGiá trị lớn nhất của hàm số đã cho trên đoạn $\\left[-3;3\\right]$ bằng",
-            "options": [
-                "A. $-2$.",
-                "B. $3$.",
-                "C. $45$.",
-                "D. $20$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên của hàm số trên đoạn $\\left[-3;3\\right]$, ta thấy giá trị lớn nhất của hàm số đạt được tại $x = 3$ và bằng $45$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-3$, $-2$, $1$, $3$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $9$, +/ $20$, -/ $-7$, +/ $45$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|doan_bac3_len__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-            "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
-            "family_label": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 2,
-                "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
-                "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
-            },
-            "cluster_key": "2.1|CL|bbt_doan",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
-            "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b]."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc kỹ câu hỏi là giá trị lớn nhất/nhỏ nhất (giá trị hàng $y$) hay dạng $f\\left(x_0\\right)$, và chú ý dấu âm của các số lớn."
         }
-    ],
-    "1212102": [
+      ]
+    },
+    {
+      "id": 121210102,
+      "family_id": 1212101,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục và có bảng biến thiên trên đoạn $\\left[-1;3\\right]$ như hình vẽ bên.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=4$.",
+        "B. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=5$.",
+        "C. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=1$.",
+        "D. $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=0$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Quan sát bảng biến thiên, ta thấy trên đoạn $\\left[-1;3\\right]$ hàm số đạt giá trị lớn nhất bằng $5$ tại $x=0$.</p><p>Vậy $\\max\\limits_{\\left[-1;3\\right]} f\\left(x\\right)=5$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-1$, $0$, $2$, $3$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $0$, +/ $5$, -/ $1$, +/ $4$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|doan_bac3_len__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+      "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
+      "family_label": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 48,
+        "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+        "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
+      },
+      "cluster_key": "2.1|CL|bbt_doan",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
+      "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b].",
+      "pedagogical_hints": [
         {
-            "id": 121210201,
-            "family_id": 1212102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên $\\left[-3;2\\right]$ và có bảng biến thiên như hình vẽ bên dưới.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[-3;2\\right]$. Giá trị của $M + m$ bằng",
-            "options": [
-                "A. $3$.",
-                "B. $2$.",
-                "C. $1$.",
-                "D. $4$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên đoạn $\\left[-3;2\\right]$, ta có:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\{f\\left(-3\\right), f\\left(-1\\right), f\\left(1\\right), f\\left(2\\right)\\} = \\max\\{-2, 3, 2, 1\\} = 3$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\{f\\left(-3\\right), f\\left(0\\right), f\\left(2\\right)\\} = \\min\\{-2, 0, 1\\} = -2$.</p><p>Vậy $M + m = 3 + \\left(-2\\right) = 1$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-3$, $-1$, $0$, $1$, $2$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-2$, +/ $3$, -/ $0$, +/ $2$, -/ $1$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|doan_nhieu_cuc_tri__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
-            "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
-            "family_label": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 28,
-                "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
-                "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
-            },
-            "cluster_key": "2.1|CL|bbt_doan",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
-            "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b]."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Trên đoạn $\\left[a; b\\right]$, dựa vào dòng $f\\left(x\\right)$ (hoặc $y$) của bảng biến thiên để so sánh các giá trị tại hai đầu mút và các điểm cực trị nằm trong đoạn."
         },
         {
-            "id": 121210202,
-            "family_id": 1212102,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-4;3\\right]$, có bảng biến thiên như hình vẽ.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
-            "options": [
-                "A. $\\min\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = -1$ đạt tại $x=3$.",
-                "B. $\\max\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = 4$ đạt tại $x=-4$.",
-                "C. $\\max\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = 2$ đạt tại $x=0$.",
-                "D. $\\min\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = -2$ đạt tại $x=2$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy trên đoạn $\\left[-4;3\\right]$, hàm số đạt giá trị lớn nhất bằng $4$ tại $x = -4$.</p><p>Và hàm số đạt giá trị nhỏ nhất bằng $-2$ tại $x = -2$.</p><p>Vậy khẳng định đúng là $\\max\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = 4$ đạt tại $x=-4$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-4$, $-2$, $0$, $3$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $4$, -/ $-2$, +/ $2$, -/ $-1$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|doan_nhieu_cuc_tri__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
-            "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
-            "family_label": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 3,
-                "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
-                "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
-            },
-            "cluster_key": "2.1|CL|bbt_doan",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
-            "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b]."
-        }
-    ],
-    "1212103": [
-        {
-            "id": 121210301,
-            "family_id": 1212103,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên trên $\\left[-5;7\\right)$ như sau\n[[HINH]]\nMệnh đề nào dưới đây đúng?",
-            "options": [
-                "A. $\\min\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 6$.",
-                "B. $\\min\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 2$.",
-                "C. $\\max\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 9$.",
-                "D. $\\max\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 6$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên trên nửa khoảng $\\left[-5;7\\right)$, ta thấy giá trị nhỏ nhất của hàm số là $2$ đạt được tại $x=1$.</p><p>Giá trị lớn nhất không tồn tại vì $\\lim\\limits_{x \\to 7^-} f\\left(x\\right) = 9$ nhưng $x=7$ không thuộc miền đang xét.</p><p>Vậy mệnh đề $\\min\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 2$ là đúng.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-5$, $1$, $7$}\n\\tkzTabLine{, -, 0, +, d}\n\\tkzTabVar{+/ $6$, -/ $2$, +/ $9$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|doan_nua_khoang_1_ct__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN từ BBT 1 cực trị (− 0 +)",
-            "family_description": "Lưu ý đầu mút mở (như || ở nửa khoảng [a; b)) không lấy được giá trị tại biên hở.",
-            "family_label": "Đọc GTLN/GTNN từ BBT 1 cực trị (− 0 +)",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
-                "sourceQuestionNumber": 4,
-                "family_title": "Đọc GTLN/GTNN từ BBT 1 cực trị (− 0 +)",
-                "family_description": "Lưu ý đầu mút mở (như || ở nửa khoảng [a; b)) không lấy được giá trị tại biên hở.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
-            },
-            "cluster_key": "2.1|CL|bbt_doan",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
-            "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b]."
-        }
-    ],
-    "1212104": [
-        {
-            "id": 121210401,
-            "family_id": 1212104,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nGiá trị lớn nhất của hàm số trên đoạn $\\left[-2;2\\right]$ bằng",
-            "options": [
-                "A. $-2$.",
-                "B. $2$.",
-                "C. $-1$.",
-                "D. $3$."
-            ],
-            "correct_option": 3,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, xét trên đoạn $\\left[-2;2\\right]$, hàm số đồng biến từ $-1$ đến $3$.</p><p>Vậy $\\max\\limits_{x \\in \\left[-2;2\\right]} f\\left(x\\right) = f\\left(2\\right) = 3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-2$, $2$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-1$, +/ $3$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|R_bac3_xet_doan_khoang__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-            "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
-            "family_label": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 20,
-                "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-                "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
-            },
-            "cluster_key": "2.1|CL|bbt_R",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
-            "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực."
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Liệt kê toàn bộ tung độ ở hàng cuối tại $x=a$, $x=b$ và các điểm mà $f'\\left(x\\right)=0$ bên trong đoạn $\\left(a; b\\right)$."
         },
         {
-            "id": 121210402,
-            "family_id": 1212104,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định, liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[0;2\\right]$ bằng",
-            "options": [
-                "A. $1$.",
-                "B. $0$.",
-                "C. $3$.",
-                "D. $2$."
-            ],
-            "correct_option": 2,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên đoạn $\\left[0;2\\right]$, hàm số đồng biến trên $\\left[0;1\\right]$ và nghịch biến trên $\\left[1;2\\right]$.</p><p>Do đó, $\\max\\limits_{x \\in \\left[0;2\\right]} f\\left(x\\right) = f\\left(1\\right) = 3$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $1$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $3$, -/ $0$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|R_bac3_xet_doan_khoang__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-            "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
-            "family_label": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 30,
-                "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-                "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
-            },
-            "cluster_key": "2.1|CL|bbt_R",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
-            "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc kỹ câu hỏi là giá trị lớn nhất/nhỏ nhất (giá trị hàng $y$) hay dạng $f\\left(x_0\\right)$, và chú ý dấu âm của các số lớn."
+        }
+      ]
+    },
+    {
+      "id": 121210103,
+      "family_id": 1212101,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên đoạn $\\left[-3;3\\right]$ có bảng biến thiên như hình vẽ\n[[HINH]]\nGiá trị lớn nhất của hàm số đã cho trên đoạn $\\left[-3;3\\right]$ bằng",
+      "options": [
+        "A. $-2$.",
+        "B. $3$.",
+        "C. $45$.",
+        "D. $20$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên của hàm số trên đoạn $\\left[-3;3\\right]$, ta thấy giá trị lớn nhất của hàm số đạt được tại $x = 3$ và bằng $45$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-3$, $-2$, $1$, $3$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $9$, +/ $20$, -/ $-7$, +/ $45$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|doan_bac3_len__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+      "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
+      "family_label": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
+        "sourceQuestionNumber": 2,
+        "family_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b] (+ 0 − 0 +)",
+        "family_description": "So sánh đủ giá trị tại đầu mút và điểm cực trị trên đoạn [a; b]; phân biệt giá trị y với hoành độ x.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
+      },
+      "cluster_key": "2.1|CL|bbt_doan",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
+      "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Trên đoạn $\\left[a; b\\right]$, dựa vào dòng $f\\left(x\\right)$ (hoặc $y$) của bảng biến thiên để so sánh các giá trị tại hai đầu mút và các điểm cực trị nằm trong đoạn."
         },
         {
-            "id": 121210403,
-            "family_id": 1212104,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nGiá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên $\\left[-1;1\\right]$ bằng",
-            "options": [
-                "A. $-2$.",
-                "B. $1$.",
-                "C. $-3$.",
-                "D. $-1$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, xét trên đoạn $\\left[-1;1\\right]$, ta thấy hàm số nghịch biến từ $2$ xuống $-2$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;1\\right]$ là $-2$, đạt được tại $x=1$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|R_bac3_xet_doan_khoang__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-            "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
-            "family_label": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 31,
-                "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
-                "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
-            },
-            "cluster_key": "2.1|CL|bbt_R",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
-            "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực."
-        }
-    ],
-    "1212105": [
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Liệt kê toàn bộ tung độ ở hàng cuối tại $x=a$, $x=b$ và các điểm mà $f'\\left(x\\right)=0$ bên trong đoạn $\\left(a; b\\right)$."
+        },
         {
-            "id": 121210501,
-            "family_id": 1212105,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "NB",
-            "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nGiá trị lớn nhất của hàm số đã cho trên đoạn $\\left[-2;4\\right]$ bằng",
-            "options": [
-                "A. $-1$.",
-                "B. $10$.",
-                "C. $1$.",
-                "D. $8$."
-            ],
-            "correct_option": 1,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên đoạn $\\left[-2;4\\right]$, hàm số đạt giá trị lớn nhất tại $x = -1$ với $\\max\\limits_{\\left[-2;4\\right]} f\\left(x\\right) = f\\left(-1\\right) = 10$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-\\infty$, +/ $10$, -/ $-4$, +/ $8$, -/ $-\\infty$}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BBT|R_bac4_xet_doan_R__multiple_choice_NB",
-            "family_title": "Đọc GTLN/GTNN hàm bậc 4 (dạng W/M) trên đoạn hoặc R",
-            "family_description": "Kiểm tra sự tồn tại của max/min trên R dựa vào giới hạn ±∞ ở hai đầu BBT.",
-            "family_label": "Đọc GTLN/GTNN hàm bậc 4 (dạng W/M) trên đoạn hoặc R",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 47,
-                "family_title": "Đọc GTLN/GTNN hàm bậc 4 (dạng W/M) trên đoạn hoặc R",
-                "family_description": "Kiểm tra sự tồn tại của max/min trên R dựa vào giới hạn ±∞ ở hai đầu BBT.",
-                "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
-            },
-            "cluster_key": "2.1|CL|bbt_R",
-            "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
-            "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực."
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Đọc kỹ câu hỏi là giá trị lớn nhất/nhỏ nhất (giá trị hàng $y$) hay dạng $f\\left(x_0\\right)$, và chú ý dấu âm của các số lớn."
         }
-    ],
-    "1212106": [
+      ]
+    }
+  ],
+  "1212102": [
+    {
+      "id": 121210201,
+      "family_id": 1212102,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ liên tục trên $\\left[-3;2\\right]$ và có bảng biến thiên như hình vẽ bên dưới.\n[[HINH]]\nGọi $M$ và $m$ lần lượt là giá trị lớn nhất và nhỏ nhất của hàm số $y = f\\left(x\\right)$ trên đoạn $\\left[-3;2\\right]$. Giá trị của $M + m$ bằng",
+      "options": [
+        "A. $3$.",
+        "B. $2$.",
+        "C. $1$.",
+        "D. $4$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên đoạn $\\left[-3;2\\right]$, ta có:</p><p>Giá trị lớn nhất của hàm số là $M = \\max\\{f\\left(-3\\right), f\\left(-1\\right), f\\left(1\\right), f\\left(2\\right)\\} = \\max\\{-2, 3, 2, 1\\} = 3$.</p><p>Giá trị nhỏ nhất của hàm số là $m = \\min\\{f\\left(-3\\right), f\\left(0\\right), f\\left(2\\right)\\} = \\min\\{-2, 0, 1\\} = -2$.</p><p>Vậy $M + m = 3 + \\left(-2\\right) = 1$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-3$, $-1$, $0$, $1$, $2$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-2$, +/ $3$, -/ $0$, +/ $2$, -/ $1$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|doan_nhieu_cuc_tri__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
+      "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
+      "family_label": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 28,
+        "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
+        "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
+      },
+      "cluster_key": "2.1|CL|bbt_doan",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
+      "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b].",
+      "pedagogical_hints": [
         {
-            "id": 121210601,
-            "family_id": 1212106,
-            "is_master": false,
-            "variant_count": 0,
-            "material_id": 12121,
-            "course_id": 1200,
-            "chapter_id": 1201,
-            "lesson_id": 1212,
-            "topic_id": 201,
-            "topic_code": "2.1",
-            "chuyen_de_id": 2,
-            "question_type": "multiple_choice",
-            "difficulty": "TH",
-            "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\mathbb{R}$ và có bảng xét dấu của $f'\\left(x\\right)$ như sau:\n[[HINH]]\nKhẳng định nào dưới đây đúng?",
-            "options": [
-                "A. $\\min\\limits_{\\left(-2;+\\infty\\right)} f\\left(x\\right) = f\\left(1\\right)$.",
-                "B. $\\min\\limits_{\\left(-\\infty;-3\\right)} f\\left(x\\right) = f\\left(-3\\right)$.",
-                "C. $\\min\\limits_{\\left(-2;1\\right)} f\\left(x\\right) = f\\left(1\\right)$.",
-                "D. $\\min\\limits_{\\left[-3;-2\\right]} f\\left(x\\right) = f\\left(-2\\right)$."
-            ],
-            "correct_option": 0,
-            "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng xét dấu của $f'\\left(x\\right)$, ta thấy trên khoảng $\\left(-2;+\\infty\\right)$ hàm số $f\\left(x\\right)$ nghịch biến trên khoảng $\\left(-2;1\\right)$ và đồng biến trên khoảng $\\left(1;+\\infty\\right)$.</p><p>Do đó, hàm số đạt giá trị nhỏ nhất trên khoảng $\\left(-2;+\\infty\\right)$ tại $x=1$.</p><p>Vậy $\\min\\limits_{\\left(-2;+\\infty\\right)} f\\left(x\\right) = f\\left(1\\right)$.</p>",
-            "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-3$, $-2$, $1$, $+\\infty$}\n\\tkzTabLine{, +, d, +, 0, -, 0, +,}\n\\end{tikzpicture}",
-            "preferred_diagram_view": "tikz",
-            "skill_tag": "Dạng 2.1",
-            "family_key": "2.1|BXD|bxd_2_hang_co_hai_gach__multiple_choice_TH",
-            "family_title": "Suy ra GTLN/GTNN từ bảng xét dấu f'(x) 2 hàng",
-            "family_description": "Hàm liên tục trên R kể cả tại điểm || mà f'(x) không xác định; đọc chiều biến thiên để chọn mệnh đề đúng.",
-            "family_label": "Suy ra GTLN/GTNN từ bảng xét dấu f'(x) 2 hàng",
-            "source_type": "docx",
-            "source_metadata": {
-                "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
-                "sourceQuestionNumber": 40,
-                "family_title": "Suy ra GTLN/GTNN từ bảng xét dấu f'(x) 2 hàng",
-                "family_description": "Hàm liên tục trên R kể cả tại điểm || mà f'(x) không xác định; đọc chiều biến thiên để chọn mệnh đề đúng.",
-                "cluster_title": "Suy luận GTLN/GTNN từ bảng xét dấu f'(x)"
-            },
-            "cluster_key": "2.1|CL|bxd_f_phay",
-            "cluster_title": "Suy luận GTLN/GTNN từ bảng xét dấu f'(x)",
-            "cluster_description": "Lập chiều biến thiên từ dấu f'(x) để kết luận điểm đạt GTLN/GTNN."
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Khoanh đúng phạm vi đoạn $\\left[\\alpha; \\beta\\right]$ mà đề bài yêu cầu trên hàng $x$, rồi đọc giá trị lớn nhất $M$ và nhỏ nhất $m$ chỉ trong phạm vi đó."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Loại bỏ các điểm cực trị nằm ngoài đoạn đang xét, chỉ lấy các giá trị $f\\left(x\\right)$ trong đoạn $\\left[\\alpha; \\beta\\right]$ để tìm $M$ và $m$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Bảng biến thiên thường cho trên miền rộng hơn đoạn cần hỏi; tránh lấy nhầm cực trị ở phần ngoài đoạn."
         }
-    ]
+      ]
+    },
+    {
+      "id": 121210202,
+      "family_id": 1212102,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ liên tục trên đoạn $\\left[-4;3\\right]$, có bảng biến thiên như hình vẽ.\n[[HINH]]\nKhẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\min\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = -1$ đạt tại $x=3$.",
+        "B. $\\max\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = 4$ đạt tại $x=-4$.",
+        "C. $\\max\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = 2$ đạt tại $x=0$.",
+        "D. $\\min\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = -2$ đạt tại $x=2$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng biến thiên, ta thấy trên đoạn $\\left[-4;3\\right]$, hàm số đạt giá trị lớn nhất bằng $4$ tại $x = -4$.</p><p>Và hàm số đạt giá trị nhỏ nhất bằng $-2$ tại $x = -2$.</p><p>Vậy khẳng định đúng là $\\max\\limits_{\\left[-4;3\\right]} f\\left(x\\right) = 4$ đạt tại $x=-4$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-4$, $-2$, $0$, $3$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $4$, -/ $-2$, +/ $2$, -/ $-1$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|doan_nhieu_cuc_tri__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
+      "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
+      "family_label": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
+        "sourceQuestionNumber": 3,
+        "family_title": "Đọc GTLN/GTNN (hoặc M + m) từ BBT nhiều cực trị",
+        "family_description": "Chú ý khi đề hỏi trên đoạn con nhỏ hơn miền của BBT và đọc đồng thời M, m.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
+      },
+      "cluster_key": "2.1|CL|bbt_doan",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
+      "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Khoanh đúng phạm vi đoạn $\\left[\\alpha; \\beta\\right]$ mà đề bài yêu cầu trên hàng $x$, rồi đọc giá trị lớn nhất $M$ và nhỏ nhất $m$ chỉ trong phạm vi đó."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Loại bỏ các điểm cực trị nằm ngoài đoạn đang xét, chỉ lấy các giá trị $f\\left(x\\right)$ trong đoạn $\\left[\\alpha; \\beta\\right]$ để tìm $M$ và $m$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Bảng biến thiên thường cho trên miền rộng hơn đoạn cần hỏi; tránh lấy nhầm cực trị ở phần ngoài đoạn."
+        }
+      ]
+    }
+  ],
+  "1212103": [
+    {
+      "id": 121210301,
+      "family_id": 1212103,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên trên $\\left[-5;7\\right)$ như sau\n[[HINH]]\nMệnh đề nào dưới đây đúng?",
+      "options": [
+        "A. $\\min\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 6$.",
+        "B. $\\min\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 2$.",
+        "C. $\\max\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 9$.",
+        "D. $\\max\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 6$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên trên nửa khoảng $\\left[-5;7\\right)$, ta thấy giá trị nhỏ nhất của hàm số là $2$ đạt được tại $x=1$.</p><p>Giá trị lớn nhất không tồn tại vì $\\lim\\limits_{x \\to 7^-} f\\left(x\\right) = 9$ nhưng $x=7$ không thuộc miền đang xét.</p><p>Vậy mệnh đề $\\min\\limits_{\\left[-5;7\\right)} f\\left(x\\right) = 2$ là đúng.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-5$, $1$, $7$}\n\\tkzTabLine{, -, 0, +, d}\n\\tkzTabVar{+/ $6$, -/ $2$, +/ $9$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|doan_nua_khoang_1_ct__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN từ BBT 1 cực trị (− 0 +)",
+      "family_description": "Lưu ý đầu mút mở (như || ở nửa khoảng [a; b)) không lấy được giá trị tại biên hở.",
+      "family_label": "Đọc GTLN/GTNN từ BBT 1 cực trị (− 0 +)",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 2 (Giải).docx",
+        "sourceQuestionNumber": 4,
+        "family_title": "Đọc GTLN/GTNN từ BBT 1 cực trị (− 0 +)",
+        "family_description": "Lưu ý đầu mút mở (như || ở nửa khoảng [a; b)) không lấy được giá trị tại biên hở.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]"
+      },
+      "cluster_key": "2.1|CL|bbt_doan",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên đoạn [a; b]",
+      "cluster_description": "So sánh các giá trị tại cực trị và hai đầu mút trên đoạn [a; b].",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Quan sát chiều mũi tên ở dòng $y$: khi bảng biến thiên đi xuống rồi đi lên, điểm đáy của chữ V là ứng viên GTNN trên toàn miền."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Kiểm tra xem hai đầu mút có thuộc miền đang xét hay không (đoạn đóng $\\left[a; b\\right]$ hay nửa khoảng $\\left[a; b\\right)$ có dấu $\\parallel$)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Trên nửa khoảng $\\left[a; b\\right)$, giới hạn khi $x \\to b^-$ không được xem là GTLN vì $x=b$ không thuộc tập xác định."
+        }
+      ]
+    }
+  ],
+  "1212104": [
+    {
+      "id": 121210401,
+      "family_id": 1212104,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $f\\left(x\\right)$ có bảng biến thiên như sau\n[[HINH]]\nGiá trị lớn nhất của hàm số trên đoạn $\\left[-2;2\\right]$ bằng",
+      "options": [
+        "A. $-2$.",
+        "B. $2$.",
+        "C. $-1$.",
+        "D. $3$."
+      ],
+      "correct_option": 3,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, xét trên đoạn $\\left[-2;2\\right]$, hàm số đồng biến từ $-1$ đến $3$.</p><p>Vậy $\\max\\limits_{x \\in \\left[-2;2\\right]} f\\left(x\\right) = f\\left(2\\right) = 3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-2$, $2$, $+\\infty$}\n\\tkzTabLine{, -, 0, +, 0, -,}\n\\tkzTabVar{+/ $+\\infty$, -/ $-1$, +/ $3$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|R_bac3_xet_doan_khoang__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+      "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
+      "family_label": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 20,
+        "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+        "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
+      },
+      "cluster_key": "2.1|CL|bbt_R",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
+      "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Xác định đúng khoảng hoặc đoạn cần xét trên dòng $x$ của bảng biến thiên trên $\\mathbb{R}$, theo dõi chiều tăng giảm của mũi tên."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Nếu hỏi trên đoạn $\\left[a; b\\right]$ thì đối chiếu điểm cực trị nằm trong đoạn; nếu hỏi trên $\\left(0; +\\infty\\right)$ thì kiểm tra giới hạn tại $+\\infty$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi đầu mút tiến ra $\\pm\\infty$ có $y \\to +\\infty$, hàm số không có GTLN trên khoảng đó nhưng vẫn có thể có GTNN tại cực tiểu."
+        }
+      ]
+    },
+    {
+      "id": 121210402,
+      "family_id": 1212104,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định, liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:\n[[HINH]]\nGiá trị lớn nhất của hàm số $y=f\\left(x\\right)$ trên đoạn $\\left[0;2\\right]$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $0$.",
+        "C. $3$.",
+        "D. $2$."
+      ],
+      "correct_option": 2,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên đoạn $\\left[0;2\\right]$, hàm số đồng biến trên $\\left[0;1\\right]$ và nghịch biến trên $\\left[1;2\\right]$.</p><p>Do đó, $\\max\\limits_{x \\in \\left[0;2\\right]} f\\left(x\\right) = f\\left(1\\right) = 3$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $1$, $2$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $3$, -/ $0$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|R_bac3_xet_doan_khoang__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+      "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
+      "family_label": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 30,
+        "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+        "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
+      },
+      "cluster_key": "2.1|CL|bbt_R",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
+      "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Xác định đúng khoảng hoặc đoạn cần xét trên dòng $x$ của bảng biến thiên trên $\\mathbb{R}$, theo dõi chiều tăng giảm của mũi tên."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Nếu hỏi trên đoạn $\\left[a; b\\right]$ thì đối chiếu điểm cực trị nằm trong đoạn; nếu hỏi trên $\\left(0; +\\infty\\right)$ thì kiểm tra giới hạn tại $+\\infty$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi đầu mút tiến ra $\\pm\\infty$ có $y \\to +\\infty$, hàm số không có GTLN trên khoảng đó nhưng vẫn có thể có GTNN tại cực tiểu."
+        }
+      ]
+    },
+    {
+      "id": 121210403,
+      "family_id": 1212104,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nGiá trị nhỏ nhất của hàm số $y=f\\left(x\\right)$ trên $\\left[-1;1\\right]$ bằng",
+      "options": [
+        "A. $-2$.",
+        "B. $1$.",
+        "C. $-3$.",
+        "D. $-1$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, xét trên đoạn $\\left[-1;1\\right]$, ta thấy hàm số nghịch biến từ $2$ xuống $-2$.</p><p>Do đó, giá trị nhỏ nhất của hàm số trên đoạn $\\left[-1;1\\right]$ là $-2$, đạt được tại $x=1$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1, $f(x)$/2}{$-\\infty$, $-1$, $1$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +,}\n\\tkzTabVar{-/ $-\\infty$, +/ $2$, -/ $-2$, +/ $+\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|R_bac3_xet_doan_khoang__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+      "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
+      "family_label": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 31,
+        "family_title": "Đọc GTLN/GTNN trên đoạn hoặc khoảng từ BBT trên R",
+        "family_description": "Cắt đúng miền [a; b] hoặc (0; +∞) từ BBT trên R; kiểm tra nhánh ±∞ ở vô cực.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
+      },
+      "cluster_key": "2.1|CL|bbt_R",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
+      "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Xác định đúng khoảng hoặc đoạn cần xét trên dòng $x$ của bảng biến thiên trên $\\mathbb{R}$, theo dõi chiều tăng giảm của mũi tên."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Nếu hỏi trên đoạn $\\left[a; b\\right]$ thì đối chiếu điểm cực trị nằm trong đoạn; nếu hỏi trên $\\left(0; +\\infty\\right)$ thì kiểm tra giới hạn tại $+\\infty$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Khi đầu mút tiến ra $\\pm\\infty$ có $y \\to +\\infty$, hàm số không có GTLN trên khoảng đó nhưng vẫn có thể có GTNN tại cực tiểu."
+        }
+      ]
+    }
+  ],
+  "1212105": [
+    {
+      "id": 121210501,
+      "family_id": 1212105,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "NB",
+      "question_text": "Cho hàm số $y = f\\left(x\\right)$ có bảng biến thiên như hình bên.\n[[HINH]]\nGiá trị lớn nhất của hàm số đã cho trên đoạn $\\left[-2;4\\right]$ bằng",
+      "options": [
+        "A. $-1$.",
+        "B. $10$.",
+        "C. $1$.",
+        "D. $8$."
+      ],
+      "correct_option": 1,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Dựa vào bảng biến thiên, trên đoạn $\\left[-2;4\\right]$, hàm số đạt giá trị lớn nhất tại $x = -1$ với $\\max\\limits_{\\left[-2;4\\right]} f\\left(x\\right) = f\\left(-1\\right) = 10$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $y'$/1, $y$/2}{$-\\infty$, $-1$, $1$, $3$, $+\\infty$}\n\\tkzTabLine{, +, 0, -, 0, +, 0, -,}\n\\tkzTabVar{-/ $-\\infty$, +/ $10$, -/ $-4$, +/ $8$, -/ $-\\infty$}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BBT|R_bac4_xet_doan_R__multiple_choice_NB",
+      "family_title": "Đọc GTLN/GTNN hàm bậc 4 (dạng W/M) trên đoạn hoặc R",
+      "family_description": "Kiểm tra sự tồn tại của max/min trên R dựa vào giới hạn ±∞ ở hai đầu BBT.",
+      "family_label": "Đọc GTLN/GTNN hàm bậc 4 (dạng W/M) trên đoạn hoặc R",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 47,
+        "family_title": "Đọc GTLN/GTNN hàm bậc 4 (dạng W/M) trên đoạn hoặc R",
+        "family_description": "Kiểm tra sự tồn tại của max/min trên R dựa vào giới hạn ±∞ ở hai đầu BBT.",
+        "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng"
+      },
+      "cluster_key": "2.1|CL|bbt_R",
+      "cluster_title": "Đọc GTLN/GTNN từ BBT trên R hoặc khoảng",
+      "cluster_description": "Xét chiều biến thiên trên tập con của R và chú ý tiệm cận/vô cực.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Với bảng biến thiên có hai đầu là $\\pm\\infty$, xét tính liên tục và các nhánh đi ra vô cực trước khi kết luận tồn tại GTLN hoặc GTNN trên $\\mathbb{R}$."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "So sánh giá trị các cực đại (hoặc các cực tiểu) khi tìm max/min trên đoạn $\\left[a; b\\right]$ hoặc trên toàn $\\mathbb{R}$."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Nếu cả hai nhánh ngoài cùng hướng lên $+\\infty$, hàm số có GTNN trên $\\mathbb{R}$ nhưng không có GTLN trên $\\mathbb{R}$ (và ngược lại khi hướng xuống $-\\infty$)."
+        }
+      ]
+    }
+  ],
+  "1212106": [
+    {
+      "id": 121210601,
+      "family_id": 1212106,
+      "is_master": false,
+      "variant_count": 0,
+      "material_id": 12121,
+      "course_id": 1200,
+      "chapter_id": 1201,
+      "lesson_id": 1212,
+      "topic_id": 201,
+      "topic_code": "2.1",
+      "chuyen_de_id": 2,
+      "question_type": "multiple_choice",
+      "difficulty": "TH",
+      "question_text": "Cho hàm số $y=f\\left(x\\right)$ xác định trên $\\mathbb{R}$ và có bảng xét dấu của $f'\\left(x\\right)$ như sau:\n[[HINH]]\nKhẳng định nào dưới đây đúng?",
+      "options": [
+        "A. $\\min\\limits_{\\left(-2;+\\infty\\right)} f\\left(x\\right) = f\\left(1\\right)$.",
+        "B. $\\min\\limits_{\\left(-\\infty;-3\\right)} f\\left(x\\right) = f\\left(-3\\right)$.",
+        "C. $\\min\\limits_{\\left(-2;1\\right)} f\\left(x\\right) = f\\left(1\\right)$.",
+        "D. $\\min\\limits_{\\left[-3;-2\\right]} f\\left(x\\right) = f\\left(-2\\right)$."
+      ],
+      "correct_option": 0,
+      "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ bảng xét dấu của $f'\\left(x\\right)$, ta thấy trên khoảng $\\left(-2;+\\infty\\right)$ hàm số $f\\left(x\\right)$ nghịch biến trên khoảng $\\left(-2;1\\right)$ và đồng biến trên khoảng $\\left(1;+\\infty\\right)$.</p><p>Do đó, hàm số đạt giá trị nhỏ nhất trên khoảng $\\left(-2;+\\infty\\right)$ tại $x=1$.</p><p>Vậy $\\min\\limits_{\\left(-2;+\\infty\\right)} f\\left(x\\right) = f\\left(1\\right)$.</p>",
+      "tikz_code": "\\begin{tikzpicture}\n\\tkzTabInit{$x$/1, $f'(x)$/1}{$-\\infty$, $-3$, $-2$, $1$, $+\\infty$}\n\\tkzTabLine{, +, d, +, 0, -, 0, +,}\n\\end{tikzpicture}",
+      "preferred_diagram_view": "tikz",
+      "skill_tag": "Dạng 2.1",
+      "family_key": "2.1|BXD|bxd_2_hang_co_hai_gach__multiple_choice_TH",
+      "family_title": "Suy ra GTLN/GTNN từ bảng xét dấu f'(x) 2 hàng",
+      "family_description": "Hàm liên tục trên R kể cả tại điểm || mà f'(x) không xác định; đọc chiều biến thiên để chọn mệnh đề đúng.",
+      "family_label": "Suy ra GTLN/GTNN từ bảng xét dấu f'(x) 2 hàng",
+      "source_type": "docx",
+      "source_metadata": {
+        "fileName": "1. Đọc giá trị lớn nhất, nhỏ nhất từ bảng biến thiên hoặc hình vẽ đồ thị_Phần 1 (Giải).docx",
+        "sourceQuestionNumber": 40,
+        "family_title": "Suy ra GTLN/GTNN từ bảng xét dấu f'(x) 2 hàng",
+        "family_description": "Hàm liên tục trên R kể cả tại điểm || mà f'(x) không xác định; đọc chiều biến thiên để chọn mệnh đề đúng.",
+        "cluster_title": "Suy luận GTLN/GTNN từ bảng xét dấu f'(x)"
+      },
+      "cluster_key": "2.1|CL|bxd_f_phay",
+      "cluster_title": "Suy luận GTLN/GTNN từ bảng xét dấu f'(x)",
+      "cluster_description": "Lập chiều biến thiên từ dấu f'(x) để kết luận điểm đạt GTLN/GTNN.",
+      "pedagogical_hints": [
+        {
+          "title": "Định hướng & Phương pháp giải",
+          "content": "Bảng xét dấu chỉ cho biết dấu của $f'\\left(x\\right)$: từ đó suy ra chiều tăng/giảm của $f\\left(x\\right)$ trên từng khoảng (do giả thiết hàm liên tục trên $\\mathbb{R}$)."
+        },
+        {
+          "title": "Công thức / Bước khởi đầu",
+          "content": "Phác nhanh chiều mũi tên của $f\\left(x\\right)$: dấu $+$ đi lên, dấu $-$ đi xuống; hàm liên tục vẫn đi qua điểm mà $f'\\left(x\\right)$ không xác định ($\\parallel$)."
+        },
+        {
+          "title": "Lưu ý bẫy & Mẹo kiểm tra",
+          "content": "Trên khoảng mở $\\left(a; b\\right)$, một hàm số không thể đạt GTLN/GTNN tại đầu mút hở; chỉ đạt được tại điểm cực trị bên trong nếu chiều biến thiên tạo đỉnh/đáy duy nhất."
+        }
+      ]
+    }
+  ]
 };
 })(typeof window !== 'undefined' ? window : this);

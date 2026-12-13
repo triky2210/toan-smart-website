@@ -1,0 +1,386 @@
+[
+    {
+        "id": 1251739,
+        "family_id": 1251739,
+        "is_master": true,
+        "variant_count": 1,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, góc giữa hai mặt phẳng $\\left(P\\right): x - 2y + 2z - 3 = 0 $ và $\\left(Q\\right): 2x - 2y + 5 = 0$ bằng",
+        "options": [
+            "A. $30^\\circ$.",
+            "B. $45^\\circ$.",
+            "C. $60^\\circ$.",
+            "D. $90^\\circ$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(P\\right)$ và $\\left(Q\\right)$ có VTPT lần lượt là $\\overrightarrow{n}_P = \\left(1; -2; 2\\right)$ và $\\overrightarrow{n}_Q = \\left(2; -2; 0\\right)$.</p><p>Ta có $\\cos\\left(\\left(P\\right), \\left(Q\\right)\\right) = \\dfrac{\\left|1\\cdot 2 + \\left(-2\\right)\\left(-2\\right) + 2\\cdot 0\\right|}{\\sqrt{1^2 + \\left(-2\\right)^2 + 2^2}\\cdot\\sqrt{2^2 + \\left(-2\\right)^2 + 0^2}} = \\dfrac{6}{3\\cdot 2\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2}$.</p><p>Vậy góc giữa hai mặt phẳng bằng $45^\\circ$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|GOC|goc_giua_hai_mat_phang_tn__multiple_choice_TH",
+        "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+        "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
+        "family_label": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "13.7-Goc-giua-hai-mat-phang-curated",
+            "sourceQuestionNumber": 1,
+            "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+            "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
+            "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)"
+        },
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Tìm hai VTPT $\\overrightarrow{n}_1, \\overrightarrow{n}_2$ của hai mặt phẳng rồi dùng công thức cosin góc giữa hai mặt phẳng."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "$\\cos\\left(\\left(P\\right), \\left(Q\\right)\\right) = \\frac{\\left|\\overrightarrow{n}_1\\cdot\\overrightarrow{n}_2\\right|}{\\left|\\overrightarrow{n}_1\\right|\\cdot\\left|\\overrightarrow{n}_2\\right|}$ (với góc từ $ 0^\\circ $ đến $ 90^\\circ$ )."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Góc giữa hai mặt phẳng luôn nằm trong $\\left[0^\\circ; 90^\\circ\\right]$ nên tử số phải có dấu giá trị tuyệt đối $\\left|\\overrightarrow{n}_1\\cdot\\overrightarrow{n}_2\\right|$."
+            }
+        ],
+        "cluster_key": "14.7|GOC|goc_giua_hai_mat_phang_tn",
+        "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+        "cluster_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng."
+    },
+    {
+        "id": 125173901,
+        "family_id": 1251739,
+        "is_master": false,
+        "variant_count": 0,
+        "material_id": 12517,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1407,
+        "topic_code": "14.7",
+        "chuyen_de_id": 14,
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian $Oxyz $, côsin của góc giữa hai mặt phẳng $\\left(\\alpha\\right): 2x - y + 2z - 1 = 0 $ và $\\left(\\beta\\right): x + y + 4 = 0$ bằng",
+        "options": [
+            "A. $\\dfrac{\\sqrt{2}}{6}$.",
+            "B. $\\dfrac{1}{6}$.",
+            "C. $\\dfrac{\\sqrt{2}}{3}$.",
+            "D. $\\dfrac{1}{3}$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Mặt phẳng $\\left(\\alpha\\right)$ và $\\left(\\beta\\right)$ có VTPT lần lượt là $\\overrightarrow{n}_{\\alpha} = \\left(2; -1; 2\\right)$ và $\\overrightarrow{n}_{\\beta} = \\left(1; 1; 0\\right)$.</p><p>Khi đó $\\cos\\left(\\left(\\alpha\\right), \\left(\\beta\\right)\\right) = \\dfrac{\\left|2\\cdot 1 + \\left(-1\\right)\\cdot 1 + 2\\cdot 0\\right|}{\\sqrt{2^2 + \\left(-1\\right)^2 + 2^2}\\cdot\\sqrt{1^2 + 1^2}} = \\dfrac{1}{3\\sqrt{2}} = \\dfrac{\\sqrt{2}}{6}$.</p>",
+        "skill_tag": "Dạng 14.7",
+        "family_key": "14.7|GOC|goc_giua_hai_mat_phang_tn__multiple_choice_TH",
+        "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+        "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
+        "family_label": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+        "source_type": "pdf_curated",
+        "source_metadata": {
+            "fileName": "13.7-Goc-giua-hai-mat-phang-curated",
+            "sourceQuestionNumber": 2,
+            "family_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+            "family_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng.",
+            "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)"
+        },
+        "cluster_key": "14.7|GOC|goc_giua_hai_mat_phang_tn",
+        "cluster_title": "Tính góc hoặc cosin góc giữa hai mặt phẳng (TN)",
+        "cluster_description": "Áp dụng công thức cos phi = |n1 · n2| / (|n1| · |n2|) giữa hai vectơ pháp tuyến của hai mặt phẳng."
+    },
+    {
+        "id": 1251818,
+        "family_id": 1251818,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ trục toạ độ $Oxyz $ cho điểm $ M\\left(a; b; c\\right)$ cách đều bốn điểm $ A\\left(0; 4; 0\\right)$, $ B\\left(-1; 0; -3\\right)$, $ C\\left(3; 3; 0\\right)$, $ D\\left(2; 1; 0\\right)$. Có $ T = 5a + 50b + 500c$. Tính giá trị T/1000. Làm tròn đến hàng phần chục.",
+        "options": [],
+        "correct_option": "-1,3",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $M\\left(a; b; c\\right)$ cách đều $ A\\left(0; 4; 0\\right)$, $ B\\left(-1; 0; -3\\right)$, $ C\\left(3; 3; 0\\right)$, $ D\\left(2; 1; 0\\right)$, ta giải hệ $ MA^2 = MC^2 $, $ MA^2 = MD^2 $, $ MA^2 = MB^2$:</p><p>$\\begin{cases} a^2 + \\left(b-4\\right)^2 + c^2 = \\left(a-3\\right)^2 + \\left(b-3\\right)^2 + c^2 \\\\ a^2 + \\left(b-4\\right)^2 + c^2 = \\left(a-2\\right)^2 + \\left(b-1\\right)^2 + c^2 \\\\ a^2 + \\left(b-4\\right)^2 + c^2 = \\left(a+1\\right)^2 + b^2 + \\left(c+3\\right)^2 \\end{cases} \\Leftrightarrow \\begin{cases} 3a - b = 1 \\\\ 4a - 6b = -11 \\\\ 2a + 8b + 6c = 6 \\end{cases}$.</p><p>Giải hệ thu được $a = \\dfrac{17}{14}$, $ b = \\dfrac{37}{14}$, $ c = -\\dfrac{41}{14}$.</p><p>Tính $T = 5a + 50b + 500c = -\\dfrac{18565}{14}$, suy ra $\\dfrac{T}{1000} \\approx -1{,}3$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q02",
+        "family_title": "Trong không gian với hệ trục toạ độ $Oxyz $ cho đ...",
+        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+        "family_label": "Trong không gian với hệ trục toạ độ $Oxyz $ cho đ...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 7,
+            "family_title": "Trong không gian với hệ trục toạ độ $Oxyz $ cho đ...",
+            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
+        },
+        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
+        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
+            }
+        ]
+    },
+    {
+        "id": 1251821,
+        "family_id": 1251821,
+        "is_master": true,
+        "variant_count": 0,
+        "material_id": 12518,
+        "course_id": 1200,
+        "chapter_id": 1205,
+        "lesson_id": 1251,
+        "topic_id": 1408,
+        "topic_code": "14.8",
+        "chuyen_de_id": 14,
+        "question_type": "short_answer",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz $, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(4;6;6\\right)$, $ C\\left(5;6;2\\right)$, $ D\\left(7;2;14\\right)$ và điểm $ M\\left(a;b;c\\right)$ thỏa mãn $ MA=3 $, $ MB=6 $, $ MC=5 $, $ MD=13 $. Khoảng cách từ điểm $ M $ đến điểm $ O$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
+        "options": [],
+        "correct_option": "3,46",
+        "explanation": "<p><strong>Lời giải chi tiết:</strong></p><p>Từ $MA = 3 $, $ MB = 6 $, $ MC = 5 $, $ MD = 13 $, đặt $ M\\left(a; b; c\\right)$ ta có:</p><p>$\\left(1\\right)\\; \\left(a-4\\right)^2 + \\left(b-1\\right)^2 + c^2 = 9 $, $\\left(2\\right)\\; \\left(a-4\\right)^2 + \\left(b-6\\right)^2 + \\left(c-6\\right)^2 = 36$,.</p><p>$\\left(3\\right)\\; \\left(a-5\\right)^2 + \\left(b-6\\right)^2 + \\left(c-2\\right)^2 = 25 $, $\\left(4\\right)\\; \\left(a-7\\right)^2 + \\left(b-2\\right)^2 + \\left(c-14\\right)^2 = 169$.</p><p>Trừ vế theo vế từng cặp $\\left(2\\right)-\\left(1\\right)$, $\\left(3\\right)-\\left(2\\right)$ và $\\left(4\\right)-\\left(1\\right)$ thu được hệ tuyến tính: $ 5b + 6c = 22 $, $ a - 4c = -6 $, $ 3a + b + 14c = 36$.</p><p>Giải hệ được $a = 2, b = 2, c = 2 $, suy ra $ OM = \\sqrt{2^2 + 2^2 + 2^2} = 2\\sqrt{3} \\approx 3{,}46$.</p>",
+        "skill_tag": "Dạng 14.8",
+        "family_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln__q05",
+        "family_title": "$, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(...",
+        "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+        "family_label": "$, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(...",
+        "source_type": "docx",
+        "source_metadata": {
+            "fileName": "7. Tìm điểm hoặc tham số thoả mãn điều kiện cho trước (Giải).docx",
+            "sourceQuestionNumber": 12,
+            "family_title": "$, cho bốn điểm $ A\\left(4;1;0\\right)$, $ B\\left(...",
+            "family_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+            "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL"
+        },
+        "cluster_key": "14.8|TS|tham_so_quy_tich_nang_cao_tln",
+        "cluster_title": "Bài toán tổng hợp tham số, cách đều và quỹ tích ĐGNL",
+        "cluster_description": "Thiết lập hệ phương trình tọa độ điểm cách đều, khoảng cách tỉ lệ hoặc điều kiện diện tích/cấp số cộng.",
+        "pedagogical_hints": [
+            {
+                "title": "Định hướng & Phương pháp giải",
+                "content": "Chuyển giả thiết hình học (cách đều, diện tích, trực giao, cấp số cộng hoặc bất đẳng thức đoạn chắn) thành phương trình đại số theo tọa độ hoặc tham số."
+            },
+            {
+                "title": "Công thức / Bước khởi đầu",
+                "content": "Điểm $M\\left(a; b; c\\right)$ cách đều bốn điểm không đồng phẳng thỏa hệ $ MA^2 = MB^2 = MC^2 = MD^2 $ (rút gọn thành hệ $ 3$ phương trình bậc nhất)."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Loại nghiệm làm hai mặt phẳng cắt nhau suy biến hoặc vi phạm điều kiện đồng biến/cùng dấu của đoạn chắn."
+            }
+        ]
+    },
+    {
+        "id": 1253001,
+        "material_id": 12531,
+        "deferred_target": "Bai 16 - Goc Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt phẳng $(P): x+2y+2z-7=0$ và đường thẳng $d:\\dfrac{x-1}{2}=\\dfrac{y+1}{2}=\\dfrac{z+2}{1}$. Gọi $I$ là giao điểm của $d$ và $(P)$. Tính khoảng cách từ điểm $M$ thuộc $d$ đến $(P)$, biết $IM=9$.",
+        "options": [
+            "A. $3\\sqrt{2}$.",
+            "B. $2\\sqrt{5}$.",
+            "C. $\\sqrt{15}$.",
+            "D. $8$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Đường thẳng $d$ có VTCP $\\overrightarrow{u}_d=(2;2;1)$, $(P)$ có VTPT $\\overrightarrow{n}_P=(1;2;2)$.</p><p>Gọi $\\alpha$ là góc giữa $d$ và $(P)$, ta có $\\sin\\alpha=|\\cos(\\overrightarrow{u}_d,\\overrightarrow{n}_P)|=\\dfrac{|2+4+2|}{3\\cdot 3}=\\dfrac{8}{9}$.</p><p>Do đó $d(M,(P))=IM\\cdot\\sin\\alpha=9\\cdot\\dfrac{8}{9}=8$.</p>"
+    },
+    {
+        "id": 1253002,
+        "material_id": 12531,
+        "deferred_target": "Bai 16 - Goc Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, góc giữa hai đường thẳng $d_1:\\begin{cases} x=-t \\\\ y=-1+4t \\\\ z=3t \\end{cases}$ và $d_2:\\dfrac{x}{1}=\\dfrac{y+8}{-4}=\\dfrac{z+3}{-3}$ bằng",
+        "options": [
+            "A. $0^\\circ$.",
+            "B. $30^\\circ$.",
+            "C. $90^\\circ$.",
+            "D. $180^\\circ$."
+        ],
+        "correct_option": 0,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Đường thẳng $d_1$ có VTCP $\\overrightarrow{u}_1=(-1;4;3)$, $d_2$ có VTCP $\\overrightarrow{u}_2=(1;-4;-3)=-\\overrightarrow{u}_1$ nên hai đường thẳng song song hoặc trùng nhau. Vậy góc giữa chúng bằng $0^\\circ$.</p>"
+    },
+    {
+        "id": 1253003,
+        "material_id": 12531,
+        "deferred_target": "Bai 16 - Goc Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian $Oxyz$, góc giữa hai đường thẳng $d_1:\\dfrac{x-1}{-2}=\\dfrac{y+2}{1}=\\dfrac{z-3}{2}$ và $d_2:\\dfrac{x+3}{1}=\\dfrac{y-1}{1}=\\dfrac{z+2}{-4}$ bằng",
+        "options": [
+            "A. $30^\\circ$.",
+            "B. $45^\\circ$.",
+            "C. $60^\\circ$.",
+            "D. $135^\\circ$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Ta có $\\cos(d_1,d_2)=\\dfrac{|-2\\cdot 1+1\\cdot 1+2\\cdot(-4)|}{\\sqrt{4+1+4}\\cdot\\sqrt{1+1+16}}=\\dfrac{9}{3\\cdot 3\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}\\Rightarrow (d_1,d_2)=45^\\circ$.</p>"
+    },
+    {
+        "id": 1253004,
+        "material_id": 12531,
+        "deferred_target": "Bai 16 - Goc Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho hai đường thẳng $d_1:\\begin{cases} x=-1+t \\\\ y=-\\sqrt{2}t \\\\ z=2+t \\end{cases}$ và $d_2:\\begin{cases} x=2+t \\\\ y=1+\\sqrt{2}t \\\\ z=2+mt \\end{cases}$. Để hai đường thẳng hợp với nhau một góc bằng $60^\\circ$ thì giá trị của $m$ bằng",
+        "options": [
+            "A. $m=1$.",
+            "B. $m=-1$.",
+            "C. $m=\\dfrac{1}{2}$.",
+            "D. $m=-\\dfrac{1}{2}$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Ta có $\\cos 60^\\circ=\\dfrac{|1-2+m|}{2\\sqrt{m^2+3}}=\\dfrac{1}{2}\\Leftrightarrow |m-1|=\\sqrt{m^2+3}\\Leftrightarrow -2m+1=3\\Leftrightarrow m=-1$.</p>"
+    },
+    {
+        "id": 1253005,
+        "material_id": 12531,
+        "deferred_target": "Bai 16 - Goc Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho đường thẳng $d:\\begin{cases} x=6+5t \\\\ y=2+t \\\\ z=1 \\end{cases}$ và mặt phẳng $(P): 3x-2y+1=0$. Góc hợp bởi giữa đường thẳng $d$ và mặt phẳng $(P)$ bằng",
+        "options": [
+            "A. $30^\\circ$.",
+            "B. $45^\\circ$.",
+            "C. $60^\\circ$.",
+            "D. $90^\\circ$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Gọi $\\varphi$ là góc giữa $d$ và $(P)$, với $\\overrightarrow{u}_d=(5;1;0)$ và $\\overrightarrow{n}_P=(3;-2;0)$. Ta có $\\sin\\varphi=\\dfrac{|15-2|}{\\sqrt{26}\\cdot\\sqrt{13}}=\\dfrac{13}{13\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}\\Rightarrow \\varphi=45^\\circ$.</p>"
+    },
+    {
+        "id": 1253006,
+        "material_id": 12531,
+        "deferred_target": "Bai 16 - Goc Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho đường thẳng $\\Delta:\\dfrac{x-1}{2}=\\dfrac{y+1}{-1}=\\dfrac{z}{2}$ và mặt phẳng $(\\alpha): x+y-z-2=0$. Cosin của góc tạo bởi đường thẳng $\\Delta$ và mặt phẳng $(\\alpha)$ bằng",
+        "options": [
+            "A. $-\\dfrac{\\sqrt{78}}{9}$.",
+            "B. $-\\dfrac{\\sqrt{3}}{9}$.",
+            "C. $\\dfrac{\\sqrt{3}}{9}$.",
+            "D. $\\dfrac{\\sqrt{78}}{9}$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Ta có $\\sin(\\Delta,(\\alpha))=\\dfrac{|2-1-2|}{\\sqrt{4+1+4}\\cdot\\sqrt{1+1+1}}=\\dfrac{1}{3\\sqrt{3}}=\\dfrac{\\sqrt{3}}{9}\\Rightarrow \\cos(\\Delta,(\\alpha))=\\sqrt{1-\\dfrac{3}{81}}=\\dfrac{\\sqrt{78}}{9}$.</p>"
+    },
+    {
+        "id": 1254001,
+        "material_id": 12541,
+        "deferred_target": "Bai 17 - Mat cau Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho hai đường thẳng $d:\\dfrac{x-2}{1}=\\dfrac{y}{2}=\\dfrac{z-1}{-1}$, $\\Delta:\\dfrac{x}{1}=\\dfrac{y}{1}=\\dfrac{z-1}{-1}$ và mặt cầu $(S): (x+1)^2+(y-1)^2+(z+2)^2=2$. Phương trình nào dưới đây là phương trình của một mặt phẳng tiếp xúc với $(S)$ và song song với $d, \\Delta$?",
+        "options": [
+            "A. $y+z+3=0$.",
+            "B. $x+z+1=0$.",
+            "C. $x+y+1=0$.",
+            "D. $x+z-1=0$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Mặt cầu $(S)$ có tâm $I(-1;1;-2)$, bán kính $R=\\sqrt{2}$. VTPT của $(P)$ là $\\overrightarrow{n}=[\\overrightarrow{u}_d,\\overrightarrow{u}_\\Delta]=(-1;0;-1)=-(1;0;1)$, nên $(P): x+z+D=0$.</p><p>Do $d(I,(P))=R\\Leftrightarrow \\dfrac{|-1-2+D|}{\\sqrt{2}}=\\sqrt{2}\\Leftrightarrow |D-3|=2\\Leftrightarrow D=5$ hoặc $D=1$. Vậy có mặt phẳng $x+z+1=0$.</p>"
+    },
+    {
+        "id": 1254002,
+        "material_id": 12541,
+        "deferred_target": "Bai 17 - Mat cau Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho điểm $I(1;2;3)$ và mặt phẳng $(\\alpha): 2x-2y-z-4=0$. Mặt cầu tâm $I$ tiếp xúc với $(\\alpha)$ tại điểm $H$. Tìm tọa độ điểm $H$.",
+        "options": [
+            "A. $H(-3;0;-2)$.",
+            "B. $H(-1;4;4)$.",
+            "C. $H(3;0;2)$.",
+            "D. $H(1;-1;0)$."
+        ],
+        "correct_option": 2,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Tọa độ tiếp điểm $H$ là hình chiếu vuông góc của $I(1;2;3)$ lên $(\\alpha)$. Đường thẳng qua $I$ vuông góc $(\\alpha)$ là $\\begin{cases} x=1+2t \\\\ y=2-2t \\\\ z=3-t \\end{cases}$, cắt $(\\alpha)$ tại $t=1\\Rightarrow H(3;0;2)$.</p>"
+    },
+    {
+        "id": 1254003,
+        "material_id": 12541,
+        "deferred_target": "Bai 17 - Mat cau Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "NB",
+        "question_text": "Trong không gian tọa độ $Oxyz$, biết rằng mặt phẳng $(P): 2x-2y-z-3=0$ cắt mặt cầu $(S)$ có tâm $I(3;1;-4)$ theo giao tuyến là một đường tròn. Tâm $H$ của đường tròn giao tuyến là điểm nào sau đây?",
+        "options": [
+            "A. $H(1;1;3)$.",
+            "B. $H(1;1;-3)$.",
+            "C. $H(-1;1;3)$.",
+            "D. $H(-3;1;1)$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Tâm $H$ của đường tròn giao tuyến là hình chiếu vuông góc của tâm $I(3;1;-4)$ lên $(P)$. Đường thẳng qua $I$ vuông góc $(P)$ là $\\begin{cases} x=3+2t \\\\ y=1-2t \\\\ z=-4-t \\end{cases}$, cắt $(P)$ tại $t=-1\\Rightarrow H(1;1;-3)$.</p>"
+    },
+    {
+        "id": 1254004,
+        "material_id": 12541,
+        "deferred_target": "Bai 17 - Mat cau Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian tọa độ $Oxyz$, bán kính của mặt cầu tâm $I(1;3;5)$ và tiếp xúc với đường thẳng $d:\\dfrac{x}{1}=\\dfrac{y+1}{-1}=\\dfrac{z-2}{-1}$ bằng",
+        "options": [
+            "A. $\\sqrt{7}$.",
+            "B. $\\sqrt{14}$.",
+            "C. $7$.",
+            "D. $14$."
+        ],
+        "correct_option": 1,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Bán kính mặt cầu là $R=d(I,d)$. Lấy $A(0;-1;2)\\in d$, $\\overrightarrow{u}=(1;-1;-1)$, $\\overrightarrow{AI}=(1;4;3)$, $[\\overrightarrow{u},\\overrightarrow{AI}]=(1;-4;5)$.</p><p>Suy ra $R=\\dfrac{\\sqrt{1+16+25}}{\\sqrt{3}}=\\dfrac{\\sqrt{42}}{\\sqrt{3}}=\\sqrt{14}$.</p>"
+    },
+    {
+        "id": 1254005,
+        "material_id": 12541,
+        "deferred_target": "Bai 17 - Mat cau Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "TH",
+        "question_text": "Trong không gian tọa độ $Oxyz$, cho mặt cầu $(S): (x+1)^2+(y-2)^2+(z-1)^2=4$. Đường thẳng nào sau đây cắt mặt cầu $(S)$?",
+        "options": [
+            "A. $d_1:\\dfrac{x}{2}=\\dfrac{y-1}{1}=\\dfrac{z+2}{3}$.",
+            "B. $d_2:\\dfrac{x+2}{3}=\\dfrac{y}{-2}=\\dfrac{z}{-1}$.",
+            "C. $d_3:\\dfrac{x-1}{1}=\\dfrac{y}{2}=\\dfrac{z}{-2}$.",
+            "D. $d_4:\\dfrac{x}{1}=\\dfrac{y-2}{-1}=\\dfrac{z-3}{2}$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Mặt cầu $(S)$ có tâm $I(-1;2;1)$, bán kính $R=2$. Với $d_4$ qua $A(0;2;3)$ và VTCP $\\overrightarrow{u}=(1;-1;2)$: $\\overrightarrow{AI}=(-1;0;-2)$, $[\\overrightarrow{u},\\overrightarrow{AI}]=(2;0;-1)\\Rightarrow d(I,d_4)=\\dfrac{\\sqrt{5}}{\\sqrt{6}}<2=R$. Do đó $d_4$ cắt mặt cầu $(S)$.</p>"
+    },
+    {
+        "id": 1254006,
+        "material_id": 12541,
+        "deferred_target": "Bai 17 - Mat cau Oxyz",
+        "question_type": "multiple_choice",
+        "difficulty": "VD",
+        "question_text": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt cầu $(S): (x-1)^2+(y-2)^2+(z-3)^2=36$, điểm $I(1;2;0)$ và đường thẳng $d:\\dfrac{x-2}{3}=\\dfrac{y-2}{4}=\\dfrac{z}{-1}$. Gọi $M(a;b;c)$ là điểm có hoành độ dương thuộc $d$, $N$ thuộc $(S)$ sao cho $I$ là trung điểm $MN$. Tổng $a+b+c$ bằng",
+        "options": [
+            "A. $-4$.",
+            "B. $-2$.",
+            "C. $8$.",
+            "D. $10$."
+        ],
+        "correct_option": 3,
+        "explanation": "<p><strong>Lời giải:</strong></p><p>Vì $M\\in d$ và $a>0$ nên $M(2+3t;2+4t;-t)$. Do $I(1;2;0)$ là trung điểm $MN$ nên $N(-3t;2-4t;t)$.</p><p>Vì $N\\in (S)\\Rightarrow (-3t-1)^2+(-4t)^2+(t-3)^2=36\\Leftrightarrow 26t^2-26=0\\Leftrightarrow t=1$ (nhận) hoặc $t=-1$ (loại vì $a=-1<0$).</p><p>Vậy $M(5;6;-1)$, suy ra $a+b+c=10$.</p>"
+    }
+]

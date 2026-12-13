@@ -49,15 +49,29 @@
                 if (!/\bxmlns\s*=/i.test(nextAttrs)) {
                     nextAttrs += ' xmlns="http://www.w3.org/2000/svg"';
                 }
-                if (!/\bviewBox\s*=/i.test(nextAttrs)) {
-                    const wm = nextAttrs.match(/\bwidth\s*=\s*["']?\s*([0-9.]+)/i);
-                    const hm = nextAttrs.match(/\bheight\s*=\s*["']?\s*([0-9.]+)/i);
-                    const vw = wm ? parseFloat(wm[1]) : 400;
-                    const vh = hm ? parseFloat(hm[1]) : 300;
-                    nextAttrs += ` viewBox="0 0 ${isFinite(vw) ? vw : 400} ${isFinite(vh) ? vh : 300}"`;
+                let vbW = 400;
+                let vbH = 300;
+                const vbMatch = nextAttrs.match(/\bviewBox\s*=\s*["']\s*[\-0-9.]+\s+[\-0-9.]+\s+([0-9.]+)\s+([0-9.]+)\s*["']/i);
+                const wm = nextAttrs.match(/\bwidth\s*=\s*["']?\s*([0-9.]+)/i);
+                const hm = nextAttrs.match(/\bheight\s*=\s*["']?\s*([0-9.]+)/i);
+                if (vbMatch) {
+                    const parsedW = parseFloat(vbMatch[1]);
+                    const parsedH = parseFloat(vbMatch[2]);
+                    if (isFinite(parsedW) && parsedW > 0) vbW = parsedW;
+                    if (isFinite(parsedH) && parsedH > 0) vbH = parsedH;
+                } else {
+                    if (wm && isFinite(parseFloat(wm[1]))) vbW = parseFloat(wm[1]);
+                    if (hm && isFinite(parseFloat(hm[1]))) vbH = parseFloat(hm[1]);
+                    nextAttrs += ` viewBox="0 0 ${vbW} ${vbH}"`;
+                }
+                if (!wm) {
+                    nextAttrs += ` width="${Math.round(vbW)}"`;
+                }
+                if (!hm) {
+                    nextAttrs += ` height="${Math.round(vbH)}"`;
                 }
                 if (!/\bstyle\s*=/i.test(nextAttrs)) {
-                    nextAttrs += ' style="background: #FFFFFF; display: inline-block; max-width: 100%; height: auto;"';
+                    nextAttrs += ' style="background: #FFFFFF; display: block; max-width: 100%; height: auto;"';
                 }
                 return `<svg${nextAttrs}>`;
             });
@@ -89,6 +103,8 @@
 
             const hasSvg = !!(svgCode && svgCode.trim());
             const hasTikz = !!(tikzCode && tikzCode.trim());
+            const isRawSvgInTikz = hasTikz && (/^\s*<svg\b/i.test(tikzCode) || tikzCode.includes('xmlns="http://www.w3.org/2000/svg"'));
+            const hasRealTikz = hasTikz && !isRawSvgInTikz;
             const hasImage = !!(fallbackUrl && fallbackUrl.trim());
 
             if (!hasSvg && !hasTikz && !hasImage) {
@@ -107,13 +123,18 @@
                         title="Tự kéo khung cắt lại vùng hình vẽ từ ảnh gốc (không cần AI)">
                         <i class="fa-solid fa-crop-simple" style="color: #2563EB;"></i> Tự Crop ảnh
                     </button>
-                    <button type="button" onclick="if(window.convertQuestionImageToTikz) window.convertQuestionImageToTikz(${questionIndex}, this)"
+                    <button type="button" onclick="if(window.convertQuestionImageToTikz) window.convertQuestionImageToTikz(${questionIndex}, this, 'auto')"
                         style="padding: 4px 10px; font-size: 0.76rem; border-radius: 6px; border: 1px solid #C7D2FE; background: #EEF2FF; color: #4338CA; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 2px rgba(0,0,0,0.04);"
-                        title="Dùng AI đọc ảnh đã crop và chuyển thành mã TikZ Vector chuẩn SGK">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i> AI ➔ TikZ (Vector)
+                        title="Dùng AI đọc ảnh đã crop và chuyển thành mã TikZ (tốt nhất cho Bảng biến thiên & Đồ thị Oxy)">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> AI ➔ TikZ (BBT/Đồ thị)
+                    </button>
+                    <button type="button" onclick="if(window.convertQuestionImageToTikz) window.convertQuestionImageToTikz(${questionIndex}, this, 'svg')"
+                        style="padding: 4px 10px; font-size: 0.76rem; border-radius: 6px; border: 1px solid #99F6E4; background: #F0FDFA; color: #0F766E; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 2px rgba(0,0,0,0.04);"
+                        title="Dùng AI độ chính xác cao (2 lượt tự kiểm định) vẽ lại hình thành Vector SVG giữ nguyên màu sắc, mũi tên và tỷ lệ">
+                        <i class="fa-solid fa-vector-square"></i> AI ➔ Vector SVG (Chuẩn ảnh)
                     </button>
                 ` : ''}
-                ${(hasSvg || hasTikz) ? `
+                ${hasRealTikz ? `
                     <button type="button" onclick="if(window.openTikzStudioModal) window.openTikzStudioModal(${questionIndex})"
                         style="padding: 4px 10px; font-size: 0.76rem; border-radius: 6px; border: 1px solid #BBF7D0; background: #F0FDF4; color: #166534; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 2px rgba(0,0,0,0.04);"
                         title="Mở trình sửa Form Trực Quan & Code TikZ Live Preview">
@@ -145,8 +166,8 @@
                     svgContent = this.sanitizeSvgCode(svgCode) || svgCode.trim();
                 } else if (hasTikz) {
                     const trimmed = tikzCode.trim();
-                    if (trimmed.startsWith('<svg') || trimmed.includes('xmlns="http://www.w3.org/2000/svg"')) {
-                        svgContent = trimmed;
+                    if (isRawSvgInTikz) {
+                        svgContent = this.sanitizeSvgCode(trimmed) || trimmed;
                     } else {
                         svgContent = this.parseTikzToSvg(trimmed);
                     }
