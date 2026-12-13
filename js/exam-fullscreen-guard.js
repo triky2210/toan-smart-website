@@ -36,6 +36,8 @@
         st.textContent = `
             body.study-fullscreen-active header,
             body.study-fullscreen-active #studySidebar,
+            body.study-fullscreen-active .study-sidebar-backdrop,
+            body.study-fullscreen-active .study-mobile-topbar,
             body.study-fullscreen-active #studyBreadcrumb,
             body.study-fullscreen-active .study-nav-bar { display: none !important; }
             body.study-fullscreen-active .study-container { margin-top: 0 !important; padding-top: 0 !important; min-height: 100vh !important; }
@@ -79,6 +81,13 @@
     async function enterFullscreen(lockEscape) {
         ensureStyles();
         state.graceUntil = Date.now() + 900;
+        const navMenu = document.querySelector('.nav-menu');
+        if (navMenu) navMenu.classList.remove('active');
+        const sb = document.getElementById('studySidebar');
+        if (sb) sb.classList.remove('mobile-open');
+        const bd = document.getElementById('studySidebarBackdrop');
+        if (bd) bd.classList.remove('open');
+        document.body.classList.remove('mobile-nav-open', 'mobile-sidebar-open');
         document.body.classList.add('study-fullscreen-active');
         const el = document.documentElement;
         try {
@@ -332,8 +341,9 @@
         state.strict = false;
         attachFocusListener();
         await enterFullscreen(false);
-        if (typeof onChange === 'function') onChange(true);
-        return true;
+        const nowActive = isFocusActive();
+        if (typeof onChange === 'function') onChange(nowActive);
+        return nowActive;
     }
 
     function renderPreStartGate(container, opts = {}) {
@@ -435,6 +445,12 @@
             violationCount: state.violations.length,
             violations: [...state.violations]
         };
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', ensureStyles);
+    } else {
+        ensureStyles();
     }
 
     global.ExamFullscreenGuard = {

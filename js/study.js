@@ -315,20 +315,64 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 
 
-    // Mobile menu toggle
-
+    // Mobile menu & sidebar drawer toggles
     const menuToggle = document.querySelector('.menu-toggle');
-
     const navMenu = document.querySelector('.nav-menu');
+    const sidebarDrawerEl = document.getElementById('studySidebar');
+    const sidebarBackdropEl = document.getElementById('studySidebarBackdrop');
+    const mobileSidebarToggleBtn = document.getElementById('mobileSidebarToggleBtn');
+    const closeMobileSidebarBtn = document.getElementById('closeMobileSidebarBtn');
+
+    function closeMobileNav() {
+        if (navMenu) navMenu.classList.remove('active');
+        document.body.classList.remove('mobile-nav-open');
+        const icon = menuToggle ? menuToggle.querySelector('i') : null;
+        if (icon) {
+            icon.classList.add('fa-bars');
+            icon.classList.remove('fa-xmark');
+        }
+    }
+
+    function openMobileSidebar() {
+        if (!sidebarDrawerEl) return;
+        sidebarDrawerEl.classList.add('mobile-open');
+        if (sidebarBackdropEl) sidebarBackdropEl.classList.add('open');
+        document.body.classList.add('mobile-sidebar-open');
+    }
+
+    function closeMobileSidebar() {
+        if (sidebarDrawerEl) sidebarDrawerEl.classList.remove('mobile-open');
+        if (sidebarBackdropEl) sidebarBackdropEl.classList.remove('open');
+        document.body.classList.remove('mobile-sidebar-open');
+    }
 
     if (menuToggle && navMenu) {
-
         menuToggle.addEventListener('click', () => {
-
-            navMenu.classList.toggle('active');
-
+            closeMobileSidebar();
+            const isOpen = navMenu.classList.toggle('active');
+            document.body.classList.toggle('mobile-nav-open', isOpen);
+            const icon = menuToggle.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-bars', !isOpen);
+                icon.classList.toggle('fa-xmark', isOpen);
+            }
         });
+        navMenu.querySelectorAll('.nav-link').forEach(a => {
+            a.addEventListener('click', () => closeMobileNav());
+        });
+    }
 
+    if (mobileSidebarToggleBtn) {
+        mobileSidebarToggleBtn.addEventListener('click', () => {
+            closeMobileNav();
+            openMobileSidebar();
+        });
+    }
+    if (closeMobileSidebarBtn) {
+        closeMobileSidebarBtn.addEventListener('click', closeMobileSidebar);
+    }
+    if (sidebarBackdropEl) {
+        sidebarBackdropEl.addEventListener('click', closeMobileSidebar);
     }
 
 
@@ -341,6 +385,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (asgn && (hasCustomQs || !currentMaterialId)) {
             const sidebarEl = treeContainer ? treeContainer.closest('.study-sidebar') : document.querySelector('.study-sidebar');
             if (sidebarEl) sidebarEl.style.display = 'none';
+            if (mobileSidebarToggleBtn) mobileSidebarToggleBtn.style.display = 'none';
             if (prevBtn) prevBtn.style.display = 'none';
             if (nextBtn) nextBtn.style.display = 'none';
             if (contentTitle) contentTitle.textContent = asgn.title || 'Bài tập lớp học';
@@ -798,7 +843,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
                     window.history.pushState({ path: newUrl }, '', newUrl);
 
-
+                    closeMobileSidebar();
 
                     loadActiveMaterial();
 

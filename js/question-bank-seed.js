@@ -264,7 +264,21 @@
                 "D. $x = 3$"
             ],
             correct_option: 1,
-            explanation: "<p><strong>Lời giải chi tiết:</strong></p><p>Đạo hàm $f'(x)$ đổi dấu từ dương sang âm khi qua điểm $x = -2$, do đó hàm số đạt cực đại tại điểm $x = -2$. Chọn <strong>B</strong>.</p>"
+            pedagogical_hints: [
+                {
+                    title: "Định hướng & Phương pháp giải",
+                    content: "Quan sát bảng biến thiên tại các điểm làm $f'(x)=0$ để tìm nơi đạo hàm đổi dấu."
+                },
+                {
+                    title: "Công thức / Bước khởi đầu",
+                    content: "Hàm số liên tục đạt cực đại tại $x_0$ khi $f'(x)$ đổi dấu từ dương ($+$) sang âm ($-$) khi qua $x_0$."
+                },
+                {
+                    title: "Lưu ý bẫy & Mẹo kiểm tra",
+                    content: "Phân biệt 'điểm cực đại của hàm số' (giá trị $x_0$) với 'giá trị cực đại' ($y_{\\text{CĐ}}$) và đọc đúng hàng của $x$."
+                }
+            ],
+            explanation: "<p><strong>Lời giải chi tiết:</strong></p><p>Đạo hàm $f'(x)$ đổi dấu từ dương sang âm khi qua điểm $x = -2$, do đó hàm số đạt cực đại tại điểm $x = -2$.</p>"
         },
 
         // --- Dạng 19.4: Bài toán chuyển bóng/vật thể giữa 2 hộp rồi lấy ngẫu nhiên (Học liệu 12624) ---
@@ -280,6 +294,20 @@
             question_text: "Có hai chiếc hộp, hộp I có 6 quả bóng màu đỏ và 4 quả bóng màu vàng, hộp II có 7 quả bóng màu đỏ và 3 quả bóng màu vàng, các quả bóng có cùng kích thước và khối lượng. Lấy ngẫu nhiên một quả bóng từ hộp I bỏ vào hộp II. Sau đó, lấy ra ngẫu nhiên một quả bóng từ hộp II. Tính xác suất để quả bóng được lấy ra từ hộp II là quả bóng được chuyển từ hộp I sang, biết rằng quả bóng đó có màu đỏ (làm tròn kết quả đến hàng phần trăm).",
             options: [],
             correct_option: "0.08",
+            pedagogical_hints: [
+                {
+                    title: "Định hướng & Phương pháp giải",
+                    content: "Xác định đây là bài toán xác suất có điều kiện (công thức Bayes) qua hai giai đoạn: chuyển bóng từ hộp I sang hộp II rồi rút bóng ở hộp II."
+                },
+                {
+                    title: "Công thức / Bước khởi đầu",
+                    content: "Tính $P(B)=P(A_1)P(B|A_1)+P(A_2)P(B|A_2)$ theo hai trường hợp quả bóng chuyển sang có màu đỏ hay màu vàng, rồi suy ra $P(A|B)$."
+                },
+                {
+                    title: "Lưu ý bẫy & Mẹo kiểm tra",
+                    content: "Chú ý tổng số bóng ở hộp II sau khi chuyển là $11$ quả (không phải $10$) và kiểm tra quy tắc làm tròn đến hàng phần trăm."
+                }
+            ],
             explanation: "<p><strong>Lời giải chi tiết:</strong></p><p>Gọi $A$ là biến cố \"Quả bóng lấy ra từ hộp II là quả bóng chuyển từ hộp I sang\", $B$ là biến cố \"Quả bóng lấy ra từ hộp II có màu đỏ\".</p><p>Xác suất cần tính là xác suất có điều kiện $P(A|B) = \\frac{P(AB)}{P(B)}$.</p><p>Sau khi tính toán theo công thức xác suất toàn phần và định lý Bayes, ta được $P(A|B) \\approx 0.08$.</p>"
         }
     ];
@@ -344,9 +372,9 @@
             localStorage.setItem('db_materials', JSON.stringify(materials));
 
             // 4B. Di trú sạch dữ liệu Bài 2 khi tách Dạng 2.1 -> 2.1 (BBT) + 2.2 (Đồ thị) và dời 2.3..2.8
-            const BAI2_SCHEMA_VERSION = '2.28_nhch12_bai15_duong_thang_v1';
+            const BAI2_SCHEMA_VERSION = '2.29_nhch12_bai15_duong_thang_v2';
             if (localStorage.getItem('toansmart_bai2_schema_v') !== BAI2_SCHEMA_VERSION) {
-                const isOldBai2SeedId = (id) => /^(?:12111|1212[1-8]|1251[1-8]|1151[1-7]|1152[1-9]|1153[1-6])\d{2}(?:\d{2})?$/.test(String(id || ''));
+                const isOldBai2SeedId = (id) => /^(?:12111|1212[1-8]|1251[1-8]|1252[1-7]|1151[1-7]|1152[1-9]|1153[1-6])\d{2}(?:\d{2})?$/.test(String(id || ''));
                 try {
                     const prevDbQ = JSON.parse(localStorage.getItem('db_questions') || '[]');
                     if (Array.isArray(prevDbQ)) {

@@ -720,6 +720,10 @@
             {
                 "title": "Công thức / Bước khởi đầu",
                 "content": "Mặt phẳng qua $O, M$ vuông góc $(P)$ có VTPT là $\\left[\\overrightarrow{OM}, \\overrightarrow{n}_P\\right]$."
+            },
+            {
+                "title": "Lưu ý bẫy & Mẹo kiểm tra",
+                "content": "Kiểm tra lại xem điểm $M$ có nằm trên mặt phẳng song song trùng với $(P)$ hay không (nếu cùng phương trình $D=D'$ thì hai mặt phẳng trùng nhau, không song song)."
             }
         ],
         "cluster_order": 5,
