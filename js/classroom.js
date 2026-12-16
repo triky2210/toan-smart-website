@@ -129,6 +129,7 @@
     async function loadClassData() {
         await Promise.all([loadStudents(), loadSubmissionsForClass()]);
         await loadAssignments();
+        renderStudentsTable();
         renderGradebook();
     }
     $('btnBackList').onclick = () => {
@@ -151,21 +152,35 @@
 
     // ---------- Học sinh ----------
     let students = [];
-    async function loadStudents() {
-        const { data, error } = await db.from('class_members').select('*').eq('class_id', current.id).eq('status', 'active').order('id');
-        if (error) return dbError(error);
-        students = data;
-        $('dMeta').textContent = 'Khối ' + current.grade + ' · ' + data.length + ' học sinh';
-        $('studentRows').innerHTML = data.length ? data.map((s, i) => `
-            <tr><td>${i + 1}</td><td>${esc(s.student_name)}</td><td><span class="code">${esc(s.username)}</span></td>
+    function renderStudentsTable() {
+        $('dMeta').textContent = 'Khối ' + current.grade + ' · ' + students.length + ' học sinh';
+        $('studentRows').innerHTML = students.length ? students.map((s, i) => {
+            let achCell = '<span class="muted">—</span>';
+            if (typeof StudentAchievements !== 'undefined') {
+                const stSubs = classSubmissions.filter(sub => matchStudentSub(s, sub));
+                const res = StudentAchievements.evaluate({ assignments, submissions: stSubs });
+                const badgeNames = res.earnedBadges.map(b => `${b.name} (${b.highestTier.label})`).join(', ');
+                const tip = `Lv.${res.level.level} · ${res.level.title} | ${res.xp} XP` + (badgeNames ? ` | Huy hiệu: ${badgeNames}` : ' | Chưa có huy hiệu');
+                achCell = `<span class="badge-ok" style="background:${esc(res.level.bg)};color:${esc(res.level.color)};white-space:nowrap;" title="${esc(tip)}">Lv.${res.level.level} · ${res.xp} XP · 🏅 ${res.earnedTierCount}</span>`;
+            }
+            return `<tr><td>${i + 1}</td><td>${esc(s.student_name)}</td><td><span class="code">${esc(s.username)}</span></td>
             <td><span class="code">${esc(s.initial_password || '(đã đổi)')}</span></td>
-            <td><button class="btn danger sm" data-rm="${s.id}" title="Xóa khỏi lớp"><i class="fa-solid fa-user-minus"></i></button></td></tr>`).join('')
-            : '<tr><td colspan="5" class="empty">Chưa có học sinh.</td></tr>';
+            <td>${achCell}</td>
+            <td><button class="btn danger sm" data-rm="${s.id}" title="Xóa khỏi lớp"><i class="fa-solid fa-user-minus"></i></button></td></tr>`;
+        }).join('')
+            : '<tr><td colspan="6" class="empty">Chưa có học sinh.</td></tr>';
         document.querySelectorAll('[data-rm]').forEach(b => b.onclick = async () => {
             if (!confirm('Xóa học sinh khỏi lớp?')) return;
             const { error } = await db.from('class_members').update({ status: 'removed' }).eq('id', b.dataset.rm);
             if (error) dbError(error); else loadStudents();
         });
+    }
+
+    async function loadStudents() {
+        const { data, error } = await db.from('class_members').select('*').eq('class_id', current.id).eq('status', 'active').order('id');
+        if (error) return dbError(error);
+        students = data || [];
+        renderStudentsTable();
     }
 
     let draftRows = [];

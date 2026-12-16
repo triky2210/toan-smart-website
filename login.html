@@ -4,50 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Đăng nhập / Đăng ký - Toán Smart</title>
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Be Vietnam Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- CSS Link -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=3.4">
 </head>
 <body class="login-body">
     <div class="login-wrapper">
         <div class="login-logo-container">
             <a href="index.html" class="logo">
-                <i class="fa-solid fa-calculator" style="color: var(--accent-color); margin-right: 8px;"></i>
-                Toán <span style="color: var(--accent-color);">Smart</span>
+                <i class="fa-solid fa-calculator" style="color: #4F46E5; margin-right: 8px;" aria-hidden="true"></i>
+                Toán <span style="color: #4F46E5;">Smart</span>
             </a>
         </div>
-        
+
         <div class="login-card">
             <div class="login-tabs">
-                <button class="login-tab-btn active" id="tabLoginBtn">Đăng nhập</button>
-                <button class="login-tab-btn" id="tabRegisterBtn">Đăng ký</button>
+                <button type="button" class="login-tab-btn active" id="tabLoginBtn">Đăng nhập</button>
+                <button type="button" class="login-tab-btn" id="tabRegisterBtn">Đăng ký</button>
             </div>
-            
+
+            <div class="auth-notice" id="authNotice" role="alert" aria-live="polite"></div>
+
             <!-- FORM ĐĂNG NHẬP -->
             <form id="loginForm">
                 <h3 class="login-card-title">Học Viên Đăng Nhập</h3>
                 <div class="login-form-group">
-                    <label for="loginEmail">Email học viên</label>
-                    <input type="text" id="loginEmail" class="login-input" placeholder="Email hoặc tên đăng nhập" required autocomplete="email">
+                    <label for="loginEmail">Tên đăng nhập hoặc Email</label>
+                    <input type="text" id="loginEmail" class="login-input" placeholder="VD: 12a1_nguyenvana hoặc mail@example.com" required autocomplete="username">
+                    <div class="login-helper-text">Dùng tên đăng nhập do giáo viên cấp hoặc email em đã đăng ký.</div>
                 </div>
                 <div class="login-form-group">
                     <label for="loginPassword">Mật khẩu</label>
-                    <input type="password" id="loginPassword" class="login-input" placeholder="••••••••" required autocomplete="current-password">
+                    <div class="login-pwd-wrap">
+                        <input type="password" id="loginPassword" class="login-input" placeholder="••••••••" required autocomplete="current-password">
+                        <button type="button" class="pwd-toggle-btn" data-toggle-pwd="loginPassword" aria-label="Hiện hoặc ẩn mật khẩu">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
                     <div style="text-align: right; margin-top: 8px;">
-                        <a href="#" id="forgotPasswordLink" style="font-size: 0.85rem; color: var(--accent-color); text-decoration: none;">Quên mật khẩu?</a>
+                        <a href="#" id="forgotPasswordLink" style="font-size: 0.85rem; color: #4F46E5; font-weight: 600; text-decoration: none;">Quên mật khẩu?</a>
                     </div>
                 </div>
-                <button type="submit" class="login-submit-btn">Đăng nhập ngay</button>
+                <button type="submit" id="loginSubmitBtn" class="login-submit-btn">Đăng nhập ngay</button>
             </form>
-            
+
             <!-- FORM ĐĂNG KÝ -->
             <form id="registerForm" style="display: none;">
                 <h3 class="login-card-title">Tạo Tài Khoản Mới</h3>
@@ -61,29 +69,47 @@
                 </div>
                 <div class="login-form-group">
                     <label for="registerPassword">Mật khẩu</label>
-                    <input type="password" id="registerPassword" class="login-input" placeholder="Tối thiểu 6 ký tự" required autocomplete="new-password">
+                    <div class="login-pwd-wrap">
+                        <input type="password" id="registerPassword" class="login-input" placeholder="Tối thiểu 6 ký tự" required autocomplete="new-password">
+                        <button type="button" class="pwd-toggle-btn" data-toggle-pwd="registerPassword" aria-label="Hiện hoặc ẩn mật khẩu">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
                 </div>
                 <div class="login-form-group">
                     <label for="registerConfirmPassword">Xác nhận mật khẩu</label>
-                    <input type="password" id="registerConfirmPassword" class="login-input" placeholder="Nhập lại mật khẩu" required autocomplete="new-password">
+                    <div class="login-pwd-wrap">
+                        <input type="password" id="registerConfirmPassword" class="login-input" placeholder="Nhập lại mật khẩu" required autocomplete="new-password">
+                        <button type="button" class="pwd-toggle-btn" data-toggle-pwd="registerConfirmPassword" aria-label="Hiện hoặc ẩn mật khẩu">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
                 </div>
-                <button type="submit" class="login-submit-btn">Đăng ký tài khoản</button>
+                <div class="login-form-group">
+                    <label for="registerJoinCode">Mã lớp (nếu có)</label>
+                    <input type="text" id="registerJoinCode" class="login-input uppercase" maxlength="10" placeholder="VD: 12A1XY (bỏ trống nếu chưa có)">
+                    <div class="login-helper-text">Nếu thầy/cô đã gửi mã lớp, nhập vào đây để vào lớp ngay sau khi tạo tài khoản.</div>
+                </div>
+                <button type="submit" id="registerSubmitBtn" class="login-submit-btn">Đăng ký tài khoản</button>
             </form>
 
             <!-- FORM QUÊN MẬT KHẨU -->
             <form id="forgotForm" style="display: none;">
                 <h3 class="login-card-title">Khôi Phục Mật Khẩu</h3>
-                <p style="font-size: 0.9rem; color: var(--text-secondary); text-align: center; margin-bottom: 20px; line-height: 1.5;">Vui lòng nhập Email tài khoản học viên. Hệ thống sẽ gửi một liên kết đặt lại mật khẩu mới qua Email.</p>
+                <p style="font-size: 0.88rem; color: #475569; text-align: center; margin-bottom: 16px; line-height: 1.55;">
+                    Nhập email đã đăng ký để nhận liên kết đặt lại mật khẩu mới.
+                </p>
                 <div class="login-form-group">
                     <label for="forgotEmail">Email học viên</label>
                     <input type="email" id="forgotEmail" class="login-input" placeholder="mail@example.com" required autocomplete="email">
+                    <div class="login-helper-text">Nếu em dùng tài khoản tên đăng nhập do giáo viên cấp (<code>@hs.toansmart.vn</code>), em hãy nhắn giáo viên hoặc đăng nhập bằng mật khẩu ban đầu rồi tự đổi mật khẩu trong mục Hồ sơ.</div>
                 </div>
-                <button type="submit" class="login-submit-btn">Gửi yêu cầu khôi phục</button>
+                <button type="submit" id="forgotSubmitBtn" class="login-submit-btn">Gửi yêu cầu khôi phục</button>
                 <div style="text-align: center; margin-top: 16px;">
-                    <a href="#" id="backToLoginLink" style="font-size: 0.9rem; color: var(--accent-color); text-decoration: none; font-weight: 600;"><i class="fa-solid fa-arrow-left" style="margin-right: 4px;"></i> Quay lại Đăng nhập</a>
+                    <a href="#" id="backToLoginLink" style="font-size: 0.9rem; color: #4F46E5; text-decoration: none; font-weight: 700;"><i class="fa-solid fa-arrow-left" style="margin-right: 4px;"></i> Quay lại Đăng nhập</a>
                 </div>
             </form>
-            
+
             <div class="login-footer">
                 <p><a href="index.html"><i class="fa-solid fa-arrow-left" style="margin-right: 4px;"></i> Quay lại trang chủ</a></p>
             </div>
@@ -95,6 +121,6 @@
     <!-- Configuration -->
     <script src="js/config.js"></script>
     <!-- Authentication Script -->
-    <script src="js/login.js?v=1.1"></script>
+    <script src="js/login.js?v=2.0"></script>
 </body>
 </html>

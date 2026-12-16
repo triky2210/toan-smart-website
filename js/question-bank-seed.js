@@ -372,7 +372,7 @@
             localStorage.setItem('db_materials', JSON.stringify(materials));
 
             // 4B. Di trú sạch dữ liệu Bài 2 khi tách Dạng 2.1 -> 2.1 (BBT) + 2.2 (Đồ thị) và dời 2.3..2.8
-            const BAI2_SCHEMA_VERSION = '2.29_nhch12_bai15_duong_thang_v2';
+            const BAI2_SCHEMA_VERSION = '2.30_cd15_punct_fix_v1';
             if (localStorage.getItem('toansmart_bai2_schema_v') !== BAI2_SCHEMA_VERSION) {
                 const isOldBai2SeedId = (id) => /^(?:12111|1212[1-8]|1251[1-8]|1252[1-7]|1151[1-7]|1152[1-9]|1153[1-6])\d{2}(?:\d{2})?$/.test(String(id || ''));
                 try {

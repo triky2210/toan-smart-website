@@ -2159,6 +2159,9 @@ async function saveAssignmentSubmissionIfNeeded(state, finalScore) {
 
         }
 
+        const summaryWrap = document.querySelector('#studyContentViewer .quiz-summary-card') || document.getElementById('studyContentViewer');
+        checkAndShowNewAchievementsAfterSubmit(summaryWrap);
+
     } else {
 
         const badge = document.getElementById('asgnSaveBadge');
@@ -2175,6 +2178,38 @@ async function saveAssignmentSubmissionIfNeeded(state, finalScore) {
 
     }
 
+}
+
+async function checkAndShowNewAchievementsAfterSubmit(containerEl) {
+    if (!containerEl || !window.activeAssignmentId || !window.currentStudyUser?.id) return;
+    if (typeof supabaseClient === 'undefined' || !supabaseClient || typeof StudentAchievements === 'undefined') return;
+    try {
+        const uid = window.currentStudyUser.id;
+        const [memRes, subRes, userRes] = await Promise.all([
+            supabaseClient.from('class_members').select('class_id').eq('status', 'active').eq('student_id', uid),
+            supabaseClient.from('assignment_submissions').select('*').eq('student_id', uid),
+            supabaseClient.auth.getUser()
+        ]);
+        const classIds = [...new Set((memRes.data || []).map(m => m.class_id).filter(Boolean))];
+        let asgns = [];
+        if (classIds.length) {
+            const asgnRes = await supabaseClient.from('class_assignments').select('*').in('class_id', classIds);
+            asgns = asgnRes.data || [];
+        }
+        const subs = subRes.data || [];
+        const userMeta = userRes?.data?.user?.user_metadata || {};
+        const res = StudentAchievements.evaluate({ assignments: asgns, submissions: subs });
+        const newly = StudentAchievements.detectNewlyUnlocked(uid, res, userMeta);
+        if (!newly.length) return;
+
+        const host = document.createElement('div');
+        host.className = 'study-ach-celebrate';
+        host.style.textAlign = 'left';
+        containerEl.insertBefore(host, containerEl.firstChild);
+        StudentAchievements.renderCelebrationBanner(host, newly, () => {
+            StudentAchievements.markSeen(uid, res, supabaseClient);
+        });
+    } catch (_) {}
 }
 
 
@@ -4757,6 +4792,10 @@ function initExamMode(material, parsedQuestions, meta) {
                 assignment: asgn,
                 isTeacher: false
             });
+        }
+
+        if (dbSaved) {
+            checkAndShowNewAchievementsAfterSubmit(contentViewer.querySelector('.quiz-summary-card') || contentViewer);
         }
     }
 

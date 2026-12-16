@@ -251,9 +251,12 @@ document.addEventListener('DOMContentLoaded', async () => {
             try {
                 const { data: { session } } = await supabaseClient.auth.getSession();
                 if (session && session.user) {
+                    const meta = session.user.user_metadata || {};
                     user = {
-                        name: session.user.user_metadata?.full_name || session.user.email.split('@')[0],
+                        name: meta.display_name || meta.full_name || session.user.email.split('@')[0],
                         email: session.user.email,
+                        avatarIcon: meta.avatar_icon || '',
+                        avatarColor: meta.avatar_color || '',
                         isAdmin: session.user.email === 'admin@toansmart.edu.vn' || session.user.email === 'trungtamtoansmart@gmail.com'
                     };
                 }
@@ -282,11 +285,13 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (user) {
             renderResumeLearning(user);
             const avatarChar = user.name.charAt(0).toUpperCase();
+            const avatarInner = user.avatarIcon ? `<i class="fa-solid ${user.avatarIcon}" aria-hidden="true"></i>` : avatarChar;
+            const avatarStyle = user.avatarColor ? ` style="background:${user.avatarColor}"` : '';
 
             authContainer.innerHTML = `
                 <div class="user-profile-menu">
                     <div class="profile-trigger" id="profileTrigger">
-                        <div class="user-avatar">${avatarChar}</div>
+                        <div class="user-avatar"${avatarStyle}>${avatarInner}</div>
                         <span class="user-name-span" style="font-weight: 600;">${user.name}</span>
                         <i class="fa-solid fa-chevron-down" style="font-size: 0.7rem; margin-left: 4px;" aria-hidden="true"></i>
                     </div>
@@ -326,11 +331,10 @@ document.addEventListener('DOMContentLoaded', async () => {
             const logoutBtn = document.getElementById('headerLogoutBtn');
             if (logoutBtn) {
                 logoutBtn.addEventListener('click', async () => {
+                    localStorage.removeItem('demo_admin_user');
+                    localStorage.removeItem('demo_student_user');
                     if (isOnline) {
                         await supabaseClient.auth.signOut();
-                    } else {
-                        localStorage.removeItem('demo_admin_user');
-                        localStorage.removeItem('demo_student_user');
                     }
                     window.location.reload();
                 });
